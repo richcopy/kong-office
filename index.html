@@ -855,7 +855,7 @@
       var nextR = ((d.recruits && d.recruits.items) || []).slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; })[0];
       var yv = (d.revenue && d.revenue.youtube) || null;
       var rows = [
-        { k: '오늘 남은 루틴', v: left.length ? left.map(function(i){ return i.time + ' ' + i.name; }).join(' · ') : (missedN ? '미발행 ' + missedN + '건 (크레딧 소진)' : '모두 끝났어요') },
+        { k: '오늘 남은 루틴', v: left.length ? left.map(function(i){ return i.time + ' ' + i.name; }).join(' · ') : (missedN ? '미발행 ' + missedN + '건' : '모두 끝났어요') },
         { k: '다음 개강', v: nextR ? nextR.city + ' ' + nextR.label + ' · ' + dday(nextR.date) : '-' },
         { k: '11월 유튜브', v: yv ? usd(yv.month) + ' / 최근 28일 ' + usd(yv.d28) : '-' }
       ];
