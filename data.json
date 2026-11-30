@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "updated_at": "2026-11-30T21:30:00+09:00",
+    "updated_label": "11월 30일 (월) 21:30",
+    "version": 1,
+    "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
+  },
+  "today": {
+    "date": "2026-11-30",
+    "label": "11월 30일 (월)",
+    "weekday": "월"
+  },
+  "stats": {
+    "published_ematshow": 7,
+    "published_ggultem": 2,
+    "channels": 6,
+    "recruits_open": 4,
+    "next_recruit": "2026-12-05"
+  },
+  "kong_lines": [
+    "근이님, 오늘 이맛쇼 7건 다 올라갔어요. 20:00 로켓프레시만 남았어요.",
+    "서울반 12/5까지 5일 남았어요. 모집 글 다시 한 번 돌릴까요?",
+    "유튜브 28일 수익 $44.53, 11월 진행 중 $46.52 예요.",
+    "부산 화요반은 12/7에서 12/8로 조정 중이에요. 카톡엔 반영해 뒀어요.",
+    "12월 고정비 280,770원. 1월부터는 226,570원으로 줄어요.",
+    "카드 만료가 12/2에 걸려 있어요. 그 전에 바꿔야 해요.",
+    "ㅋ — 오늘도 수고했어요, 근이님."
+  ],
+  "schedule": [
+    {
+      "time": "08:30",
+      "channel": "ggultem",
+      "name": "꿀템저장소 골드박스",
+      "status": "done",
+      "url": "https://www.instagram.com/p/DgWClMUExFh/",
+      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/DgWDnZElAuI",
+      "note": "깨끗한나라 3겹 롤화장지 30롤 · 16,920원"
+    },
+    {
+      "time": "10:00",
+      "channel": "blog",
+      "name": "블로그 노하우 1편",
+      "status": "done",
+      "url": "https://blog.naver.com/ematshow/224497900637"
+    },
+    {
+      "time": "11:15",
+      "channel": "tiktok",
+      "name": "틱톡 쇼츠",
+      "status": "done",
+      "url": "https://www.tiktok.com/@ematshow/video/7713786916986047762"
+    },
+    {
+      "time": "11:30",
+      "channel": "clip",
+      "name": "네이버 클립",
+      "status": "done",
+      "url": "https://naver.me/xONcCnoD"
+    },
+    {
+      "time": "12:00",
+      "channel": "threads",
+      "name": "스레드 낮 포스팅",
+      "status": "done",
+      "url": "https://www.threads.com/@ematshow_official/post/DgWZP6Bo0Az"
+    },
+    {
+      "time": "14:00",
+      "channel": "insta",
+      "name": "인스타 릴스 · 피드",
+      "status": "done",
+      "url": "https://www.instagram.com/reel/DgWnne2R-rw/",
+      "extra_url": "https://www.instagram.com/p/DgWo7EOk1ab/"
+    },
+    {
+      "time": "16:00",
+      "channel": "cafe",
+      "name": "카페 노하우 글",
+      "status": "done",
+      "url": "https://cafe.naver.com/emshow/2343"
+    },
+    {
+      "time": "19:00",
+      "channel": "threads",
+      "name": "스레드 저녁 포스팅",
+      "status": "done",
+      "url": ""
+    },
+    {
+      "time": "20:00",
+      "channel": "ggultem",
+      "name": "꿀템저장소 로켓프레시",
+      "status": "planned",
+      "url": ""
+    }
+  ],
+  "channels": [
+    {
+      "key": "blog",
+      "name": "네이버 블로그",
+      "handle": "ematshow",
+      "cycle": "월~금 10:00",
+      "today": "https://blog.naver.com/ematshow/224497900637",
+      "home": "https://blog.naver.com/ematshow",
+      "note": "2,000자 이상 · 첫 댓글 · 태그 15개"
+    },
+    {
+      "key": "tiktok",
+      "name": "틱톡",
+      "handle": "@ematshow",
+      "cycle": "매일 11:15",
+      "today": "https://www.tiktok.com/@ematshow/video/7713786916986047762",
+      "home": "https://www.tiktok.com/@ematshow",
+      "note": "팔로워 2,738 · 31~32초 무음 세로"
+    },
+    {
+      "key": "clip",
+      "name": "네이버 클립",
+      "handle": "happycogimall",
+      "cycle": "매일 11:30",
+      "today": "https://naver.me/xONcCnoD",
+      "home": "https://clipcreators.naver.com/web",
+      "note": "같은 영상 재사용 · PICK 고정댓글"
+    },
+    {
+      "key": "threads",
+      "name": "스레드",
+      "handle": "@ematshow_official",
+      "cycle": "매일 12:00 · 19:00",
+      "today": "https://www.threads.com/@ematshow_official/post/DgWZP6Bo0Az",
+      "home": "https://www.threads.com/@ematshow_official",
+      "note": "4~8줄 · 좋아요 3 · 답글 3 · 팔로우 2"
+    },
+    {
+      "key": "insta",
+      "name": "인스타그램",
+      "handle": "@ematshow",
+      "cycle": "매일 14:00",
+      "today": "https://www.instagram.com/reel/DgWnne2R-rw/",
+      "home": "https://www.instagram.com/ematshow",
+      "note": "릴스 1 + 피드 카드뉴스 5장"
+    },
+    {
+      "key": "cafe",
+      "name": "네이버 카페",
+      "handle": "쇼핑몰 다이렉트 마스터",
+      "cycle": "월~금 16:00",
+      "today": "https://cafe.naver.com/emshow/2343",
+      "home": "https://cafe.naver.com/emshow",
+      "note": "이미지 5~10장 · 클릭 링크 · 회원 약 2,800명"
+    }
+  ],
+  "weekly": {
+    "title": "화요일 주간 루틴",
+    "items": [
+      { "time": "13:00", "name": "카페 전체 메일 · 쪽지", "note": "최근 방문 회원 210명" },
+      { "time": "15:00", "name": "유튜브 커뮤니티 · 댓글 · 수익 확인", "note": "이미지 5장 · 고정댓글 3줄" }
+    ]
+  },
+  "ggultem": {
+    "handle": "@ggultem_pickbox",
+    "name": "꿀템저장소",
+    "slots": [
+      {
+        "time": "08:30",
+        "name": "골드박스 특가",
+        "status": "done",
+        "item": "깨끗한나라 3겹 롤화장지 30롤",
+        "price": "16,920원",
+        "insta": "https://www.instagram.com/p/DgWClMUExFh/",
+        "threads": "https://www.threads.com/@ggultem_pickbox/post/DgWDnZElAuI"
+      },
+      {
+        "time": "20:00",
+        "name": "로켓프레시 특가",
+        "status": "planned",
+        "item": "오늘의 로켓프레시 특가",
+        "price": "",
+        "insta": "",
+        "threads": ""
+      }
+    ]
+  },
+  "recruits": {
+    "title": "쇼다마 12월 모집",
+    "notice": "https://cafe.naver.com/emshow/116",
+    "kakao": "https://vo.la/RM3KWQ",
+    "items": [
+      { "city": "서울", "weekday": "토", "date": "2026-12-05", "label": "12/5 (토)", "status": "신청 가능", "note": "" },
+      { "city": "부산", "weekday": "일", "date": "2026-12-06", "label": "12/6 (일)", "status": "신청 가능", "note": "" },
+      { "city": "부산", "weekday": "화", "date": "2026-12-08", "label": "12/8 (화)", "status": "신청 가능", "note": "기존 월 12/7에서 조정 중" },
+      { "city": "김포", "weekday": "수", "date": "2026-12-09", "label": "12/9 (수)", "status": "신청 가능", "note": "" }
+    ],
+    "note": "공지의 '정원 마감'은 인기 연출이에요. 네 반 모두 신청 가능해요."
+  },
+  "tracking": [
+    { "label": "인스타", "url": "https://vo.la/yQYa6Cn" },
+    { "label": "틱톡", "url": "https://vo.la/j4IgyoA" },
+    { "label": "스레드", "url": "https://vo.la/hC4r2Ys" },
+    { "label": "블로그", "url": "https://vo.la/3Jul9Iz" },
+    { "label": "클립", "url": "https://vo.la/SpFPNad" },
+    { "label": "리틀리", "url": "https://vo.la/yIROwBH" },
+    { "label": "카톡 1:1", "url": "https://vo.la/RM3KWQ" }
+  ],
+  "revenue": {
+    "youtube": {
+      "handle": "이맛쇼",
+      "subs": 6861,
+      "d7": 8.44,
+      "d28": 44.53,
+      "month": 46.52,
+      "month_label": "11월 진행 중"
+    },
+    "adsense": {
+      "paid": 152.17,
+      "paid_date": "11/20 지급",
+      "balance": 66.95
+    },
+    "note": "유튜브 애널리틱스 · 애드센스 기준"
+  },
+  "products": [
+    { "name": "마진·ROAS 계산기 풀세트", "price": 39000 },
+    { "name": "로켓그로스 배대지", "price": 99000 },
+    { "name": "3PL 가이드", "price": 99000 },
+    { "name": "통합 패키지", "price": 149000 }
+  ],
+  "product_link": "https://litt.ly/ematshow",
+  "costs": {
+    "dec": 280770,
+    "jan": 226570,
+    "jan_note": "2027-01부터 · TVING·Tinder 종료 반영",
+    "items": [
+      { "name": "뷰트랩", "amount": 199800 },
+      { "name": "Google AI Plus 2TB", "amount": 11900 },
+      { "name": "쿠팡 와우", "amount": 7890 },
+      { "name": "이맛쇼 채널 멤버십", "amount": 4990 },
+      { "name": "중국사입 스월백", "amount": 1990 },
+      { "name": "TVING", "amount": 6300, "until": "12/4 종료" },
+      { "name": "Tinder Platinum", "amount": 47900, "until": "12/15 종료" }
+    ]
+  },
+  "agenda": [
+    { "date": "2026-12-02", "label": "12/2 (수)", "title": "Google AI Plus 400GB 카드 변경", "note": "카드 만료로 결제 정지 예정", "urgent": true },
+    { "date": "2026-12-04", "label": "12/4 (금)", "title": "쿠팡 AI 정책 변화 주시", "note": "리뷰·노출 정책 확인", "urgent": false },
+    { "date": "2026-12-04", "label": "12/4 (금)", "title": "TVING 결제 종료", "note": "1월 고정비 -6,300원", "urgent": false },
+    { "date": "2026-12-15", "label": "12/15 (화)", "title": "Tinder Platinum 종료", "note": "1월 고정비 -47,900원", "urgent": false },
+    { "date": "2027-01-16", "label": "2027-01-16 (토)", "title": "부가세 2기 확정신고", "note": "2026년 7~12월분 · 초안 준비 후 확인", "urgent": false }
+  ],
+  "quick_links": []
+}

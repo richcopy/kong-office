@@ -1,0 +1,53 @@
+# 🏢 콩이 비서실
+
+근이님 전용 업무 대시보드 — **https://richcopy.github.io/kong-office/**
+
+이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 12월 모집 일정과 보라 추적 링크,
+유튜브·애드센스 수익, 디지털 상품, 고정비·주요 일정을 한 화면에 모은 정적 페이지입니다.
+아이소메트릭 '콩이 비서실' 방은 SVG로 직접 그렸고, 방을 누르면 콩이가 한마디 합니다.
+
+## 파일
+
+| 파일 | 역할 |
+| --- | --- |
+| `index.html` | 앱 본체(단일 파일, 외부 CDN·추적 스크립트 없음) |
+| `data.json` | 화면에 뿌리는 모든 수치·링크. **매일 이 파일만 갱신하면 됩니다** |
+| `manifest.webmanifest` | 안드로이드 홈 화면 추가용(PWA) |
+| `icons/` | 앱 아이콘(192·512·maskable·apple-touch) |
+| `scripts/update_data.py` | data.json 패치 + 커밋·푸시 도구 |
+
+## 매일 자동 갱신
+
+매일 22:00 `📊 노션 콩이 업무 현황판 자동 갱신` 실행의 마지막 단계에서 이 저장소의
+`data.json` 을 갱신하고 푸시합니다. 푸시 후 1분 안에 Pages에 반영됩니다.
+
+```bash
+# 오늘 발행 링크·수치 반영 예시
+python3 scripts/update_data.py \
+  --set schedule.1.url=https://blog.naver.com/ematshow/224499000000 \
+  --set stats.published_ematshow=7 \
+  --push
+
+# 패치 파일로 한 번에
+python3 scripts/update_data.py --patch /tmp/kong-patch.json --push
+
+# 날짜가 바뀌면 루틴 상태 초기화(어제 링크 제거, 전부 '예정')
+python3 scripts/update_data.py --new-day 2026-12-01 --push
+```
+
+`meta.updated_at`·`meta.updated_label`·`meta.version` 은 스크립트가 자동으로 채웁니다.
+`--push` 없이 실행하면 파일만 바뀌고 원격에는 올라가지 않습니다.
+
+## 손으로 고칠 때
+
+`data.json` 만 수정해서 `main` 에 푸시하면 됩니다. `index.html` 은 데이터가 없어도
+깨지지 않게 방어적으로 짜여 있지만, 구조(키 이름)를 바꾸면 렌더 코드도 함께 봐야 합니다.
+
+## 구조 메모
+
+- 발행 루틴: `schedule` (시간·채널·링크), 화요일 주간은 `weekly`
+- 채널: `channels` (오늘 글 링크 + 채널 홈)
+- 모집: `recruits.items` (날짜 `YYYY-MM-DD`, D-day는 브라우저에서 계산)
+- 수익: `revenue.youtube` / `revenue.adsense`
+- 고정비: `costs`, 일정: `agenda`
+- 콩이 멘트: `kong_lines` (탭할 때 순환)
