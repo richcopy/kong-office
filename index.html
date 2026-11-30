@@ -146,6 +146,8 @@
   .tl .t{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
   .tl .dot{width:9px;height:9px;border-radius:50%;margin:0 auto;background:#e4d8c4;box-shadow:0 0 0 3px #fdf9f1}
   .tl.done .dot{background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .tl.missed .dot{background:#cdbfae}
+  .tl.missed .n{color:var(--muted)}
   .tl .n{font-size:14px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;min-width:0}
   .tl .n em{font-style:normal;font-weight:500;font-size:11.5px;color:var(--muted);background:#f6f1e6;border-radius:6px;padding:1px 6px;white-space:nowrap}
   .tl .note{font-size:12px;color:var(--muted);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -848,11 +850,12 @@
     /* 히어로 요약 */
     var hm = $('#heroMini');
     if (hm){
-      var left = (d.schedule || []).filter(function(i){ return i.status !== 'done'; });
+      var missedN = (d.schedule || []).filter(function(i){ return i.status === 'missed'; }).length;
+      var left = (d.schedule || []).filter(function(i){ return i.status !== 'done' && i.status !== 'missed'; });
       var nextR = ((d.recruits && d.recruits.items) || []).slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; })[0];
       var yv = (d.revenue && d.revenue.youtube) || null;
       var rows = [
-        { k: '오늘 남은 루틴', v: left.length ? left.map(function(i){ return i.time + ' ' + i.name; }).join(' · ') : '모두 끝났어요' },
+        { k: '오늘 남은 루틴', v: left.length ? left.map(function(i){ return i.time + ' ' + i.name; }).join(' · ') : (missedN ? '미발행 ' + missedN + '건 (크레딧 소진)' : '모두 끝났어요') },
         { k: '다음 개강', v: nextR ? nextR.city + ' ' + nextR.label + ' · ' + dday(nextR.date) : '-' },
         { k: '11월 유튜브', v: yv ? usd(yv.month) + ' / 최근 28일 ' + usd(yv.d28) : '-' }
       ];
@@ -870,7 +873,7 @@
     $('#todayCount').textContent = doneN + ' / ' + items.length + '건 완료';
     var nowHM = function(){ var d = new Date(); return pad(d.getHours()) + ':' + pad(d.getMinutes()); };
     items.forEach(function(i){
-      var li = el('li', 'tl ' + (i.status === 'done' ? 'done' : ''));
+      var li = el('li', 'tl ' + (i.status === 'done' ? 'done' : (i.status === 'missed' ? 'missed' : '')));
       var extra = i.channel === 'ggultem' ? '<em>꿀템</em>' : '';
       var noteHtml = i.note ? '<div class="note">' + esc(i.note) + '</div>' : '';
       var action;
@@ -878,6 +881,8 @@
         action = '<a class="go" href="' + esc(i.url || i.extra_url) + '" target="_blank" rel="noopener">열기</a>';
       } else if (i.status === 'done'){
         action = '<span class="ok">발행</span>';
+      } else if (i.status === 'missed'){
+        action = '<span class="wait">미발행</span>';
       } else if (i.time <= nowHM()){
         action = '<span class="wait">확인 중</span>';
       } else {
@@ -916,7 +921,7 @@
         if (slot.insta) links += '<a href="' + esc(slot.insta) + '" target="_blank" rel="noopener">인스타</a>';
         if (slot.threads) links += '<a href="' + esc(slot.threads) + '" target="_blank" rel="noopener">스레드</a>';
         box.innerHTML =
-          '<div class="time num"><b>' + esc(slot.time) + '</b>' + (slot.status === 'done' ? '발행' : '예정') + '</div>' +
+          '<div class="time num"><b>' + esc(slot.time) + '</b>' + (slot.status === 'done' ? '발행' : (slot.status === 'missed' ? '미발행' : '예정')) + '</div>' +
           '<div><div class="name">' + esc(slot.name) + '</div>' +
           '<div class="item">' + esc(slot.item) + (slot.price ? ' · <span class="price">' + esc(slot.price) + '</span>' : '') + '</div>' +
           (links ? '<div class="gg-links">' + links + '</div>' : '<div class="gg-talk">발행하면 링크가 붙어요</div>') +
