@@ -122,6 +122,10 @@
     background:#f6efe1;border-left:1px solid #e9dcc4;border-top:1px solid #e9dcc4;
     transform:rotate(45deg);border-radius:2px 0 0 0;
   }
+  .hero-mini{margin-top:14px;border-top:1px dashed #ece0cb;padding-top:10px;display:grid;gap:6px}
+  .hm{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px}
+  .hm .k{color:var(--muted);white-space:nowrap}
+  .hm .v{font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;text-align:right}
   .bubble .txt{transition:opacity .18s ease}
   .bubble.fade .txt{opacity:0}
 
@@ -576,6 +580,7 @@
       <h1>콩이 비서실</h1>
       <p class="lede">이맛쇼 6개 채널과 쇼다마 모집, 유튜브 수익, 고정비까지 한 화면에 모았어요.</p>
       <div class="bubble" id="bubble"><span class="txt">안녕하세요, 근이님.</span></div>
+      <div class="hero-mini" id="heroMini"></div>
     </div>
   </section>
 
@@ -835,6 +840,23 @@
     statData.forEach(function(x){
       sr.appendChild(el('div', 'stat', '<div class="k">' + x.k + '</div><div class="v num">' + x.v + '</div>'));
     });
+
+    /* 히어로 요약 */
+    var hm = $('#heroMini');
+    if (hm){
+      var left = (d.schedule || []).filter(function(i){ return i.status !== 'done'; });
+      var nextR = ((d.recruits && d.recruits.items) || []).slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; })[0];
+      var yv = (d.revenue && d.revenue.youtube) || null;
+      var rows = [
+        { k: '오늘 남은 루틴', v: left.length ? left.map(function(i){ return i.time + ' ' + i.name; }).join(' · ') : '모두 끝났어요' },
+        { k: '다음 개강', v: nextR ? nextR.city + ' ' + nextR.label + ' · ' + dday(nextR.date) : '-' },
+        { k: '11월 유튜브', v: yv ? usd(yv.month) + ' / 최근 28일 ' + usd(yv.d28) : '-' }
+      ];
+      hm.innerHTML = '';
+      rows.forEach(function(r){
+        hm.appendChild(el('div', 'hm', '<span class="k">' + r.k + '</span><span class="v">' + esc(r.v) + '</span>'));
+      });
+    }
 
     /* 타임라인 */
     var tl = $('#timeline');
