@@ -137,7 +137,7 @@
 
   /* ── 오늘 루틴 ── */
   .timeline{list-style:none;margin:0;padding:0}
-  .tl{display:grid;grid-template-columns:52px 18px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0}
+  .tl{display:grid;grid-template-columns:14px 46px minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 0}
   .tl+.tl{border-top:1px dashed var(--line-2)}
   .tl .t{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
   .tl .dot{width:9px;height:9px;border-radius:50%;margin:0 auto;background:#e4d8c4;box-shadow:0 0 0 3px #fdf9f1}
@@ -326,19 +326,25 @@
   }
   @media (max-width:680px){
     .wrap{padding:0 14px}
+    .grid-ch{grid-template-columns:1fr}
+    .weekly li{flex-wrap:wrap;gap:2px 9px}
+    .weekly li .note{flex:1 1 100%;margin-left:51px}
+    .cost-list li{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
+    .cost-list li>span:first-child{flex:1 1 auto}
+    .cost-list .a{flex:0 0 auto}
+    .cost-list .u{flex:1 1 100%;order:3;font-size:11px;color:var(--muted)}
+    .ag{grid-template-columns:82px minmax(0,1fr) auto}
     .card{padding:16px;border-radius:18px}
     .hero{grid-template-columns:1fr;padding:6px 14px 16px;gap:2px}
     .hero-side{padding:0 4px}
     .room{order:-1;margin:0 -6px}
     .lede{font-size:13px}
     .statrow{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .tl{grid-template-columns:44px 12px minmax(0,1fr) auto;gap:8px;padding:8px 0}
+    .tl{grid-template-columns:12px 42px minmax(0,1fr) auto;gap:8px;padding:9px 0}
     .tl .n{font-size:13.5px}
     .tl .n em{font-size:11px}
     .track{grid-template-columns:1fr}
-    .ag{grid-template-columns:78px minmax(0,1fr) auto;gap:8px}
-    .cost-list li{grid-template-columns:minmax(0,1fr) auto}
-    .cost-list .u{display:none}
+    .ag{gap:8px}
     .bars{height:70px;gap:8px}
     .sec-head h2{font-size:15px}
   }
@@ -455,10 +461,10 @@
         <!-- 콩이 -->
         <g class="kong-body" filter="url(#softShadow)">
           <!-- 팔 -->
-          <path d="M200 182 Q177 200 176 256" stroke="#c08a4f" stroke-width="23" fill="none" stroke-linecap="round"/>
-          <path d="M200 182 Q177 200 176 256" stroke="#f8e8c6" stroke-width="16" fill="none" stroke-linecap="round"/>
-          <path d="M280 182 Q300 200 298 260" stroke="#c08a4f" stroke-width="23" fill="none" stroke-linecap="round"/>
-          <path d="M280 182 Q300 200 298 260" stroke="#f8e8c6" stroke-width="16" fill="none" stroke-linecap="round"/>
+          <path d="M200 182 Q177 200 176 256" stroke="#c08a4f" stroke-width="25" fill="none" stroke-linecap="round"/>
+          <path d="M200 182 Q177 200 176 256" stroke="#f8e8c6" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <path d="M280 182 Q300 200 298 260" stroke="#c08a4f" stroke-width="25" fill="none" stroke-linecap="round"/>
+          <path d="M280 182 Q300 200 298 260" stroke="#f8e8c6" stroke-width="18" fill="none" stroke-linecap="round"/>
 
           <!-- ㅋ 몸통 -->
           <path d="M202 95 H278 M278 95 V250 M202 160 H278"
@@ -852,8 +858,8 @@
         action = '<span class="wait">예정</span>';
       }
       li.innerHTML =
-        '<div class="t num">' + esc(i.time) + '</div>' +
         '<div class="dot"></div>' +
+        '<div class="t num">' + esc(i.time) + '</div>' +
         '<div><div class="n">' + esc(i.name) + extra + '</div>' + noteHtml + '</div>' +
         '<div>' + action + '</div>';
       tl.appendChild(li);
