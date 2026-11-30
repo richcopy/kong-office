@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T21:30:00+09:00",
-    "updated_label": "11월 30일 (월) 21:30",
-    "version": 1,
+    "updated_at": "2026-11-30T21:32:39+09:00",
+    "updated_label": "11월 30일 (월) 21:32",
+    "version": 2,
     "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
   },
   "today": {
@@ -153,8 +153,16 @@
   "weekly": {
     "title": "화요일 주간 루틴",
     "items": [
-      { "time": "13:00", "name": "카페 전체 메일 · 쪽지", "note": "최근 방문 회원 210명" },
-      { "time": "15:00", "name": "유튜브 커뮤니티 · 댓글 · 수익 확인", "note": "이미지 5장 · 고정댓글 3줄" }
+      {
+        "time": "13:00",
+        "name": "카페 전체 메일 · 쪽지",
+        "note": "최근 방문 회원 210명"
+      },
+      {
+        "time": "15:00",
+        "name": "유튜브 커뮤니티 · 댓글 · 수익 확인",
+        "note": "이미지 5장 · 고정댓글 3줄"
+      }
     ]
   },
   "ggultem": {
@@ -186,21 +194,70 @@
     "notice": "https://cafe.naver.com/emshow/116",
     "kakao": "https://vo.la/RM3KWQ",
     "items": [
-      { "city": "서울", "weekday": "토", "date": "2026-12-05", "label": "12/5 (토)", "status": "신청 가능", "note": "" },
-      { "city": "부산", "weekday": "일", "date": "2026-12-06", "label": "12/6 (일)", "status": "신청 가능", "note": "" },
-      { "city": "부산", "weekday": "화", "date": "2026-12-08", "label": "12/8 (화)", "status": "신청 가능", "note": "기존 월 12/7에서 조정 중" },
-      { "city": "김포", "weekday": "수", "date": "2026-12-09", "label": "12/9 (수)", "status": "신청 가능", "note": "" }
+      {
+        "city": "서울",
+        "weekday": "토",
+        "date": "2026-12-05",
+        "label": "12/5 (토)",
+        "status": "신청 가능",
+        "note": ""
+      },
+      {
+        "city": "부산",
+        "weekday": "일",
+        "date": "2026-12-06",
+        "label": "12/6 (일)",
+        "status": "신청 가능",
+        "note": ""
+      },
+      {
+        "city": "부산",
+        "weekday": "화",
+        "date": "2026-12-08",
+        "label": "12/8 (화)",
+        "status": "신청 가능",
+        "note": "기존 월 12/7에서 조정 중"
+      },
+      {
+        "city": "김포",
+        "weekday": "수",
+        "date": "2026-12-09",
+        "label": "12/9 (수)",
+        "status": "신청 가능",
+        "note": ""
+      }
     ],
     "note": "공지의 '정원 마감'은 인기 연출이에요. 네 반 모두 신청 가능해요."
   },
   "tracking": [
-    { "label": "인스타", "url": "https://vo.la/yQYa6Cn" },
-    { "label": "틱톡", "url": "https://vo.la/j4IgyoA" },
-    { "label": "스레드", "url": "https://vo.la/hC4r2Ys" },
-    { "label": "블로그", "url": "https://vo.la/3Jul9Iz" },
-    { "label": "클립", "url": "https://vo.la/SpFPNad" },
-    { "label": "리틀리", "url": "https://vo.la/yIROwBH" },
-    { "label": "카톡 1:1", "url": "https://vo.la/RM3KWQ" }
+    {
+      "label": "인스타",
+      "url": "https://vo.la/yQYa6Cn"
+    },
+    {
+      "label": "틱톡",
+      "url": "https://vo.la/j4IgyoA"
+    },
+    {
+      "label": "스레드",
+      "url": "https://vo.la/hC4r2Ys"
+    },
+    {
+      "label": "블로그",
+      "url": "https://vo.la/3Jul9Iz"
+    },
+    {
+      "label": "클립",
+      "url": "https://vo.la/SpFPNad"
+    },
+    {
+      "label": "리틀리",
+      "url": "https://vo.la/yIROwBH"
+    },
+    {
+      "label": "카톡 1:1",
+      "url": "https://vo.la/RM3KWQ"
+    }
   ],
   "revenue": {
     "youtube": {
@@ -219,10 +276,22 @@
     "note": "유튜브 애널리틱스 · 애드센스 기준"
   },
   "products": [
-    { "name": "마진·ROAS 계산기 풀세트", "price": 39000 },
-    { "name": "로켓그로스 배대지", "price": 99000 },
-    { "name": "3PL 가이드", "price": 99000 },
-    { "name": "통합 패키지", "price": 149000 }
+    {
+      "name": "마진·ROAS 계산기 풀세트",
+      "price": 39000
+    },
+    {
+      "name": "로켓그로스 배대지",
+      "price": 99000
+    },
+    {
+      "name": "3PL 가이드",
+      "price": 99000
+    },
+    {
+      "name": "통합 패키지",
+      "price": 149000
+    }
   ],
   "product_link": "https://litt.ly/ematshow",
   "costs": {
@@ -230,21 +299,74 @@
     "jan": 226570,
     "jan_note": "2027-01부터 · TVING·Tinder 종료 반영",
     "items": [
-      { "name": "뷰트랩", "amount": 199800 },
-      { "name": "Google AI Plus 2TB", "amount": 11900 },
-      { "name": "쿠팡 와우", "amount": 7890 },
-      { "name": "이맛쇼 채널 멤버십", "amount": 4990 },
-      { "name": "중국사입 스월백", "amount": 1990 },
-      { "name": "TVING", "amount": 6300, "until": "12/4 종료" },
-      { "name": "Tinder Platinum", "amount": 47900, "until": "12/15 종료" }
+      {
+        "name": "뷰트랩",
+        "amount": 199800
+      },
+      {
+        "name": "Google AI Plus 2TB",
+        "amount": 11900
+      },
+      {
+        "name": "쿠팡 와우",
+        "amount": 7890
+      },
+      {
+        "name": "이맛쇼 채널 멤버십",
+        "amount": 4990
+      },
+      {
+        "name": "중국사입 스월백",
+        "amount": 1990
+      },
+      {
+        "name": "TVING",
+        "amount": 6300,
+        "until": "12/4 종료"
+      },
+      {
+        "name": "Tinder Platinum",
+        "amount": 47900,
+        "until": "12/15 종료"
+      }
     ]
   },
   "agenda": [
-    { "date": "2026-12-02", "label": "12/2 (수)", "title": "Google AI Plus 400GB 카드 변경", "note": "카드 만료로 결제 정지 예정", "urgent": true },
-    { "date": "2026-12-04", "label": "12/4 (금)", "title": "쿠팡 AI 정책 변화 주시", "note": "리뷰·노출 정책 확인", "urgent": false },
-    { "date": "2026-12-04", "label": "12/4 (금)", "title": "TVING 결제 종료", "note": "1월 고정비 -6,300원", "urgent": false },
-    { "date": "2026-12-15", "label": "12/15 (화)", "title": "Tinder Platinum 종료", "note": "1월 고정비 -47,900원", "urgent": false },
-    { "date": "2027-01-16", "label": "2027-01-16 (토)", "title": "부가세 2기 확정신고", "note": "2026년 7~12월분 · 초안 준비 후 확인", "urgent": false }
+    {
+      "date": "2026-12-02",
+      "label": "12/2 (수)",
+      "title": "Google AI Plus 400GB 카드 변경",
+      "note": "카드 만료로 결제 정지 예정",
+      "urgent": true
+    },
+    {
+      "date": "2026-12-04",
+      "label": "12/4 (금)",
+      "title": "쿠팡 AI 정책 변화 주시",
+      "note": "리뷰·노출 정책 확인",
+      "urgent": false
+    },
+    {
+      "date": "2026-12-04",
+      "label": "12/4 (금)",
+      "title": "TVING 결제 종료",
+      "note": "1월 고정비 -6,300원",
+      "urgent": false
+    },
+    {
+      "date": "2026-12-15",
+      "label": "12/15 (화)",
+      "title": "Tinder Platinum 종료",
+      "note": "1월 고정비 -47,900원",
+      "urgent": false
+    },
+    {
+      "date": "2027-01-16",
+      "label": "2027-01-16 (토)",
+      "title": "부가세 2기 확정신고",
+      "note": "2026년 7~12월분 · 초안 준비 후 확인",
+      "urgent": false
+    }
   ],
   "quick_links": []
 }
