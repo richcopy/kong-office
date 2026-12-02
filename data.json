@@ -229,9 +229,13 @@
         "note": ""
       }
     ],
-    "note": "공지의 '정원 마감'은 인기 연출이에요. 네 반 모두 신청 가능해요."
+    "note": "공지의 '정원 마감'은 인기 연출이에요."
   },
   "tracking": [
+    {
+      "label": "카페",
+      "url": "https://vo.la/6uSLMq"
+    },
     {
       "label": "인스타",
       "url": "https://vo.la/yQYa6Cn"
