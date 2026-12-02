@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>콩이 비서실 · 근이님 업무 대시보드</title>
-<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 12월 모집, 유튜브·애드센스 수익, 고정비와 일정을 한 화면에.">
+<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 2027년 1월 모집, 유튜브·애드센스 수익, 고정비와 일정을 한 화면에.">
 <meta name="theme-color" content="#16233a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="콩이 비서실">
@@ -764,7 +764,7 @@
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
     <a href="#channels">채널</a>
-    <a href="#recruit">12월 모집</a>
+    <a href="#recruit">1월 모집</a>
     <a href="#tracking">추적 링크</a>
     <a href="#money">수익</a>
     <a href="#costs">고정비</a>
@@ -805,7 +805,7 @@
   <!-- 모집 -->
   <section id="recruit" class="reveal">
     <div class="sec-head">
-      <h2>쇼다마 12월 모집</h2>
+      <h2>쇼다마 2027년 1월 모집</h2>
       <span class="cnt" id="recCount"></span>
     </div>
     <div class="card">
@@ -859,7 +859,7 @@
   <section id="costs" class="reveal">
     <div class="sec-head">
       <h2>고정비 · 주요 일정</h2>
-      <span class="cnt">2026-11-28 기준</span>
+      <span class="cnt">2026-12-02 기준</span>
     </div>
     <div class="card">
       <div class="cost-top">
@@ -1092,7 +1092,7 @@
     var statData = [
       { k: '오늘 이맛쇼 발행', v: (s.published_ematshow != null ? s.published_ematshow : 0) + '<small>건</small>' },
       { k: '꿀템저장소 오늘', v: (s.published_ggultem != null ? s.published_ggultem : 0) + '<small>건</small>' },
-      { k: '진행 중인 12월 반', v: (s.recruits_open != null ? s.recruits_open : 0) + '<small>개 반</small>' },
+      { k: '모집 중인 1월 반', v: (s.recruits_open != null ? s.recruits_open : 0) + '<small>개 반</small>' },
       { k: '다음 개강까지', v: nextDate ? dday(nextDate) : '-' }
     ];
     var sr = $('#statrow');
@@ -1206,7 +1206,11 @@
       var rg = $('#recGrid');
       rg.innerHTML = '';
       var list = (r.items || []).slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; });
-      $('#recCount').textContent = list.length + '개 반 · 모두 신청 가능';
+      $('#recCount').textContent = list.length + '개 반' + (function(){
+        var left = 0, has = false;
+        list.forEach(function(it){ if (it.seats != null) { has = true; left += Number(it.seats) || 0; } });
+        return has ? ' · 잔여 ' + left + '석' : '';
+      })();
       list.forEach(function(it){
         var dn = ddayNum(it.date);
         var box = el('div', 'rec');
