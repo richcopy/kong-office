@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>콩이 비서실 · 근이님 업무 대시보드</title>
 <meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 12월 모집, 유튜브·애드센스 수익, 고정비와 일정을 한 화면에.">
-<meta name="theme-color" content="#f5efe4">
+<meta name="theme-color" content="#16233a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="콩이 비서실">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -30,6 +30,16 @@
     --sage-soft:#ecf1e6;
     --gold:#b98a35;
     --gold-soft:#f8eed6;
+    /* 겨울·크리스마스 */
+    --night:#16233a;
+    --night-2:#1d2f4a;
+    --pine:#2f5d46;
+    --pine-2:#3d7358;
+    --pine-soft:#e8f0e8;
+    --berry:#b8423c;
+    --berry-soft:#fbe9e5;
+    --xgold:#d9a94a;
+    --frost:#eaf2f8;
     --shadow-sm:0 1px 2px rgba(74,55,30,.05);
     --shadow:0 1px 2px rgba(74,55,30,.05), 0 10px 28px -18px rgba(74,55,30,.35);
     --radius:20px;
@@ -43,6 +53,7 @@
     background:
       radial-gradient(1100px 520px at 12% -8%, #fff9ee 0%, rgba(255,249,238,0) 62%),
       radial-gradient(900px 480px at 100% 4%, #f8ecdc 0%, rgba(248,236,220,0) 58%),
+      linear-gradient(180deg, #e7edf4 0px, #f2ece2 260px, rgba(245,239,228,0) 520px),
       var(--bg);
     color:var(--ink);
     font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic",system-ui,sans-serif;
@@ -59,20 +70,27 @@
   /* ── 상단바 ── */
   .topbar{
     position:sticky;top:0;z-index:30;
-    backdrop-filter:saturate(150%) blur(14px);
-    -webkit-backdrop-filter:saturate(150%) blur(14px);
-    background:rgba(245,239,228,.82);
-    border-bottom:1px solid rgba(232,221,202,.9);
+    backdrop-filter:saturate(140%) blur(14px);
+    -webkit-backdrop-filter:saturate(140%) blur(14px);
+    background:
+      radial-gradient(1.3px 1.3px at 15% 32%, rgba(255,255,255,.55), transparent 62%),
+      radial-gradient(1px 1px at 38% 66%, rgba(255,255,255,.3), transparent 62%),
+      radial-gradient(1.4px 1.4px at 62% 24%, rgba(255,255,255,.45), transparent 62%),
+      radial-gradient(1px 1px at 79% 70%, rgba(255,255,255,.3), transparent 62%),
+      radial-gradient(1.2px 1.2px at 93% 38%, rgba(255,255,255,.38), transparent 62%),
+      linear-gradient(180deg, rgba(18,30,49,.96) 0%, rgba(27,43,66,.92) 100%);
+    border-bottom:1px solid rgba(217,169,74,.34);
+    box-shadow:0 12px 32px -24px rgba(12,22,38,.9);
     padding-top:env(safe-area-inset-top);
   }
   .topbar-in{display:flex;align-items:center;gap:11px;height:58px}
-  .mark{width:34px;height:34px;flex:0 0 auto;border-radius:11px;background:#f3e4c9;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #e3cdaa}
+  .mark{width:34px;height:34px;flex:0 0 auto;border-radius:11px;background:rgba(217,169,74,.15);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(217,169,74,.4)}
   .brand{display:flex;flex-direction:column;line-height:1.2;min-width:0}
-  .brand b{font-size:15.5px;letter-spacing:-.02em}
-  .brand span{font-size:11.5px;color:var(--muted);letter-spacing:.01em}
+  .brand b{font-size:15.5px;letter-spacing:-.02em;color:#fdf8ee}
+  .brand span{font-size:11.5px;color:#a7b9cd;letter-spacing:.01em}
   .clock{margin-left:auto;text-align:right;line-height:1.25}
-  .clock b{display:block;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
-  .clock span{font-size:11px;color:var(--muted)}
+  .clock b{display:block;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:.01em;color:#fdf8ee}
+  .clock span{font-size:11px;color:#9fb2c7}
 
   /* ── 카드 ── */
   .card{
@@ -96,6 +114,7 @@
     padding:10px 20px 18px 10px;
     background:
       radial-gradient(520px 300px at 18% 18%, #fffaf0 0%, rgba(255,250,240,0) 70%),
+      radial-gradient(460px 300px at 96% -6%, rgba(198,220,236,.55) 0%, rgba(198,220,236,0) 72%),
       linear-gradient(180deg,#fffdf9 0%, #fdf8ee 100%);
     overflow:hidden;
   }
@@ -319,9 +338,51 @@
   .steam.v2{animation-delay:1.1s}
   .lampglow{animation:glow 5s ease-in-out infinite}
   @media (prefers-reduced-motion: reduce){
-    .kong-body,.eye,.steam,.lampglow,.hand,.mbar,.cursor{animation:none}
+    .kong-body,.eye,.steam,.lampglow,.hand,.mbar,.cursor,
+    .bulb,.orn,.star-top,.wsn,.winter-pill .dot{animation:none}
     .reveal{opacity:1;transform:none;transition:none}
   }
+
+  /* ── 겨울·크리스마스 ── */
+  .winter-pill{
+    display:inline-flex;align-items:center;gap:7px;margin:9px 0 0;
+    font-size:11.5px;font-weight:700;letter-spacing:.01em;line-height:1.2;
+    color:#f7f1e3;background:linear-gradient(180deg,#335f49 0%,#264d3a 100%);
+    border:1px solid rgba(34,68,51,.95);border-radius:999px;padding:5px 12px 5px 10px;
+    box-shadow:0 8px 18px -14px rgba(24,52,39,.95), inset 0 1px 0 rgba(255,255,255,.09);
+  }
+  .winter-pill .fl{width:12px;height:12px;flex:0 0 auto;color:#efd193}
+  .winter-pill .dd{color:#f4d79b;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+  .winter-pill .dot{width:5px;height:5px;border-radius:50%;background:#e8bd68;box-shadow:0 0 7px 1px rgba(232,189,104,.75);animation:pillglow 3.2s ease-in-out infinite}
+  .winter-pill[hidden]{display:none}
+
+  #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45;display:block}
+
+  @keyframes pillglow{0%,100%{opacity:.45}50%{opacity:1}}
+  @keyframes bulb{0%,100%{opacity:.42}50%{opacity:1}}
+  @keyframes orn{0%,100%{opacity:.58}48%{opacity:1}}
+  @keyframes starTop{0%,100%{opacity:.72;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+  @keyframes wsn{0%{transform:translateY(-16px);opacity:0}18%{opacity:.9}100%{transform:translateY(78px);opacity:0}}
+  .bulb{animation:bulb 2.8s ease-in-out infinite}
+  .bulb.b2{animation-delay:.5s}
+  .bulb.b3{animation-delay:1s}
+  .bulb.b4{animation-delay:1.5s}
+  .bulb.b5{animation-delay:2s}
+  .bulb.b6{animation-delay:2.5s}
+  .orn{animation:orn 3.6s ease-in-out infinite}
+  .orn.o2{animation-delay:.45s}
+  .orn.o3{animation-delay:.9s}
+  .orn.o4{animation-delay:1.35s}
+  .orn.o5{animation-delay:1.8s}
+  .orn.o6{animation-delay:2.25s}
+  .orn.o7{animation-delay:2.7s}
+  .orn.o8{animation-delay:3.15s}
+  .star-top{animation:starTop 3.1s ease-in-out infinite;transform-origin:89px 194px;transform-box:view-box}
+  .wsn{animation:wsn 7.5s linear infinite}
+  .wsn.w2{animation-duration:9s;animation-delay:-1.6s}
+  .wsn.w3{animation-duration:8.2s;animation-delay:-3.1s}
+  .wsn.w4{animation-duration:10s;animation-delay:-4.6s}
+  .wsn.w5{animation-duration:8.8s;animation-delay:-6.2s}
 
   /* ── 반응형 ── */
   @media (max-width:900px){
@@ -343,6 +404,7 @@
     .card{padding:16px;border-radius:18px}
     .hero{grid-template-columns:1fr;padding:6px 14px 16px;gap:2px}
     .hero-side{padding:0 4px}
+    .winter-pill{font-size:11px;padding:4px 11px 4px 9px;margin-top:8px}
     .room{order:-1;margin:0 -6px}
     .lede{font-size:13px}
     .statrow{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -362,10 +424,12 @@
 </head>
 <body>
 
+<canvas id="snow" aria-hidden="true"></canvas>
+
 <header class="topbar">
   <div class="wrap topbar-in">
     <div class="mark" aria-hidden="true">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 6h12M17 6v12M5 12h12" stroke="#a67c46" stroke-width="3.1" stroke-linecap="round"/></svg>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 6h12M17 6v12M5 12h12" stroke="#e8c07a" stroke-width="3.1" stroke-linecap="round"/></svg>
     </div>
     <div class="brand">
       <b>콩이 비서실</b>
@@ -411,6 +475,19 @@
           <linearGradient id="deskTop" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stop-color="#dcb684"/><stop offset="1" stop-color="#cba472"/>
           </linearGradient>
+          <!-- 트리 -->
+          <linearGradient id="pineA" x1="0" y1="0" x2="0.35" y2="1">
+            <stop offset="0" stop-color="#3d7d5d"/><stop offset=".55" stop-color="#2c6049"/><stop offset="1" stop-color="#1d4634"/>
+          </linearGradient>
+          <linearGradient id="pineB" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stop-color="#478a68"/><stop offset=".6" stop-color="#2f674e"/><stop offset="1" stop-color="#215038"/>
+          </linearGradient>
+          <radialGradient id="treeGlow" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#ffd79a" stop-opacity=".4"/>
+            <stop offset=".6" stop-color="#ffd79a" stop-opacity=".13"/>
+            <stop offset="1" stop-color="#ffd79a" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="winClip"><polygon points="330,164 390,199 390,134 330,99"/></clipPath>
         </defs>
 
         <!-- 벽 -->
@@ -433,6 +510,13 @@
           <circle cx="337" cy="152" r="1.2" fill="#fdf3d8" opacity=".65"/>
           <circle cx="349" cy="150" r="6.6" fill="#f8ebca"/>
           <circle cx="346" cy="148" r="6" fill="#f8ebca"/>
+          <g clip-path="url(#winClip)">
+            <circle class="wsn" cx="340" cy="102" r="1.4" fill="#f7fbff" opacity=".85"/>
+            <circle class="wsn w2" cx="355" cy="102" r="1.2" fill="#f7fbff" opacity=".75"/>
+            <circle class="wsn w3" cx="370" cy="102" r="1.5" fill="#f7fbff" opacity=".8"/>
+            <circle class="wsn w4" cx="383" cy="102" r="1.1" fill="#f7fbff" opacity=".7"/>
+            <circle class="wsn w5" cx="347" cy="102" r="1.2" fill="#f7fbff" opacity=".7"/>
+          </g>
           <polygon points="330,164 390,199 390,134 330,99" fill="none" stroke="#e0caa7" stroke-width="3.4" stroke-linejoin="round"/>
           <line x1="330" y1="131.5" x2="390" y2="166.5" stroke="#e0caa7" stroke-width="2"/>
           <line x1="360" y1="115.5" x2="360" y2="181.5" stroke="#e0caa7" stroke-width="2"/>
@@ -448,6 +532,23 @@
 
         <!-- 스탠드 조명 빛 -->
         <circle class="lampglow" cx="430" cy="196" r="112" fill="url(#lampglow)"/>
+
+        <!-- 천장 전구 줄 -->
+        <g>
+          <path d="M52 156 Q156 108 260 34 Q364 108 468 156" fill="none" stroke="#c2a67c" stroke-width="1.3" opacity=".7"/>
+          <circle class="bulb" cx="104" cy="130" r="5.4" fill="#ffd48a" opacity=".3"/>
+          <circle class="bulb" cx="104" cy="130" r="2.6" fill="#f9d894"/>
+          <circle class="bulb b2" cx="156" cy="101" r="5.4" fill="#ffb9a6" opacity=".3"/>
+          <circle class="bulb b2" cx="156" cy="101" r="2.6" fill="#f2a08b"/>
+          <circle class="bulb b3" cx="208" cy="69" r="5.4" fill="#fff3d2" opacity=".32"/>
+          <circle class="bulb b3" cx="208" cy="69" r="2.6" fill="#fdf0cd"/>
+          <circle class="bulb b4" cx="312" cy="69" r="5.4" fill="#ffd48a" opacity=".3"/>
+          <circle class="bulb b4" cx="312" cy="69" r="2.6" fill="#f9d894"/>
+          <circle class="bulb b5" cx="364" cy="101" r="5.4" fill="#ffb9a6" opacity=".3"/>
+          <circle class="bulb b5" cx="364" cy="101" r="2.6" fill="#f2a08b"/>
+          <circle class="bulb b6" cx="416" cy="130" r="5.4" fill="#fff3d2" opacity=".32"/>
+          <circle class="bulb b6" cx="416" cy="130" r="2.6" fill="#fdf0cd"/>
+        </g>
 
         <!-- 바닥 -->
         <polygon points="50,300 260,179 470,300 260,421" fill="url(#floorG)"/>
@@ -491,6 +592,64 @@
           <path d="M223 136 Q230 143 237 136" stroke="#7d5f42" stroke-width="3" fill="none" stroke-linecap="round"/>
           <ellipse cx="203" cy="133" rx="7.5" ry="5" fill="#eda791" opacity=".5"/>
           <ellipse cx="257" cy="133" rx="7.5" ry="5" fill="#eda791" opacity=".5"/>
+
+          <!-- 산타 모자 -->
+          <path d="M202 88 L250 44 L272 88 Z" fill="#c0392b" stroke="#c0392b" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M204 86 L248 47 L268 86" fill="none" stroke="#a32c20" stroke-width="1.4" stroke-linejoin="round" opacity=".45"/>
+          <rect x="192" y="79" width="92" height="15" rx="7.5" fill="#fdfaf4" stroke="#e8dbc4" stroke-width="1"/>
+          <circle cx="251" cy="43" r="8" fill="#fdfaf4" stroke="#e8dbc4" stroke-width="1"/>
+
+          <!-- 목도리 -->
+          <path d="M194 151 Q240 144 286 151 L286 167 Q240 174 194 167 Z" fill="#c0392b"/>
+          <path d="M194 151 Q240 144 286 151" fill="none" stroke="#fdfaf4" stroke-width="2.4" opacity=".85"/>
+          <path d="M194 167 Q240 174 286 167" fill="none" stroke="#fdfaf4" stroke-width="1.8" opacity=".5"/>
+          <path d="M264 148 l-2.6 22" stroke="#fdfaf4" stroke-width="3.4" opacity=".75" stroke-linecap="round"/>
+          <path d="M216 147 l2 22" stroke="#fdfaf4" stroke-width="3.4" opacity=".75" stroke-linecap="round"/>
+          <circle cx="288" cy="159" r="6.5" fill="#a32c20"/>
+        </g>
+
+        <!-- 크리스마스 트리 -->
+        <g>
+          <ellipse cx="89" cy="316" rx="56" ry="15" fill="url(#treeGlow)"/>
+          <ellipse cx="89" cy="313" rx="34" ry="7" fill="#96794f" opacity=".15"/>
+          <rect x="84" y="290" width="10" height="30" rx="2.6" fill="#8a5f3a"/>
+          <rect x="84" y="290" width="4" height="30" rx="2" fill="#a8794c" opacity=".55"/>
+          <polygon points="51,312 127,312 89,234" fill="url(#pineA)"/>
+          <polygon points="58,290 120,290 89,216" fill="url(#pineB)"/>
+          <polygon points="65,266 113,266 89,200" fill="url(#pineA)"/>
+          <polyline points="51,312 89,234 127,312" fill="none" stroke="#173b2b" stroke-width="1" opacity=".3"/>
+          <polyline points="58,290 89,216 120,290" fill="none" stroke="#173b2b" stroke-width="1" opacity=".28"/>
+          <polyline points="65,266 89,200 113,266" fill="none" stroke="#173b2b" stroke-width="1" opacity=".26"/>
+          <!-- 오너먼트 -->
+          <circle class="orn" cx="70" cy="302" r="2.6" fill="#f4e7cf"/>
+          <circle class="orn o2" cx="107" cy="300" r="2.8" fill="#c84a40"/>
+          <circle class="orn o3" cx="88" cy="292" r="2.4" fill="#e6b65f"/>
+          <circle class="orn o4" cx="74" cy="283" r="2.4" fill="#cfe2ee"/>
+          <circle class="orn o5" cx="105" cy="278" r="2.6" fill="#c84a40"/>
+          <circle class="orn o6" cx="88" cy="270" r="2.2" fill="#e6b65f"/>
+          <circle class="orn o7" cx="80" cy="252" r="2.2" fill="#f4e7cf"/>
+          <circle class="orn o8" cx="99" cy="244" r="2" fill="#c84a40"/>
+          <circle class="orn o3" cx="88" cy="232" r="2" fill="#e6b65f"/>
+          <circle class="orn o5" cx="89" cy="214" r="1.9" fill="#cfe2ee"/>
+          <!-- 전구 -->
+          <circle class="bulb b2" cx="63" cy="307" r="1.8" fill="#ffe1a3"/>
+          <circle class="bulb b4" cx="115" cy="306" r="1.8" fill="#ffd0bd"/>
+          <circle class="bulb b3" cx="66" cy="287" r="1.6" fill="#ffe1a3"/>
+          <circle class="bulb b6" cx="111" cy="285" r="1.6" fill="#ffd0bd"/>
+          <circle class="bulb b2" cx="73" cy="264" r="1.5" fill="#ffe1a3"/>
+          <circle class="bulb b5" cx="105" cy="262" r="1.5" fill="#ffd0bd"/>
+          <!-- 별 -->
+          <circle class="star-top" cx="89" cy="194" r="8.5" fill="#ffe0a0" opacity=".35"/>
+          <path class="star-top" d="M89 184 L91.6 191.4 L99 194 L91.6 196.6 L89 204 L86.4 196.6 L79 194 L86.4 191.4 Z" fill="#f7cf7c"/>
+          <!-- 선물 -->
+          <g>
+            <ellipse cx="112" cy="313" rx="13" ry="4" fill="#96794f" opacity=".18"/>
+            <rect x="101" y="300" width="22" height="13" rx="2" fill="#c0392b"/>
+            <rect x="110" y="300" width="3.4" height="13" fill="#f6e6c8"/>
+            <rect x="101" y="302" width="22" height="3.2" fill="#f6e6c8" opacity=".85"/>
+            <path d="M111 300 q-5 -6 -8 -2 q-2 4 8 2 z" fill="#f6e6c8"/>
+            <path d="M113 300 q5 -6 8 -2 q2 4 -8 2 z" fill="#f6e6c8"/>
+          </g>
         </g>
 
         <!-- 책상 -->
@@ -584,6 +743,12 @@
     <div class="hero-side">
       <p class="eyebrow" id="heroDate">불러오는 중</p>
       <h1>콩이 비서실</h1>
+      <div class="winter-pill" id="winterPill" hidden>
+        <svg class="fl" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5v19M3.6 7.2l16.8 9.6M20.4 7.2L3.6 16.8M12 6.4 9.5 3.9M12 6.4l2.5-2.5M12 17.6l-2.5 2.5M12 17.6l2.5 2.5M4.9 10.6 3 9.9M19.1 13.4l1.9.7M4.9 13.4 3 14.1M19.1 10.6l1.9-.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span id="winterPillText">메리 크리스마스</span>
+        <span class="dd" id="winterPillDday"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
       <p class="lede">이맛쇼 6개 채널과 쇼다마 모집, 유튜브 수익, 고정비까지 한 화면에 모았어요.</p>
       <div class="bubble" id="bubble"><span class="txt">안녕하세요, 근이님.</span></div>
       <div class="hero-mini" id="heroMini"></div>
@@ -803,6 +968,91 @@
     return d.getFullYear() + '년 ' + (d.getMonth()+1) + '월 ' + d.getDate() + '일 (' + WD[d.getDay()] + ')';
   }
 
+  /* ── 겨울·크리스마스 ── */
+  function winterInfo(){
+    var now = new Date();
+    var y = now.getFullYear();
+    var t0 = new Date(y, now.getMonth(), now.getDate());
+    var dX = Math.round((new Date(y, 11, 25) - t0) / 86400000);
+    var dN = Math.round((new Date(y + 1, 0, 1) - t0) / 86400000);
+    if (dX > 0) return { text: '메리 크리스마스', dday: 'D-' + dX };
+    if (dX === 0) return { text: '메리 크리스마스!', dday: '오늘' };
+    if (dN > 0) return { text: '새해 복 많이 받으세요', dday: 'D-' + dN };
+    if (now.getMonth() <= 1) return { text: '겨울 시즌', dday: '' };
+    return null;
+  }
+  function paintWinter(){
+    var pill = $('#winterPill');
+    if (!pill) return;
+    var info = winterInfo();
+    if (!info){ pill.hidden = true; return; }
+    pill.hidden = false;
+    var t = $('#winterPillText'), dd = $('#winterPillDday');
+    if (t) t.textContent = info.text;
+    if (dd) dd.textContent = info.dday;
+  }
+
+  /* ── 눈 ── */
+  function startSnow(){
+    var cv = document.getElementById('snow');
+    if (!cv || !cv.getContext) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var ctx = cv.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, flakes = [], raf = null, last = 0;
+
+    function make(init){
+      var r = 0.8 + Math.random() * 1.9;
+      return {
+        x: Math.random() * W,
+        y: init ? Math.random() * H : -14,
+        r: r,
+        vy: 0.2 + r * 0.2 + Math.random() * 0.3,
+        amp: 0.4 + Math.random() * 1.0,
+        ph: Math.random() * Math.PI * 2,
+        sp: 0.0004 + Math.random() * 0.0009,
+        a: 0.26 + Math.random() * 0.36
+      };
+    }
+    function resize(){
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = Math.round(W * dpr);
+      cv.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.max(30, Math.min(86, Math.round(W * H / 11000)));
+      flakes = [];
+      for (var i = 0; i < n; i++) flakes.push(make(true));
+    }
+    function frame(ts){
+      var dt = last ? Math.min(48, ts - last) : 16;
+      last = ts;
+      var k = dt / 16.67;
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < flakes.length; i++){
+        var f = flakes[i];
+        f.y += f.vy * k;
+        f.x += Math.sin(ts * f.sp + f.ph) * f.amp * 0.5 * k + 0.07 * k;
+        if (f.y > H + 12 || f.x > W + 14){ f.y = -12; f.x = Math.random() * (W + 14); }
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(166,196,220,' + (f.a * 0.4) + ')';
+        ctx.arc(f.x, f.y, f.r * 1.7, 0, 6.2832);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(255,255,255,' + Math.min(0.92, f.a + 0.4) + ')';
+        ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function loopStart(){ if (raf == null){ last = 0; raf = requestAnimationFrame(frame); } }
+    function loopStop(){ if (raf != null){ cancelAnimationFrame(raf); raf = null; } }
+    document.addEventListener('visibilitychange', function(){ if (document.hidden) loopStop(); else loopStart(); });
+    var rt;
+    window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(resize, 180); });
+    resize();
+    loopStart();
+  }
+
   /* ── 콩이 한마디 ── */
   var lines = [], lineIdx = 0;
   function speak(next){
@@ -828,6 +1078,9 @@
 
     /* 콩이 멘트 */
     lines = (d.kong_lines && d.kong_lines.length) ? d.kong_lines.slice() : ['안녕하세요, 근이님.'];
+    if (new Date().getMonth() === 11) {
+      lines.unshift('근이님, 메리 크리스마스 🎄 오늘도 반짝이는 하루 보내세요.');
+    }
     lineIdx = 0;
     var bt = $('#bubble .txt');
     if (bt) bt.textContent = lines[0];
@@ -1099,6 +1352,9 @@
     tick();
     setInterval(tick, 15000);
   }
+
+  paintWinter();
+  startSnow();
 
   fetch('data.json?ts=' + Date.now(), { cache: 'no-store' })
     .then(function(res){ if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
