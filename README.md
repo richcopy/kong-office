@@ -11,6 +11,7 @@
 | 파일 | 역할 |
 | --- | --- |
 | `index.html` | 앱 본체(단일 파일, 외부 CDN·추적 스크립트 없음) |
+| `apptech.html` | 🎁 앱테크·설문 수익 현황 — 상단바·바로가기에서 열림. 응모 내역·당첨 체크는 브라우저 `localStorage` 저장 |
 | `data.json` | 화면에 뿌리는 모든 수치·링크. **매일 이 파일만 갱신하면 됩니다** |
 | `manifest.webmanifest` | 안드로이드 홈 화면 추가용(PWA) |
 | `icons/` | 앱 아이콘(192·512·maskable·apple-touch) |
@@ -37,6 +38,10 @@ python3 scripts/update_data.py --new-day 2026-12-01 --push
 
 `meta.updated_at`·`meta.updated_label`·`meta.version` 은 스크립트가 자동으로 채웁니다.
 `--push` 없이 실행하면 파일만 바뀌고 원격에는 올라가지 않습니다.
+
+`apptech.html` 은 정적 페이지라서 자동 갱신되지 않습니다. 응모 내역을 늘리려면
+`apptech.html` 의 `INITIAL_SURVEYS` 배열에 항목을 추가해 푸시하거나, 페이지의
+`+ 수익 직접 추가` 로 브라우저에 기록합니다(기록은 그 브라우저에만 남습니다).
 
 ## 손으로 고칠 때
 

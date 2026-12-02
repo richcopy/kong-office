@@ -91,6 +91,17 @@
   .clock{margin-left:auto;text-align:right;line-height:1.25}
   .clock b{display:block;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:.01em;color:#fdf8ee}
   .clock span{font-size:11px;color:#9fb2c7}
+  .top-gift{
+    margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    color:#f8e6bd;border:1px solid rgba(217,169,74,.55);white-space:nowrap;
+    background:linear-gradient(180deg,rgba(217,169,74,.26),rgba(217,169,74,.12));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.14);
+    transition:background .18s ease,border-color .18s ease;
+  }
+  .top-gift:hover{background:linear-gradient(180deg,rgba(217,169,74,.4),rgba(217,169,74,.2));border-color:rgba(217,169,74,.8)}
+  .top-gift:active{transform:translateY(1px)}
+  .topbar-in .clock{margin-left:2px}
 
   /* ── 카드 ── */
   .card{
@@ -295,6 +306,12 @@
     border:1px solid var(--line);border-radius:999px;padding:6px 13px;white-space:nowrap;font-weight:600;
   }
   .jump a:active{background:var(--accent-soft)}
+  .jump a.gift{
+    color:#7d5416;border-color:#e6cf9f;
+    background:linear-gradient(180deg,#fff4d9,#fbe7bd);
+    box-shadow:0 1px 2px rgba(150,110,40,.14);
+  }
+  .jump a.gift:active{background:#f8e4bb}
 
   /* ── 푸터 ── */
   footer{margin:26px 0 34px;color:var(--muted);font-size:11.5px;line-height:1.7;text-align:center}
@@ -391,6 +408,11 @@
     .grid-prod{grid-template-columns:repeat(2,minmax(0,1fr))}
     .grid-2{grid-template-columns:1fr}
   }
+  @media (max-width:600px){
+    .topbar-in{gap:9px}
+    .brand span{display:none}
+    .top-gift{padding:6px 10px}
+  }
   @media (max-width:680px){
     .wrap{padding:0 14px}
     .grid-ch{grid-template-columns:1fr}
@@ -435,6 +457,7 @@
       <b>콩이 비서실</b>
       <span>근이님 전용 업무 대시보드</span>
     </div>
+    <a class="top-gift" href="./apptech.html" aria-label="앱테크·설문 수익 현황 열기"><span aria-hidden="true">🎁</span><span>앱테크</span></a>
     <div class="clock">
       <b id="clock" class="num">--:--</b>
       <span id="todayLabel">불러오는 중</span>
@@ -761,6 +784,7 @@
 
   <!-- 점프 -->
   <nav class="jump" aria-label="바로가기">
+    <a class="gift" href="./apptech.html">🎁 앱테크·설문 현황</a>
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
     <a href="#channels">채널</a>

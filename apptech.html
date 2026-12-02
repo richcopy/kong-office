@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#16233a" />
+  <title>앱테크·설문 수익 현황 · 콩이 비서실</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --card-muted: #f0f2f5;
+      --text: #111827;
+      --text-sub: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --win: #059669;
+      --win-soft: #ecfdf5;
+      --warn: #d97706;
+      --warn-soft: #fffbeb;
+      --lose: #9ca3af;
+      --lose-soft: #f3f4f6;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b22;
+        --card-muted: #222631;
+        --text: #f3f4f6;
+        --text-sub: #9ca3af;
+        --border: #2a2f3a;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.14);
+        --win: #34d399;
+        --win-soft: rgba(16, 185, 129, 0.14);
+        --warn: #fbbf24;
+        --warn-soft: rgba(245, 158, 11, 0.14);
+        --lose: #6b7280;
+        --lose-soft: rgba(107, 114, 128, 0.16);
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 14px calc(28px + env(safe-area-inset-bottom));
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .title-box h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .title-box p {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      color: var(--text-sub);
+    }
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-back {
+      background: var(--warn-soft);
+      border-color: var(--warn);
+      color: var(--warn);
+    }
+    .foot-back {
+      margin: 0 0 6px;
+      font-size: 12.5px;
+    }
+    .foot-back a {
+      color: var(--warn);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 700px) {
+      .kpi-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-sub);
+      font-weight: 600;
+    }
+    .kpi-val {
+      margin-top: 4px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .kpi-sub {
+      margin-top: 2px;
+      font-size: 11.5px;
+      color: var(--text-sub);
+    }
+    .kpi-win .kpi-val { color: var(--win); }
+    .kpi-accent .kpi-val { color: var(--accent); }
+
+    .add-panel {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .add-panel.open { display: block; }
+    .add-panel h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .form-row {
+        grid-template-columns: 2fr 1.4fr 1fr auto;
+      }
+    }
+    input[type="text"], input[type="number"], select {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13.5px;
+      font-family: inherit;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tab {
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-sub);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .search-box {
+      display: flex;
+      gap: 6px;
+      width: 100%;
+    }
+    @media (min-width: 640px) {
+      .search-box {
+        width: auto;
+        min-width: 280px;
+      }
+    }
+
+    .list-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 760px) {
+      .list-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .item.is-win {
+      border-color: var(--win);
+      background: linear-gradient(180deg, var(--win-soft), var(--card) 55%);
+    }
+    .item.is-lose {
+      opacity: 0.68;
+    }
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .item-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .badge {
+      flex-shrink: 0;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--card-muted);
+      color: var(--text-sub);
+    }
+    .badge-soon {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+    .badge-win {
+      background: var(--win-soft);
+      color: var(--win);
+    }
+    .item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 12.5px;
+      color: var(--text-sub);
+    }
+    .item-meta strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+    .status-group {
+      display: flex;
+      gap: 5px;
+    }
+    .st-btn {
+      padding: 5px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-sub);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .st-btn.active-wait {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .st-btn.active-win {
+      background: var(--win-soft);
+      border-color: var(--win);
+      color: var(--win);
+    }
+    .st-btn.active-lose {
+      background: var(--lose-soft);
+      border-color: var(--lose);
+      color: var(--text);
+    }
+    .amount-wrap {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      color: var(--text-sub);
+    }
+    .amount-input {
+      width: 88px !important;
+      padding: 5px 8px !important;
+      text-align: right;
+      font-weight: 700;
+    }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--text-sub);
+      background: var(--card);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+    }
+    .routine-note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-sub);
+    }
+    .routine-note strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title-box">
+        <h1>🎁 앱테크·설문 수익 현황</h1>
+        <p>공공기관·지자체 무료 설문/퀴즈 응모 내역 · 매일 20:45 자동 5건 추가</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-back" href="./index.html">← 콩이 비서실</a>
+        <button class="btn" id="toggleAddBtn" type="button">+ 수익 직접 추가</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi kpi-accent">
+        <div class="kpi-label">누적 응모</div>
+        <div class="kpi-val" id="kpiTotal">0건</div>
+        <div class="kpi-sub" id="kpiWait">발표 대기 0건</div>
+      </div>
+      <div class="kpi kpi-win">
+        <div class="kpi-label">당첨 건수</div>
+        <div class="kpi-val" id="kpiWins">0건</div>
+        <div class="kpi-sub" id="kpiRate">당첨률 0%</div>
+      </div>
+      <div class="kpi kpi-win">
+        <div class="kpi-label">누적 수익</div>
+        <div class="kpi-val" id="kpiRevenue">0원</div>
+        <div class="kpi-sub">당첨 체크 시 합산</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">가장 빠른 발표</div>
+        <div class="kpi-val" id="kpiNext" style="font-size:16px;">12/04 (금)</div>
+        <div class="kpi-sub" id="kpiNextName">마산 로봇랜드 외</div>
+      </div>
+    </section>
+
+    <section class="add-panel" id="addPanel">
+      <h3>직접 수익 · 응모 기록 추가</h3>
+      <div class="form-row">
+        <input type="text" id="newTitle" placeholder="예: 당근 기프티콘 판매 / 추가 설문 당첨" />
+        <input type="text" id="newPrize" placeholder="경품/내용 (예: 스타벅스 아메리카노)" />
+        <input type="number" id="newAmount" placeholder="금액(원)" min="0" step="100" />
+        <button class="btn btn-primary" id="saveNewBtn" type="button">추가</button>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="tabs" id="filterTabs">
+        <button class="tab active" data-filter="all" type="button">전체</button>
+        <button class="tab" data-filter="dated" type="button">발표일 확정</button>
+        <button class="tab" data-filter="wait" type="button">대기 중</button>
+        <button class="tab" data-filter="win" type="button">당첨 🎉</button>
+        <button class="tab" data-filter="lose" type="button">낙첨</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="기관명 · 경품 검색..." />
+        <select id="sortSelect" style="width:126px;">
+          <option value="announce">발표일 빠른순</option>
+          <option value="recent">최신 응모순</option>
+        </select>
+      </div>
+    </section>
+
+    <main class="list-grid" id="listGrid"></main>
+
+    <footer class="routine-note">
+      <p class="foot-back"><a href="./index.html">← 콩이 비서실로 돌아가기</a></p>
+      <strong>💡 콩이 자동 루틴 안내</strong> · 매일 저녁 <strong>20:45</strong>에 스레드에서 본인인증·사진인증 없는 무료 공공기관 설문/퀴즈를 최대 5건씩 찾아 자동 응모합니다. 당첨 안내 문자(010-6862-6757)가 오면 위 카드에서 <strong>당첨 🎉</strong>을 눌러 금액을 기록해 주세요!
+    </footer>
+  </div>
+
+  <script>
+    const INITIAL_SURVEYS = [
+      // 발표일 확정/명시 건 (날짜 빠른순)
+      { id: "s01", date: "2026-12-02", title: "마산 로봇랜드 300만 고객 감사 설문", prize: "종일권 2매 (500명)", announce: "2026-12-04", announceLabel: "12/04 발표", est: 60000, source: "근이님 제보" },
+      { id: "s02", date: "2026-12-02", title: "김해시 자연환경보전 퀴즈", prize: "기프티콘 (정답: 김해/세계 습지의 날)", announce: "2026-12-07", announceLabel: "12/07 발표", est: 5000, source: "근이님 제보" },
+      { id: "s03", date: "2026-12-02", title: "KISDI 인공지능 윤리 퀴즈", prize: "기프티콘 (정답: 7/합목적성/투명성)", announce: "2026-12-08", announceLabel: "12/08 발표", est: 5000, source: "근이님 제보" },
+      { id: "s04", date: "2026-12-02", title: "식약처 튼튼먹거리 매장 설문", prize: "편의점 5천원 (600명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 5000, source: "근이님 제보" },
+      { id: "s05", date: "2026-12-02", title: "원자력안전정보공유포털 설문", prize: "올리브영 1만원 (100명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 10000, source: "콩이 발굴" },
+      { id: "s06", date: "2026-12-02", title: "경기관광공사 플랫폼 만족도", prize: "여기어때 5만원(50명) / 컴포즈(500명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 5000, source: "콩이 발굴" },
+      { id: "s07", date: "2026-12-02", title: "KOFICE 한류 아카이브 만족도", prize: "투썸 기프티콘 (30명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 5000, source: "콩이 발굴" },
+      { id: "s08", date: "2026-12-02", title: "한국산업기술시험원(KTL) 투표", prize: "할리스 쿠폰 (80명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 5000, source: "콩이 발굴" },
+      { id: "s09", date: "2026-12-02", title: "국가유산진흥원 홈페이지 만족도", prize: "편의점 1만원 (100명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 10000, source: "콩이 발굴" },
+      { id: "s10", date: "2026-12-02", title: "한국에너지정보문화재단 E2U 퀴즈", prize: "맥북·에어팟·메가커피 (300명)", announce: "2026-12-18", announceLabel: "12/18 발표", est: 5000, source: "근이님 제보" },
+      { id: "s11", date: "2026-12-02", title: "전쟁기념관 웹진 독자 의견 설문", prize: "배민 5만원권 (10명)", announce: "2026-12-22", announceLabel: "12/22 발표", est: 50000, source: "근이님 제보" },
+      { id: "s12", date: "2026-12-02", title: "방송통계포털 12월 OX 퀴즈", prize: "상품권 3만원 등 (104명)", announce: "2026-12-23", announceLabel: "12/23 발표", est: 30000, source: "콩이 발굴" },
+      { id: "s13", date: "2026-12-02", title: "국민추천제 홍보문구 공모", prize: "커피쿠폰 (164명)", announce: "2027-01-05", announceLabel: "2027년 1월 발표", est: 5000, source: "근이님 제보" },
+
+      // 마감 후 개별/홈페이지 발표 건
+      { id: "s14", date: "2026-12-02", title: "한국한의약진흥원 NCKM 만족도", prize: "커피 쿠폰 (50명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 5000, source: "근이님 제보" },
+      { id: "s15", date: "2026-12-02", title: "장성군 필암서원 BEST 프로그램", prize: "쿠폰 1만원 (50명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
+      { id: "s16", date: "2026-12-02", title: "부천문화재단 홍보 채널 만족도", prize: "치킨(10명) + 커피(45명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s17", date: "2026-12-02", title: "의정부시 공식 SNS 채널 만족도", prize: "모바일 쿠폰", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s18", date: "2026-12-02", title: "울산시 2026 울산시정 베스트5", prize: "상품권 1만원 (100명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
+      { id: "s19", date: "2026-12-02", title: "용산구청 자치이음 페스타 퀴즈", prize: "커피 5천원 (100명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s20", date: "2026-12-02", title: "광진구시설관리공단 뉴미디어 설문", prize: "모바일 커피", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s21", date: "2026-12-02", title: "중앙응급의료센터 SNS 만족도", prize: "네이버페이 1만원(5명)/커피(30명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s22", date: "2026-12-02", title: "행정안전부 대표 누리집 만족도", prize: "커피 1만원 (200명)", announce: "9999-12-06", announceLabel: "12/06 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
+      { id: "s23", date: "2026-12-02", title: "남양주시 2026 연말정산 EVENT", prize: "네이버페이 5천원 (40명)", announce: "9999-12-06", announceLabel: "12/06 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s24", date: "2026-12-02", title: "aT 한국농수산식품유통공사 설문", prize: "커피 쿠폰 (100명)", announce: "9999-12-08", announceLabel: "12/08 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s25", date: "2026-12-02", title: "경기아트센터 SNS 만족도", prize: "굽네치킨(5명)/메가커피(195명)", announce: "9999-12-09", announceLabel: "12/09 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
+      { id: "s26", date: "2026-12-02", title: "과천도시공사 「과천돋보기」 설문", prize: "커피 쿠폰 (200명)", announce: "9999-12-10", announceLabel: "12/10 마감 · 개별안내", est: 5000, source: "근이님 제보" },
+      { id: "s27", date: "2026-12-02", title: "국립현대미술관 뮤클리 2026 설문", prize: "아티제 1만원 (63명)", announce: "9999-12-10", announceLabel: "12/10 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
+      { id: "s28", date: "2026-12-02", title: "국립중앙도서관 〈오늘의 도서관〉 퀴즈", prize: "커피 1만원 (2명)", announce: "9999-12-14", announceLabel: "12/14 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
+      { id: "s29", date: "2026-12-02", title: "하남시 「청정하남」 12월 독자퀴즈", prize: "문화상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s30", date: "2026-12-02", title: "인천항만공사 소통지수 설문", prize: "커피 쿠폰 (400명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s31", date: "2026-12-02", title: "충남문화포털 만족도 설문", prize: "투썸 쿠폰 (460명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s32", date: "2026-12-02", title: "서대문구 「서대문마당」 설문", prize: "모바일 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s33", date: "2026-12-02", title: "서울 중구 「중구광장」 설문", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s34", date: "2026-12-02", title: "한국영유아보육진흥원 설문 (39문항)", prize: "모바일 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s35", date: "2026-12-02", title: "국민연금공단 OX 퀴즈", prize: "모바일 상품권 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s36", date: "2026-12-02", title: "인천항만공사 홈페이지 만족도", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s37", date: "2026-12-02", title: "서산시 SNS 채널 만족도 설문", prize: "모바일 상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s38", date: "2026-12-02", title: "고용노동부 AI시대 고용정책 참여", prize: "커피 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s39", date: "2026-12-02", title: "인문360 만족도 조사", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s40", date: "2026-12-02", title: "독서IN 홈페이지 만족도 조사", prize: "모바일 상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s41", date: "2026-12-02", title: "기상청 국가가뭄정보포털 만족도", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
+      { id: "s42", date: "2026-12-02", title: "문체부 문화셈터 이용자 만족도", prize: "올리브영 1만원 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 10000, source: "근이님 제보" },
+      { id: "s43", date: "2026-12-02", title: "경기관광공사 2차 검증 응모 건", prize: "모바일 기프티콘", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "콩이 발굴" },
+      { id: "s44", date: "2026-12-02", title: "보건복지부 의료서비스경험조사 퀴즈", prize: "기프티콘 (정답: 2017년)", announce: "9999-12-31", announceLabel: "근이님 직접 완료", est: 5000, source: "근이님 직접" }
+    ];
+
+    let currentFilter = "all";
+    let currentSort = "announce";
+    let searchQuery = "";
+
+    function getCustomItems() {
+      try {
+        return JSON.parse(localStorage.getItem("custom_wins") || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function getAllItems() {
+      return [...getCustomItems(), ...INITIAL_SURVEYS];
+    }
+
+    function getStatus(id, fallback = "wait") {
+      return localStorage.getItem("survey_status_" + id) || fallback;
+    }
+
+    function getAmount(id, fallback = 0) {
+      const raw = localStorage.getItem("survey_amount_" + id);
+      if (raw === null) return fallback;
+      const n = Number(raw);
+      return Number.isFinite(n) ? n : 0;
+    }
+
+    function setStatus(id, status, est) {
+      localStorage.setItem("survey_status_" + id, status);
+      if (status === "win" && localStorage.getItem("survey_amount_" + id) === null && est) {
+        localStorage.setItem("survey_amount_" + id, String(est));
+      }
+      render();
+    }
+
+    function setAmount(id, val) {
+      const n = Math.max(0, Math.floor(Number(val) || 0));
+      localStorage.setItem("survey_amount_" + id, String(n));
+      updateKpis();
+    }
+
+    function updateKpis() {
+      const items = getAllItems();
+      let wins = 0;
+      let waits = 0;
+      let revenue = 0;
+      let nextDated = null;
+
+      items.forEach((it) => {
+        const st = getStatus(it.id, it.defaultStatus || "wait");
+        if (st === "win") {
+          wins++;
+          revenue += getAmount(it.id, it.defaultAmount || 0);
+        } else if (st === "wait") {
+          waits++;
+          if (it.announce && !it.announce.startsWith("9999")) {
+            if (!nextDated || it.announce < nextDated.announce) {
+              nextDated = it;
+            }
+          }
+        }
+      });
+
+      document.getElementById("kpiTotal").textContent = items.length + "건";
+      document.getElementById("kpiWait").textContent = "발표 대기 " + waits + "건";
+      document.getElementById("kpiWins").textContent = wins + "건";
+      const rate = items.length ? Math.round((wins / items.length) * 100) : 0;
+      document.getElementById("kpiRate").textContent = "당첨률 " + rate + "%";
+      document.getElementById("kpiRevenue").textContent = revenue.toLocaleString("ko-KR") + "원";
+
+      if (nextDated) {
+        document.getElementById("kpiNext").textContent = nextDated.announceLabel;
+        document.getElementById("kpiNextName").textContent = nextDated.title;
+      } else {
+        document.getElementById("kpiNext").textContent = "예정 없음";
+        document.getElementById("kpiNextName").textContent = "모두 확인 완료";
+      }
+    }
+
+    function render() {
+      updateKpis();
+      const grid = document.getElementById("listGrid");
+      const q = searchQuery.trim().toLowerCase();
+
+      let items = getAllItems().map((it) => ({
+        ...it,
+        status: getStatus(it.id, it.defaultStatus || "wait"),
+        amount: getAmount(it.id, it.defaultAmount || 0)
+      }));
+
+      items = items.filter((it) => {
+        if (currentFilter === "dated" && (!it.announce || it.announce.startsWith("9999"))) return false;
+        if (currentFilter === "wait" && it.status !== "wait") return false;
+        if (currentFilter === "win" && it.status !== "win") return false;
+        if (currentFilter === "lose" && it.status !== "lose") return false;
+        if (q) {
+          const hay = (it.title + " " + it.prize + " " + it.announceLabel).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (currentSort === "announce") {
+        items.sort((a, b) => (a.announce || "9999").localeCompare(b.announce || "9999"));
+      } else {
+        items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+      }
+
+      if (!items.length) {
+        grid.innerHTML = '<div class="empty">조건에 맞는 내역이 없어요.</div>';
+        return;
+      }
+
+      grid.innerHTML = "";
+      items.forEach((it) => {
+        const card = document.createElement("article");
+        card.className = "item" + (it.status === "win" ? " is-win" : it.status === "lose" ? " is-lose" : "");
+
+        const isDated = it.announce && !it.announce.startsWith("9999");
+        const badgeClass = it.status === "win" ? "badge badge-win" : isDated ? "badge badge-soon" : "badge";
+        const badgeText = it.status === "win" ? "당첨 🎉" : it.announceLabel;
+
+        card.innerHTML = `
+          <div class="item-top">
+            <div class="item-title">${escapeHtml(it.title)}</div>
+            <span class="${badgeClass}">${escapeHtml(badgeText)}</span>
+          </div>
+          <div class="item-meta">
+            <span>경품 <strong>${escapeHtml(it.prize)}</strong></span>
+            <span>응모 ${escapeHtml(it.date)} · ${escapeHtml(it.source)}</span>
+          </div>
+          <div class="item-actions">
+            <div class="status-group">
+              <button class="st-btn ${it.status === "wait" ? "active-wait" : ""}" data-st="wait" type="button">대기</button>
+              <button class="st-btn ${it.status === "win" ? "active-win" : ""}" data-st="win" type="button">당첨 🎉</button>
+              <button class="st-btn ${it.status === "lose" ? "active-lose" : ""}" data-st="lose" type="button">낙첨</button>
+            </div>
+            <div class="amount-wrap" style="display:${it.status === "win" ? "flex" : "none"};">
+              <input class="amount-input" type="number" min="0" step="500" value="${it.amount}" />
+              <span>원</span>
+            </div>
+          </div>
+        `;
+
+        card.querySelectorAll(".st-btn").forEach((btn) => {
+          btn.addEventListener("click", () => setStatus(it.id, btn.dataset.st, it.est || 5000));
+        });
+
+        const amtInput = card.querySelector(".amount-input");
+        if (amtInput) {
+          amtInput.addEventListener("input", (e) => setAmount(it.id, e.target.value));
+        }
+
+        grid.appendChild(card);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    document.getElementById("filterTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab");
+      if (!btn) return;
+      document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilter = btn.dataset.filter;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      render();
+    });
+
+    document.getElementById("toggleAddBtn").addEventListener("click", () => {
+      document.getElementById("addPanel").classList.toggle("open");
+    });
+
+    document.getElementById("saveNewBtn").addEventListener("click", () => {
+      const title = document.getElementById("newTitle").value.trim();
+      const prize = document.getElementById("newPrize").value.trim() || "직접 기록";
+      const amt = Math.max(0, Math.floor(Number(document.getElementById("newAmount").value) || 0));
+      if (!title) return;
+
+      const id = "c_" + Date.now();
+      const today = new Date().toISOString().slice(0, 10);
+      const list = getCustomItems();
+      list.unshift({
+        id,
+        date: today,
+        title,
+        prize,
+        announce: today,
+        announceLabel: "직접 추가",
+        est: amt,
+        source: "직접 입력",
+        defaultStatus: amt > 0 ? "win" : "wait",
+        defaultAmount: amt
+      });
+      localStorage.setItem("custom_wins", JSON.stringify(list));
+      if (amt > 0) {
+        localStorage.setItem("survey_status_" + id, "win");
+        localStorage.setItem("survey_amount_" + id, String(amt));
+      }
+      document.getElementById("newTitle").value = "";
+      document.getElementById("newPrize").value = "";
+      document.getElementById("newAmount").value = "";
+      document.getElementById("addPanel").classList.remove("open");
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
