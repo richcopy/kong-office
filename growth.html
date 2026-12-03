@@ -454,6 +454,7 @@
         if (state.tab === g.key) return;
         state.tab = g.key;
         state.hidden = {};
+        state.hover = -1;
         renderGroups();
         renderChips();
         renderChart();
@@ -487,6 +488,7 @@
         '<span class="cv">' + (v == null ? '—' : fmt(v)) + '</span>';
       b.addEventListener('click', function(){
         state.hidden[c.key] = !state.hidden[c.key];
+        state.hover = -1;
         renderChips();
         renderChart();
       });
@@ -730,6 +732,7 @@
       tip.style.top = top + 'px';
     } else {
       tip.classList.remove('on');
+      tip.innerHTML = '';
     }
   }
 
@@ -818,6 +821,7 @@
 
   function setScale(mode){
     state.log = (mode === 'log');
+    state.hover = -1;
     Array.prototype.forEach.call(document.querySelectorAll('.scale button'), function(b){
       var on = b.getAttribute('data-scale') === mode;
       b.classList.toggle('on', on);
