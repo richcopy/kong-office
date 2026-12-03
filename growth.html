@@ -636,7 +636,7 @@
     }
 
     // 마우스 가이드
-    if (state.hover >= 0 && state.hover < n){
+    if (n > 1 && state.hover >= 0 && state.hover < n){
       var hx = xOf(state.hover);
       parts.push('<line x1="' + hx.toFixed(1) + '" y1="' + padT + '" x2="' + hx.toFixed(1) + '" y2="' + (padT + plotH) + '" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3" opacity=".65"/>');
     }
@@ -652,6 +652,9 @@
     });
 
     var labelQueue = [];
+    var idxOf = {};
+    vis.forEach(function(c, ci){ idxOf[c.key] = ci; });
+    var xSingle = function(ci){ return padL + ((ci + 0.5) / vis.length) * plotW; };
     sorted.forEach(function(c){
       var color = colorOf(c);
       var d = '', started = false;
@@ -659,7 +662,7 @@
       for (var k = 0; k < n; k++){
         var v = valueOf(list[k], c.key);
         if (v == null){ started = false; continue; }
-        var px = xOf(k), py = yOf(v);
+        var px = (n === 1) ? xSingle(idxOf[c.key]) : xOf(k), py = yOf(v);
         d += (started ? ' L' : ' M') + px.toFixed(1) + ' ' + py.toFixed(1);
         started = true;
         pts.push({ x: px, y: py, v: v, i: k });
@@ -671,19 +674,27 @@
         var big = (state.hover === p.i);
         parts.push('<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (big ? 5.2 : 3.6) + '" fill="' + color + '" stroke="var(--dot-ring)" stroke-width="1.8"/>');
       });
-      // 수치 라벨: 채널이 적게 보일 때(칩에는 항상 오늘 값이 표시됨)
-      if (vis.length <= 4 && pts.length){
+      // 수치 라벨: 1일차에는 모두, 여러 날이면 채널이 4개 이하일 때
+      if (pts.length && (n === 1 || vis.length <= 4)){
         var last = pts[pts.length - 1];
-        labelQueue.push({ x: last.x, y: last.y, text: fmt(last.v), color: color, i: last.i });
+        labelQueue.push({ x: last.x, y: last.y, text: fmt(last.v), color: color, mode: (n === 1 ? 'above' : 'stack') });
       }
     });
 
     // 라벨 겹침 정리
-    labelQueue.sort(function(a, b){ return a.y - b.y; });
-    var lastY = -999;
-    labelQueue.forEach(function(l){
-      var ly = l.y - 9;
+    labelQueue.filter(function(l){ return l.mode === 'above'; }).forEach(function(l){
+      var ly = Math.max(padT + 9, l.y - 9);
+      var anchor = 'middle';
+      if (l.x < padL + 16) anchor = 'start';
+      if (l.x > W - padR - 16) anchor = 'end';
+      parts.push('<text x="' + l.x.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="' + anchor + '" font-size="10.5" font-weight="700" fill="' + l.color + '">' + esc(l.text) + '</text>');
+    });
+    var stack = labelQueue.filter(function(l){ return l.mode === 'stack'; }).sort(function(a, b){ return a.y - b.y; });
+    var lastY = -999, ly0 = padT + 9;
+    stack.forEach(function(l){
+      var ly = Math.max(l.y - 9, ly0);
       if (ly - lastY < 12) ly = lastY + 12;
+      if (ly > padT + plotH - 2) ly = padT + plotH - 2;
       lastY = ly;
       var anchor = 'middle';
       var lx = l.x;
@@ -826,7 +837,7 @@
     $('#subTitle').textContent = (latest ? dayLong(latest) + ' 기준' : '') + ' · 확인한 수치만 날짜별로 쌓습니다';
 
     if (days().length === 1){
-      $('#firstDayNote').textContent = '1일차 기록입니다 — 내일 밤 값이 쌓이면 선이 이어집니다.';
+      $('#firstDayNote').textContent = '1일차라 오늘은 채널별 점으로 펼쳐 표시 · 내일 밤 값이 쌓이면 선이 이어집니다.';
     } else if (days().length > 1){
       $('#firstDayNote').textContent = dayLabel(days()[0]) + ' ~ ' + dayLabel(latest) + ' · ' + days().length + '일';
     }
