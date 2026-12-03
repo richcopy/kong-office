@@ -157,6 +157,10 @@
       border-radius: 10px;
       cursor: pointer;
       line-height: 1.35;
+      white-space: nowrap;
+    }
+    @media (max-width: 420px) {
+      .tab { font-size: 12.5px; padding: 9px 6px; }
     }
     .tab.active {
       background: var(--card);
@@ -451,7 +455,7 @@
 
     <div class="tabs" id="tabs" data-active="blog" role="tablist">
       <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="blog">📝 이맛쇼 블로그</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="cafe">☕ 쇼다마 네이버 카페</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="cafe">☕ 쇼다마 카페</button>
     </div>
 
     <section class="panel panel-blog" id="panel-blog" role="tabpanel" aria-label="이맛쇼 블로그 원고">
