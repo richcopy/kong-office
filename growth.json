@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T20:55:00+09:00",
-    "updated_label": "12월 3일 (목) 20:55",
+    "updated_at": "2026-12-03T22:09:52+09:00",
+    "updated_label": "12월 3일 (목) 22:09",
     "schema": 1,
     "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그래프에서 선이 끊깁니다(추측값 없음).",
     "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -117,23 +117,23 @@
         "threads_imatshow": 10,
         "threads_ggultem": 1,
         "ig_imatshow": 168,
-        "ig_ggultem": null,
+        "ig_ggultem": 0,
         "yt_imatshow": null,
         "yt_ggultem": 1,
         "naver_blog": 3069,
-        "naver_cafe": null,
+        "naver_cafe": 2863,
         "daangn_cafe": 4
       },
       "sources": {
-        "threads_imatshow": "12/3 스레드 프로필 확인 10명",
-        "threads_ggultem": "12/3 스레드 프로필 확인 1명",
-        "ig_imatshow": "12/3 14:38 프로필 확인 168명",
-        "ig_ggultem": "오늘 밤 22:00 수집 예정",
-        "yt_imatshow": "공개 채널 화면 '구독자 6.86천명'(반올림) — 정확한 값은 22:00 수집",
-        "yt_ggultem": "12/3 채널 확인 구독자 1명",
-        "naver_blog": "12/3 블로그 이웃 3,069명",
-        "naver_cafe": "로그인 없이 회원 수 비공개 · 오늘 밤 22:00 수집 예정",
-        "daangn_cafe": "12/3 카페 홈 공개 표시 '멤버 4'"
+        "threads_imatshow": "12/3 22:10 스레드 프로필 확인 10명",
+        "threads_ggultem": "12/3 22:10 스레드 프로필 확인 1명",
+        "ig_imatshow": "12/3 22:05 인스타 @ematshow 프로필 168명",
+        "ig_ggultem": "12/3 22:08 인스타 @ggultem_pickbox 프로필 0명",
+        "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
+        "yt_ggultem": "12/3 22:09 유튜브 채널 '구독자 1명'",
+        "naver_blog": "12/3 22:12 블로그 활동정보 이웃 3,069명",
+        "naver_cafe": "12/3 22:12 카페 홈 '멤버수 2,863'",
+        "daangn_cafe": "12/3 오후 카페 홈 공개 표시 '멤버 4'"
       }
     }
   ]
