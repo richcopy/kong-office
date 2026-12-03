@@ -12,6 +12,8 @@
 | --- | --- |
 | `index.html` | 앱 본체(단일 파일, 외부 CDN·추적 스크립트 없음) |
 | `apptech.html` | 🎁 앱테크·설문 수익 현황 — 상단바·바로가기에서 열림. 응모 내역·당첨 체크는 브라우저 `localStorage` 저장 |
+| `naver.html` | 📝 네이버 복붙함 — 날짜별 이맛쇼 블로그·쇼다마 카페 원고(제목·본문·태그·첫 댓글) 복사 버튼과 이미지 10장 썸네일·개별/ZIP 다운로드. 원고는 파일 안 `<script id="naver-data">` JSON에 들어 있습니다 |
+| `assets/naver-1203/` | 복붙함이 내려주는 원고별 이미지 10장(`blog/`, `cafe/`)과 ZIP 2개 |
 | `data.json` | 화면에 뿌리는 모든 수치·링크. **매일 이 파일만 갱신하면 됩니다** |
 | `manifest.webmanifest` | 안드로이드 홈 화면 추가용(PWA) |
 | `icons/` | 앱 아이콘(192·512·maskable·apple-touch) |
@@ -38,6 +40,10 @@ python3 scripts/update_data.py --new-day 2026-12-01 --push
 
 `meta.updated_at`·`meta.updated_label`·`meta.version` 은 스크립트가 자동으로 채웁니다.
 `--push` 없이 실행하면 파일만 바뀌고 원격에는 올라가지 않습니다.
+
+`naver.html` 도 정적 페이지입니다. 다른 날짜 원고로 바꾸려면 `<script id="naver-data">` 안의
+JSON(`title`·`body`·`tags`·`comment`·`images`·`zip`)만 새 원고와 이미지 경로로 바꾸고
+`assets/naver-날짜/` 에 이미지를 올리면 됩니다. 페이지 코드는 그대로 씁니다.
 
 `apptech.html` 은 정적 페이지라서 자동 갱신되지 않습니다. 응모 내역을 늘리려면
 `apptech.html` 의 `INITIAL_SURVEYS` 배열에 항목을 추가해 푸시하거나, 페이지의

@@ -101,6 +101,16 @@
   }
   .top-gift:hover{background:linear-gradient(180deg,rgba(217,169,74,.4),rgba(217,169,74,.2));border-color:rgba(217,169,74,.8)}
   .top-gift:active{transform:translateY(1px)}
+  .top-note{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    color:#d3e2ff;border:1px solid rgba(124,168,255,.5);white-space:nowrap;
+    background:linear-gradient(180deg,rgba(92,136,240,.28),rgba(92,136,240,.13));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+    transition:background .18s ease,border-color .18s ease;
+  }
+  .top-note:hover{background:linear-gradient(180deg,rgba(92,136,240,.42),rgba(92,136,240,.22));border-color:rgba(124,168,255,.8)}
+  .top-note:active{transform:translateY(1px)}
   .topbar-in .clock{margin-left:2px}
 
   /* ── 카드 ── */
@@ -312,6 +322,12 @@
     box-shadow:0 1px 2px rgba(150,110,40,.14);
   }
   .jump a.gift:active{background:#f8e4bb}
+  .jump a.note{
+    color:#1f4fa8;border-color:#c3d5f4;
+    background:linear-gradient(180deg,#eef4ff,#dde8fd);
+    box-shadow:0 1px 2px rgba(40,80,160,.12);
+  }
+  .jump a.note:active{background:#d6e4fb}
 
   /* ── 푸터 ── */
   footer{margin:26px 0 34px;color:var(--muted);font-size:11.5px;line-height:1.7;text-align:center}
@@ -412,6 +428,8 @@
     .topbar-in{gap:9px}
     .brand span{display:none}
     .top-gift{padding:6px 10px}
+    .top-note{padding:6px 9px}
+    .top-note .lb{display:none}
   }
   @media (max-width:680px){
     .wrap{padding:0 14px}
@@ -458,6 +476,7 @@
       <span>근이님 전용 업무 대시보드</span>
     </div>
     <a class="top-gift" href="./apptech.html" aria-label="앱테크·설문 수익 현황 열기"><span aria-hidden="true">🎁</span><span>앱테크</span></a>
+    <a class="top-note" href="./naver.html" aria-label="네이버 복붙함 열기"><span aria-hidden="true">📝</span><span class="lb">복붙함</span></a>
     <div class="clock">
       <b id="clock" class="num">--:--</b>
       <span id="todayLabel">불러오는 중</span>
@@ -785,6 +804,7 @@
   <!-- 점프 -->
   <nav class="jump" aria-label="바로가기">
     <a class="gift" href="./apptech.html">🎁 앱테크·설문 현황</a>
+    <a class="note" href="./naver.html">📝 네이버 복붙함</a>
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
     <a href="#channels">채널</a>
