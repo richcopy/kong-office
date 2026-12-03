@@ -345,6 +345,7 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 9px;
+      align-items: start;
     }
     @media (min-width: 560px) {
       .img-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -368,44 +369,34 @@
     .thumb img {
       display: block;
       width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
+      height: auto;
       background: var(--card-muted);
     }
     .thumb .cap {
-      display: block;
-      padding: 6px 7px 7px;
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+      padding: 7px 8px 8px;
       font-size: 11px;
       line-height: 1.4;
       font-weight: 600;
     }
     .thumb .num {
-      position: absolute;
-      top: 6px;
-      left: 6px;
-      min-width: 19px;
-      height: 19px;
-      padding: 0 5px;
+      flex: 0 0 auto;
+      padding: 0 6px;
       border-radius: 999px;
-      background: rgba(17, 24, 39, .78);
-      color: #fff;
-      font-size: 11px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 10.5px;
       font-weight: 800;
-      display: grid;
-      place-items: center;
+      line-height: 1.5;
     }
+    .thumb .ct { flex: 1 1 auto; }
     .thumb .dl {
-      position: absolute;
-      top: 6px;
-      right: 6px;
-      width: 21px;
-      height: 21px;
-      border-radius: 50%;
-      background: rgba(17, 24, 39, .78);
-      color: #fff;
+      flex: 0 0 auto;
+      color: var(--text-sub);
       font-size: 11px;
-      display: grid;
-      place-items: center;
+      line-height: 1.4;
     }
 
     footer {
@@ -684,9 +675,8 @@
       $('#grid-' + key).innerHTML = d.images.map(function (im, i) {
         var n = ('0' + (i + 1)).slice(-2);
         return '<a class="thumb" href="' + encodeURI(d.dir + im.file) + '" download="' + im.file + '" title="' + im.alt + ' — 눌러서 내려받기">' +
-          '<span class="num">' + n + '</span><span class="dl" aria-hidden="true">⬇</span>' +
           '<img src="' + encodeURI(d.dir + im.file) + '" alt="' + im.alt + '" loading="lazy" />' +
-          '<span class="cap">' + im.alt + '</span></a>';
+          '<span class="cap"><span class="num">' + n + '</span><span class="ct">' + im.alt + '</span><span class="dl" aria-hidden="true">⬇</span></span></a>';
       }).join('');
     }
     fill('blog');
