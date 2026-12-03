@@ -383,6 +383,37 @@
       overflow: auto;
     }
     .tags-text { color: var(--accent); font-weight: 600; }
+    .tags-text.chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-content: flex-start;
+      white-space: normal;
+      padding: 9px 10px;
+    }
+    .chip {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .15s ease, border-color .15s ease, color .15s ease;
+    }
+    .chip:active { transform: translateY(1px); }
+    .chip.used {
+      background: var(--ok-soft);
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+    .chip.used::before { content: '✅ '; font-size: 11px; }
 
     .hint {
       margin: 9px 0 0;
@@ -546,12 +577,13 @@
       <div class="two-col">
         <div class="card">
           <div class="card-head">
-            <h2 class="card-title">태그</h2>
+            <h2 class="card-title">태그 <i id="tagcount-blog">0 / 15</i></h2>
             <div class="right">
-              <button class="btn copy-btn" type="button" data-copy="blog.tags">📋 태그 복사</button>
+              <button class="btn copy-btn" type="button" data-copy="blog.tags">📋 태그 전체 복사</button>
             </div>
           </div>
-          <div class="text-box tags-text" id="tags-blog"></div>
+          <div class="text-box tags-text chips" id="tags-blog"></div>
+          <p class="hint">태그를 하나씩 누르면 <b>그 태그만</b> 복사됩니다. 네이버 태그칸에서 한 개씩 붙여넣어 주세요.</p>
         </div>
         <div class="card">
           <div class="card-head">
@@ -602,12 +634,13 @@
       <div class="two-col">
         <div class="card">
           <div class="card-head">
-            <h2 class="card-title">태그</h2>
+            <h2 class="card-title">태그 <i id="tagcount-cafe">0 / 10</i></h2>
             <div class="right">
-              <button class="btn copy-btn" type="button" data-copy="cafe.tags">📋 태그 복사</button>
+              <button class="btn copy-btn" type="button" data-copy="cafe.tags">📋 태그 전체 복사</button>
             </div>
           </div>
-          <div class="text-box tags-text" id="tags-cafe"></div>
+          <div class="text-box tags-text chips" id="tags-cafe"></div>
+          <p class="hint">태그를 하나씩 누르면 <b>그 태그만</b> 복사됩니다. 네이버 카페 태그칸에서 한 개씩 붙여넣어 주세요.</p>
         </div>
         <div class="card">
           <div class="card-head">
@@ -822,6 +855,46 @@
       return text.replace(/\s/g, '').length.toLocaleString() + '자';
     }
 
+    /* ── 태그 칩: 한 개씩 복사 ── */
+    function tagList(key) {
+      var raw = DATA[key].tags || '';
+      var parts = raw.indexOf(',') >= 0 ? raw.split(',') : raw.split(/\s+/);
+      return parts.map(function (t) { return t.trim(); }).filter(function (t) { return t; });
+    }
+    function tagValue(t) {
+      /* 카페 태그의 맨 앞 #은 네이버 태그칸에서 빼야 깔끔해서 제외 */
+      return t.replace(/^#+/, '');
+    }
+    function renderTags(key) {
+      var el = $('#tags-' + key);
+      if (!el) return;
+      var list = tagList(key);
+      el.innerHTML = list.map(function (t) {
+        return '<button class="chip" type="button" data-tag="' + esc(tagValue(t)) + '" title="눌러서 이 태그만 복사">' + esc(t) + '</button>';
+      }).join('');
+      var cnt = $('#tagcount-' + key);
+      if (cnt) cnt.textContent = '0 / ' + list.length;
+    }
+    function markTagUsed(chip) {
+      var box = chip.parentNode;
+      chip.classList.add('used');
+      if (box && box.id) {
+        var cnt = $('#tagcount-' + box.id.replace('tags-', ''));
+        if (cnt) cnt.textContent = box.querySelectorAll('.chip.used').length + ' / ' + box.querySelectorAll('.chip').length;
+      }
+    }
+    document.addEventListener('click', function (e) {
+      var chip = e.target.closest('.chip[data-tag]');
+      if (!chip) return;
+      var val = chip.getAttribute('data-tag');
+      copyText(val).then(function () {
+        markTagUsed(chip);
+        toast('태그 복사: ' + val + ' — 네이버 태그칸에 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 태그를 직접 선택해 복사해 주세요');
+      });
+    });
+
     function fill(key) {
       var d = DATA[key];
       $('#meta-' + key).innerHTML = '<span>🗂 ' + d.label + '</span><span>· ' + d.where + '</span><span>· ' + DATA.dateLabel + '</span>';
@@ -831,7 +904,7 @@
       renderRich(key);
       $('#blen-' + key).textContent = d.body.split('\n').length + '줄 · ' + countLabel(d.body);
       $('#hint-' + key).innerHTML = RICH_HINT + '<br>' + d.note;
-      $('#tags-' + key).textContent = d.tags;
+      renderTags(key);
       $('#comment-' + key).textContent = d.comment;
       $('#ctitle-' + key).textContent = d.commentLabel;
       var zip = $('#zip-' + key);
