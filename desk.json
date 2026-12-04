@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "mode": "snapshot",
+  "synced_at": "2026-12-04 20:21:23",
+  "source": "Tasks!A:H",
+  "tasks": [
+    {
+      "task": "안녕 콩아?",
+      "status": "done",
+      "category": "task",
+      "reply": "안녕 근이님! 😊 PC 시트 연결 테스트 딱 성공했어요. 이제 여기서 편하게 일 시키시면 5분마다 확인해서 바로 처리해 드릴게요!",
+      "createdAt": "2026-12-04 20:14:42",
+      "updatedAt": "2026-12-04 20:17:20"
+    }
+  ]
+}

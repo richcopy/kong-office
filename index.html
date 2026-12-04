@@ -111,6 +111,16 @@
   }
   .top-note:hover{background:linear-gradient(180deg,rgba(92,136,240,.42),rgba(92,136,240,.22));border-color:rgba(124,168,255,.8)}
   .top-note:active{transform:translateY(1px)}
+  .top-desk{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    color:#d9ecdd;border:1px solid rgba(120,190,150,.5);white-space:nowrap;
+    background:linear-gradient(180deg,rgba(70,150,105,.34),rgba(70,150,105,.16));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+    transition:background .18s ease,border-color .18s ease;
+  }
+  .top-desk:hover{background:linear-gradient(180deg,rgba(70,150,105,.5),rgba(70,150,105,.28));border-color:rgba(140,205,165,.85)}
+  .top-desk:active{transform:translateY(1px)}
   .topbar-in .clock{margin-left:2px}
 
   /* ── 카드 ── */
@@ -334,6 +344,12 @@
     box-shadow:0 1px 2px rgba(40,110,70,.12);
   }
   .jump a.growth:active{background:#d3e6d7}
+  .jump a.desk{
+    color:#6b2f74;border-color:#e0cbe3;
+    background:linear-gradient(180deg,#f8eff9,#eeddf1);
+    box-shadow:0 1px 2px rgba(120,60,130,.12);
+  }
+  .jump a.desk:active{background:#e7d3ea}
 
   /* ── 푸터 ── */
   footer{margin:26px 0 34px;color:var(--muted);font-size:11.5px;line-height:1.7;text-align:center}
@@ -435,6 +451,7 @@
     .brand span{display:none}
     .top-gift{padding:6px 9px}
     .top-note{padding:6px 9px}
+    .top-desk{padding:6px 9px}
     .top-note .lb{display:none}
     .topbar-in .clock span{display:none}
   }
@@ -442,6 +459,7 @@
     .topbar-in{gap:8px}
     .brand span{display:none}
     .top-gift{padding:6px 10px}
+    .top-desk{padding:6px 9px}
     .top-note{padding:6px 9px}
     .top-note .lb{display:none}
   }
@@ -491,6 +509,7 @@
     </div>
     <a class="top-gift" href="./apptech.html" aria-label="앱테크·설문 수익 현황 열기"><span aria-hidden="true">🎁</span><span>앱테크</span></a>
     <a class="top-note" href="./naver.html" aria-label="네이버 복붙함 열기"><span aria-hidden="true">📝</span><span class="lb">복붙함</span></a>
+    <a class="top-desk" href="./desk.html" aria-label="콩이 데스크 열기"><span aria-hidden="true">💻</span><span class="lb">데스크</span></a>
     <div class="clock">
       <b id="clock" class="num">--:--</b>
       <span id="todayLabel">불러오는 중</span>
@@ -820,6 +839,7 @@
     <a class="gift" href="./apptech.html">🎁 앱테크·설문 현황</a>
     <a class="note" href="./naver.html">📝 네이버 복붙함</a>
     <a class="growth" href="./growth.html">📈 채널 성장 그래프</a>
+    <a class="desk" href="./desk.html">💻 콩이 데스크</a>
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
     <a href="#channels">채널</a>

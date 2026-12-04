@@ -14,6 +14,9 @@
 | `apptech.html` | 🎁 앱테크·설문 수익 현황 — 상단바·바로가기에서 열림. 응모 내역·당첨 체크는 브라우저 `localStorage` 저장 |
 | `naver.html` | 📝 네이버 복붙함 — 날짜별 이맛쇼 블로그·쇼다마 카페 원고(제목·본문·태그·첫 댓글) 복사 버튼과 이미지 10장 썸네일·개별/ZIP 다운로드. 원고는 파일 안 `<script id="naver-data">` JSON에 들어 있습니다 |
 | `assets/naver-1203/` | 복붙함이 내려주는 원고별 이미지 10장(`blog/`, `cafe/`)과 ZIP 2개 |
+| `desk.html` | 💻 콩이 데스크 — PC에서 할 일을 적어 구글 시트 작업함(`Tasks`)에 넣고 콩이 답장을 보는 페이지. 상단바·바로가기에서 열림 |
+| `desk-api.gs` | 콩이 데스크가 쓰는 Google Apps Script 웹앱 코드(읽기 GET·할 일 추가 POST). `desk.html` ⚙️ 연결 설정에서 붙여넣어 배포 |
+| `desk.json` | 콩이 데스크의 마지막 스냅샷(실시간 연결 전 보여 주는 읽기 전용 사본, `Result` 제외) |
 | `data.json` | 화면에 뿌리는 모든 수치·링크. **매일 이 파일만 갱신하면 됩니다** |
 | `manifest.webmanifest` | 안드로이드 홈 화면 추가용(PWA) |
 | `icons/` | 앱 아이콘(192·512·maskable·apple-touch) |
