@@ -21,6 +21,7 @@
 | `manifest.webmanifest` | 안드로이드 홈 화면 추가용(PWA) |
 | `icons/` | 앱 아이콘(192·512·maskable·apple-touch) |
 | `scripts/update_data.py` | data.json 패치 + 커밋·푸시 도구 |
+| `scripts/desk_snapshot.py` | `Tasks` 탭 → `desk.json` 스냅샷(`--push` 로 반영). 5분 처리 루틴이 답장을 쓴 뒤 부르면 데스크 화면도 최신이 됩니다 |
 
 ## 매일 자동 갱신
 
@@ -47,6 +48,9 @@ python3 scripts/update_data.py --new-day 2026-12-01 --push
 `naver.html` 도 정적 페이지입니다. 다른 날짜 원고로 바꾸려면 `<script id="naver-data">` 안의
 JSON(`title`·`body`·`tags`·`comment`·`images`·`zip`)만 새 원고와 이미지 경로로 바꾸고
 `assets/naver-날짜/` 에 이미지를 올리면 됩니다. 페이지 코드는 그대로 씁니다.
+
+`desk.html` 은 ⚙️ 연결 설정에 Apps Script 웹앱 URL 을 넣으면 실시간, 넣지 않으면 `desk.json` 스냅샷을 읽습니다.
+스냅샷을 최신으로 만들려면 `python3 scripts/desk_snapshot.py --push`.
 
 `apptech.html` 은 정적 페이지라서 자동 갱신되지 않습니다. 응모 내역을 늘리려면
 `apptech.html` 의 `INITIAL_SURVEYS` 배열에 항목을 추가해 푸시하거나, 페이지의
