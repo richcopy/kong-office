@@ -93,12 +93,8 @@
   }
   main{padding-top:18px;padding-bottom:46px}
   .hero{display:flex;gap:16px;align-items:center;margin-bottom:16px}
-  .face{
-    width:64px;height:64px;flex:0 0 auto;border-radius:50%;
-    background:radial-gradient(circle at 34% 28%,#fff6e4,#f2dfbb 70%);
-    border:1px solid #ecd8b4;box-shadow:inset 0 -3px 8px rgba(185,138,53,.16);
-    padding:3px;
-  }
+  .face{width:64px;height:64px;flex:0 0 auto;display:block;filter:drop-shadow(0 3px 6px rgba(150,110,60,.16))}
+  .face svg,.av svg{width:100%;height:100%;display:block}
   .hero h1{margin:0;font-size:23px;letter-spacing:-.02em}
   .hero p{margin:3px 0 0;font-size:13.5px;color:var(--ink-2)}
   .hero .right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
@@ -164,20 +160,29 @@
   }
   .notice b{color:#6b4d12}
   .notice a{font-weight:700;text-decoration:underline;cursor:pointer}
-  .msg{padding:14px 15px;border-radius:16px;border:1px solid var(--line-2);background:var(--card);box-shadow:var(--shadow-sm)}
-  .msg .meta{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--muted);margin-bottom:7px}
-  .msg .meta .cat{background:var(--card-2);border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-weight:700;color:var(--ink-2)}
-  .q{font-size:15px;color:var(--ink);white-space:pre-wrap;word-break:break-word}
-  .ans{display:flex;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
-  .ans .av{width:34px;height:34px;flex:0 0 auto;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff6e4,#f2dfbb 70%);border:1px solid #ecd8b4;padding:2px}
-  .ans .body{min-width:0;flex:1}
-  .ans .top{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--muted);margin-bottom:5px;flex-wrap:wrap}
-  .ans .top b{color:var(--ink-2);font-size:12.5px}
+  .msg{padding:14px 15px 15px;border-radius:16px;border:1px solid var(--line-2);background:var(--card);box-shadow:var(--shadow-sm)}
+  .row{display:flex;gap:9px;align-items:flex-start}
+  .row.me{justify-content:flex-end}
+  .row.kong{margin-top:10px}
+  .row .col{min-width:0;max-width:calc(100% - 44px)}
+  .row.me .col{max-width:80%}
+  .who{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin-bottom:4px}
+  .row.me .who{justify-content:flex-end}
+  .who b{color:var(--ink-2);font-size:12px}
+  .who .cat{background:var(--card-2);border:1px solid var(--line);border-radius:999px;padding:0 7px;font-weight:700;color:var(--ink-2)}
+  .av{width:34px;height:34px;flex:0 0 auto;display:block;margin-top:15px}
   .bub{
-    background:var(--card-2);border:1px solid var(--line-2);border-radius:4px 14px 14px 14px;
-    padding:11px 13px;font-size:14.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word;color:var(--ink);
+    padding:10px 13px;font-size:14.5px;line-height:1.62;white-space:pre-wrap;word-break:break-word;
   }
-  .bub.wait{color:var(--muted);font-style:normal;background:#fdfaf3}
+  .bub.me{
+    background:linear-gradient(180deg,#f9e9da,#f5ddc8);border:1px solid #eed2b8;color:#4a3524;
+    border-radius:15px 5px 15px 15px;box-shadow:0 1px 2px rgba(150,100,60,.07);font-size:15px;
+  }
+  .bub.kong{
+    background:var(--card-2);border:1px solid var(--line-2);color:var(--ink);
+    border-radius:5px 15px 15px 15px;
+  }
+  .bub.wait{color:var(--muted);background:#fdfaf3}
   .badge{font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;border:1px solid transparent;white-space:nowrap}
   .badge.pending{background:var(--gold-soft);border-color:#ecdcb8;color:#8a6420}
   .badge.running{background:var(--frost);border-color:#cfe0ee;color:#2f587b}
@@ -188,6 +193,7 @@
     background:rgba(255,253,248,.6);color:var(--muted);font-size:13.5px;
   }
   .empty .face{margin:0 auto 10px}
+  .empty .face svg{width:56px;height:56px;display:block}
 
   /* ── 푸터 ── */
   .foot{margin-top:26px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.8}
@@ -270,23 +276,7 @@
 <main class="wrap">
 
   <section class="card hero" aria-label="콩이 데스크">
-    <svg class="face" viewBox="0 0 64 64" aria-hidden="true">
-      <defs>
-        <radialGradient id="kf" cx="36%" cy="30%" r="76%">
-          <stop offset="0" stop-color="#fff8ea"/><stop offset="1" stop-color="#f0dcb6"/>
-        </radialGradient>
-      </defs>
-      <circle cx="32" cy="34" r="21" fill="url(#kf)" stroke="#e6cfa6" stroke-width="1.4"/>
-      <circle cx="25" cy="32" r="2.6" fill="#3b2f22"/>
-      <circle cx="39" cy="32" r="2.6" fill="#3b2f22"/>
-      <circle cx="25.9" cy="31.1" r=".9" fill="#fff"/>
-      <circle cx="39.9" cy="31.1" r=".9" fill="#fff"/>
-      <path d="M28.5 39.5c1.9 2 5.1 2 7 0" stroke="#3b2f22" stroke-width="1.9" stroke-linecap="round" fill="none"/>
-      <circle cx="19.5" cy="38" r="3" fill="#f0b3a4" opacity=".7"/>
-      <circle cx="44.5" cy="38" r="3" fill="#f0b3a4" opacity=".7"/>
-      <path d="M17 22.5c3.6-6.4 11.3-9.4 18.2-7.6 3.2.8 5.9 2.6 7.8 4.6-4-.6-8.6.3-12.6 2.1-4.9 2.2-9.6 2-13.4.9Z" fill="#2f5d46"/>
-      <circle cx="47.5" cy="16.5" r="3.2" fill="#fffdf7"/>
-    </svg>
+    <span class="face" id="heroFace" aria-hidden="true"></span>
     <div>
       <h1>💻 콩이 데스크</h1>
       <p>여기에 할 일을 적으면 <b>구글 시트 작업함</b>으로 들어가고, 콩이가 5분 안에 확인해서 답장을 달아요.</p>
@@ -513,15 +503,20 @@
     failed:  { label: '⚠️ 못 했어요', cls: 'failed' }
   };
 
-  function faceSvg(){
-    return '<svg class="av" viewBox="0 0 64 64" aria-hidden="true">' +
-      '<circle cx="32" cy="34" r="21" fill="#f7ead0" stroke="#e6cfa6" stroke-width="1.4"/>' +
-      '<circle cx="25" cy="32" r="2.6" fill="#3b2f22"/><circle cx="39" cy="32" r="2.6" fill="#3b2f22"/>' +
-      '<circle cx="25.9" cy="31.1" r=".9" fill="#fff"/><circle cx="39.9" cy="31.1" r=".9" fill="#fff"/>' +
-      '<path d="M28.5 39.5c1.9 2 5.1 2 7 0" stroke="#3b2f22" stroke-width="1.9" stroke-linecap="round" fill="none"/>' +
-      '<circle cx="19.5" cy="38" r="3" fill="#f0b3a4" opacity=".7"/><circle cx="44.5" cy="38" r="3" fill="#f0b3a4" opacity=".7"/>' +
-      '</svg>';
-  }
+  var FACE = '<svg viewBox="0 0 64 64" aria-hidden="true">' +
+    '<ellipse cx="32" cy="33" rx="20.5" ry="19.5" fill="#f8eeda" stroke="#e7d2ac" stroke-width="1.3"/>' +
+    '<ellipse cx="32" cy="24" rx="15" ry="9" fill="#fdf6e8" opacity=".75"/>' +
+    '<circle cx="25.5" cy="31" r="2.7" fill="#3b2f22"/>' +
+    '<circle cx="38.5" cy="31" r="2.7" fill="#3b2f22"/>' +
+    '<circle cx="26.4" cy="30.1" r=".95" fill="#fff"/>' +
+    '<circle cx="39.4" cy="30.1" r=".95" fill="#fff"/>' +
+    '<path d="M28.8 37.6c1.8 2.1 4.6 2.1 6.4 0" stroke="#3b2f22" stroke-width="1.9" stroke-linecap="round" fill="none"/>' +
+    '<ellipse cx="19.4" cy="36.5" rx="3.1" ry="2.4" fill="#f2b3a3" opacity=".62"/>' +
+    '<ellipse cx="44.6" cy="36.5" rx="3.1" ry="2.4" fill="#f2b3a3" opacity=".62"/>' +
+    '<path d="M20.5 46.5c5 2.6 18 2.6 23 0" stroke="#2f5d46" stroke-width="4" stroke-linecap="round" fill="none"/>' +
+    '<circle cx="32" cy="49.6" r="2.7" fill="#3d7358"/>' +
+    '</svg>';
+  function faceSvg(){ return FACE; }
 
   function count(kind){
     return state.tasks.filter(function(t){
@@ -581,11 +576,7 @@
 
     if (!list.length) {
       html += '<div class="empty">' +
-        '<svg class="face" viewBox="0 0 64 64" aria-hidden="true">' +
-        '<circle cx="32" cy="34" r="21" fill="#f7ead0" stroke="#e6cfa6" stroke-width="1.4"/>' +
-        '<circle cx="25" cy="32" r="2.6" fill="#3b2f22"/><circle cx="39" cy="32" r="2.6" fill="#3b2f22"/>' +
-        '<path d="M28.5 39.5c1.9 2 5.1 2 7 0" stroke="#3b2f22" stroke-width="1.9" stroke-linecap="round" fill="none"/>' +
-        '</svg>' +
+        '<span class="face">' + FACE + '</span>' +
         (state.mode === 'loading' ? '불러오는 중이에요…'
           : (state.filter === 'open' ? '지금 콩이가 처리 중인 일은 없어요. 위에 적어 주세요!'
             : (state.filter === 'done' ? '아직 완료된 답장이 없어요.' : '아직 적어 둔 일이 없어요. 위에 첫 할 일을 적어 보세요!'))) +
@@ -594,24 +585,28 @@
       list.forEach(function(t){
         var st = STATUS[t.status] || STATUS.pending;
         var when = t.createdAt ? shortTime(t.createdAt) : '';
+        var upd = t.updatedAt ? shortTime(t.updatedAt) : '';
         html += '<article class="msg">' +
-          '<div class="meta">' +
-          '<span>근이님</span>' +
-          (when ? '<span class="num">· ' + esc(when) + '</span>' : '') +
-          (t.category && t.category !== 'task' ? '<span class="cat">' + esc(t.category) + '</span>' : '') +
-          '</div>' +
-          '<div class="q">' + esc(t.task) + '</div>' +
-          '<div class="ans">' + faceSvg() +
-          '<div class="body"><div class="top"><b>콩이</b>' +
-          '<span class="badge ' + st.cls + '">' + st.label + '</span>' +
-          (t.updatedAt ? '<span class="num">· ' + esc(shortTime(t.updatedAt)) + '</span>' : '') +
-          '</div>' +
-          (t.reply
-            ? '<div class="bub">' + esc(t.reply) + '</div>'
-            : '<div class="bub wait">' + (t.status === 'running'
-                ? '지금 처리하고 있어요. 조금만 기다려 주세요!'
-                : '확인하고 있어요 — 최대 5분 안에 답장이 여기로 와요.') + '</div>') +
-          '</div></div></article>';
+          '<div class="row me"><div class="col">' +
+            '<div class="who"><span>근이님</span>' +
+            (when ? '<span class="num">· ' + esc(when) + '</span>' : '') +
+            (t.category && t.category !== 'task' ? '<span class="cat">' + esc(t.category) + '</span>' : '') +
+            '</div>' +
+            '<div class="bub me">' + esc(t.task) + '</div>' +
+          '</div></div>' +
+          '<div class="row kong">' + faceSvg().replace('<svg ', '<svg class="av" ') +
+            '<div class="col">' +
+              '<div class="who"><b>콩이</b>' +
+              '<span class="badge ' + st.cls + '">' + st.label + '</span>' +
+              (upd ? '<span class="num">· ' + esc(upd) + '</span>' : '') +
+              '</div>' +
+              '<div class="bub kong' + (t.reply ? '' : ' wait') + '">' +
+                (t.reply ? esc(t.reply) : (t.status === 'running'
+                  ? '지금 처리하고 있어요. 조금만 기다려 주세요!'
+                  : '확인하고 있어요 — 최대 5분 안에 답장이 여기로 와요.')) +
+              '</div>' +
+            '</div>' +
+          '</div></article>';
       });
     }
     $('#stream').innerHTML = html;
@@ -840,6 +835,8 @@
   }
 
   /* ── 시작 ── */
+  var heroFace = $('#heroFace');
+  if (heroFace) heroFace.innerHTML = FACE;
   render();
   load(false);
   startSnow();
