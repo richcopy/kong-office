@@ -957,7 +957,7 @@
 
     function fill(key) {
       var d = DATA[key];
-      $('#meta-' + key).innerHTML = '<span>🗂 ' + d.label + '</span><span>· ' + d.where + '</span><span>· ' + DATA.dateLabel + '</span>';
+      $('#meta-' + key).innerHTML = '<span>🗂 ' + d.label + '</span><span>· ' + d.where + '</span><span>· ' + (d.dateLabel || DATA.dateLabel) + '</span>';
       $('#steps-' + key).innerHTML = d.steps.map(function (s) { return '<span>' + s + '</span>'; }).join('');
       $('#title-' + key).textContent = d.title;
       $('#tlen-' + key).textContent = d.title.length + '자';
