@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T22:09:52+09:00",
-    "updated_label": "12월 3일 (목) 22:09",
+    "updated_at": "2026-12-04T22:12:55+09:00",
+    "updated_label": "12월 4일 (금) 22:12",
     "schema": 1,
     "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
     "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -134,6 +134,32 @@
         "naver_blog": "12/3 22:12 블로그 활동정보 이웃 3,069명",
         "naver_cafe": "12/3 22:12 카페 홈 '멤버수 2,863'",
         "daangn_cafe": "12/3 오후 카페 홈 공개 표시 '멤버 4'"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "label": "12/4 (금)",
+      "values": {
+        "threads_imatshow": 11,
+        "threads_ggultem": 1,
+        "ig_imatshow": 169,
+        "ig_ggultem": null,
+        "yt_imatshow": null,
+        "yt_ggultem": 1,
+        "naver_blog": 3071,
+        "naver_cafe": 2865,
+        "daangn_cafe": 4
+      },
+      "sources": {
+        "threads_imatshow": "12/4 22:10 threads.com/@ematshow_official 프로필 '팔로워 11명'",
+        "threads_ggultem": "12/4 22:05 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
+        "ig_imatshow": "12/4 22:08 인스타 @ematshow 프로필 '팔로워 169'",
+        "ig_ggultem": "확인하지 못함",
+        "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
+        "yt_ggultem": "12/4 22:02 유튜브 꿀템저장소 채널 '구독자 1명'",
+        "naver_blog": "12/4 22:06 블로그 활동정보 이웃 3,071명",
+        "naver_cafe": "12/4 22:07 카페 홈 '멤버수 2,865'",
+        "daangn_cafe": "12/4 22:09 당근 카페 홈 공개 표시 '멤버 4'"
       }
     }
   ]
