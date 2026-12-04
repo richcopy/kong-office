@@ -4,729 +4,2695 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#16233a" />
-  <title>앱테크·설문 수익 현황 · 콩이 비서실</title>
+  <title>일별 이벤트·설문 보드 · 콩이 비서실</title>
   <style>
-    :root {
-      --bg: #f6f7f9;
-      --card: #ffffff;
-      --card-muted: #f0f2f5;
-      --text: #111827;
-      --text-sub: #6b7280;
-      --border: #e5e7eb;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-      --win: #059669;
-      --win-soft: #ecfdf5;
-      --warn: #d97706;
-      --warn-soft: #fffbeb;
-      --lose: #9ca3af;
-      --lose-soft: #f3f4f6;
-      --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  :root{
+    --paper:#f3efe6; --paper-2:#ece4d4; --ticket:#fffdf8; --ticket-2:#faf5ea;
+    --ink:#28221b; --ink-2:#5c5347; --muted:#8d8171;
+    --line:#e5dbc9; --line-2:#efe6d6;
+    --accent:#bf5f33; --accent-2:#a94f27; --accent-soft:#f7e7db;
+    --gold:#b98a35; --gold-soft:#f8eed6;
+    --pine:#2f5d46; --pine-soft:#e8f0e8;
+    --berry:#b8423c; --berry-soft:#fbe9e5;
+    --shadow:0 1px 2px rgba(74,55,30,.05), 0 12px 30px -20px rgba(74,55,30,.45);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#14161a; --paper-2:#181b21; --ticket:#1d2028; --ticket-2:#22262f;
+      --ink:#f1ece1; --ink-2:#c7c0b2; --muted:#948c7e;
+      --line:#2f343d; --line-2:#272b33;
+      --accent:#e2925f; --accent-2:#f0a878; --accent-soft:#33241b;
+      --gold:#e0b158; --gold-soft:#2e2718;
+      --pine:#7fc7a6; --pine-soft:#1b2b24;
+      --berry:#f08a7e; --berry-soft:#33201d;
+      --shadow:0 1px 2px rgba(0,0,0,.35);
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1115;
-        --card: #181b22;
-        --card-muted: #222631;
-        --text: #f3f4f6;
-        --text-sub: #9ca3af;
-        --border: #2a2f3a;
-        --accent: #60a5fa;
-        --accent-soft: rgba(59, 130, 246, 0.14);
-        --win: #34d399;
-        --win-soft: rgba(16, 185, 129, 0.14);
-        --warn: #fbbf24;
-        --warn-soft: rgba(245, 158, 11, 0.14);
-        --lose: #6b7280;
-        --lose-soft: rgba(107, 114, 128, 0.16);
-        --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-      font-size: 14px;
-      line-height: 1.45;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 16px 14px calc(28px + env(safe-area-inset-bottom));
-    }
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .title-box h1 {
-      margin: 0;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .title-box p {
-      margin: 2px 0 0;
-      font-size: 12.5px;
-      color: var(--text-sub);
-    }
-    .header-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      padding: 8px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-    .btn-back {
-      background: var(--warn-soft);
-      border-color: var(--warn);
-      color: var(--warn);
-    }
-    .foot-back {
-      margin: 0 0 6px;
-      font-size: 12.5px;
-    }
-    .foot-back a {
-      color: var(--warn);
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    @media (min-width: 700px) {
-      .kpi-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
-    }
-    .kpi {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 14px;
-      box-shadow: var(--shadow);
-    }
-    .kpi-label {
-      font-size: 12px;
-      color: var(--text-sub);
-      font-weight: 600;
-    }
-    .kpi-val {
-      margin-top: 4px;
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .kpi-sub {
-      margin-top: 2px;
-      font-size: 11.5px;
-      color: var(--text-sub);
-    }
-    .kpi-win .kpi-val { color: var(--win); }
-    .kpi-accent .kpi-val { color: var(--accent); }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; color:var(--ink);
+    background:
+      radial-gradient(900px 420px at 8% -6%, #fffaf0 0%, rgba(255,250,240,0) 62%),
+      radial-gradient(760px 380px at 100% 2%, #f7ecda 0%, rgba(247,236,218,0) 58%),
+      var(--paper);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic",system-ui,sans-serif;
+    font-size:15px; line-height:1.5; -webkit-tap-highlight-color:transparent;
+  }
+  @media (prefers-color-scheme: dark){
+    body{background:
+      radial-gradient(900px 420px at 8% -6%, #1b1f26 0%, rgba(27,31,38,0) 62%),
+      radial-gradient(760px 380px at 100% 2%, #1a1d24 0%, rgba(26,29,36,0) 58%),
+      var(--paper);}
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:18px 14px calc(40px + env(safe-area-inset-bottom))}
 
-    .add-panel {
-      display: none;
-      background: var(--card);
-      border: 1px solid var(--accent);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow);
-    }
-    .add-panel.open { display: block; }
-    .add-panel h3 {
-      margin: 0 0 10px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
-    @media (min-width: 640px) {
-      .form-row {
-        grid-template-columns: 2fr 1.4fr 1fr auto;
-      }
-    }
-    input[type="text"], input[type="number"], select {
-      width: 100%;
-      padding: 9px 11px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 13.5px;
-      font-family: inherit;
-    }
+  /* header */
+  .top{display:flex; flex-wrap:wrap; gap:10px 14px; align-items:flex-end; justify-content:space-between; margin-bottom:16px}
+  .kick{font-size:11.5px; font-weight:700; letter-spacing:.14em; color:var(--accent); text-transform:uppercase}
+  h1{margin:2px 0 0; font-family:"Do Hyeon","Pretendard",sans-serif; font-weight:400; font-size:27px; line-height:1.15; letter-spacing:-.01em}
+  .today{margin:4px 0 0; font-size:12.5px; color:var(--muted)}
+  .nav{display:flex; flex-wrap:wrap; gap:6px}
+  .navbtn{
+    display:inline-flex; align-items:center; gap:4px; padding:7px 11px; border-radius:999px;
+    border:1px solid var(--line); background:var(--ticket); color:var(--ink-2);
+    font-size:12.5px; font-weight:600; text-decoration:none;
+  }
+  .navbtn:hover{border-color:var(--accent); color:var(--accent)}
 
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .tab {
-      padding: 7px 11px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text-sub);
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .tab.active {
-      background: var(--text);
-      color: var(--bg);
-      border-color: var(--text);
-    }
-    .search-box {
-      display: flex;
-      gap: 6px;
-      width: 100%;
-    }
-    @media (min-width: 640px) {
-      .search-box {
-        width: auto;
-        min-width: 280px;
-      }
-    }
+  /* summary */
+  .summary{display:flex; flex-direction:column; gap:8px; margin-bottom:14px}
+  .sum-main{
+    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0;
+    background:var(--ticket); border:1px solid var(--line); border-radius:18px;
+    box-shadow:var(--shadow); overflow:hidden;
+  }
+  .sum-cell{padding:13px 13px 12px; min-width:0}
+  .sum-cell + .sum-cell{border-left:1px dashed var(--line)}
+  .sum-k{display:block; font-size:11.5px; font-weight:700; color:var(--muted); letter-spacing:.02em}
+  .sum-v{display:block; margin-top:3px; font-family:"Do Hyeon","Pretendard",sans-serif; font-size:30px; line-height:1.05; letter-spacing:-.01em}
+  .sum-v small{font-family:"Pretendard",sans-serif; font-size:12.5px; font-weight:700; color:var(--muted); margin-left:2px}
+  .sum-sub{display:block; margin-top:3px; font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .sum-cell.c-me .sum-v{color:var(--accent)}
+  .sum-cell.c-fast .sum-v{color:var(--pine)}
+  .record{
+    display:flex; flex-wrap:wrap; gap:4px 12px; align-items:center;
+    padding:9px 13px; border:1px dashed var(--line); border-radius:12px;
+    background:var(--ticket-2); font-size:12px; color:var(--muted);
+  }
+  .record b{color:var(--ink); font-weight:700}
+  .record .sep{color:var(--line)}
+  .record .win b{color:var(--pine)}
 
-    .list-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-    @media (min-width: 760px) {
-      .list-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    .item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 13px 14px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .item.is-win {
-      border-color: var(--win);
-      background: linear-gradient(180deg, var(--win-soft), var(--card) 55%);
-    }
-    .item.is-lose {
-      opacity: 0.68;
-    }
-    .item-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .item-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-    .badge {
-      flex-shrink: 0;
-      padding: 3px 8px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
-      background: var(--card-muted);
-      color: var(--text-sub);
-    }
-    .badge-soon {
-      background: var(--warn-soft);
-      color: var(--warn);
-    }
-    .badge-win {
-      background: var(--win-soft);
-      color: var(--win);
-    }
-    .item-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 12px;
-      font-size: 12.5px;
-      color: var(--text-sub);
-    }
-    .item-meta strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-    .item-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding-top: 6px;
-      border-top: 1px dashed var(--border);
-    }
-    .status-group {
-      display: flex;
-      gap: 5px;
-    }
-    .st-btn {
-      padding: 5px 9px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text-sub);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .st-btn.active-wait {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .st-btn.active-win {
-      background: var(--win-soft);
-      border-color: var(--win);
-      color: var(--win);
-    }
-    .st-btn.active-lose {
-      background: var(--lose-soft);
-      border-color: var(--lose);
-      color: var(--text);
-    }
-    .amount-wrap {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 12.5px;
-      color: var(--text-sub);
-    }
-    .amount-input {
-      width: 88px !important;
-      padding: 5px 8px !important;
-      text-align: right;
-      font-weight: 700;
-    }
-    .empty {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 36px 16px;
-      color: var(--text-sub);
-      background: var(--card);
-      border: 1px dashed var(--border);
-      border-radius: 14px;
-    }
-    .routine-note {
-      margin-top: 16px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--text-sub);
-    }
-    .routine-note strong { color: var(--text); }
+  /* date dropdown */
+  .datebar{position:relative; margin-bottom:10px}
+  .datebtn{
+    display:flex; align-items:center; gap:8px; width:100%; padding:11px 13px;
+    border:1px solid var(--line); border-radius:12px; background:var(--ticket);
+    color:var(--ink); font-family:inherit; font-size:13.5px; font-weight:700; text-align:left; cursor:pointer;
+  }
+  .datebtn[aria-expanded="true"]{border-color:var(--accent); background:var(--accent-soft)}
+  .datebtn .cal{display:inline-flex; color:var(--accent); flex-shrink:0}
+  .datebtn .cal svg{display:block}
+  .datebtn .caret{margin-left:auto; color:var(--muted); font-size:11px; transition:transform .15s}
+  .datebtn[aria-expanded="true"] .caret{transform:rotate(180deg)}
+  .datepanel{
+    position:absolute; left:0; right:0; top:calc(100% + 6px); z-index:30;
+    background:var(--ticket); border:1px solid var(--line); border-radius:14px;
+    box-shadow:0 18px 40px -18px rgba(40,30,18,.45); overflow:hidden;
+  }
+  .datepanel-in{max-height:240px; overflow-y:auto; overscroll-behavior:contain; padding:6px; -webkit-overflow-scrolling:touch}
+  .dopt{
+    display:flex; align-items:center; gap:8px; width:100%; padding:9px 11px; margin:0;
+    border:0; border-radius:9px; background:transparent; color:var(--ink);
+    font-family:inherit; font-size:13px; text-align:left; cursor:pointer;
+  }
+  .dopt:hover{background:var(--ticket-2)}
+  .dopt.is-on{background:var(--accent-soft); color:var(--accent-2); font-weight:700}
+  .dopt .cnt{margin-left:auto; font-size:11.5px; color:var(--muted); font-weight:700}
+  .dopt .rel{font-size:11px; font-weight:700; color:var(--accent)}
+
+  /* chips */
+  .chips{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px}
+  .chip{
+    display:inline-flex; align-items:center; gap:5px; padding:7px 11px; border-radius:999px;
+    border:1px solid var(--line); background:var(--ticket); color:var(--ink-2);
+    font-family:inherit; font-size:12.5px; font-weight:600; cursor:pointer;
+  }
+  .chip b{font-size:11.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+  .chip.is-on{background:var(--ink); border-color:var(--ink); color:var(--paper)}
+  .chip.is-on b{color:var(--paper); opacity:.75}
+  .chip[data-tab="me"].is-on{background:var(--accent); border-color:var(--accent); color:#fff}
+  .chip[data-tab="me"].is-on b{color:#fff}
+  .chip[data-tab="fast"].is-on{background:var(--pine); border-color:var(--pine); color:#fff}
+  .chip[data-tab="fast"].is-on b{color:#fff}
+
+  /* list */
+  .list{display:grid; grid-template-columns:1fr; gap:11px}
+  @media (min-width:820px){ .list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
+  .tk{
+    display:grid; grid-template-columns:64px minmax(0,1fr);
+    background:var(--ticket); border:1px solid var(--line); border-radius:16px;
+    box-shadow:var(--shadow); overflow:hidden; position:relative;
+  }
+  .tk.is-direct{border-color:var(--gold); box-shadow:0 1px 2px rgba(74,55,30,.06), 0 14px 32px -22px rgba(185,138,53,.9)}
+  .tk.is-done{background:var(--ticket-2)}
+  .tk.is-done .tk-title{color:var(--ink-2)}
+  .tk-stub{
+    position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:2px; padding:12px 2px; background:var(--ticket-2);
+    border-right:1px dashed var(--line);
+  }
+  .tk.is-direct .tk-stub{background:var(--gold-soft)}
+  .tk-stub:before, .tk-stub:after{
+    content:""; position:absolute; right:-7px; width:14px; height:14px; border-radius:50%;
+    background:var(--paper); border:1px solid var(--line);
+  }
+  .tk-stub:before{top:-8px}
+  .tk-stub:after{bottom:-8px}
+  .dd{font-family:"Do Hyeon","Pretendard",sans-serif; font-size:17px; line-height:1.1; color:var(--ink); white-space:nowrap}
+  .dd.dd-soon{color:var(--accent)}
+  .dd.dd-today{color:var(--berry)}
+  .md{font-size:10.5px; color:var(--muted); font-weight:700; letter-spacing:.03em}
+
+  .tk-main{min-width:0; padding:12px 13px 12px 13px; display:flex; flex-direction:column; gap:6px}
+  .tk-tags{display:flex; flex-wrap:wrap; gap:4px}
+  .tag{
+    display:inline-flex; align-items:center; padding:2px 7px; border-radius:999px;
+    font-size:10.5px; font-weight:800; letter-spacing:.01em;
+    background:var(--line-2); color:var(--ink-2);
+  }
+  .tag-state{background:var(--pine-soft); color:var(--pine)}
+  .tag-me{background:var(--accent-soft); color:var(--accent-2)}
+  .tag-big{background:var(--gold-soft); color:var(--gold)}
+  .tag-fast{background:var(--pine-soft); color:var(--pine)}
+  .tag-contest{background:var(--berry-soft); color:var(--berry)}
+  .tk-title{margin:0; font-size:15px; font-weight:800; line-height:1.32; letter-spacing:-.01em}
+  .tk-org{margin:0; font-size:11.5px; color:var(--muted)}
+  .tk-prize{margin:2px 0 0; font-size:13.5px; font-weight:700; color:var(--ink-2); line-height:1.35}
+  .pr-label{
+    display:inline-block; margin-right:6px; padding:1px 5px; border-radius:5px;
+    font-size:10px; font-weight:800; color:var(--gold); background:var(--gold-soft); vertical-align:1px;
+  }
+  .pr-cap{margin-left:6px; font-size:11.5px; font-weight:700; color:var(--muted)}
+  .tk-meta{display:flex; flex-wrap:wrap; gap:2px 10px; margin:0; font-size:11.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+  .tk-why{
+    margin:2px 0 0; padding:6px 9px; border-radius:8px;
+    background:var(--accent-soft); color:var(--accent-2); font-size:11.5px; font-weight:600; line-height:1.4;
+  }
+  .tk-note{margin:0; font-size:11.5px; color:var(--ink-2)}
+  .tk-quiz{
+    display:flex; gap:6px; align-items:flex-start; margin:0; padding:6px 9px;
+    border-left:3px solid var(--gold); border-radius:0 8px 8px 0;
+    background:var(--gold-soft); font-size:12px; font-weight:700; color:var(--ink);
+  }
+  .tk-quiz .qk{flex-shrink:0; font-size:10.5px; color:var(--gold); letter-spacing:.04em; padding-top:1px}
+  .tk-linkrow{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:auto; padding-top:4px}
+  .go{
+    display:inline-flex; align-items:center; gap:4px; padding:7px 12px; border-radius:9px;
+    background:var(--ink); color:var(--paper); font-size:12.5px; font-weight:800; text-decoration:none;
+  }
+  .go:active{transform:translateY(1px)}
+  .urlbox{
+    flex:1 1 130px; min-width:0; padding:6px 8px; border-radius:8px;
+    border:1px dashed var(--line); background:var(--ticket-2); color:var(--muted);
+    font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:10.5px; text-overflow:ellipsis;
+  }
+  .urlbox:focus{outline:none; border-color:var(--accent); color:var(--ink)}
+  .nolink{font-size:11.5px; color:var(--muted)}
+  .tk.is-done[data-url="0"] .tk-linkrow{display:none}
+  .tk-acts{display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding-top:7px; border-top:1px dashed var(--line-2)}
+  .act{
+    padding:6px 10px; border-radius:8px; border:1px solid var(--line);
+    background:var(--ticket); color:var(--ink-2); font-family:inherit; font-size:12px; font-weight:700; cursor:pointer;
+  }
+  .act:active{transform:translateY(1px)}
+  .tk.is-done .act-done{background:var(--pine-soft); border-color:var(--pine); color:var(--pine)}
+  .winrow{display:none; align-items:center; gap:6px; margin-left:auto}
+  .tk.is-done .winrow{display:flex}
+  .act-win.is-on{background:var(--gold-soft); border-color:var(--gold); color:var(--gold)}
+  .amtwrap{display:flex; align-items:center; gap:4px; font-size:11.5px; color:var(--muted)}
+  .amt{width:84px; padding:5px 7px; border-radius:7px; border:1px solid var(--line); background:var(--ticket-2); color:var(--ink); font-family:inherit; font-size:12px; text-align:right}
+
+  .empty{
+    padding:44px 18px; text-align:center; border:1px dashed var(--line); border-radius:16px;
+    background:var(--ticket-2); color:var(--muted); font-size:13px; line-height:1.7;
+  }
+  .empty b{display:block; color:var(--ink); font-size:15px; margin-bottom:4px}
+
+  footer{margin-top:18px; display:flex; flex-direction:column; gap:7px}
+  .foot-note{margin:0; font-size:12px; color:var(--muted); line-height:1.6}
+  .foot-note strong{color:var(--ink-2)}
+  .foot-note.dim{font-size:11.5px; opacity:.85}
+  .foot-back{margin:0; font-size:12.5px}
+  .foot-back a{color:var(--accent); font-weight:700; text-decoration:none}
+
+  .toast{
+    position:fixed; left:50%; bottom:calc(18px + env(safe-area-inset-bottom)); transform:translateX(-50%);
+    display:flex; align-items:center; gap:10px; z-index:60;
+    padding:10px 14px; border-radius:999px; background:var(--ink); color:var(--paper);
+    font-size:12.5px; font-weight:700; box-shadow:0 12px 30px -12px rgba(0,0,0,.5);
+    max-width:calc(100vw - 28px);
+  }
+  .toast button{
+    padding:3px 8px; border-radius:999px; border:1px solid rgba(255,255,255,.35);
+    background:transparent; color:inherit; font-family:inherit; font-size:11.5px; font-weight:800; cursor:pointer;
+  }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <div class="title-box">
-        <h1>🎁 앱테크·설문 수익 현황</h1>
-        <p>공공기관·지자체 무료 설문/퀴즈 응모 내역 · 매일 20:45 자동 5건 추가</p>
+    <header class="top">
+      <div>
+        <div class="kick">콩이 · 매일 응모</div>
+        <h1>일별 이벤트·설문 보드</h1>
+        <p class="today" id="todayLine">오늘 기준</p>
       </div>
-      <div class="header-actions">
-        <a class="btn btn-back" href="./index.html">← 콩이 비서실</a>
-        <a class="btn" href="./growth.html">📈 성장 그래프</a>
-        <a class="btn" href="./naver.html">📝 네이버 복붙함</a>
-        <a class="btn" href="./desk.html">💻 콩이 데스크</a>
-        <button class="btn" id="toggleAddBtn" type="button">+ 수익 직접 추가</button>
-      </div>
+      <nav class="nav">
+        <a class="navbtn" href="./index.html">← 콩이 비서실</a>
+        <a class="navbtn" href="./growth.html">📈 성장 그래프</a>
+        <a class="navbtn" href="./naver.html">📝 네이버 복붙함</a>
+        <a class="navbtn" href="./desk.html">💻 콩이 데스크</a>
+      </nav>
     </header>
 
-    <section class="kpi-grid">
-      <div class="kpi kpi-accent">
-        <div class="kpi-label">누적 응모</div>
-        <div class="kpi-val" id="kpiTotal">0건</div>
-        <div class="kpi-sub" id="kpiWait">발표 대기 0건</div>
+    <section class="summary" aria-label="오늘 요약">
+      <div class="sum-main">
+        <div class="sum-cell">
+          <span class="sum-k">남은 건수</span>
+          <span class="sum-v" id="sumLeft">0<small>건</small></span>
+          <span class="sum-sub" id="sumLeftSub">가장 급한 마감 —</span>
+        </div>
+        <div class="sum-cell c-me">
+          <span class="sum-k">내가 할 일</span>
+          <span class="sum-v" id="sumMe">0<small>건</small></span>
+          <span class="sum-sub" id="sumMeSub">직접 참여 필요</span>
+        </div>
+        <div class="sum-cell c-fast">
+          <span class="sum-k">선착순·전원</span>
+          <span class="sum-v" id="sumFast">0<small>건</small></span>
+          <span class="sum-sub" id="sumFastSub">먼저 하면 바로</span>
+        </div>
       </div>
-      <div class="kpi kpi-win">
-        <div class="kpi-label">당첨 건수</div>
-        <div class="kpi-val" id="kpiWins">0건</div>
-        <div class="kpi-sub" id="kpiRate">당첨률 0%</div>
-      </div>
-      <div class="kpi kpi-win">
-        <div class="kpi-label">누적 수익</div>
-        <div class="kpi-val" id="kpiRevenue">0원</div>
-        <div class="kpi-sub">당첨 체크 시 합산</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">가장 빠른 발표</div>
-        <div class="kpi-val" id="kpiNext" style="font-size:16px;">12/04 (금)</div>
-        <div class="kpi-sub" id="kpiNextName">마산 로봇랜드 외</div>
-      </div>
-    </section>
-
-    <section class="add-panel" id="addPanel">
-      <h3>직접 수익 · 응모 기록 추가</h3>
-      <div class="form-row">
-        <input type="text" id="newTitle" placeholder="예: 당근 기프티콘 판매 / 추가 설문 당첨" />
-        <input type="text" id="newPrize" placeholder="경품/내용 (예: 스타벅스 아메리카노)" />
-        <input type="number" id="newAmount" placeholder="금액(원)" min="0" step="100" />
-        <button class="btn btn-primary" id="saveNewBtn" type="button">추가</button>
+      <div class="record">
+        <span>누적 응모 <b id="recTotal">0건</b></span>
+        <span class="sep">·</span>
+        <span>완료 <b id="recDone">0건</b></span>
+        <span class="sep">·</span>
+        <span class="win">당첨 <b id="recWin">0건</b></span>
+        <span class="sep">·</span>
+        <span>수익 <b id="recRev">0원</b></span>
       </div>
     </section>
 
-    <section class="controls">
-      <div class="tabs" id="filterTabs">
-        <button class="tab active" data-filter="all" type="button">전체</button>
-        <button class="tab" data-filter="dated" type="button">발표일 확정</button>
-        <button class="tab" data-filter="wait" type="button">대기 중</button>
-        <button class="tab" data-filter="win" type="button">당첨 🎉</button>
-        <button class="tab" data-filter="lose" type="button">낙첨</button>
-      </div>
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="기관명 · 경품 검색..." />
-        <select id="sortSelect" style="width:126px;">
-          <option value="announce">발표일 빠른순</option>
-          <option value="recent">최신 응모순</option>
-        </select>
+    <section class="datebar">
+      <button class="datebtn" id="dateBtn" type="button" aria-expanded="false" aria-controls="datePanel">
+        <span class="cal" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 16 16" fill="none"><rect x="1.6" y="2.6" width="12.8" height="11.8" rx="2.4" stroke="currentColor" stroke-width="1.4"/><path d="M1.8 6.2h12.4" stroke="currentColor" stroke-width="1.4"/><path d="M5 1.4v2.2M11 1.4v2.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <span id="dateBtnLabel">전체 날짜</span>
+        <span class="caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="datepanel" id="datePanel" hidden>
+        <div class="datepanel-in" id="dateOptions"></div>
       </div>
     </section>
 
-    <main class="list-grid" id="listGrid"></main>
+    <div class="chips" id="chips" role="tablist" aria-label="상태 필터">
+      <button class="chip is-on" data-tab="all" type="button" role="tab">전체 <b id="cAll">0</b></button>
+      <button class="chip" data-tab="me" type="button" role="tab">내가 할 일 <b id="cMe">0</b></button>
+      <button class="chip" data-tab="fast" type="button" role="tab">선착순·전원 <b id="cFast">0</b></button>
+      <button class="chip" data-tab="big" type="button" role="tab">알짜 <b id="cBig">0</b></button>
+      <button class="chip" data-tab="left" type="button" role="tab">남은 일 <b id="cLeft">0</b></button>
+      <button class="chip" data-tab="done" type="button" role="tab">응모완료 <b id="cDone">0</b></button>
+    </div>
 
-    <footer class="routine-note">
+    <main class="list" id="list">
+      <article class="tk is-direct" data-id="d02" data-end="2026-12-07"
+        data-kind="lottery" data-big="1"
+        data-owner="me" data-res="direct"
+        data-est="50000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/07</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-me">내가 직접</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">국민연금공단 홈페이지 만족도</h3>
+          <p class="tk-org">국민연금공단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>블루투스 이어폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-07</span><span>발굴 12/04</span></p>
+          <p class="tk-why">실물 배송이라 집 주소 입력이 필요해 자동 응모를 보류했어요</p>
+          <p class="tk-note">주소 입력 필요 · 발표 12/09</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://www.nps.or.kr/comm/pop/getOHAH0096P1.do" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://www.nps.or.kr/comm/pop/getOHAH0096P1.do" aria-label="국민연금공단 홈페이지 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-direct" data-id="d03" data-end="2026-12-09"
+        data-kind="lottery" data-big="1"
+        data-owner="me" data-res="direct"
+        data-est="20000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-me">내가 직접</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">계룡시 10대 성과 설문</h3>
+          <p class="tk-org">계룡시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>치킨 · 커피 기프티콘<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/04</span></p>
+          <p class="tk-why">네이버 폼 로그인(OTP 승인)이 필요해 보류했어요</p>
+          <p class="tk-note">네이버 로그인 후 참여</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/F7grlleQNcB" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/F7grlleQNcB" aria-label="계룡시 10대 성과 설문 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-direct" data-id="d01" data-end="2026-12-12"
+        data-kind="lottery" data-big="0"
+        data-owner="me" data-res="direct"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/12</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-me">내가 직접</span></div>
+          <h3 class="tk-title">소비자24 만족도 조사</h3>
+          <p class="tk-org">공정거래위원회 소비자24</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸플레이스 기프티콘<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-12</span><span>발굴 12/04</span></p>
+          <p class="tk-why">보안문자(CAPTCHA) 입력이 있어 자동 응모가 막혔어요</p>
+          <p class="tk-note">사이트에서 직접 응답하고 보안문자를 입력</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://www.consumer.go.kr/user/survey/consumer/664/726/surveyDataForm.do" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://www.consumer.go.kr/user/survey/consumer/664/726/surveyDataForm.do" aria-label="소비자24 만족도 조사 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s16" data-end="2026-12-02"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/02</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">부천문화재단 홍보 채널 만족도</h3>
+          <p class="tk-org">부천문화재단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>치킨 10명 + 커피 45명<span class="pr-cap">55명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-02</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s15" data-end="2026-12-02"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/02</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">장성군 필암서원 BEST 프로그램 설문</h3>
+          <p class="tk-org">장성군</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>쿠폰 1만원<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-02</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s14" data-end="2026-12-02"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/02</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">한국한의약진흥원 NCKM 만족도</h3>
+          <p class="tk-org">한국한의약진흥원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-02</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s01" data-end="2026-12-03"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="60000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/03</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">마산 로봇랜드 300만 고객 감사 설문</h3>
+          <p class="tk-org">마산로봇랜드</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>종일권 2매<span class="pr-cap">500명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-03</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/04</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s50" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">강릉시 대표홈페이지 만족도</h3>
+          <p class="tk-org">강릉시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">발표 12/10</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s20" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">광진구시설관리공단 뉴미디어 설문</h3>
+          <p class="tk-org">광진구시설관리공단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 커피<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s04" data-end="2026-12-04"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">식약처 튼튼먹거리 매장 설문</h3>
+          <p class="tk-org">식품의약품안전처</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>편의점 5천원<span class="pr-cap">600명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/09</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s19" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">용산구청 자치이음 페스타 퀴즈</h3>
+          <p class="tk-org">용산구청</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 5천원<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">12/04 14:00 마감</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s18" data-end="2026-12-04"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">울산시 2026 울산시정 베스트5</h3>
+          <p class="tk-org">울산광역시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>상품권 1만원<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s17" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">의정부시 공식 SNS 채널 만족도</h3>
+          <p class="tk-org">의정부시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 쿠폰<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s45" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">중앙사회서비스원 홈페이지 만족도</h3>
+          <p class="tk-org">중앙사회서비스원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>메가커피 아메리카노<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/437vkgwWY3G" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/437vkgwWY3G" aria-label="중앙사회서비스원 홈페이지 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s21" data-end="2026-12-04"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">중앙응급의료센터 SNS 만족도</h3>
+          <p class="tk-org">국립중앙의료원 중앙응급의료센터</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 1만원 / 메가커피<span class="pr-cap">35명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s06" data-end="2026-12-06"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="50000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">경기관광공사 플랫폼 만족도</h3>
+          <p class="tk-org">경기관광공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>여기어때 5만원 / 컴포즈커피<span class="pr-cap">550명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/09</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s09" data-end="2026-12-06"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">국가유산진흥원 홈페이지 만족도</h3>
+          <p class="tk-org">국가유산진흥원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>편의점 1만원<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/11</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s23" data-end="2026-12-06"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">남양주시 2026 연말정산 EVENT</h3>
+          <p class="tk-org">남양주시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 5천원<span class="pr-cap">40명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s48" data-end="2026-12-06"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">서울 인플루언서 어워즈 온라인 투표</h3>
+          <p class="tk-org">서울특별시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸 아메리카노<span class="pr-cap">500명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">유튜브 2·인스타 2편 선택 후 이름·연락처 입력 · 발표 12/10</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://campaign.daum-kg.net/seoulconawards" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://campaign.daum-kg.net/seoulconawards" aria-label="서울 인플루언서 어워즈 온라인 투표 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s05" data-end="2026-12-06"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">원자력안전정보공유포털 콘텐츠 설문</h3>
+          <p class="tk-org">한국원자력안전기술원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>올리브영 1만원<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/09</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s22" data-end="2026-12-06"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/06</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">행정안전부 대표 누리집 만족도</h3>
+          <p class="tk-org">행정안전부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 1만원<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-06</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s56" data-end="2026-12-07"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/07</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">국립중앙도서관 하반기 누리집 만족도</h3>
+          <p class="tk-org">국립중앙도서관</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 교환권<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-07</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">40문항 · 발표 12/14</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s24" data-end="2026-12-08"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/08</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">aT 중장기경영전략 설문</h3>
+          <p class="tk-org">한국농수산식품유통공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-08</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s25" data-end="2026-12-09"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">경기아트센터 SNS 만족도</h3>
+          <p class="tk-org">경기아트센터</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>굽네치킨 5명 / 메가커피 195명<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s46" data-end="2026-12-09"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="20000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">질병관리청 「건강 궁금증 톡」</h3>
+          <p class="tk-org">질병관리청</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 커피 2만원<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/A9ez79gXKd2" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/A9ez79gXKd2" aria-label="질병관리청 「건강 궁금증 톡」 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s08" data-end="2026-12-09"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">한국산업기술시험원(KTL) 종이가방 시안 투표</h3>
+          <p class="tk-org">한국산업기술시험원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>할리스 쿠폰<span class="pr-cap">80명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/11</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s07" data-end="2026-12-10"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/10</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">KOFICE 한류 아카이브 만족도</h3>
+          <p class="tk-org">한국국제문화교류진흥원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸 기프티콘<span class="pr-cap">30명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-10</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/11</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s26" data-end="2026-12-10"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/10</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">과천도시공사 「과천돋보기」 설문</h3>
+          <p class="tk-org">과천도시공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-10</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s27" data-end="2026-12-10"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/10</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">국립현대미술관 뮤클리 2026 설문</h3>
+          <p class="tk-org">국립현대미술관</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>아티제 1만원<span class="pr-cap">63명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-10</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s54" data-end="2026-12-10"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/10</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">부산환경공단 2026 SNS 만족도</h3>
+          <p class="tk-org">부산환경공단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>배민 1만원<span class="pr-cap">40명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-10</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">경품은 인스타 @ematshow DM·스토리 발표 · 발표 12/11</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s57" data-end="2026-12-10"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/10</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">축산물품질평가원 홍보 만족도</h3>
+          <p class="tk-org">축산물품질평가원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸 5,000원<span class="pr-cap">40명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-10</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">발표 12/11</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE" aria-label="축산물품질평가원 홍보 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s47" data-end="2026-12-13"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/13</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">대구오페라하우스 SNS 만족도</h3>
+          <p class="tk-org">대구오페라하우스</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>배민 1만원 · 커피<span class="pr-cap">40명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-13</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/FJiuGBYjWI0" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/FJiuGBYjWI0" aria-label="대구오페라하우스 SNS 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s58" data-end="2026-12-13"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/13</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">안양시 10대 뉴스 투표</h3>
+          <p class="tk-org">안양시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>메가커피 기프티콘<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-13</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">거주지 &#x27;기타-경기도 김포시&#x27;로 제출 · 12월 중 발송</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/E81AltezcIg" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/E81AltezcIg" aria-label="안양시 10대 뉴스 투표 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s28" data-end="2026-12-14"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/14</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">국립중앙도서관 〈오늘의 도서관〉 12월 퀴즈</h3>
+          <p class="tk-org">국립중앙도서관</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 1만원<span class="pr-cap">2명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-14</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s52" data-end="2026-12-14"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/14</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">식품이력퀴즈 「이력제품 찾아보자!」</h3>
+          <p class="tk-org">식품의약품안전처</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>아이스아메리카노<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-14</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">마감 후 개별 안내</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/HrPu3fyxJx1" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/HrPu3fyxJx1" aria-label="식품이력퀴즈 「이력제품 찾아보자!」 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s53" data-end="2026-12-16"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/16</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">행안부 착한가격업소·누리집 만족도</h3>
+          <p class="tk-org">행정안전부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>편의점 5천원 100명 + 아이스크림 1만원 3명<span class="pr-cap">103명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-16</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">발표는 착한가격업소 공지사항</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://forms.gle/ZUA4nJT8RPz4Vvo28" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://forms.gle/ZUA4nJT8RPz4Vvo28" aria-label="행안부 착한가격업소·누리집 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s10" data-end="2026-12-17"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/17</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">한국에너지정보문화재단 E2U 퀴즈</h3>
+          <p class="tk-org">한국에너지정보문화재단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>맥북 네오 · 에어팟 · 메가커피<span class="pr-cap">300명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-17</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/18</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s55" data-end="2026-12-20"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/20</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">성평등가족부 대표 누리집 만족도</h3>
+          <p class="tk-org">성평등가족부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피·제과 1만원<span class="pr-cap">300명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-20</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">이벤트 페이지 경유 구글폼 · 발표 12/24</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://forms.gle/qBqAYrDdLrEm7ANK9" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://forms.gle/qBqAYrDdLrEm7ANK9" aria-label="성평등가족부 대표 누리집 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s12" data-end="2026-12-21"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="30000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/21</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">방송통계포털 12월 OX 퀴즈</h3>
+          <p class="tk-org">KISDI 방송통계포털</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>상품권 3만원 등<span class="pr-cap">104명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-21</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/23</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>O</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s13" data-end="2026-12-31"
+        data-kind="contest" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/31</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-contest">공모</span></div>
+          <h3 class="tk-title">국민추천제 홍보문구 만들기</h3>
+          <p class="tk-org">국민권익위원회</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피쿠폰<span class="pr-cap">164명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-31</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">홍보문구 아이디어 공모 · 발표 2027년 1월</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s03" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">KISDI 인공지능 윤리 퀴즈</h3>
+          <p class="tk-org">KISDI 정보통신정책연구원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/08</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>7 · 기술의 합목적성 · 투명성</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s43" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">경기관광공사 2차 검증 응모</h3>
+          <p class="tk-org">경기관광공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 기프티콘<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s38" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">고용노동부 AI시대 고용정책 참여</h3>
+          <p class="tk-org">고용노동부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s35" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">국민연금공단 OX 퀴즈</h3>
+          <p class="tk-org">국민연금공단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 상품권<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>O · O · O</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s41" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">기상청 국가가뭄정보포털 만족도</h3>
+          <p class="tk-org">기상청</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s02" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">김해시 자연환경보전 퀴즈</h3>
+          <p class="tk-org">김해시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/07</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>김해 · 세계 습지의 날</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s40" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">독서IN 홈페이지 만족도</h3>
+          <p class="tk-org">독서IN</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 상품권<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s42" data-end=""
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">문체부 문화셈터 이용자 만족도</h3>
+          <p class="tk-org">문화체육관광부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>올리브영 1만원<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s44" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="me" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-me">내가 직접</span></div>
+          <h3 class="tk-title">보건복지부 의료서비스경험조사 퀴즈</h3>
+          <p class="tk-org">보건복지부</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">근이님이 직접 참여 완료</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>2017년</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s51" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">부천시 시정홍보 인지도 설문</h3>
+          <p class="tk-org">부천시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>경품 추첨<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/5FBR9fHJY0E" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/5FBR9fHJY0E" aria-label="부천시 시정홍보 인지도 설문 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s32" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">서대문구 「서대문마당」 설문</h3>
+          <p class="tk-org">서대문구</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 쿠폰<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s37" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">서산시 SNS 채널 만족도</h3>
+          <p class="tk-org">서산시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 상품권<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s33" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">서울 중구 「중구광장」 설문</h3>
+          <p class="tk-org">서울 중구</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s39" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">인문360 만족도 조사</h3>
+          <p class="tk-org">인문360</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s30" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">인천항만공사 소통지수 설문</h3>
+          <p class="tk-org">인천항만공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">400명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s36" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">인천항만공사 홈페이지 만족도</h3>
+          <p class="tk-org">인천항만공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s11" data-end=""
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="done"
+        data-est="50000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">전쟁기념관 웹진 독자 의견 설문</h3>
+          <p class="tk-org">전쟁기념관</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>배민 5만원권<span class="pr-cap">10명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">발표 12/22</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s49" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="1">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">지역문화진흥원 누리집·뉴스레터 만족도</h3>
+          <p class="tk-org">지역문화진흥원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/04</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><a class="go" href="https://form.naver.com/response/E2wbUS1KLIg" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://form.naver.com/response/E2wbUS1KLIg" aria-label="지역문화진흥원 누리집·뉴스레터 만족도 참여 링크" spellcheck="false" /></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s31" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">충남문화포털 만족도 설문</h3>
+          <p class="tk-org">충청남도</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸 쿠폰<span class="pr-cap">460명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s29" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">하남시 「청정하남」 12월 독자퀴즈</h3>
+          <p class="tk-org">하남시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>문화상품권<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">개별·공지 발표</p>
+          <p class="tk-quiz"><span class="qk">정답</span><span>어린이영어</span></p>
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="s34" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="done"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">한국영유아보육진흥원 설문</h3>
+          <p class="tk-org">한국영유아보육진흥원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 쿠폰<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          
+          <p class="tk-note">39문항 · 개별·공지 발표</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x01" data-end="2026-12-04"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span></div>
+          <h3 class="tk-title">경기도뉴스포털 만족도</h3>
+          <p class="tk-org">경기도</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 5천원<span class="pr-cap">400명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/04</span></p>
+          <p class="tk-why">중복 응모 대기자로 응모 실패 · 같은 번호로 재응모 불가</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x09" data-end="2026-12-04"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="skip"
+        data-est="20000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/04</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">부산광역시 시민열린마루 개선 건의</h3>
+          <p class="tk-org">부산광역시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>동백전 2만원<span class="pr-cap">20명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-04</span><span>발굴 12/04</span></p>
+          <p class="tk-why">부산 지역화폐라 김포 거주자에게 쓸모 없음</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x07" data-end="2026-12-07"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/07</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">서울온 만족도 조사</h3>
+          <p class="tk-org">서울특별시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 1,500명<span class="pr-cap">1,500명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-07</span><span>발굴 12/04</span></p>
+          <p class="tk-why">엠보팅(mvoting) 로그인·본인인증이 필요해 제외</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-direct" data-id="x10" data-end="2026-12-08"
+        data-kind="lottery" data-big="0"
+        data-owner="me" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/08</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-me">내가 직접</span></div>
+          <h3 class="tk-title">강원문화재단 고객만족도</h3>
+          <p class="tk-org">강원문화재단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-08</span><span>발굴 12/04</span></p>
+          <p class="tk-why">구글폼 11페이지라 보류 · 링크 미확보</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x03" data-end="2026-12-09"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span></div>
+          <h3 class="tk-title">국립공주병원 인식도 조사</h3>
+          <p class="tk-org">국립공주병원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>모바일 쿠폰<span class="pr-cap">102명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/04</span></p>
+          <p class="tk-why">epeople(국민생각함) 로그인이 필요해 제외</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x06" data-end="2026-12-09"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span></div>
+          <h3 class="tk-title">국립국어원 AI 말평 만족도</h3>
+          <p class="tk-org">국립국어원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/04</span></p>
+          <p class="tk-why">이용 경험이 없어 허위 평가가 되므로 중단</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x02" data-end="2026-12-09"
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/09</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">한국관광공사 콘텐츠랩 만족도</h3>
+          <p class="tk-org">한국관광공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 · 커피 1,270명<span class="pr-cap">1,300명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-09</span><span>발굴 12/04</span></p>
+          <p class="tk-why">이용 경험이 없어 스크리닝에서 대상 제외</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-direct" data-id="x11" data-end="2026-12-11"
+        data-kind="lottery" data-big="0"
+        data-owner="me" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/11</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-me">내가 직접</span></div>
+          <h3 class="tk-title">인천광역시 대표 누리집 만족도</h3>
+          <p class="tk-org">인천광역시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-11</span><span>발굴 12/04</span></p>
+          <p class="tk-why">12/07 시작 예정이라 아직 참여 불가 · 링크 미확보</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x08" data-end="2026-12-13"
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/13</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span></div>
+          <h3 class="tk-title">한국조폐공사 모바일신분증 만족도</h3>
+          <p class="tk-org">한국조폐공사</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피<span class="pr-cap">250명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-13</span><span>발굴 12/04</span></p>
+          <p class="tk-why">모바일신분증 사용 경험자 대상</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x05" data-end="2026-12-31"
+        data-kind="fast" data-big="1"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/31</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-fast">선착순·전원</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">파주시 AI 문화콘텐츠 도시 설문</h3>
+          <p class="tk-org">파주시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>커피 선착순 650명<span class="pr-cap">650명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-31</span><span>발굴 12/04</span></p>
+          <p class="tk-why">파주출판단지 근로자·입주기업·방문자 대상이라 해당 없음</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x12" data-end=""
+        data-kind="lottery" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="0" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span></div>
+          <h3 class="tk-title">금산군 공식 SNS 만족도</h3>
+          <p class="tk-org">금산군</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>인삼 캘린더<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          <p class="tk-why">실물 배송이라 집 주소가 필요</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x04" data-end=""
+        data-kind="contest" data-big="0"
+        data-owner="hp" data-res="skip"
+        data-est="5000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-contest">공모</span></div>
+          <h3 class="tk-title">남원시 유튜브 콘텐츠 대전</h3>
+          <p class="tk-org">남원시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>상품<span class="pr-cap">인원 미기재</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/04</span></p>
+          <p class="tk-why">인터뷰 촬영이 필요해 제외</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk" data-id="x13" data-end=""
+        data-kind="lottery" data-big="1"
+        data-owner="hp" data-res="skip"
+        data-est="10000" data-url="0">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-state" hidden></span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">양천구 SNS 채널 만족도</h3>
+          <p class="tk-org">양천구</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>신세계상품권 1만원<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/02</span></p>
+          <p class="tk-why">팔로우 인증샷 3장 첨부가 필수</p>
+          
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+    <div class="empty" id="empty" hidden></div>
+
+    <footer>
+      <p class="foot-note"><strong>💡 매일 저녁 20:45</strong> 스레드에서 본인인증·사진인증 없는 무료 공공기관 설문·퀴즈를 5건씩 찾아 자동 응모해요. 보안문자·로그인·실물 주소가 필요한 건만 <strong>내가 할 일</strong>로 남겨 둡니다.</p>
+      <p class="foot-note dim">정렬: ① 내가 할 일 → ② 선착순·전원 → ③ 알짜 → ④ 추첨, 같은 순위는 마감 빠른 순. 완료 건은 이 페이지에서 빼고 <strong>응모완료</strong> 탭에만 두며, 패스 건은 목록에서 숨깁니다. 마감이 지난 날짜는 자동으로 사라져요.</p>
       <p class="foot-back"><a href="./index.html">← 콩이 비서실로 돌아가기</a></p>
-      <strong>💡 콩이 자동 루틴 안내</strong> · 매일 저녁 <strong>20:45</strong>에 스레드에서 본인인증·사진인증 없는 무료 공공기관 설문/퀴즈를 최대 5건씩 찾아 자동 응모합니다. 당첨 안내 문자(010-6862-6757)가 오면 위 카드에서 <strong>당첨 🎉</strong>을 눌러 금액을 기록해 주세요!
     </footer>
   </div>
 
+  <div class="toast" id="toast" hidden role="status" aria-live="polite">
+    <span id="toastMsg"></span>
+    <button id="toastUndo" type="button" hidden>되돌리기</button>
+  </div>
+
   <script>
-    const INITIAL_SURVEYS = [
-      // 발표일 확정/명시 건 (날짜 빠른순)
-      { id: "s01", date: "2026-12-02", title: "마산 로봇랜드 300만 고객 감사 설문", prize: "종일권 2매 (500명)", announce: "2026-12-04", announceLabel: "12/04 발표", est: 60000, source: "근이님 제보" },
-      { id: "s02", date: "2026-12-02", title: "김해시 자연환경보전 퀴즈", prize: "기프티콘 (정답: 김해/세계 습지의 날)", announce: "2026-12-07", announceLabel: "12/07 발표", est: 5000, source: "근이님 제보" },
-      { id: "s03", date: "2026-12-02", title: "KISDI 인공지능 윤리 퀴즈", prize: "기프티콘 (정답: 7/합목적성/투명성)", announce: "2026-12-08", announceLabel: "12/08 발표", est: 5000, source: "근이님 제보" },
-      { id: "s04", date: "2026-12-02", title: "식약처 튼튼먹거리 매장 설문", prize: "편의점 5천원 (600명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 5000, source: "근이님 제보" },
-      { id: "s05", date: "2026-12-02", title: "원자력안전정보공유포털 설문", prize: "올리브영 1만원 (100명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 10000, source: "콩이 발굴" },
-      { id: "s06", date: "2026-12-02", title: "경기관광공사 플랫폼 만족도", prize: "여기어때 5만원(50명) / 컴포즈(500명)", announce: "2026-12-09", announceLabel: "12/09 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s07", date: "2026-12-02", title: "KOFICE 한류 아카이브 만족도", prize: "투썸 기프티콘 (30명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s08", date: "2026-12-02", title: "한국산업기술시험원(KTL) 투표", prize: "할리스 쿠폰 (80명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s09", date: "2026-12-02", title: "국가유산진흥원 홈페이지 만족도", prize: "편의점 1만원 (100명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 10000, source: "콩이 발굴" },
-      { id: "s10", date: "2026-12-02", title: "한국에너지정보문화재단 E2U 퀴즈", prize: "맥북·에어팟·메가커피 (300명)", announce: "2026-12-18", announceLabel: "12/18 발표", est: 5000, source: "근이님 제보" },
-      { id: "s11", date: "2026-12-02", title: "전쟁기념관 웹진 독자 의견 설문", prize: "배민 5만원권 (10명)", announce: "2026-12-22", announceLabel: "12/22 발표", est: 50000, source: "근이님 제보" },
-      { id: "s12", date: "2026-12-02", title: "방송통계포털 12월 OX 퀴즈", prize: "상품권 3만원 등 (104명)", announce: "2026-12-23", announceLabel: "12/23 발표", est: 30000, source: "콩이 발굴" },
-      { id: "s13", date: "2026-12-02", title: "국민추천제 홍보문구 공모", prize: "커피쿠폰 (164명)", announce: "2027-01-05", announceLabel: "2027년 1월 발표", est: 5000, source: "근이님 제보" },
+(function(){
+  var cards = [].slice.call(document.querySelectorAll('.tk'));
+  var list = document.getElementById('list');
+  var empty = document.getElementById('empty');
+  var toast = document.getElementById('toast');
+  var toastMsg = document.getElementById('toastMsg');
+  var toastUndo = document.getElementById('toastUndo');
+  var dateBtn = document.getElementById('dateBtn');
+  var dateLabel = document.getElementById('dateBtnLabel');
+  var datePanel = document.getElementById('datePanel');
+  var dateOptions = document.getElementById('dateOptions');
+  var S = { tab: 'all', date: 'all' };
 
-      // 마감 후 개별/홈페이지 발표 건
-      { id: "s14", date: "2026-12-02", title: "한국한의약진흥원 NCKM 만족도", prize: "커피 쿠폰 (50명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 5000, source: "근이님 제보" },
-      { id: "s15", date: "2026-12-02", title: "장성군 필암서원 BEST 프로그램", prize: "쿠폰 1만원 (50명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s16", date: "2026-12-02", title: "부천문화재단 홍보 채널 만족도", prize: "치킨(10명) + 커피(45명)", announce: "9999-12-02", announceLabel: "12/02 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s17", date: "2026-12-02", title: "의정부시 공식 SNS 채널 만족도", prize: "모바일 쿠폰", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s18", date: "2026-12-02", title: "울산시 2026 울산시정 베스트5", prize: "상품권 1만원 (100명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s19", date: "2026-12-02", title: "용산구청 자치이음 페스타 퀴즈", prize: "커피 5천원 (100명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s20", date: "2026-12-02", title: "광진구시설관리공단 뉴미디어 설문", prize: "모바일 커피", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s21", date: "2026-12-02", title: "중앙응급의료센터 SNS 만족도", prize: "네이버페이 1만원(5명)/커피(30명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s22", date: "2026-12-02", title: "행정안전부 대표 누리집 만족도", prize: "커피 1만원 (200명)", announce: "9999-12-06", announceLabel: "12/06 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s23", date: "2026-12-02", title: "남양주시 2026 연말정산 EVENT", prize: "네이버페이 5천원 (40명)", announce: "9999-12-06", announceLabel: "12/06 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s24", date: "2026-12-02", title: "aT 한국농수산식품유통공사 설문", prize: "커피 쿠폰 (100명)", announce: "9999-12-08", announceLabel: "12/08 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s25", date: "2026-12-02", title: "경기아트센터 SNS 만족도", prize: "굽네치킨(5명)/메가커피(195명)", announce: "9999-12-09", announceLabel: "12/09 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s26", date: "2026-12-02", title: "과천도시공사 「과천돋보기」 설문", prize: "커피 쿠폰 (200명)", announce: "9999-12-10", announceLabel: "12/10 마감 · 개별안내", est: 5000, source: "근이님 제보" },
-      { id: "s27", date: "2026-12-02", title: "국립현대미술관 뮤클리 2026 설문", prize: "아티제 1만원 (63명)", announce: "9999-12-10", announceLabel: "12/10 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s28", date: "2026-12-02", title: "국립중앙도서관 〈오늘의 도서관〉 퀴즈", prize: "커피 1만원 (2명)", announce: "9999-12-14", announceLabel: "12/14 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s29", date: "2026-12-02", title: "하남시 「청정하남」 12월 독자퀴즈", prize: "문화상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s30", date: "2026-12-02", title: "인천항만공사 소통지수 설문", prize: "커피 쿠폰 (400명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s31", date: "2026-12-02", title: "충남문화포털 만족도 설문", prize: "투썸 쿠폰 (460명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s32", date: "2026-12-02", title: "서대문구 「서대문마당」 설문", prize: "모바일 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s33", date: "2026-12-02", title: "서울 중구 「중구광장」 설문", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s34", date: "2026-12-02", title: "한국영유아보육진흥원 설문 (39문항)", prize: "모바일 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s35", date: "2026-12-02", title: "국민연금공단 OX 퀴즈", prize: "모바일 상품권 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s36", date: "2026-12-02", title: "인천항만공사 홈페이지 만족도", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s37", date: "2026-12-02", title: "서산시 SNS 채널 만족도 설문", prize: "모바일 상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s38", date: "2026-12-02", title: "고용노동부 AI시대 고용정책 참여", prize: "커피 쿠폰 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s39", date: "2026-12-02", title: "인문360 만족도 조사", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s40", date: "2026-12-02", title: "독서IN 홈페이지 만족도 조사", prize: "모바일 상품권 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s41", date: "2026-12-02", title: "기상청 국가가뭄정보포털 만족도", prize: "커피 쿠폰 (100명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "근이님 제보" },
-      { id: "s42", date: "2026-12-02", title: "문체부 문화셈터 이용자 만족도", prize: "올리브영 1만원 (50명)", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 10000, source: "근이님 제보" },
-      { id: "s43", date: "2026-12-02", title: "경기관광공사 2차 검증 응모 건", prize: "모바일 기프티콘", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s44", date: "2026-12-02", title: "보건복지부 의료서비스경험조사 퀴즈", prize: "기프티콘 (정답: 2017년)", announce: "9999-12-31", announceLabel: "근이님 직접 완료", est: 5000, source: "근이님 직접" },
-      { id: "s45", date: "2026-12-02", title: "중앙사회서비스원 홈페이지 만족도", prize: "메가커피 아메리카노 (100명)", announce: "9999-12-04", announceLabel: "12/04 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s46", date: "2026-12-02", title: "질병관리청 「건강 궁금증 톡」", prize: "모바일 커피 2만원 (50명)", announce: "9999-12-09", announceLabel: "12/09 마감 · 개별안내", est: 20000, source: "콩이 발굴" },
-      { id: "s47", date: "2026-12-02", title: "대구오페라하우스 SNS 만족도", prize: "배민 1만원·커피 (40명)", announce: "9999-12-13", announceLabel: "12/13 마감 · 개별안내", est: 10000, source: "콩이 발굴" },
-      { id: "s48", date: "2026-12-02", title: "서울 인플루언서 어워즈 온라인 투표", prize: "투썸 아메리카노 (500명)", announce: "2026-12-10", announceLabel: "12/10 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s49", date: "2026-12-04", title: "지역문화진흥원 누리집·뉴스레터 만족도", prize: "커피 쿠폰", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s50", date: "2026-12-04", title: "강릉시 대표홈페이지 만족도", prize: "기프티콘 (100명)", announce: "2026-12-10", announceLabel: "12/10 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s51", date: "2026-12-04", title: "부천시 시정홍보 인지도 설문", prize: "경품 추첨", announce: "9999-12-31", announceLabel: "개별/공지 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s52", date: "2026-12-04", title: "식품이력퀴즈 「이력제품 찾아보자!」", prize: "아이스아메리카노 (100명)", announce: "9999-12-14", announceLabel: "12/14 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s53", date: "2026-12-04", title: "행안부 착한가격업소·누리집 만족도", prize: "편의점 5천원(100명)/아이스크림 1만원(3명)", announce: "9999-12-16", announceLabel: "12/16 마감 · 개별안내", est: 5000, source: "콩이 발굴" },
-      { id: "s54", date: "2026-12-04", title: "부산환경공단 2026 SNS 만족도", prize: "배민 1만원 (40명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 10000, source: "콩이 발굴" },
-      { id: "s55", date: "2026-12-04", title: "성평등가족부 대표 누리집 만족도", prize: "커피·제과 1만원 (300명)", announce: "2026-12-24", announceLabel: "12/24 발표", est: 10000, source: "콩이 발굴" },
-      { id: "s56", date: "2026-12-04", title: "국립중앙도서관 하반기 누리집 만족도", prize: "커피 교환권 (100명)", announce: "2026-12-14", announceLabel: "12/14 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s57", date: "2026-12-04", title: "축산물품질평가원 홍보 만족도", prize: "투썸 5,000원 (40명)", announce: "2026-12-11", announceLabel: "12/11 발표", est: 5000, source: "콩이 발굴" },
-      { id: "s58", date: "2026-12-04", title: "안양시 10대 뉴스 투표", prize: "메가커피 기프티콘 (50명)", announce: "9999-12-13", announceLabel: "12/13 마감 · 12월 중 발송", est: 5000, source: "콩이 발굴" }
-    ];
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function localToday(){
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+  var TODAY = localToday();
+  var WD = ['일','월','화','수','목','금','토'];
 
-    let currentFilter = "all";
-    let currentSort = "announce";
-    let searchQuery = "";
+  function ls(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function setk(k, v){ try{ if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); }catch(e){} }
 
-    function getCustomItems() {
-      try {
-        return JSON.parse(localStorage.getItem("custom_wins") || "[]");
-      } catch {
-        return [];
-      }
+  function stateOf(c){
+    var id = c.getAttribute('data-id');
+    if (ls('skip_' + id) === '1') return 'skip';
+    if (ls('done_' + id) === '1') return 'done';
+    if (ls('done_' + id) === '0') return 'new';
+    var r = c.getAttribute('data-res');
+    if (r === 'done') return 'done';
+    if (r === 'skip') return 'skip';
+    return 'new';
+  }
+  function isWin(c){ return ls('win_' + c.getAttribute('data-id')) === '1'; }
+  function winAmt(c){
+    var id = c.getAttribute('data-id');
+    var v = ls('win_amt_' + id);
+    if (v === null) v = c.getAttribute('data-est');
+    var n = Number(v);
+    return isFinite(n) ? n : 0;
+  }
+  function expired(c){
+    var end = c.getAttribute('data-end');
+    return !!end && end < TODAY;
+  }
+
+  function mdLabel(d){ return d.slice(5,7) + '/' + d.slice(8,10); }
+  function dateLabelOf(d){
+    var dt = new Date(Number(d.slice(0,4)), Number(d.slice(5,7)) - 1, Number(d.slice(8,10)));
+    return mdLabel(d) + ' (' + WD[dt.getDay()] + ')';
+  }
+  function relLabel(d){
+    if (d === TODAY) return '오늘';
+    var t = new Date(TODAY + 'T00:00:00');
+    t.setDate(t.getDate() + 1);
+    if (d === t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.getDate())) return '내일';
+    return '';
+  }
+  function daysLeft(d){
+    if (!d) return null;
+    var a = new Date(TODAY + 'T00:00:00').getTime();
+    var b = new Date(d + 'T00:00:00').getTime();
+    return Math.round((b - a) / 86400000);
+  }
+
+  var toastTimer = null;
+  function say(msg, undoFn){
+    toastMsg.textContent = msg;
+    if (undoFn){
+      toastUndo.hidden = false;
+      toastUndo.onclick = function(){ undoFn(); hideToast(); };
+    } else {
+      toastUndo.hidden = true;
+      toastUndo.onclick = null;
     }
+    toast.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, undoFn ? 6000 : 2600);
+  }
+  function hideToast(){ toast.hidden = true; if (toastTimer) clearTimeout(toastTimer); }
 
-    function getAllItems() {
-      return [...getCustomItems(), ...INITIAL_SURVEYS];
-    }
-
-    function getStatus(id, fallback = "wait") {
-      return localStorage.getItem("survey_status_" + id) || fallback;
-    }
-
-    function getAmount(id, fallback = 0) {
-      const raw = localStorage.getItem("survey_amount_" + id);
-      if (raw === null) return fallback;
-      const n = Number(raw);
-      return Number.isFinite(n) ? n : 0;
-    }
-
-    function setStatus(id, status, est) {
-      localStorage.setItem("survey_status_" + id, status);
-      if (status === "win" && localStorage.getItem("survey_amount_" + id) === null && est) {
-        localStorage.setItem("survey_amount_" + id, String(est));
-      }
-      render();
-    }
-
-    function setAmount(id, val) {
-      const n = Math.max(0, Math.floor(Number(val) || 0));
-      localStorage.setItem("survey_amount_" + id, String(n));
-      updateKpis();
-    }
-
-    function updateKpis() {
-      const items = getAllItems();
-      let wins = 0;
-      let waits = 0;
-      let revenue = 0;
-      let nextDated = null;
-
-      items.forEach((it) => {
-        const st = getStatus(it.id, it.defaultStatus || "wait");
-        if (st === "win") {
-          wins++;
-          revenue += getAmount(it.id, it.defaultAmount || 0);
-        } else if (st === "wait") {
-          waits++;
-          if (it.announce && !it.announce.startsWith("9999")) {
-            if (!nextDated || it.announce < nextDated.announce) {
-              nextDated = it;
-            }
-          }
-        }
-      });
-
-      document.getElementById("kpiTotal").textContent = items.length + "건";
-      document.getElementById("kpiWait").textContent = "발표 대기 " + waits + "건";
-      document.getElementById("kpiWins").textContent = wins + "건";
-      const rate = items.length ? Math.round((wins / items.length) * 100) : 0;
-      document.getElementById("kpiRate").textContent = "당첨률 " + rate + "%";
-      document.getElementById("kpiRevenue").textContent = revenue.toLocaleString("ko-KR") + "원";
-
-      if (nextDated) {
-        document.getElementById("kpiNext").textContent = nextDated.announceLabel;
-        document.getElementById("kpiNextName").textContent = nextDated.title;
-      } else {
-        document.getElementById("kpiNext").textContent = "예정 없음";
-        document.getElementById("kpiNextName").textContent = "모두 확인 완료";
-      }
-    }
-
-    function render() {
-      updateKpis();
-      const grid = document.getElementById("listGrid");
-      const q = searchQuery.trim().toLowerCase();
-
-      let items = getAllItems().map((it) => ({
-        ...it,
-        status: getStatus(it.id, it.defaultStatus || "wait"),
-        amount: getAmount(it.id, it.defaultAmount || 0)
-      }));
-
-      items = items.filter((it) => {
-        if (currentFilter === "dated" && (!it.announce || it.announce.startsWith("9999"))) return false;
-        if (currentFilter === "wait" && it.status !== "wait") return false;
-        if (currentFilter === "win" && it.status !== "win") return false;
-        if (currentFilter === "lose" && it.status !== "lose") return false;
-        if (q) {
-          const hay = (it.title + " " + it.prize + " " + it.announceLabel).toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
-
-      if (currentSort === "announce") {
-        items.sort((a, b) => (a.announce || "9999").localeCompare(b.announce || "9999"));
-      } else {
-        items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      }
-
-      if (!items.length) {
-        grid.innerHTML = '<div class="empty">조건에 맞는 내역이 없어요.</div>';
-        return;
-      }
-
-      grid.innerHTML = "";
-      items.forEach((it) => {
-        const card = document.createElement("article");
-        card.className = "item" + (it.status === "win" ? " is-win" : it.status === "lose" ? " is-lose" : "");
-
-        const isDated = it.announce && !it.announce.startsWith("9999");
-        const badgeClass = it.status === "win" ? "badge badge-win" : isDated ? "badge badge-soon" : "badge";
-        const badgeText = it.status === "win" ? "당첨 🎉" : it.announceLabel;
-
-        card.innerHTML = `
-          <div class="item-top">
-            <div class="item-title">${escapeHtml(it.title)}</div>
-            <span class="${badgeClass}">${escapeHtml(badgeText)}</span>
-          </div>
-          <div class="item-meta">
-            <span>경품 <strong>${escapeHtml(it.prize)}</strong></span>
-            <span>응모 ${escapeHtml(it.date)} · ${escapeHtml(it.source)}</span>
-          </div>
-          <div class="item-actions">
-            <div class="status-group">
-              <button class="st-btn ${it.status === "wait" ? "active-wait" : ""}" data-st="wait" type="button">대기</button>
-              <button class="st-btn ${it.status === "win" ? "active-win" : ""}" data-st="win" type="button">당첨 🎉</button>
-              <button class="st-btn ${it.status === "lose" ? "active-lose" : ""}" data-st="lose" type="button">낙첨</button>
-            </div>
-            <div class="amount-wrap" style="display:${it.status === "win" ? "flex" : "none"};">
-              <input class="amount-input" type="number" min="0" step="500" value="${it.amount}" />
-              <span>원</span>
-            </div>
-          </div>
-        `;
-
-        card.querySelectorAll(".st-btn").forEach((btn) => {
-          btn.addEventListener("click", () => setStatus(it.id, btn.dataset.st, it.est || 5000));
-        });
-
-        const amtInput = card.querySelector(".amount-input");
-        if (amtInput) {
-          amtInput.addEventListener("input", (e) => setAmount(it.id, e.target.value));
-        }
-
-        grid.appendChild(card);
-      });
-    }
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    document.getElementById("filterTabs").addEventListener("click", (e) => {
-      const btn = e.target.closest(".tab");
-      if (!btn) return;
-      document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
-      btn.classList.add("active");
-      currentFilter = btn.dataset.filter;
-      render();
+  function counts(){
+    var cnt = { all:0, me:0, fast:0, big:0, left:0, done:0 };
+    var total = 0, doneAll = 0, wins = 0, rev = 0, nextEnd = null;
+    cards.forEach(function(c){
+      var st = stateOf(c);
+      if (st === 'skip') return;
+      total++;
+      if (st === 'done') doneAll++;
+      if (isWin(c)){ wins++; rev += winAmt(c); }
+      if (expired(c)) return;
+      var end = c.getAttribute('data-end');
+      if (S.date !== 'all' && end !== S.date) return;
+      if (st === 'done'){ cnt.done++; return; }
+      cnt.all++; cnt.left++;
+      if (c.getAttribute('data-owner') === 'me') cnt.me++;
+      if (c.getAttribute('data-kind') === 'fast') cnt.fast++;
+      if (c.getAttribute('data-big') === '1') cnt.big++;
+      if (end && (!nextEnd || end < nextEnd)) nextEnd = end;
     });
+    return { cnt: cnt, total: total, doneAll: doneAll, wins: wins, rev: rev, nextEnd: nextEnd };
+  }
 
-    document.getElementById("searchInput").addEventListener("input", (e) => {
-      searchQuery = e.target.value;
-      render();
+  function paintCard(c){
+    var st = stateOf(c);
+    var end = c.getAttribute('data-end');
+    var d = daysLeft(end);
+    var dd = c.querySelector('[data-role="dday"]');
+    if (dd){
+      if (!end){ dd.textContent = '—'; dd.className = 'dd'; }
+      else if (d <= 0){ dd.textContent = 'D-DAY'; dd.className = 'dd dd-today'; }
+      else { dd.textContent = 'D-' + d; dd.className = 'dd' + (d <= 3 ? ' dd-soon' : ''); }
+    }
+    c.classList.toggle('is-done', st === 'done');
+    var tag = c.querySelector('.tag-state');
+    if (tag){
+      if (st === 'done'){ tag.hidden = false; tag.textContent = '응모완료'; }
+      else tag.hidden = true;
+    }
+    var bd = c.querySelector('.act-done');
+    if (bd) bd.textContent = st === 'done' ? '완료 취소' : '완료';
+    var bs = c.querySelector('.act-skip');
+    if (bs) bs.textContent = st === 'skip' ? '패스 취소' : '패스';
+    var bw = c.querySelector('.act-win');
+    if (bw) bw.classList.toggle('is-on', isWin(c));
+    var amt = c.querySelector('.amt');
+    if (amt && document.activeElement !== amt) amt.value = winAmt(c) || '';
+  }
+
+  function visible(c){
+    var st = stateOf(c);
+    if (st === 'skip' || expired(c)) return false;
+    var end = c.getAttribute('data-end');
+    if (S.date !== 'all' && end !== S.date) return false;
+    if (S.tab === 'done') return st === 'done';
+    if (st === 'done') return false;
+    if (S.tab === 'all' || S.tab === 'left') return true;
+    if (S.tab === 'me') return c.getAttribute('data-owner') === 'me';
+    if (S.tab === 'fast') return c.getAttribute('data-kind') === 'fast';
+    if (S.tab === 'big') return c.getAttribute('data-big') === '1';
+    return true;
+  }
+
+  var EMPTY = {
+    all: ['오늘 남은 응모가 없어요', '마감이 지난 건은 자동으로 빠지고, 매일 저녁 20:45에 새 건을 5개씩 담아요.'],
+    left: ['오늘 남은 응모가 없어요', '마감이 지난 건은 자동으로 빠지고, 매일 저녁 20:45에 새 건을 5개씩 담아요.'],
+    me: ['내가 직접 할 일이 없어요', '보안문자·로그인·실물 주소가 필요한 건만 여기에 모여요.'],
+    fast: ['선착순·전원 건이 없어요', '먼저 하면 받는 건이 나오면 이 탭에 먼저 담아요.'],
+    big: ['알짜 건이 없어요', '1만원 이상·500명 이상·선착순 건을 알짜로 봐요.'],
+    done: ['응모완료 건이 없어요', '카드에서 완료를 누르면 여기로 옮겨져요.']
+  };
+
+  function refresh(){
+    var r = counts();
+    document.getElementById('cAll').textContent = r.cnt.all;
+    document.getElementById('cMe').textContent = r.cnt.me;
+    document.getElementById('cFast').textContent = r.cnt.fast;
+    document.getElementById('cBig').textContent = r.cnt.big;
+    document.getElementById('cLeft').textContent = r.cnt.left;
+    document.getElementById('cDone').textContent = r.cnt.done;
+
+    document.getElementById('sumLeft').innerHTML = r.cnt.all + '<small>건</small>';
+    document.getElementById('sumMe').innerHTML = r.cnt.me + '<small>건</small>';
+    document.getElementById('sumFast').innerHTML = r.cnt.fast + '<small>건</small>';
+    document.getElementById('sumLeftSub').textContent = r.nextEnd
+      ? '급한 마감 ' + mdLabel(r.nextEnd)
+      : '마감 임박 없음';
+    document.getElementById('sumMeSub').textContent = r.cnt.me ? '직접 응모 필요' : '대행으로 다 처리';
+    document.getElementById('sumFastSub').textContent = r.cnt.fast ? '먼저 하면 바로' : '선착순 건 없음';
+
+    document.getElementById('recTotal').textContent = r.total + '건';
+    document.getElementById('recDone').textContent = r.doneAll + '건';
+    document.getElementById('recWin').textContent = r.wins + '건';
+    document.getElementById('recRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
+
+    var shown = 0;
+    cards.forEach(function(c){
+      paintCard(c);
+      var v = visible(c);
+      c.hidden = !v;
+      if (v) shown++;
     });
+    var em = EMPTY[S.tab] || EMPTY.all;
+    empty.hidden = shown > 0;
+    if (!shown){
+      empty.innerHTML = '<b>' + em[0] + '</b>' + em[1];
+    }
 
-    document.getElementById("sortSelect").addEventListener("change", (e) => {
-      currentSort = e.target.value;
-      render();
+    // date options
+    var byDate = {};
+    cards.forEach(function(c){
+      var st = stateOf(c), end = c.getAttribute('data-end');
+      if (st === 'skip' || !end || expired(c)) return;
+      byDate[end] = (byDate[end] || 0) + 1;
     });
-
-    document.getElementById("toggleAddBtn").addEventListener("click", () => {
-      document.getElementById("addPanel").classList.toggle("open");
+    var keys = Object.keys(byDate).sort();
+    var html = '<button class="dopt' + (S.date === 'all' ? ' is-on' : '') + '" type="button" data-date="all">' +
+      '<span>전체 날짜</span><span class="cnt">' + (keys.length ? keys.length + '일' : '0일') + '</span></button>';
+    keys.forEach(function(k){
+      var rel = relLabel(k);
+      html += '<button class="dopt' + (S.date === k ? ' is-on' : '') + '" type="button" data-date="' + k + '">' +
+        '<span>' + dateLabelOf(k) + '</span>' +
+        (rel ? '<span class="rel">' + rel + '</span>' : '') +
+        '<span class="cnt">' + byDate[k] + '건</span></button>';
     });
+    dateOptions.innerHTML = html;
+    dateLabel.textContent = (S.date === 'all') ? '전체 날짜' : dateLabelOf(S.date) + (relLabel(S.date) ? ' · ' + relLabel(S.date) : '');
+  }
 
-    document.getElementById("saveNewBtn").addEventListener("click", () => {
-      const title = document.getElementById("newTitle").value.trim();
-      const prize = document.getElementById("newPrize").value.trim() || "직접 기록";
-      const amt = Math.max(0, Math.floor(Number(document.getElementById("newAmount").value) || 0));
-      if (!title) return;
+  // events
+  document.getElementById('chips').addEventListener('click', function(e){
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    [].forEach.call(document.querySelectorAll('.chip'), function(x){ x.classList.toggle('is-on', x === b); });
+    S.tab = b.getAttribute('data-tab');
+    refresh();
+  });
 
-      const id = "c_" + Date.now();
-      const today = new Date().toISOString().slice(0, 10);
-      const list = getCustomItems();
-      list.unshift({
-        id,
-        date: today,
-        title,
-        prize,
-        announce: today,
-        announceLabel: "직접 추가",
-        est: amt,
-        source: "직접 입력",
-        defaultStatus: amt > 0 ? "win" : "wait",
-        defaultAmount: amt
-      });
-      localStorage.setItem("custom_wins", JSON.stringify(list));
-      if (amt > 0) {
-        localStorage.setItem("survey_status_" + id, "win");
-        localStorage.setItem("survey_amount_" + id, String(amt));
+  dateBtn.addEventListener('click', function(){
+    var open = datePanel.hidden;
+    datePanel.hidden = !open;
+    dateBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  dateOptions.addEventListener('click', function(e){
+    var b = e.target.closest('.dopt');
+    if (!b) return;
+    S.date = b.getAttribute('data-date');
+    datePanel.hidden = true;
+    dateBtn.setAttribute('aria-expanded', 'false');
+    refresh();
+  });
+  document.addEventListener('click', function(e){
+    if (datePanel.hidden) return;
+    if (datePanel.contains(e.target) || dateBtn.contains(e.target)) return;
+    datePanel.hidden = true;
+    dateBtn.setAttribute('aria-expanded', 'false');
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && !datePanel.hidden){ datePanel.hidden = true; dateBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if (btn && btn.getAttribute('data-act')){
+      var c = btn.closest('.tk');
+      var id = c.getAttribute('data-id');
+      var act = btn.getAttribute('data-act');
+      if (act === 'done'){
+        var wasDone = stateOf(c) === 'done';
+        if (wasDone){ setk('done_' + id, '0'); say('완료를 취소했어요'); }
+        else { setk('done_' + id, '1'); setk('skip_' + id, null); say('응모완료로 옮겼어요', function(){ setk('done_' + id, null); refresh(); }); }
+        refresh();
+      } else if (act === 'skip'){
+        setk('skip_' + id, '1');
+        setk('done_' + id, null);
+        say('패스했어요 · 목록에서 숨겼어요', function(){ setk('skip_' + id, null); refresh(); });
+        refresh();
+      } else if (act === 'win'){
+        if (isWin(c)) setk('win_' + id, null);
+        else { setk('win_' + id, '1'); say('당첨 기록 완료 🎉'); }
+        refresh();
       }
-      document.getElementById("newTitle").value = "";
-      document.getElementById("newPrize").value = "";
-      document.getElementById("newAmount").value = "";
-      document.getElementById("addPanel").classList.remove("open");
-      render();
-    });
+      return;
+    }
+    var box = e.target.closest('.urlbox');
+    if (box){
+      box.focus();
+      box.select();
+      if (!box.value) return;
+      say('길게 눌러 복사해 주세요');
+    }
+  });
 
-    render();
+  list.addEventListener('input', function(e){
+    var amt = e.target.closest('.amt');
+    if (!amt) return;
+    var c = amt.closest('.tk');
+    var v = Math.max(0, Math.floor(Number(amt.value) || 0));
+    setk('win_amt_' + c.getAttribute('data-id'), String(v));
+    document.getElementById('recRev').textContent = 0; // recompute below
+    var r = counts();
+    document.getElementById('recWin').textContent = r.wins + '건';
+    document.getElementById('recRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
+  });
+
+  // header date line
+  (function(){
+    var d = new Date();
+    var line = d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + WD[d.getDay()] + '요일';
+    var el = document.getElementById('todayLine');
+    if (el) el.textContent = line + ' · 오늘 기준으로 마감 지난 건은 자동으로 숨겨요';
+  })();
+
+  refresh();
+})();
   </script>
 </body>
 </html>
