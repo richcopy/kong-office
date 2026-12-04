@@ -3,7 +3,7 @@
     "updated_at": "2026-12-03T22:09:52+09:00",
     "updated_label": "12월 3일 (목) 22:09",
     "schema": 1,
-    "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그래프에서 선이 끊깁니다(추측값 없음).",
+    "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
     "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
     "how_to_add_day": "days 배열에 {\"date\":\"YYYY-MM-DD\",\"label\":\"M/D (요일)\",\"values\":{채널key:숫자 또는 null},\"sources\":{채널key:\"확인 경로\"}} 를 날짜 오름차순으로 추가하고 meta.updated_at·updated_label 을 갱신한다. channels[].key 를 그대로 쓴다: threads_imatshow, threads_ggultem, ig_imatshow, ig_ggultem, yt_imatshow, yt_ggultem, naver_blog, naver_cafe, daangn_cafe"
   },
