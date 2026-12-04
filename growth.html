@@ -411,6 +411,14 @@
     return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
   }
   function colorOf(c){ return (isDark() && c.color_dark) ? c.color_dark : c.color; }
+  function isLight(hex){
+    var h = String(hex || '').replace('#', '');
+    if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+    if (h.length !== 6) return false;
+    var r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
+    if (isNaN(r + g + b)) return false;
+    return (0.299 * r + 0.587 * g + 0.114 * b) / 255 > 0.62;
+  }
   function gradOf(c){
     var a = colorOf(c), b = (isDark() && c.color_dark) ? c.color_dark : c.color;
     return 'linear-gradient(90deg,' + a + ' 0%,' + b + ' 100%)';
@@ -665,6 +673,12 @@
       row.setAttribute('role', 'listitem');
       var labelLeft = inside ? ('calc(' + pct.toFixed(2) + '% - 9px)')
         : (v == null || v === 0 ? '10px' : ('calc(' + visPct.toFixed(2) + '% + 8px)'));
+      var labelStyle = 'left:' + labelLeft;
+      if (inside){
+        var light = isLight(colorOf(c));
+        labelStyle += ';color:' + (light ? '#111827' : '#ffffff') +
+          ';text-shadow:' + (light ? 'none' : '0 1px 2px rgba(0,0,0,.32)');
+      }
       row.innerHTML =
         '<div class="bmeta">' +
           '<span class="bnm"><i class="bcd" style="background:' + colorOf(c) + '"></i>' + esc(c.name) + '</span>' +
@@ -674,7 +688,7 @@
         '</div>' +
         '<div class="btrack' + (v == null ? ' miss' : '') + '">' +
           (v == null ? '' : '<i class="bfill" style="width:' + visPct.toFixed(2) + '%;background:' + gradOf(c) + '"></i>') +
-          '<span class="bval num ' + (v == null ? 'miss' : (inside ? 'in' : 'out')) + '" style="left:' + labelLeft + '">' +
+          '<span class="bval num ' + (v == null ? 'miss' : (inside ? 'in' : 'out')) + '" style="' + labelStyle + '">' +
             (v == null ? '미수집' : fmt(v)) +
           '</span>' +
         '</div>';
