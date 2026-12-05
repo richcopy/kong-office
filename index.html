@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>콩이 비서실 · 근이님 업무 대시보드</title>
-<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 2027년 1월 모집, 유튜브·애드센스 수익, 고정비와 일정을 한 화면에.">
+<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 2027년 1월 모집, 유튜브·애드센스·애드포스트 수익과 일정을 한 화면에.">
 <meta name="theme-color" content="#16233a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="콩이 비서실">
@@ -825,7 +825,7 @@
         <span class="dd" id="winterPillDday"></span>
         <span class="dot" aria-hidden="true"></span>
       </div>
-      <p class="lede">이맛쇼 6개 채널과 쇼다마 모집, 유튜브 수익, 고정비까지 한 화면에 모았어요.</p>
+      <p class="lede">이맛쇼 6개 채널과 쇼다마 모집, 유튜브·애드포스트 수익, 주요 일정까지 한 화면에 모았어요.</p>
       <div class="bubble" id="bubble"><span class="txt">안녕하세요, 근이님.</span></div>
       <div class="hero-mini" id="heroMini"></div>
     </div>
@@ -847,7 +847,7 @@
     <a href="#recruit">1월 모집</a>
     <a href="#tracking">추적 링크</a>
     <a href="#money">수익</a>
-    <a href="#costs">고정비</a>
+    <a href="#costs">주요 일정</a>
   </nav>
 
   <!-- 오늘 루틴 -->
@@ -937,27 +937,12 @@
     <div class="grid-prod" id="prodGrid"></div>
   </section>
 
-  <!-- 고정비 -->
+  <!-- 주요 일정 -->
   <section id="costs" class="reveal">
     <div class="sec-head">
-      <h2>고정비 · 주요 일정</h2>
-      <span class="cnt">2026-12-02 기준</span>
+      <h2>주요 일정</h2>
     </div>
     <div class="card">
-      <div class="cost-top">
-        <div class="cost-box">
-          <div class="k">12월 고정비</div>
-          <div class="v num" id="costDec"></div>
-          <div class="s">7건 합계</div>
-        </div>
-        <div class="cost-box">
-          <div class="k">2027년 1월부터</div>
-          <div class="v num" id="costJan"></div>
-          <div class="s" id="costJanNote"></div>
-        </div>
-      </div>
-      <ul class="cost-list" id="costList"></ul>
-      <div style="height:14px"></div>
       <ul class="agenda" id="agendaList"></ul>
     </div>
   </section>
@@ -1377,21 +1362,6 @@
       box.innerHTML = '<div class="n">' + esc(p.name) + '</div><div class="p num">' + won(p.price) + '</div>';
       pg.appendChild(box);
     });
-
-    /* 고정비 */
-    if (d.costs){
-      $('#costDec').textContent = won(d.costs.dec);
-      $('#costJan').textContent = won(d.costs.jan);
-      $('#costJanNote').textContent = d.costs.jan_note || '';
-      var cl = $('#costList');
-      cl.innerHTML = '';
-      (d.costs.items || []).forEach(function(i){
-        cl.appendChild(el('li', '',
-          '<span>' + esc(i.name) + '</span>' +
-          '<span class="u">' + esc(i.until || '') + '</span>' +
-          '<span class="a num">' + won(i.amount) + '</span>'));
-      });
-    }
 
     /* 일정 */
     var ag = $('#agendaList');
