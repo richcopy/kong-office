@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T22:15:57+09:00",
-    "updated_label": "12월 6일 (일) 22:15",
-    "version": 15,
+    "updated_at": "2026-12-06T22:17:10+09:00",
+    "updated_label": "12월 6일 (일) 22:17",
+    "version": 16,
     "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
   },
   "today": {
@@ -78,20 +78,20 @@
       "note": "멤버 모으기 미션용 · 조회 4 · 좋아요 1 · 댓글 1"
     },
     {
-      "time": "14:12",
-      "channel": "insta",
-      "name": "인스타 릴스 (5일차 원본)",
-      "status": "done",
-      "url": "https://www.instagram.com/p/DgmcAH5xSgr/",
-      "note": "17:36 게시 · 조회 122 (도달 108) · 좋아요 2 · 저장 1"
-    },
-    {
       "time": "14:07",
       "channel": "insta",
       "name": "인스타 피드 (소싱 100점 카드뉴스)",
       "status": "done",
       "url": "https://www.instagram.com/p/DgmcZ-sE5RY/",
       "note": "17:40 게시 · 조회 2 · 좋아요 1 · 댓글 1(고정)"
+    },
+    {
+      "time": "14:12",
+      "channel": "insta",
+      "name": "인스타 릴스 (5일차 원본)",
+      "status": "done",
+      "url": "https://www.instagram.com/p/DgmcAH5xSgr/",
+      "note": "17:36 게시 · 조회 122 (도달 108) · 좋아요 2 · 저장 1"
     },
     {
       "time": "16:00",
