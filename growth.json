@@ -1,192 +1,218 @@
 {
-  "meta": {
-    "updated_at": "2026-12-05T22:10:00+09:00",
-    "updated_label": "12월 5일 (토) 22:10",
-    "schema": 1,
-    "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
-    "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
-    "how_to_add_day": "days 배열에 {\"date\":\"YYYY-MM-DD\",\"label\":\"M/D (요일)\",\"values\":{채널key:숫자 또는 null},\"sources\":{채널key:\"확인 경로\"}} 를 날짜 오름차순으로 추가하고 meta.updated_at·updated_label 을 갱신한다. channels[].key 를 그대로 쓴다: threads_imatshow, threads_ggultem, ig_imatshow, ig_ggultem, yt_imatshow, yt_ggultem, naver_blog, naver_cafe, daangn_cafe"
+ "meta": {
+  "updated_at": "2026-12-06T22:15:00+09:00",
+  "updated_label": "12월 6일 (일) 22:15",
+  "schema": 1,
+  "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
+  "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
+  "how_to_add_day": "days 배열에 {\"date\":\"YYYY-MM-DD\",\"label\":\"M/D (요일)\",\"values\":{채널key:숫자 또는 null},\"sources\":{채널key:\"확인 경로\"}} 를 날짜 오름차순으로 추가하고 meta.updated_at·updated_label 을 갱신한다. channels[].key 를 그대로 쓴다: threads_imatshow, threads_ggultem, ig_imatshow, ig_ggultem, yt_imatshow, yt_ggultem, naver_blog, naver_cafe, daangn_cafe"
+ },
+ "groups": [
+  {
+   "key": "sns",
+   "name": "스레드·인스타"
   },
-  "groups": [
-    {
-      "key": "sns",
-      "name": "스레드·인스타"
-    },
-    {
-      "key": "wide",
-      "name": "유튜브·카페·블로그"
-    }
-  ],
-  "channels": [
-    {
-      "key": "threads_imatshow",
-      "name": "스레드 이맛쇼",
-      "handle": "@ematshow_official",
-      "group": "sns",
-      "unit": "팔로워",
-      "color": "#4c6ef5",
-      "home": "https://www.threads.com/@ematshow_official",
-      "color_dark": "#7c95ff"
-    },
-    {
-      "key": "threads_ggultem",
-      "name": "스레드 꿀템저장소",
-      "handle": "@ggultem_pickbox",
-      "group": "sns",
-      "unit": "팔로워",
-      "color": "#8f9ce8",
-      "home": "https://www.threads.com/@ggultem_pickbox",
-      "color_dark": "#b9c4f7"
-    },
-    {
-      "key": "ig_imatshow",
-      "name": "인스타 이맛쇼",
-      "handle": "@ematshow",
-      "group": "sns",
-      "unit": "팔로워",
-      "color": "#c2255c",
-      "home": "https://www.instagram.com/ematshow",
-      "color_dark": "#f06595"
-    },
-    {
-      "key": "ig_ggultem",
-      "name": "인스타 꿀템저장소",
-      "handle": "@ggultem_pickbox",
-      "group": "sns",
-      "unit": "팔로워",
-      "color": "#e599b8",
-      "home": "https://www.instagram.com/ggultem_pickbox",
-      "color_dark": "#f2a7c3"
-    },
-    {
-      "key": "yt_imatshow",
-      "name": "유튜브 이맛쇼",
-      "handle": "@이맛쇼",
-      "group": "wide",
-      "unit": "구독자",
-      "color": "#d93f3f",
-      "home": "https://www.youtube.com/@이맛쇼",
-      "color_dark": "#ff6b6b"
-    },
-    {
-      "key": "yt_ggultem",
-      "name": "유튜브 꿀템저장소",
-      "handle": "@ggultem_pickbox",
-      "group": "wide",
-      "unit": "구독자",
-      "color": "#c8763c",
-      "home": "https://www.youtube.com/channel/UC47gr64jW-Xr8L8qyPIYx1A",
-      "color_dark": "#e8a06a"
-    },
-    {
-      "key": "naver_blog",
-      "name": "네이버 블로그",
-      "handle": "ematshow",
-      "group": "wide",
-      "unit": "이웃",
-      "color": "#1f9d55",
-      "home": "https://blog.naver.com/ematshow",
-      "color_dark": "#35d07a"
-    },
-    {
-      "key": "naver_cafe",
-      "name": "네이버 카페",
-      "handle": "쇼핑몰 다이렉트 마스터",
-      "group": "wide",
-      "unit": "회원",
-      "color": "#0f7a8a",
-      "home": "https://cafe.naver.com/emshow",
-      "color_dark": "#4bc4d6"
-    },
-    {
-      "key": "daangn_cafe",
-      "name": "당근 카페",
-      "handle": "쇼핑몰 다이렉트 마스터",
-      "group": "wide",
-      "unit": "멤버",
-      "color": "#e07a2e",
-      "home": "https://cafe.daangn.com/syopingmol-dail",
-      "color_dark": "#f5a05a"
-    }
-  ],
-  "days": [
-    {
-      "date": "2026-12-03",
-      "label": "12/3 (목)",
-      "values": {
-        "threads_imatshow": 10,
-        "threads_ggultem": 1,
-        "ig_imatshow": 168,
-        "ig_ggultem": 0,
-        "yt_imatshow": null,
-        "yt_ggultem": 1,
-        "naver_blog": 3069,
-        "naver_cafe": 2863,
-        "daangn_cafe": 4
-      },
-      "sources": {
-        "threads_imatshow": "12/3 22:10 스레드 프로필 확인 10명",
-        "threads_ggultem": "12/3 22:10 스레드 프로필 확인 1명",
-        "ig_imatshow": "12/3 22:05 인스타 @ematshow 프로필 168명",
-        "ig_ggultem": "12/3 22:08 인스타 @ggultem_pickbox 프로필 0명",
-        "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
-        "yt_ggultem": "12/3 22:09 유튜브 채널 '구독자 1명'",
-        "naver_blog": "12/3 22:12 블로그 활동정보 이웃 3,069명",
-        "naver_cafe": "12/3 22:12 카페 홈 '멤버수 2,863'",
-        "daangn_cafe": "12/3 오후 카페 홈 공개 표시 '멤버 4'"
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "label": "12/4 (금)",
-      "values": {
-        "threads_imatshow": 11,
-        "threads_ggultem": 1,
-        "ig_imatshow": 169,
-        "ig_ggultem": null,
-        "yt_imatshow": null,
-        "yt_ggultem": 1,
-        "naver_blog": 3071,
-        "naver_cafe": 2865,
-        "daangn_cafe": 4
-      },
-      "sources": {
-        "threads_imatshow": "12/4 22:10 threads.com/@ematshow_official 프로필 '팔로워 11명'",
-        "threads_ggultem": "12/4 22:05 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
-        "ig_imatshow": "12/4 22:08 인스타 @ematshow 프로필 '팔로워 169'",
-        "ig_ggultem": "확인하지 못함",
-        "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
-        "yt_ggultem": "12/4 22:02 유튜브 꿀템저장소 채널 '구독자 1명'",
-        "naver_blog": "12/4 22:06 블로그 활동정보 이웃 3,071명",
-        "naver_cafe": "12/4 22:07 카페 홈 '멤버수 2,865'",
-        "daangn_cafe": "12/4 22:09 당근 카페 홈 공개 표시 '멤버 4'"
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "label": "12/5 (토)",
-      "values": {
-        "threads_imatshow": 13,
-        "threads_ggultem": 1,
-        "ig_imatshow": 170,
-        "ig_ggultem": 0,
-        "yt_imatshow": null,
-        "yt_ggultem": 1,
-        "naver_blog": 3070,
-        "naver_cafe": 2865,
-        "daangn_cafe": 4
-      },
-      "sources": {
-        "threads_imatshow": "12/5 22:02 threads.com/@ematshow_official 프로필 '팔로워 13명'",
-        "threads_ggultem": "12/5 22:05 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
-        "ig_imatshow": "12/5 22:03 인스타 @ematshow 프로필 '팔로워 170'",
-        "ig_ggultem": "12/5 22:06 인스타 @ggultem_pickbox 프로필 '팔로워 0'",
-        "yt_imatshow": "공개 화면 '구독자 6.87천명' 반올림 — 정확값 미확인",
-        "yt_ggultem": "12/5 22:04 유튜브 꿀템저장소 채널 '구독자 1명'",
-        "naver_blog": "12/5 22:08 블로그 활동정보 이웃 3,070명",
-        "naver_cafe": "12/5 22:09 카페 홈 '멤버수 2,865'",
-        "daangn_cafe": "12/5 22:10 당근 카페 홈 공개 표시 '멤버 4'"
-      }
-    }
-  ]
+  {
+   "key": "wide",
+   "name": "유튜브·카페·블로그"
+  }
+ ],
+ "channels": [
+  {
+   "key": "threads_imatshow",
+   "name": "스레드 이맛쇼",
+   "handle": "@ematshow_official",
+   "group": "sns",
+   "unit": "팔로워",
+   "color": "#4c6ef5",
+   "home": "https://www.threads.com/@ematshow_official",
+   "color_dark": "#7c95ff"
+  },
+  {
+   "key": "threads_ggultem",
+   "name": "스레드 꿀템저장소",
+   "handle": "@ggultem_pickbox",
+   "group": "sns",
+   "unit": "팔로워",
+   "color": "#8f9ce8",
+   "home": "https://www.threads.com/@ggultem_pickbox",
+   "color_dark": "#b9c4f7"
+  },
+  {
+   "key": "ig_imatshow",
+   "name": "인스타 이맛쇼",
+   "handle": "@ematshow",
+   "group": "sns",
+   "unit": "팔로워",
+   "color": "#c2255c",
+   "home": "https://www.instagram.com/ematshow",
+   "color_dark": "#f06595"
+  },
+  {
+   "key": "ig_ggultem",
+   "name": "인스타 꿀템저장소",
+   "handle": "@ggultem_pickbox",
+   "group": "sns",
+   "unit": "팔로워",
+   "color": "#e599b8",
+   "home": "https://www.instagram.com/ggultem_pickbox",
+   "color_dark": "#f2a7c3"
+  },
+  {
+   "key": "yt_imatshow",
+   "name": "유튜브 이맛쇼",
+   "handle": "@이맛쇼",
+   "group": "wide",
+   "unit": "구독자",
+   "color": "#d93f3f",
+   "home": "https://www.youtube.com/@이맛쇼",
+   "color_dark": "#ff6b6b"
+  },
+  {
+   "key": "yt_ggultem",
+   "name": "유튜브 꿀템저장소",
+   "handle": "@ggultem_pickbox",
+   "group": "wide",
+   "unit": "구독자",
+   "color": "#c8763c",
+   "home": "https://www.youtube.com/channel/UC47gr64jW-Xr8L8qyPIYx1A",
+   "color_dark": "#e8a06a"
+  },
+  {
+   "key": "naver_blog",
+   "name": "네이버 블로그",
+   "handle": "ematshow",
+   "group": "wide",
+   "unit": "이웃",
+   "color": "#1f9d55",
+   "home": "https://blog.naver.com/ematshow",
+   "color_dark": "#35d07a"
+  },
+  {
+   "key": "naver_cafe",
+   "name": "네이버 카페",
+   "handle": "쇼핑몰 다이렉트 마스터",
+   "group": "wide",
+   "unit": "회원",
+   "color": "#0f7a8a",
+   "home": "https://cafe.naver.com/emshow",
+   "color_dark": "#4bc4d6"
+  },
+  {
+   "key": "daangn_cafe",
+   "name": "당근 카페",
+   "handle": "쇼핑몰 다이렉트 마스터",
+   "group": "wide",
+   "unit": "멤버",
+   "color": "#e07a2e",
+   "home": "https://cafe.daangn.com/syopingmol-dail",
+   "color_dark": "#f5a05a"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-03",
+   "label": "12/3 (목)",
+   "values": {
+    "threads_imatshow": 10,
+    "threads_ggultem": 1,
+    "ig_imatshow": 168,
+    "ig_ggultem": 0,
+    "yt_imatshow": null,
+    "yt_ggultem": 1,
+    "naver_blog": 3069,
+    "naver_cafe": 2863,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/3 22:10 스레드 프로필 확인 10명",
+    "threads_ggultem": "12/3 22:10 스레드 프로필 확인 1명",
+    "ig_imatshow": "12/3 22:05 인스타 @ematshow 프로필 168명",
+    "ig_ggultem": "12/3 22:08 인스타 @ggultem_pickbox 프로필 0명",
+    "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
+    "yt_ggultem": "12/3 22:09 유튜브 채널 '구독자 1명'",
+    "naver_blog": "12/3 22:12 블로그 활동정보 이웃 3,069명",
+    "naver_cafe": "12/3 22:12 카페 홈 '멤버수 2,863'",
+    "daangn_cafe": "12/3 오후 카페 홈 공개 표시 '멤버 4'"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "label": "12/4 (금)",
+   "values": {
+    "threads_imatshow": 11,
+    "threads_ggultem": 1,
+    "ig_imatshow": 169,
+    "ig_ggultem": null,
+    "yt_imatshow": null,
+    "yt_ggultem": 1,
+    "naver_blog": 3071,
+    "naver_cafe": 2865,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/4 22:10 threads.com/@ematshow_official 프로필 '팔로워 11명'",
+    "threads_ggultem": "12/4 22:05 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
+    "ig_imatshow": "12/4 22:08 인스타 @ematshow 프로필 '팔로워 169'",
+    "ig_ggultem": "확인하지 못함",
+    "yt_imatshow": "공개 화면 '구독자 6.86천명' 반올림 — 정확값 미확인",
+    "yt_ggultem": "12/4 22:02 유튜브 꿀템저장소 채널 '구독자 1명'",
+    "naver_blog": "12/4 22:06 블로그 활동정보 이웃 3,071명",
+    "naver_cafe": "12/4 22:07 카페 홈 '멤버수 2,865'",
+    "daangn_cafe": "12/4 22:09 당근 카페 홈 공개 표시 '멤버 4'"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "label": "12/5 (토)",
+   "values": {
+    "threads_imatshow": 13,
+    "threads_ggultem": 1,
+    "ig_imatshow": 170,
+    "ig_ggultem": 0,
+    "yt_imatshow": null,
+    "yt_ggultem": 1,
+    "naver_blog": 3070,
+    "naver_cafe": 2865,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/5 22:02 threads.com/@ematshow_official 프로필 '팔로워 13명'",
+    "threads_ggultem": "12/5 22:05 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
+    "ig_imatshow": "12/5 22:03 인스타 @ematshow 프로필 '팔로워 170'",
+    "ig_ggultem": "12/5 22:06 인스타 @ggultem_pickbox 프로필 '팔로워 0'",
+    "yt_imatshow": "공개 화면 '구독자 6.87천명' 반올림 — 정확값 미확인",
+    "yt_ggultem": "12/5 22:04 유튜브 꿀템저장소 채널 '구독자 1명'",
+    "naver_blog": "12/5 22:08 블로그 활동정보 이웃 3,070명",
+    "naver_cafe": "12/5 22:09 카페 홈 '멤버수 2,865'",
+    "daangn_cafe": "12/5 22:10 당근 카페 홈 공개 표시 '멤버 4'"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "label": "12/6 (일)",
+   "values": {
+    "threads_imatshow": 16,
+    "threads_ggultem": 1,
+    "ig_imatshow": 170,
+    "ig_ggultem": 0,
+    "yt_imatshow": null,
+    "yt_ggultem": 1,
+    "naver_blog": 3070,
+    "naver_cafe": 2865,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/6 22:05 스레드 프로필 인사이트 30일 · 팔로워 16명 (19:03)",
+    "threads_ggultem": "12/6 22:06 스레드 프로필 '팔로워 1명'",
+    "ig_imatshow": "12/6 22:03 인스타 @ematshow 프로필 170명",
+    "ig_ggultem": "12/6 22:04 인스타 @ggultem_pickbox 프로필 '팔로워 0'",
+    "yt_imatshow": "공개 화면 '구독자 6.87천명' 반올림 — 정확값 미확인",
+    "yt_ggultem": "12/6 22:10 유튜브 @ggultem_pickbox '구독자 1명'",
+    "naver_blog": "12/6 22:08 m.blog.naver.com/ematshow '3,070명의 이웃'",
+    "naver_cafe": "12/6 22:09 cafe.naver.com/emshow 카페멤버수 2,865",
+    "daangn_cafe": "12/6 22:07 당근 카페 관리 홈 '멤버 4명'"
+   }
+  }
+ ]
 }
