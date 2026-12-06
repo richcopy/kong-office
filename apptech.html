@@ -132,6 +132,53 @@
   .chip[data-tab="me"].is-on b{color:#fff}
   .chip[data-tab="fast"].is-on{background:var(--pine); border-color:var(--pine); color:#fff}
   .chip[data-tab="fast"].is-on b{color:#fff}
+  .chip[data-tab="rev"].is-on{background:var(--gold); border-color:var(--gold); color:#fff}
+  .chip[data-tab="rev"].is-on b{color:#fff}
+
+  /* revenue panel */
+  .rev-panel{display:flex; flex-direction:column; gap:12px}
+  .rev-cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+  .rev-card{
+    padding:12px 11px; border-radius:14px; border:1px solid var(--line);
+    background:var(--ticket); box-shadow:var(--shadow); min-width:0;
+  }
+  .rev-k{display:block; font-size:11px; font-weight:700; color:var(--muted)}
+  .rev-v{display:block; margin-top:4px; font-family:"Do Hyeon","Pretendard",sans-serif; font-size:21px; line-height:1.1; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .rev-card.c-gold .rev-v{color:var(--gold)}
+  .rev-card.c-pine .rev-v{color:var(--pine)}
+  .rev-chart{
+    padding:14px 14px 12px; border-radius:16px; border:1px solid var(--line);
+    background:var(--ticket); box-shadow:var(--shadow);
+  }
+  .rev-ch-head{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:12px}
+  .rev-ch-title{font-size:13px; font-weight:800; color:var(--ink)}
+  .rev-ch-sum{font-size:12px; font-weight:700; color:var(--gold); font-variant-numeric:tabular-nums}
+  .rev-bars{display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; align-items:end; height:112px; padding-top:18px}
+  .rev-col{display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; min-width:0}
+  .rev-amt{font-size:10px; font-weight:700; color:var(--muted); margin-bottom:4px; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .rev-amt.has{color:var(--gold)}
+  .rev-bar{width:100%; max-width:28px; min-height:4px; border-radius:6px 6px 3px 3px; background:var(--line-2); transition:height .2s}
+  .rev-bar.has{background:var(--gold)}
+  .rev-day{margin-top:6px; font-size:10.5px; font-weight:700; color:var(--muted); font-variant-numeric:tabular-nums}
+  .rev-day.today{color:var(--accent)}
+  .rev-log{display:flex; flex-direction:column; gap:8px}
+  .rev-row{
+    padding:12px 13px; border-radius:14px; border:1px solid var(--line);
+    background:var(--ticket); box-shadow:var(--shadow);
+  }
+  .rev-row-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:4px}
+  .rev-row-date{font-size:13.5px; font-weight:800; color:var(--ink)}
+  .rev-row-money{font-size:13.5px; font-weight:800; color:var(--pine); font-variant-numeric:tabular-nums}
+  .rev-row-items{margin:0; font-size:12.5px; color:var(--ink-2); line-height:1.5}
+  .rev-empty{
+    padding:28px 16px; text-align:center; border:1px dashed var(--line); border-radius:14px;
+    background:var(--ticket-2); color:var(--muted); font-size:12.5px; line-height:1.6;
+  }
+  .rev-empty b{display:block; color:var(--ink); font-size:14px; margin-bottom:4px}
+  .rev-go{
+    margin-top:10px; padding:7px 13px; border-radius:999px; border:1px solid var(--line);
+    background:var(--ticket); color:var(--ink); font-family:inherit; font-size:12px; font-weight:700; cursor:pointer;
+  }
 
   /* list */
   .list{display:grid; grid-template-columns:1fr; gap:11px}
@@ -311,7 +358,33 @@
       <button class="chip" data-tab="big" type="button" role="tab">알짜 <b id="cBig">0</b></button>
       <button class="chip" data-tab="left" type="button" role="tab">남은 일 <b id="cLeft">0</b></button>
       <button class="chip" data-tab="done" type="button" role="tab">응모완료 <b id="cDone">0</b></button>
+      <button class="chip" data-tab="rev" type="button" role="tab">💰 당첨 수익 <b id="cRev">0원</b></button>
     </div>
+
+    <section class="rev-panel" id="revPanel" hidden aria-label="당첨 수익 현황">
+      <div class="rev-cards">
+        <div class="rev-card c-gold">
+          <span class="rev-k">총 당첨 수익</span>
+          <span class="rev-v" id="revTotalMoney">0원</span>
+        </div>
+        <div class="rev-card c-pine">
+          <span class="rev-k">이번 달 수익</span>
+          <span class="rev-v" id="revMonthMoney">0원</span>
+        </div>
+        <div class="rev-card">
+          <span class="rev-k">발표 대기</span>
+          <span class="rev-v" id="revWaitCnt">0건</span>
+        </div>
+      </div>
+      <div class="rev-chart">
+        <div class="rev-ch-head">
+          <span class="rev-ch-title">최근 7일 일별 당첨 수익</span>
+          <span class="rev-ch-sum" id="revChartSum">최근 7일 0원</span>
+        </div>
+        <div class="rev-bars" id="revBars"></div>
+      </div>
+      <div class="rev-log" id="revLog"></div>
+    </section>
 
     <main class="list" id="list">
       <article class="tk is-direct" data-id="x22" data-end="2026-12-06"
@@ -5076,6 +5149,10 @@
     var n = Number(v);
     return isFinite(n) ? n : 0;
   }
+  function winDate(c){
+    var id = c.getAttribute('data-id');
+    return ls('win_date_' + id) || c.getAttribute('data-end') || TODAY;
+  }
   function expired(c){
     var end = c.getAttribute('data-end');
     return !!end && end < TODAY;
@@ -5195,6 +5272,7 @@
     document.getElementById('cBig').textContent = r.cnt.big;
     document.getElementById('cLeft').textContent = r.cnt.left;
     document.getElementById('cDone').textContent = r.cnt.done;
+    document.getElementById('cRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
 
     document.getElementById('sumLeft').innerHTML = r.cnt.all + '<small>건</small>';
     document.getElementById('sumMe').innerHTML = r.cnt.me + '<small>건</small>';
@@ -5210,17 +5288,27 @@
     document.getElementById('recWin').textContent = r.wins + '건';
     document.getElementById('recRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
 
-    var shown = 0;
-    cards.forEach(function(c){
-      paintCard(c);
-      var v = visible(c);
-      c.hidden = !v;
-      if (v) shown++;
-    });
-    var em = EMPTY[S.tab] || EMPTY.all;
-    empty.hidden = shown > 0;
-    if (!shown){
-      empty.innerHTML = '<b>' + em[0] + '</b>' + em[1];
+    var revPanel = document.getElementById('revPanel');
+    if (S.tab === 'rev'){
+      list.hidden = true;
+      empty.hidden = true;
+      revPanel.hidden = false;
+      renderRev(r);
+    } else {
+      revPanel.hidden = true;
+      list.hidden = false;
+      var shown = 0;
+      cards.forEach(function(c){
+        paintCard(c);
+        var v = visible(c);
+        c.hidden = !v;
+        if (v) shown++;
+      });
+      var em = EMPTY[S.tab] || EMPTY.all;
+      empty.hidden = shown > 0;
+      if (!shown){
+        empty.innerHTML = '<b>' + em[0] + '</b>' + em[1];
+      }
     }
 
     // date options
@@ -5242,6 +5330,74 @@
     });
     dateOptions.innerHTML = html;
     dateLabel.textContent = (S.date === 'all') ? '전체 날짜' : dateLabelOf(S.date) + (relLabel(S.date) ? ' · ' + relLabel(S.date) : '');
+  }
+
+  function renderRev(r){
+    var ym = TODAY.slice(0, 7);
+    var monthRev = 0;
+    var byDate = {};
+    var itemsByDate = {};
+    cards.forEach(function(c){
+      if (!isWin(c)) return;
+      var d = winDate(c);
+      var a = winAmt(c);
+      if (d.slice(0, 7) === ym) monthRev += a;
+      byDate[d] = (byDate[d] || 0) + a;
+      if (!itemsByDate[d]) itemsByDate[d] = [];
+      var title = (c.querySelector('.tk-title') || {}).textContent || '';
+      itemsByDate[d].push(title + ' (' + a.toLocaleString('ko-KR') + '원)');
+    });
+
+    document.getElementById('revTotalMoney').textContent = r.rev.toLocaleString('ko-KR') + '원';
+    document.getElementById('revMonthMoney').textContent = monthRev.toLocaleString('ko-KR') + '원';
+    document.getElementById('revWaitCnt').textContent = Math.max(0, r.doneAll - r.wins) + '건';
+
+    var days = [];
+    var base = new Date(TODAY + 'T00:00:00');
+    for (var i = 6; i >= 0; i--){
+      var dt = new Date(base.getTime());
+      dt.setDate(dt.getDate() - i);
+      days.push(dt.getFullYear() + '-' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate()));
+    }
+    var sum7 = 0, max7 = 0;
+    days.forEach(function(d){
+      var v = byDate[d] || 0;
+      sum7 += v;
+      if (v > max7) max7 = v;
+    });
+    document.getElementById('revChartSum').textContent = '최근 7일 ' + sum7.toLocaleString('ko-KR') + '원';
+
+    var barsHtml = '';
+    days.forEach(function(d){
+      var v = byDate[d] || 0;
+      var h = max7 > 0 ? Math.max(v > 0 ? 12 : 4, Math.round((v / max7) * 68)) : 4;
+      var has = v > 0 ? ' has' : '';
+      var isT = d === TODAY ? ' today' : '';
+      barsHtml += '<div class="rev-col">' +
+        '<span class="rev-amt' + has + '">' + (v > 0 ? v.toLocaleString('ko-KR') : '') + '</span>' +
+        '<div class="rev-bar' + has + '" style="height:' + h + 'px"></div>' +
+        '<span class="rev-day' + isT + '">' + d.slice(5).replace('-', '/') + '</span>' +
+        '</div>';
+    });
+    document.getElementById('revBars').innerHTML = barsHtml;
+
+    var logEl = document.getElementById('revLog');
+    var dkeys = Object.keys(itemsByDate).sort().reverse();
+    if (!dkeys.length){
+      logEl.innerHTML = '<div class="rev-empty"><b>아직 당첨 기록이 없어요</b>응모완료 탭에서 당첨된 건의 <b>당첨 🎉</b> 버튼을 누르면<br>여기에 날짜별 수익과 그래프가 자동으로 쌓여요.<br><button class="rev-go" type="button" id="goDoneBtn">응모완료 보러 가기</button></div>';
+      var goBtn = document.getElementById('goDoneBtn');
+      if (goBtn) goBtn.onclick = function(){
+        var doneChip = document.querySelector('.chip[data-tab="done"]');
+        if (doneChip) doneChip.click();
+      };
+    } else {
+      logEl.innerHTML = dkeys.map(function(d){
+        return '<div class="rev-row"><div class="rev-row-top">' +
+          '<span class="rev-row-date">' + d.slice(5).replace('-', '/') + '</span>' +
+          '<span class="rev-row-money">+' + byDate[d].toLocaleString('ko-KR') + '원</span>' +
+          '</div><p class="rev-row-items">' + itemsByDate[d].join(' · ') + '</p></div>';
+      }).join('');
+    }
   }
 
   // events
@@ -5293,8 +5449,8 @@
         say('패스했어요 · 목록에서 숨겼어요', function(){ setk('skip_' + id, null); refresh(); });
         refresh();
       } else if (act === 'win'){
-        if (isWin(c)) setk('win_' + id, null);
-        else { setk('win_' + id, '1'); say('당첨 기록 완료 🎉'); }
+        if (isWin(c)){ setk('win_' + id, null); setk('win_date_' + id, null); }
+        else { setk('win_' + id, '1'); setk('win_date_' + id, TODAY); say('당첨 기록 완료 🎉'); }
         refresh();
       }
       return;
@@ -5314,10 +5470,11 @@
     var c = amt.closest('.tk');
     var v = Math.max(0, Math.floor(Number(amt.value) || 0));
     setk('win_amt_' + c.getAttribute('data-id'), String(v));
-    document.getElementById('recRev').textContent = 0; // recompute below
     var r = counts();
     document.getElementById('recWin').textContent = r.wins + '건';
     document.getElementById('recRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
+    document.getElementById('cRev').textContent = r.rev.toLocaleString('ko-KR') + '원';
+    if (S.tab === 'rev') renderRev(r);
   });
 
   // header date line
