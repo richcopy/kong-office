@@ -1,31 +1,31 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T22:07:50+09:00",
-    "updated_label": "12월 5일 (토) 22:07",
-    "version": 12,
+    "updated_at": "2026-12-06T22:12:21+09:00",
+    "updated_label": "12월 6일 (일) 22:12",
+    "version": 14,
     "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
   },
   "today": {
-    "date": "2026-12-05",
-    "label": "12월 5일 (토)",
-    "weekday": "토"
+    "date": "2026-12-06",
+    "label": "12월 6일 (일)",
+    "weekday": "일"
   },
   "stats": {
-    "published_ematshow": 4,
+    "published_ematshow": 6,
     "published_ggultem": 2,
     "channels": 6,
     "recruits_open": 4,
     "next_recruit": "2027-01-09"
   },
   "kong_lines": [
-    "근이님, 오늘 꿀템 유튜브 삼겹살 쇼츠가 4시간 40분에 258회 — 숫자를 앞세운 첫 줄이 또 통했어요.",
-    "이맛쇼 인스타 릴스는 168회(도달 155), 같은 날 카드뉴스 피드는 2회로 또 처졌어요.",
-    "스레드는 낮 영상 16회·저녁 글 9회. 30일 조회 2,607은 그대로고 팔로워가 12→13명으로 늘었어요.",
-    "이맛쇼 유튜브는 어제 올린 두 편이 496회·104회로 계속 쌓이고 있어요(구독자 6.87천).",
-    "당근 카페는 17:27 '옵션 세팅 5가지'를 올렸고, 이제 매일 11:05에 자동으로 나가요.",
-    "쿠팡·토스 클릭은 오늘도 0 — 내일은 첫 줄을 '43,100원 차이'로 바꿔 볼게요.",
-    "뷰트랩 199,800원은 해지로 정리했고, 내일 결제 알림만 확인하면 돼요.",
-    "ㅋ — 오늘도 수고했어요, 근이님."
+    "근이님, 오늘 꿀템 유튜브 들깨탕 쇼츠가 2시간에 182회 — 시간당 91회로 최근 5편 중 제일 빠른 출발이에요.",
+    "어제 숙제대로 첫 줄에 '12,090원·15,410원 차이' 숫자를 맨 앞에 둔 게 그대로 먹혔어요.",
+    "이맛쇼 릴스는 122회(도달 108) — 나흘 만에 처음 160 아래로 내려왔어요. 14시가 아니라 17:36에 올라간 탓이 커요.",
+    "스레드는 낮 11 · 저녁 5. 영상 붙은 낮 글이 또 두 배였고, 팔로워는 13→16명으로 늘었어요.",
+    "블로그 '1688 샘플 검수 5단계'는 10시간에 6 읽음·댓글 3 — 주말인데도 잘 붙었어요.",
+    "당근 카페는 🤖 업무자동화 첫 글 2회·초대글 4회. 아직 멤버 4명이라 글보다 사람이 병목이에요.",
+    "쿠팡 12/5 확정 클릭 0(12월 누적 1), 토스는 12/1~6 클릭 0 — 노출은 되는데 링크까지 길어서 유입이 끊겨요.",
+    "오늘 설문·공모전 32건 마감했고, 내일 11:50 노트북·13:00 앱테크 직접참여 알림 걸어뒀어요. 수고했어요, 근이님."
   ],
   "schedule": [
     {
@@ -33,49 +33,65 @@
       "channel": "ggultem",
       "name": "꿀템저장소 골드박스",
       "status": "done",
-      "url": "https://www.instagram.com/p/Dgi7U7zEbpL/",
-      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/Dgi742On0SL",
-      "note": "프로그 극세사 행주 24장 · 9,990원 (한 장 416원)"
+      "url": "https://www.instagram.com/p/Dglf_vBkzAe/",
+      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/DglgbH7Gb0G",
+      "note": "세타필 모이스춰라이징 로션 591ml · 9,360원 (15,140원 차이)"
     },
     {
       "time": "10:00",
       "channel": "blog",
       "name": "블로그 노하우 1편",
-      "status": "missed",
-      "url": "",
-      "note": "토요일이라 미발행(근이님 패스) · 최신 글 12/3 · 이웃 3,070"
+      "status": "done",
+      "url": "https://blog.naver.com/ematshow/224505887113",
+      "note": "1688 샘플 검수 5단계 (12:00 발행) · 6 읽음 · 댓글 3 · 이웃 3,070"
+    },
+    {
+      "time": "11:22",
+      "channel": "daangn",
+      "name": "당근 카페 정보글 (🤖 업무자동화)",
+      "status": "done",
+      "url": "https://cafe.daangn.com/syopingmol-dail/posts/%EB%B0%98%EB%B3%B5-%EC%97%85%EB%AC%B4%EB%8A%94-10%EB%B6%84%EC%97%90-%EB%81%9D%EB%83%85%EB%8B%88%EB%8B%A4-%EC%BD%94%EB%94%A9-%EC%97%86%EC%9D%B4-%EC%98%A4%EB%8A%98-%EB%B0%94%EB%A1%9C-%EC%93%B0%EB%8A%94-%EC%9E%90%EB%8F%99%ED%99%94-5%EA%B0%80%EC%A7%80-A0n6yvKd",
+      "note": "자동화 5가지 · 조회 2 · 좋아요 1 · 멤버 4"
     },
     {
       "time": "11:30",
       "channel": "clip",
       "name": "네이버 클립",
-      "status": "missed",
-      "url": "",
-      "note": "4일차 시스템 복사용 준비 · 2·3·4일차 3건 직접 업로드 대기(네이버 로그인 차단)"
+      "status": "done",
+      "url": "https://naver.me/GlRQFUN8",
+      "note": "5일차 브랜드 11:41 공개·PICK / 2일차 3PL 17:00 예약·PICK https://naver.me/5PWPubQ7 · 3·4일차 남음"
     },
     {
       "time": "12:07",
       "channel": "threads",
-      "name": "스레드 낮 포스팅 (4일차 영상)",
+      "name": "스레드 낮 포스팅 (5일차 영상)",
       "status": "done",
-      "url": "https://www.threads.com/@ematshow_official/post/DgjRfYFD92o",
-      "note": "조회 16 · 조회자 15 · 좋아요 0 · 답글 1(내 답글)"
+      "url": "https://www.threads.com/@ematshow_official/post/Dgl2D0jjwtw",
+      "note": "조회 11 · 조회자 6 · 답글 1(내 답글)"
     },
     {
-      "time": "14:07",
-      "channel": "insta",
-      "name": "인스타 피드 (손익분기 ROAS 카드뉴스)",
+      "time": "13:41",
+      "channel": "daangn",
+      "name": "당근 카페 자유게시판 (초대글)",
       "status": "done",
-      "url": "https://www.instagram.com/p/DgjfcH0iDzk/",
-      "note": "조회 2 · 좋아요 1 · 댓글 1(고정)"
+      "url": "https://cafe.daangn.com/syopingmol-dail/posts/%ED%95%A8%EA%BB%98-%ED%95%98%EC%8B%A4-%EC%85%80%EB%9F%AC%EB%B6%84-%ED%8E%B8%ED%95%98%EA%B2%8C-%EC%B4%88%EB%8C%80%ED%95%B4-%EC%A3%BC%EC%84%B8%EC%9A%94-%F0%9F%99%8C-dJ3ZM1Kj",
+      "note": "멤버 모으기 미션용 · 조회 4 · 좋아요 1 · 댓글 1"
     },
     {
       "time": "14:12",
       "channel": "insta",
-      "name": "인스타 릴스 (4일차 시스템)",
+      "name": "인스타 릴스 (5일차 원본)",
       "status": "done",
-      "url": "https://www.instagram.com/p/Dgjf1QQxKDe/",
-      "note": "조회 168 (도달 155) · 좋아요 2 · 댓글 1(고정)"
+      "url": "https://www.instagram.com/p/DgmcAH5xSgr/",
+      "note": "17:36 게시 · 조회 122 (도달 108) · 좋아요 2 · 저장 1"
+    },
+    {
+      "time": "14:07",
+      "channel": "insta",
+      "name": "인스타 피드 (소싱 100점 카드뉴스)",
+      "status": "done",
+      "url": "https://www.instagram.com/p/DgmcZ-sE5RY/",
+      "note": "17:40 게시 · 조회 2 · 좋아요 1 · 댓글 1(고정)"
     },
     {
       "time": "16:00",
@@ -83,32 +99,24 @@
       "name": "카페 노하우 글",
       "status": "missed",
       "url": "",
-      "note": "주말 미발행 · 12/3·12/4 2건 복붙함 대기 · 멤버 2,865"
+      "note": "근이님 '일단 안 올려도'로 미발행 · 12/3·12/4 2건 복붙함 대기 · 멤버 2,865"
     },
     {
-      "time": "17:25",
-      "channel": "ggultem",
-      "name": "꿀템저장소 토스 하루특가 (20시 예정분 조기 실행)",
-      "status": "done",
-      "url": "https://www.instagram.com/p/Dgj3wFtRHXQ/",
-      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/Dgj4upklo7C",
-      "note": "고기중독 한입삼겹살 2kg · 15,900원 (100g당 795원) · 유튜브 258회"
-    },
-    {
-      "time": "17:26",
+      "time": "19:04",
       "channel": "threads",
       "name": "스레드 저녁 포스팅",
       "status": "done",
-      "url": "https://www.threads.com/@ematshow_official/post/Dgj2CbVI_P1",
-      "note": "「첫 사입 30개부터」 · 조회 9 · 조회자 6 · 답글 1(내 답글)"
+      "url": "https://www.threads.com/@ematshow_official/post/DgmmFW-Iz2k",
+      "note": "「광고비는 순서에서 샙니다」 · 조회 5 · 답글 1(내 답글)"
     },
     {
-      "time": "17:27",
-      "channel": "daangn",
-      "name": "당근 카페 정보글",
+      "time": "20:00",
+      "channel": "ggultem",
+      "name": "꿀템저장소 로켓프레시",
       "status": "done",
-      "url": "https://cafe.daangn.com/syopingmol-dail/posts/%EC%98%B5%EC%85%98-%ED%95%98%EB%82%98%EA%B0%80-%EB%A7%A4%EC%B6%9C%EC%9D%84-%EB%B0%94%EA%BF%89%EB%8B%88%EB%8B%A4-%EC%98%A4%EB%8A%98-10%EB%B6%84%EC%9D%B4%EB%A9%B4-%EB%81%9D%EB%82%98%EB%8A%94-%EC%98%B5%EC%85%98-%EC%84%B8%ED%8C%85-5%EA%B0%80%EC%A7%80-A3oaYYrA",
-      "note": "옵션 세팅 5가지 · 조회 5 · 좋아요 1 · 멤버 4"
+      "url": "https://youtube.com/shorts/KZvTAuUzjLc",
+      "extra_url": "https://www.instagram.com/reel/DgmutHIxli5/",
+      "note": "교동 버섯 들깨탕 2.5kg · 12,090원 (15,410원 차이) · 유튜브 182회/2시간"
     }
   ],
   "channels": [
@@ -117,9 +125,9 @@
       "name": "네이버 블로그",
       "handle": "ematshow",
       "cycle": "월~금 10:00",
-      "today": "",
+      "today": "https://blog.naver.com/ematshow/224505887113",
       "home": "https://blog.naver.com/ematshow",
-      "note": "주말 미발행 · 최신 글 12/3 · 이웃 3,070"
+      "note": "1688 샘플 검수 5단계 · 6 읽음 · 댓글 3 · 이웃 3,070"
     },
     {
       "key": "tiktok",
@@ -128,34 +136,34 @@
       "cycle": "정기 발행 일시중지",
       "today": "",
       "home": "https://www.tiktok.com/@ematshow",
-      "note": "오늘 신규 없음 · 팔로워 2,781 · 좋아요 7,295"
+      "note": "오늘 신규 없음 · 팔로워 2,781 · 좋아요 7,295 (12/5 확인값)"
     },
     {
       "key": "clip",
       "name": "네이버 클립",
       "handle": "happycogimall",
       "cycle": "매일 11:30",
-      "today": "",
+      "today": "https://naver.me/GlRQFUN8",
       "home": "https://clipcreators.naver.com/web",
-      "note": "2·3·4일차 3건 직접 업로드 대기 (네이버 로그인 차단)"
+      "note": "5일차 공개·PICK · 2일차 17:00 예약 공개·PICK · 3·4일차 남음"
     },
     {
       "key": "threads",
       "name": "스레드",
       "handle": "@ematshow_official",
       "cycle": "매일 12:00 · 19:00",
-      "today": "https://www.threads.com/@ematshow_official/post/Dgj2CbVI_P1",
+      "today": "https://www.threads.com/@ematshow_official/post/DgmmFW-Iz2k",
       "home": "https://www.threads.com/@ematshow_official",
-      "note": "팔로워 13 · 30일 조회 2,607 · 오늘 낮 16 / 저녁 9"
+      "note": "팔로워 16 · 30일 조회 3,099·반응 60 · 오늘 낮 11 / 저녁 5"
     },
     {
       "key": "insta",
       "name": "인스타그램",
       "handle": "@ematshow",
       "cycle": "매일 14:00",
-      "today": "https://www.instagram.com/p/Dgjf1QQxKDe/",
+      "today": "https://www.instagram.com/p/DgmcAH5xSgr/",
       "home": "https://www.instagram.com/ematshow",
-      "note": "릴스 168 (도달 155) · 피드 2 · 팔로워 170"
+      "note": "릴스 122 (도달 108) · 피드 2 · 팔로워 170"
     },
     {
       "key": "cafe",
@@ -164,7 +172,7 @@
       "cycle": "월~금 16:00",
       "today": "",
       "home": "https://cafe.naver.com/emshow",
-      "note": "주말 미발행 · 복붙함 2건 대기 · 멤버 2,865"
+      "note": "근이님 요청으로 미발행 · 12/3·12/4 2건 복붙함 대기 · 멤버 2,865"
     }
   ],
   "weekly": {
@@ -190,21 +198,21 @@
         "time": "08:30",
         "name": "골드박스 특가",
         "status": "done",
-        "item": "프로그 레인보우 극세사 행주 4세트 (24장, 30×30cm)",
-        "price": "9,990원 (한 장 416원)",
-        "insta": "https://www.instagram.com/p/Dgi7U7zEbpL/",
-        "threads": "https://www.threads.com/@ggultem_pickbox/post/Dgi742On0SL",
+        "item": "세타필 모이스춰라이징 로션 591ml",
+        "price": "9,360원 (15,140원 차이)",
+        "insta": "https://www.instagram.com/p/Dglf_vBkzAe/",
+        "threads": "https://www.threads.com/@ggultem_pickbox/post/DglgbH7Gb0G",
         "youtube": ""
       },
       {
-        "time": "17:25",
-        "name": "토스 하루특가 (20시 예정분 조기 실행)",
+        "time": "20:00",
+        "name": "로켓프레시 특가",
         "status": "done",
-        "item": "고기중독 한입삼겹살 500g × 4 (2kg)",
-        "price": "15,900원 (100g당 795원)",
-        "insta": "https://www.instagram.com/p/Dgj3wFtRHXQ/",
-        "threads": "https://www.threads.com/@ggultem_pickbox/post/Dgj4upklo7C",
-        "youtube": "https://youtube.com/shorts/5MnyPLW64XI"
+        "item": "교동 버섯 들깨탕 500g × 5 (2.5kg)",
+        "price": "12,090원 (15,410원 차이)",
+        "insta": "https://www.instagram.com/reel/DgmutHIxli5/",
+        "threads": "https://www.threads.com/@ggultem_pickbox/post/DgmvQxIIRSh",
+        "youtube": "https://youtube.com/shorts/KZvTAuUzjLc"
       }
     ]
   },
@@ -220,7 +228,7 @@
         "label": "1/9 (토)",
         "status": "1석 남음",
         "seats": 1,
-        "note": "개강 D-35"
+        "note": "개강 D-34"
       },
       {
         "city": "부산",
@@ -229,7 +237,7 @@
         "label": "1/10 (일)",
         "status": "1석 남음",
         "seats": 1,
-        "note": "개강 D-36"
+        "note": "개강 D-35"
       },
       {
         "city": "부산",
@@ -238,7 +246,7 @@
         "label": "1/11 (월)",
         "status": "2석 남음",
         "seats": 2,
-        "note": "개강 D-37"
+        "note": "개강 D-36"
       },
       {
         "city": "서울",
@@ -247,7 +255,7 @@
         "label": "1/13 (수)",
         "status": "2석 남음",
         "seats": 2,
-        "note": "개강 D-39"
+        "note": "개강 D-38"
       }
     ],
     "note": "12월 수업은 마감되었습니다. 2027년 1월 4개 반만 모집합니다. 캘린더도 1월로 이동 완료."
@@ -300,7 +308,7 @@
       "paid_date": "11/20 지급",
       "balance": 66.95
     },
-    "note": "유튜브 수익은 12/2 확인값 유지 · 구독자는 12/5 공개 화면 '6.87천명' 반올림",
+    "note": "유튜브 수익은 12/2 확인값 유지 · 구독자는 12/6 공개 화면 '6.87천명' 반올림",
     "adpost": {
       "status": "승인",
       "first": 500,
@@ -358,22 +366,23 @@
         "amount": 47900,
         "until": "12/15 종료"
       }
-    ]
+    ],
+    "note": "12/6 뷰트랩 199,800원 청구 메일 없음 — 해지 반영으로 보임(카드 문자는 근이님 확인)"
   },
   "agenda": [
     {
-      "date": "2026-12-06",
-      "label": "12/6 (일)",
-      "title": "서울역 13:00 · 강의 음성 녹음 13:50",
-      "note": "알림 예약",
+      "date": "2026-12-07",
+      "label": "12/7 (월)",
+      "title": "11:50 노트북 챙기기 · 13:00 앱테크 직접참여 알림",
+      "note": "지하철 탈 때 알림 예약",
       "urgent": false
     },
     {
       "date": "2026-12-07",
       "label": "12/7 (월)",
       "title": "김포 중소기업 육성자금 접수 마감",
-      "note": "신청 여부 미정",
-      "urgent": false
+      "note": "신청 여부 미정 · 답 6개 필요",
+      "urgent": true
     },
     {
       "date": "2026-12-14",
