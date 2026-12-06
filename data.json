@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T22:12:21+09:00",
-    "updated_label": "12월 6일 (일) 22:12",
-    "version": 14,
+    "updated_at": "2026-12-06T22:15:57+09:00",
+    "updated_label": "12월 6일 (일) 22:15",
+    "version": 15,
     "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
   },
   "today": {
@@ -67,7 +67,7 @@
       "name": "스레드 낮 포스팅 (5일차 영상)",
       "status": "done",
       "url": "https://www.threads.com/@ematshow_official/post/Dgl2D0jjwtw",
-      "note": "조회 11 · 조회자 6 · 답글 1(내 답글)"
+      "note": "조회 11 · 조회자 7 · 답글 1(내 답글)"
     },
     {
       "time": "13:41",
