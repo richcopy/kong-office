@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-06T22:15:00+09:00",
-  "updated_label": "12월 6일 (일) 22:15",
+  "updated_at": "2026-12-07T22:16:00+09:00",
+  "updated_label": "12월 7일 (월) 22:16",
   "schema": 1,
   "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
   "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -212,6 +212,32 @@
     "naver_blog": "12/6 22:08 m.blog.naver.com/ematshow '3,070명의 이웃'",
     "naver_cafe": "12/6 22:09 cafe.naver.com/emshow 카페멤버수 2,865",
     "daangn_cafe": "12/6 22:07 당근 카페 관리 홈 '멤버 4명'"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "label": "12/7 (월)",
+   "values": {
+    "threads_imatshow": 17,
+    "threads_ggultem": 1,
+    "ig_imatshow": 170,
+    "ig_ggultem": 0,
+    "yt_imatshow": null,
+    "yt_ggultem": 1,
+    "naver_blog": 3074,
+    "naver_cafe": 2867,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/7 22:08 threads.com/@ematshow_official 프로필 인사이트 · 팔로워 17명 (12:10 확인값과 동일)",
+    "threads_ggultem": "12/7 22:12 threads.com/@ggultem_pickbox 프로필 '팔로워 1명'",
+    "ig_imatshow": "12/7 22:06 인스타 @ematshow 프로필 '팔로워 170' · 게시물 222",
+    "ig_ggultem": "12/7 22:14 인스타 @ggultem_pickbox 프로필 '팔로워 0' · 게시물 18",
+    "yt_imatshow": "공개 화면 '구독자 6.87천명' 반올림 — 정확값 미확인",
+    "yt_ggultem": "12/7 22:10 유튜브 @ggultem_pickbox 채널 '구독자 1명' · 동영상 6개",
+    "naver_blog": "12/7 22:04 블로그 글 페이지 '3,074명의 이웃' · 오늘 조회 31·공감 21",
+    "naver_cafe": "12/7 22:05 cafe.naver.com/emshow '카페멤버수 2,867'",
+    "daangn_cafe": "12/7 22:07 당근 카페 글 페이지 표시 '멤버 4'"
    }
   }
  ]
