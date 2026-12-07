@@ -446,7 +446,7 @@
           <button class="bigbtn js-refresh" type="button">🔄 현황 새로고침</button>
           <button class="bigbtn run js-run" type="button">⚡ 오늘 설문·공모전 바로 실행</button>
         </div>
-        <span class="stamp">자료 기준 12/07 21:54 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
+        <span class="stamp">자료 기준 12/07 21:55 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
       </div>
     </section>
 
@@ -8645,12 +8645,12 @@
   /* 현황 새로고침 */
   [].forEach.call(document.querySelectorAll('.js-refresh'), function(el){
     el.addEventListener('click', function(){
-      if (OFFICE) location.replace(location.pathname + '?r=' + Date.now());
-      else location.reload();
+      location.replace(location.pathname + '?r=' + Date.now());
     });
   });
 
-  /* 오늘 설문·공모전 바로 실행 (비서실 페이지) */
+  /*@office-start*/
+  /* 오늘 설문·공모전 바로 실행 (비서실 페이지 전용 — 미니앱은 prompt: 링크를 씀) */
   [].forEach.call(document.querySelectorAll('.js-run'), function(runBtn){ runBtn.addEventListener('click', function(){
     var text = '앱테크 보드에서 [바로 실행]을 눌렀어 — 오늘 공공기관·지자체 설문·퀴즈(경품 5,000원 이상)와 공모전을 지금 바로 찾아서 응모해 주고, 끝나면 이벤트 보드도 갱신해 줘.';
     var api = '';
@@ -8695,6 +8695,7 @@
       document.body.removeChild(ta);
     } catch(e){}
   }
+  /*@office-end*/
 
   /* header date line */
   (function(){
