@@ -154,6 +154,7 @@
   .rev-ch-title{font-size:13px; font-weight:800; color:var(--ink)}
   .rev-ch-sum{font-size:12px; font-weight:700; color:var(--gold); font-variant-numeric:tabular-nums}
   .rev-bars{display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; align-items:end; height:112px; padding-top:18px}
+  .rev-bars.is-empty{height:auto; padding-top:0}
   .rev-col{display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; min-width:0}
   .rev-amt{font-size:10px; font-weight:700; color:var(--muted); margin-bottom:4px; white-space:nowrap; font-variant-numeric:tabular-nums}
   .rev-amt.has{color:var(--gold)}
@@ -301,7 +302,8 @@
     position:relative; padding:15px 15px 13px; border-radius:20px;
     border:1px solid var(--line); background:var(--ticket); box-shadow:var(--shadow);
   }
-  .hero-top{display:grid; grid-template-columns:1.15fr 1fr; gap:8px}
+  .hero-top{display:grid; grid-template-columns:1.15fr 1fr; gap:8px 14px}
+  .hero-top > div + div{border-left:1px dashed var(--line); padding-left:14px}
   .money-k{display:block; font-size:11px; font-weight:700; color:var(--muted); letter-spacing:.01em}
   .money-v{
     display:block; margin-top:3px; font-family:"Do Hyeon","Pretendard",sans-serif;
@@ -318,12 +320,13 @@
   .chart-title{font-size:12px; font-weight:800; color:var(--ink-2)}
   .chart-sum{font-size:11.5px; font-weight:800; color:var(--gold); font-variant-numeric:tabular-nums; white-space:nowrap}
   .bars{display:grid; grid-template-columns:repeat(14,minmax(0,1fr)); gap:3px; align-items:end; height:82px}
+  .bars.is-empty{height:30px}
   .bar-col{
     display:flex; flex-direction:column; align-items:center; justify-content:flex-end;
     height:100%; min-width:0; padding:0; border:0; background:transparent;
     font-family:inherit; cursor:pointer;
   }
-  .bar{width:100%; border-radius:4px 4px 2px 2px; background:var(--line-2); min-height:3px; transition:height .2s}
+  .bar{width:100%; max-width:26px; border-radius:4px 4px 2px 2px; background:var(--line-2); min-height:3px; transition:height .2s}
   .bar.has{background:var(--gold)}
   .bar-col.today .bar{background:var(--accent)}
   .bar-col.is-sel .bar{box-shadow:0 0 0 1.5px var(--ink) inset}
@@ -436,7 +439,7 @@
           <button class="bigbtn" id="refreshBtn" type="button">🔄 현황 새로고침</button>
           <button class="bigbtn run" id="runBtn" type="button">⚡ 오늘 설문·공모전 바로 실행</button>
         </div>
-        <span class="stamp">자료 기준 12/07 21:50 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
+        <span class="stamp">자료 기준 12/07 21:51 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
       </div>
     </section>
 
@@ -8124,7 +8127,7 @@
           <h3 class="rt-name">🎁 공공기관 설문·퀴즈 자동 응모</h3>
           <span class="rt-now">가동 중</span>
         </div>
-        <p class="rt-when"><span class="rt-time">매일 10:00</span><span>자동 자동 · 지자체·공공기관 이벤트를 찾아 대신 응모</span></p>
+        <p class="rt-when"><span class="rt-time">매일 10:00</span><span>지자체·공공기관 이벤트를 찾아 대신 응모</span></p>
         <div class="rt-grid">
           <div class="rt-cell"><span class="rt-k">다음 실행</span><span class="rt-v">12/08 10:01</span></div>
           <div class="rt-cell"><span class="rt-k">최근 실행</span><span class="rt-v">12/07 10:04</span></div>
@@ -8139,7 +8142,7 @@
           <h3 class="rt-name">🏆 공모전 1건 자동 참여</h3>
           <span class="rt-now">가동 중</span>
         </div>
-        <p class="rt-when"><span class="rt-time">매일 10:10</span><span>자동 자동 · 네이밍·슬로건·아이디어 공모전을 찾아 제출</span></p>
+        <p class="rt-when"><span class="rt-time">매일 10:10</span><span>네이밍·슬로건·아이디어 공모전을 찾아 제출</span></p>
         <div class="rt-grid">
           <div class="rt-cell"><span class="rt-k">다음 실행</span><span class="rt-v">12/08 10:11</span></div>
           <div class="rt-cell"><span class="rt-k">최근 실행</span><span class="rt-v">12/07 10:14</span></div>
@@ -8421,7 +8424,10 @@
     });
     var bars = document.getElementById('heroBars');
     bars.innerHTML = html;
-    document.getElementById('heroDetail').innerHTML = itemLine(r, S.sel);
+    bars.classList.toggle('is-empty', max14 === 0);
+    document.getElementById('heroDetail').innerHTML = max14 === 0 && r.wait > 0
+      ? '<b>아직 수익 기록이 없어요</b> · 발표대기 ' + r.wait + '건 중 당첨된 건에 <b>당첨 🎉</b>을 누르면 날짜별로 쌓여요'
+      : itemLine(r, S.sel);
   }
 
   function renderRev(r){
@@ -8443,7 +8449,9 @@
         '<span class="rev-day' + (d === TODAY ? ' today' : '') + '">' + d.slice(5).replace('-', '/') + '</span>' +
         '</div>';
     });
-    document.getElementById('revBars').innerHTML = barsHtml;
+    var revBars = document.getElementById('revBars');
+    revBars.innerHTML = barsHtml;
+    revBars.classList.toggle('is-empty', max14 === 0);
 
     var logEl = document.getElementById('revLog');
     var keys = Object.keys(r.items).sort().reverse();
@@ -8482,7 +8490,6 @@
     document.getElementById('cBig').textContent = r.cnt.big;
     document.getElementById('cLeft').textContent = r.cnt.left;
     document.getElementById('cDone').textContent = r.cnt.done;
-    document.getElementById('cWait').textContent = r.cnt.wait;
 
     document.getElementById('sumLeft').innerHTML = r.cnt.all + '<small>건</small>';
     document.getElementById('sumMe').innerHTML = r.cnt.me + '<small>건</small>';
