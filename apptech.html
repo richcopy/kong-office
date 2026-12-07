@@ -446,7 +446,7 @@
           <button class="bigbtn js-refresh" type="button">🔄 현황 새로고침</button>
           <button class="bigbtn run js-run" type="button">⚡ 오늘 설문·공모전 바로 실행</button>
         </div>
-        <span class="stamp">자료 기준 12/07 21:55 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
+        <span class="stamp">자료 기준 12/07 21:57 · 이벤트 237건 · 매일 10:00 자동 갱신</span>
       </div>
     </section>
 
@@ -8126,6 +8126,7 @@
       <b>⚙️ 지금 2개 루틴이 매일 오전에 돌고 있어요.</b>
       결과는 이 보드에 자동으로 쌓이고, 발표가 끝난 건은 '발표대기' 탭에서 당첨·금액을 기록하면 수익 그래프에 반영돼요.
       '바로 실행'은 비서실 <b>💻 콩이 데스크</b>로 요청을 보내고, 데스크가 5분마다 확인해 시작해요.
+      데스크에서 한 번 연결(⚙️ 연결 설정)해 두면 시트로 바로 들어가고, 연결 전에는 요청 문구를 복사해 데스크에 붙여넣으면 돼요.
     </div>
     <div class="routines">
       <article class="rt">
@@ -8195,7 +8196,7 @@
   var dateLabel = document.getElementById('dateBtnLabel');
   var datePanel = document.getElementById('datePanel');
   var dateOptions = document.getElementById('dateOptions');
-  var S = { view: 'apply', tab: 'all', date: 'all', sel: null };
+  var S = { view: 'apply', tab: 'all', date: 'all', sel: null, keep: null };
 
   function pad(n){ return (n < 10 ? '0' : '') + n; }
   function localToday(){
@@ -8336,6 +8337,7 @@
     var end = c.getAttribute('data-end');
     if (st === 'skip') return false;
     if (S.date !== 'all' && end !== S.date) return false;
+    if (S.tab === 'wait' && S.keep === c.getAttribute('data-id')) return true;
     if (S.tab === 'wait') return st === 'done' && !isWin(c);
     if (expired(c)) return false;
     if (S.tab === 'done') return st === 'done';
@@ -8482,6 +8484,7 @@
 
   function switchView(v){
     S.view = v;
+    S.keep = null;
     sset('apptech.view', v);
     [].forEach.call(document.querySelectorAll('.vtab'), function(b){
       var on = b.getAttribute('data-view') === v;
@@ -8556,6 +8559,7 @@
     if (!b) return;
     [].forEach.call(document.querySelectorAll('.chip'), function(x){ x.classList.toggle('is-on', x === b); });
     S.tab = b.getAttribute('data-tab');
+    S.keep = null;
     refresh();
   });
 
@@ -8610,8 +8614,12 @@
         say('패스했어요 · 목록에서 숨겼어요', function(){ setk('skip_' + id, null); refresh(); });
         refresh();
       } else if (act === 'win'){
-        if (isWin(c)){ setk('win_' + id, '0'); setk('win_date_' + id, null); say('당첨 기록을 취소했어요'); }
-        else { setk('win_' + id, '1'); setk('win_date_' + id, TODAY); say('당첨 기록 완료 🎉'); }
+        if (isWin(c)){ setk('win_' + id, '0'); setk('win_date_' + id, null); S.keep = null; say('당첨 기록을 취소했어요'); }
+        else {
+          setk('win_' + id, '1'); setk('win_date_' + id, TODAY);
+          S.keep = (S.tab === 'wait') ? id : null;
+          say('당첨 기록 완료 🎉 금액·날짜를 바로 고칠 수 있어요');
+        }
         refresh();
       }
       return;
