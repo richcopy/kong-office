@@ -1,31 +1,31 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T22:12:18+09:00",
-    "updated_label": "12월 7일 (월) 22:12",
-    "version": 20,
+    "updated_at": "2026-12-08T22:11:37+09:00",
+    "updated_label": "12월 8일 (화) 22:11",
+    "version": 22,
     "note": "매일 22:00 노션 현황판 갱신과 함께 자동 업데이트"
   },
   "today": {
-    "date": "2026-12-07",
-    "label": "12월 7일 (월)",
-    "weekday": "월"
+    "date": "2026-12-08",
+    "label": "12월 8일 (화)",
+    "weekday": "화"
   },
   "stats": {
-    "published_ematshow": 6,
+    "published_ematshow": 7,
     "published_ggultem": 2,
-    "channels": 6,
+    "channels": 7,
     "recruits_open": 4,
     "next_recruit": "2027-01-09"
   },
   "kong_lines": [
-    "근이님, 이맛쇼 인스타는 21:41 로그인 복구 뒤 올린 릴스가 32분에 조회 12 — 14시 정기 슬롯을 놓친 게 아쉬워요.",
-    "블로그 「브랜드 창업 4단계」는 11시간에 6 읽음·공감 16 — 읽는 사람보다 공감 누르는 이웃이 더 많았어요.",
-    "스레드 낮 글은 텍스트만이라 조회 4 — 어제 영상 붙인 글(11)의 절반 아래예요. 영상 유무 차이가 컸습니다.",
-    "꿀템 유튜브 캡슐세제 쇼츠는 1시간 40분에 27회 — 어제 들깨탕(2시간 182회)보다 출발이 6배 느렸어요.",
-    "그래도 어제 들깨탕은 207회까지 올라 최근작 중 상위 — 먹거리 소재가 생활용품보다 잘 붙습니다.",
-    "쿠팡 12/6 확정 클릭 0(12월 누적 1), 토스 12/1~7 클릭 0 — 노출은 되는데 링크 클릭이 끊겨 있어요.",
-    "카페 16:37 노하우 글은 조회 4, 멤버 2,867(+2). 21:19 부산 월요일반 신청 인사 글도 올라왔어요.",
-    "오늘 설문·공모전 17건+ 추가, 랜딩 2027년·12월 버전 교체, 알리 어필리에이트는 심사 대기예요. 수고했어요, 근이님."
+    "근이님, 오늘 제일 잘 붙은 건 꿀템저장소 유튜브 참기름이에요 — 1시간 40분에 140회, 어제 캡슐세제(같은 시간 27회)의 5배예요.",
+    "첫 줄 '참기름 4병 18,900원 — 78,300원 차이'가 통했어요. 먹거리 + 큰 절약액 숫자가 또 이겼습니다.",
+    "이맛쇼 릴스는 8시간에 조회 31(조회자 27) — 12-06 릴스 122보다 낮지만, 오늘은 14:13에 정시로 올라갔어요.",
+    "인스타 피드는 조회 5 — 6일째 두 자릿수 벽을 못 넘었어요. 카드뉴스는 블로그·카페 이미지로 재활용하는 쪽이 나아요.",
+    "블로그는 9 읽음·공감 16 — 읽는 사람보다 공감 누르는 이웃이 여전히 많아요(오늘 방문 44·이웃 3,076).",
+    "카페 노하우는 조회 4·댓글 1, 멤버 2,868(+1). 당근 카페 글은 조회 1인데 좋아요 2 — 누른 사람이 더 많네요.",
+    "스레드는 낮·저녁 둘 다 올렸지만 19:04 계정 사람확인이 떠서 소통은 접었어요. 12/10 20:00 해제 확인 예정입니다.",
+    "쿠팡 12/7 확정 클릭 0, 토스 12/8까지 클릭 0 — 노출은 되는데 클릭이 계속 끊겨요. 내일 아침 첫 줄 후킹을 바꿉니다. 수고했어요, 근이님."
   ],
   "schedule": [
     {
@@ -33,75 +33,75 @@
       "channel": "ggultem",
       "name": "꿀템저장소 골드박스",
       "status": "done",
-      "url": "https://www.instagram.com/p/DgoEwJ_E0r9/",
-      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/DgoFck0GjVC",
-      "note": "락앤락 비스프리 밀폐용기 600ml×4 · 11,920원 (29,080원 차이) · 인스타 좋아요 1"
+      "url": "https://www.instagram.com/p/DgqosYfE3ic/",
+      "extra_url": "https://www.threads.com/@ggultem_pickbox/post/DgqpIjDGxa8",
+      "note": "가그린 제로 1.2L×2 · 8,990원 (14,810원 차이 · 100ml당 375원) · 08:46 게시 · 인스타 좋아요 1·댓글 1 · 리틀리 1번"
     },
     {
       "time": "10:00",
       "channel": "blog",
       "name": "블로그 노하우 1편",
       "status": "done",
-      "url": "https://blog.naver.com/ematshow/224506919848",
-      "note": "단순 사입→브랜드 창업 4단계 (10:50 발행) · 6 읽음 · 공감 16 · 댓글 3 · 이웃 3,074"
+      "url": "https://blog.naver.com/ematshow/224508244664",
+      "note": "로켓그로스 고마진 5단계 (10:30 발행) · 9 읽음 · 공감 16 · 댓글 3 · 이웃 3,076 · 워드프레스에도 같은 글 공개"
     },
     {
       "time": "11:05",
       "channel": "daangn",
-      "name": "당근 카페 정보글 (🚀 로켓그로스)",
+      "name": "당근 카페 정보글 (📦 상품소싱)",
       "status": "done",
-      "url": "https://cafe.daangn.com/syopingmol-dail/posts/%EB%A1%9C%EC%BC%93%EA%B7%B8%EB%A1%9C%EC%8A%A4-%EC%B2%AB-%EC%9E%85%EA%B3%A0-10%EB%B6%84-%EB%A7%8C%EC%97%90-%EC%8B%A4%EC%88%98-%EC%97%86%EC%9D%B4-%EB%81%9D%EB%82%B4%EB%8A%94-5%EA%B0%80%EC%A7%80-%EA%B8%B0%EC%A4%80-jKao8EqP",
-      "note": "로켓그로스 첫 입고 5가지 (12:10 발행) · 조회 2 · 좋아요 1 · 멤버 4"
+      "url": "https://cafe.daangn.com/syopingmol-dail/posts/%EA%B0%99%EC%9D%80-%EC%83%81%ED%92%88-%EC%96%B4%EB%94%94%EC%84%9C-%EC%82%B4%EA%B9%8C-%EA%B3%B5%EA%B8%89%EC%B2%98-3%EA%B3%B3-%EB%B9%84%EA%B5%90%ED%95%98%EB%8A%94-5%EA%B0%80%EC%A7%80-%EA%B8%B0%EC%A4%80-d9aDDr8d",
+      "note": "공급처 3곳 비교 5가지 기준 · 조회 1 · 좋아요 2 · 댓글 0 · 멤버 4"
     },
     {
       "time": "11:30",
       "channel": "clip",
       "name": "네이버 클립",
-      "status": "missed",
-      "url": "",
-      "note": "오늘 미발행 — 3·4일차 복사용 원본 대기 유지"
+      "status": "done",
+      "url": "https://naver.me/FUivyh71",
+      "note": "고마진 5단계 0:52 · 공개+PICK 완료 · 콘텐츠 185개 · 3·4일차는 여전히 미게시(근이님 몫)"
     },
     {
       "time": "12:05",
       "channel": "threads",
       "name": "스레드 낮 포스팅",
       "status": "done",
-      "url": "https://www.threads.com/@ematshow_official/post/DgobId_o0eV",
-      "note": "12월 발주 타이밍 4가지 · 조회 4 · 조회자 4 · 답글 1(내 답글)"
+      "url": "https://www.threads.com/@ematshow_official/post/Dgq_hG2AACG",
+      "note": "상세 첫 화면 3초 3가지 · 스하리 좋아요 7·답글 7·팔로우 4 · 30일 조회 3,163"
     },
     {
       "time": "14:00",
       "channel": "insta",
-      "name": "인스타 릴스+피드 (로켓그로스 반려 3가지 / 위탁→사입 3지표)",
+      "name": "인스타 릴스+피드 (1688 같은 상품 찾기 / Wing 등록 7항목)",
       "status": "done",
-      "url": "https://www.instagram.com/ematshow/reel/DgpcrcRxeRC/",
-      "extra_url": "https://www.instagram.com/p/Dgpc8P-k1R3/",
-      "note": "21:41·21:43 게시(로그인 복구 후) · 릴스 조회 12(32분) · 피드 반응 2 · 댓글 고정 완료"
+      "url": "https://www.instagram.com/reel/DgrOTevxgJ5/",
+      "extra_url": "https://www.instagram.com/p/DgrOyK3k029/",
+      "note": "14:13·14:15 게시 · 릴스 조회 31(조회자 27)·반응 2 · 피드 조회 5·반응 2 · 팔로워 171 · 게시물 224"
     },
     {
       "time": "16:00",
       "channel": "cafe",
       "name": "카페 노하우 글",
       "status": "done",
-      "url": "https://cafe.naver.com/emshow/2347",
-      "note": "상품명·카테고리·속성·태그 5단계 · 조회 4 · 댓글 1 · 멤버 2,867"
+      "url": "https://cafe.naver.com/emshow/2349",
+      "note": "무료배송·출고일·도서산간 세팅 7단계 (16:29) · 조회 4 · 댓글 1 · 좋아요 0 · 멤버 2,868"
     },
     {
       "time": "19:00",
       "channel": "threads",
       "name": "스레드 저녁 포스팅",
-      "status": "missed",
-      "url": "",
-      "note": "저녁 글 미발행 — 오늘 낮 글 1건만"
+      "status": "done",
+      "url": "https://www.threads.com/@ematshow_official/post/DgrvqxZIyem",
+      "note": "반품은 포장대에서 4가지 · 19:03 발행 뒤 19:04 계정 사람확인 → 소통 중단(48시간 검토)"
     },
     {
       "time": "20:00",
       "channel": "ggultem",
       "name": "꿀템저장소 로켓프레시",
       "status": "done",
-      "url": "https://youtube.com/shorts/PpMo44oyCrM",
-      "extra_url": "https://www.instagram.com/reel/DgpTXeERcbF/",
-      "note": "터치 캡슐세제 120입 · 6,500원 (7,400원 차이) · 유튜브 27회/1시간 40분 · 스레드 답글 확인"
+      "url": "https://youtube.com/shorts/bqbFjN9XcLY",
+      "extra_url": "https://www.instagram.com/reel/Dgr3sUYRazW/",
+      "note": "토스쇼핑 이장네푸드 참기름 350ml×4 · 18,900원 (78,300원 차이) · 유튜브 140회/1시간 40분 · 인스타 좋아요 1"
     }
   ],
   "channels": [
@@ -110,9 +110,9 @@
       "name": "네이버 블로그",
       "handle": "ematshow",
       "cycle": "월~금 10:00",
-      "today": "https://blog.naver.com/ematshow/224506919848",
+      "today": "https://blog.naver.com/ematshow/224508244664",
       "home": "https://blog.naver.com/ematshow",
-      "note": "브랜드 창업 4단계 · 6 읽음 · 공감 16 · 댓글 3 · 이웃 3,074"
+      "note": "로켓그로스 고마진 5단계 · 9 읽음 · 공감 16 · 댓글 3 · 이웃 3,076 · 오늘 방문 44"
     },
     {
       "key": "tiktok",
@@ -121,43 +121,52 @@
       "cycle": "정기 발행 일시중지",
       "today": "",
       "home": "https://www.tiktok.com/@ematshow",
-      "note": "이맛쇼 신규 없음 · 꿀템 틱톡(@ggultem_pickbox) 프로필 세팅 완료(닉네임·사진·소개 2줄) · 링크는 비즈니스 계정만"
+      "note": "이맛쇼 신규 없음 · 12/9~11 예약 쇼츠 6편 중 수·목 5편은 틱톡 첫 댓글도 함께 답니다"
     },
     {
       "key": "clip",
       "name": "네이버 클립",
       "handle": "happycogimall",
       "cycle": "매일 11:30",
-      "today": "",
+      "today": "https://naver.me/FUivyh71",
       "home": "https://clipcreators.naver.com/web",
-      "note": "오늘 미발행 · 5일차·2일차 PICK 완료, 3·4일차 복사용 원본 대기"
+      "note": "고마진 5단계 0:52 공개+PICK · 콘텐츠 185개 · 3·4일차 복사용 원본 대기"
     },
     {
       "key": "threads",
       "name": "스레드",
       "handle": "@ematshow_official",
-      "cycle": "매일 12:00 · 19:00",
-      "today": "https://www.threads.com/@ematshow_official/post/DgobId_o0eV",
+      "cycle": "매일 12:00 · 19:00 (12/10까지 정지)",
+      "today": "https://www.threads.com/@ematshow_official/post/DgrvqxZIyem",
       "home": "https://www.threads.com/@ematshow_official",
-      "note": "팔로워 17 · 30일 조회 3,148·반응 60 · 오늘 낮 4 / 저녁 미발행"
+      "note": "팔로워 17 · 30일 조회 3,175·반응 80 · 오늘 2건 발행 · 19:04 사람확인으로 소통 중단(조회수 비노출)"
     },
     {
       "key": "insta",
       "name": "인스타그램",
       "handle": "@ematshow",
       "cycle": "매일 14:00",
-      "today": "https://www.instagram.com/ematshow/reel/DgpcrcRxeRC/",
+      "today": "https://www.instagram.com/reel/DgrOTevxgJ5/",
       "home": "https://www.instagram.com/ematshow",
-      "note": "릴스 12(32분) · 피드 반응 2 · 팔로워 170 · 게시물 222"
+      "note": "릴스 조회 31·반응 2 / 피드 조회 5·반응 2 · 팔로워 171 · 게시물 224"
     },
     {
       "key": "cafe",
       "name": "네이버 카페",
       "handle": "쇼핑몰 다이렉트 마스터",
       "cycle": "월~금 16:00",
-      "today": "https://cafe.naver.com/emshow/2347",
+      "today": "https://cafe.naver.com/emshow/2349",
       "home": "https://cafe.naver.com/emshow",
-      "note": "상품명·태그 5단계 · 조회 4 · 댓글 1 · 멤버 2,867"
+      "note": "배송 설정 7단계 · 조회 4 · 댓글 1 · 멤버 2,868 · 전체 쪽지 191명 발송"
+    },
+    {
+      "key": "wp",
+      "name": "워드프레스",
+      "handle": "ematshow.com",
+      "cycle": "12/8 개설 · 다음 글 예정",
+      "today": "https://ematshow.com/coupang-rocketgrowth-high-margin-5-steps/",
+      "home": "https://ematshow.com",
+      "note": "카페24 도메인 연결·SSL·보안 플러그인 갱신 완료 · 첫 글 16:00 발행 · 카테고리 5개"
     }
   ],
   "weekly": {
@@ -166,12 +175,12 @@
       {
         "time": "13:00",
         "name": "카페 전체 메일 · 쪽지",
-        "note": "1월 모집 안내로 교체 · 오늘 12/8"
+        "note": "12/8 13:07 발송 완료 · 전체 메일 + 쪽지 191명(200→191)"
       },
       {
         "time": "15:00",
         "name": "유튜브 커뮤니티 · 댓글 · 수익 확인",
-        "note": "이미지 5장 · 고정댓글 3줄"
+        "note": "12/8 15:04 게시물 1건+고정댓글 · 댓글 11건 응대 · 7일 7,134회"
       }
     ]
   },
@@ -183,21 +192,21 @@
         "time": "08:30",
         "name": "골드박스 특가",
         "status": "done",
-        "item": "락앤락 비스프리 모듈러 밀폐용기 600ml × 4",
-        "price": "11,920원 (29,080원 차이)",
-        "insta": "https://www.instagram.com/p/DgoEwJ_E0r9/",
-        "threads": "https://www.threads.com/@ggultem_pickbox/post/DgoFck0GjVC",
+        "item": "가그린 제로 구강청결제 1.2L × 2",
+        "price": "8,990원 (14,810원 차이 · 100ml당 375원)",
+        "insta": "https://www.instagram.com/p/DgqosYfE3ic/",
+        "threads": "https://www.threads.com/@ggultem_pickbox/post/DgqpIjDGxa8",
         "youtube": ""
       },
       {
         "time": "20:00",
         "name": "로켓프레시 특가",
         "status": "done",
-        "item": "터치 라이트 아토캡 캡슐세제 8g × 120입",
-        "price": "6,500원 (7,400원 차이 · 세탁 1회 55원)",
-        "insta": "https://www.instagram.com/reel/DgpTXeERcbF/",
-        "threads": "https://www.threads.com/@ggultem_pickbox/post/DgpTxu_FNKM",
-        "youtube": "https://youtube.com/shorts/PpMo44oyCrM"
+        "item": "이장네푸드 전통압착 통참깨 참기름 350ml × 4",
+        "price": "18,900원 (78,300원 차이 · 1병 4,725원)",
+        "insta": "https://www.instagram.com/reel/Dgr3sUYRazW/",
+        "threads": "https://www.threads.com/@ggultem_pickbox/post/Dgr4Wqtm2Qz",
+        "youtube": "https://youtube.com/shorts/bqbFjN9XcLY"
       }
     ]
   },
@@ -243,7 +252,7 @@
         "note": "개강 D-37"
       }
     ],
-    "note": "12월 수업은 마감. 2027년 1월 4개 반 모집. 12/7 밤 카페 가입인사에 부산(월)반 신청 인사 글이 올라옴 — 입금 확인은 근이님 확인 필요(잔여석은 미차감)."
+    "note": "12월 수업은 마감. 2027년 1월 4개 반 모집. 12/8 확인 — 크랜베리스님(12/7 글)은 잔여석 미차감 유지(입금 확인은 근이님). 12/8 카페 노하우 글 16:29 발행."
   },
   "tracking": [
     {
@@ -282,9 +291,9 @@
   "revenue": {
     "youtube": {
       "handle": "이맛쇼",
-      "subs": 6870,
-      "d7": 7.79,
-      "d28": 42.47,
+      "subs": 6877,
+      "d7": 11.38,
+      "d28": 45.3,
       "month": 48.18,
       "month_label": "11월 확정"
     },
@@ -293,7 +302,7 @@
       "paid_date": "11/20 지급",
       "balance": 66.95
     },
-    "note": "유튜브 수익은 12/2 확인값 유지 · 구독자 12/7 공개화면 '6.87천명' (동영상 550개)",
+    "note": "유튜브 지표 12/8 15:04 스튜디오 확인 — 7일(11.30~12.6) 7,134회·83.8h·구독+16·US$11.38 / 28일(11.9~12.6) 36,655회·US$45.30 · 총 구독자 6,877명",
     "adpost": {
       "status": "승인",
       "first": 500,
@@ -301,7 +310,7 @@
     }
   },
   "partners": {
-    "note": "12/8 20:00 기준 · 쿠팡은 확정치, 토스는 결제일 기준",
+    "note": "12/8 22:00 기준 · 쿠팡은 확정치, 토스는 결제일 기준",
     "coupang": {
       "name": "쿠팡 파트너스",
       "period": "12월 누적 · 12.01~12.07 확정",
@@ -416,18 +425,16 @@
         "name": "Tinder Platinum",
         "amount": 47900,
         "until": "12/15 종료"
+      },
+      {
+        "name": "KT 듀얼번호 Lite",
+        "amount": 3300,
+        "until": "2027.02부터 (12월·1월 무료)"
       }
     ],
-    "note": "12/7 뷰트랩 199,800원 카드 청구·메일 없음 — 해지 반영 최종 확인(근이님 카드 문자 확인 완료)"
+    "note": "12/7 뷰트랩 199,800원 카드 청구·메일 없음 — 해지 반영 최종 확인. 12/8 KT 듀얼번호 Lite 가입(12~1월 무료, 2027.02부터 3,300원) · 태블릿용 스카이라이프 슬림 유심(월 2,900원)은 검토만, 아직 신청 안 함"
   },
   "agenda": [
-    {
-      "date": "2026-12-08",
-      "label": "12/8 (화)",
-      "title": "14:00 목욕탕·세탁소 알림",
-      "note": "알림 등록 완료",
-      "urgent": false
-    },
     {
       "date": "2026-12-09",
       "label": "12/9 (수)",
@@ -436,10 +443,17 @@
       "urgent": true
     },
     {
+      "date": "2026-12-09",
+      "label": "12/9 (수)",
+      "title": "이맛쇼 예약 쇼츠 6편 시작 02:00",
+      "note": "12/9 02·08·20시, 12/10 08·20시, 12/11 16시 — 고정댓글·클립·인스타·틱톡 자동 처리",
+      "urgent": false
+    },
+    {
       "date": "2026-12-10",
       "label": "12/10 (목)",
-      "title": "경기 소상공인지원자금 마감 18:00",
-      "note": "매출·고금리 대출·고용보험 답 필요",
+      "title": "스레드 사람확인 해제 확인 20:00",
+      "note": "해제 전까지 threads.com 접속·발행 금지",
       "urgent": true
     },
     {
