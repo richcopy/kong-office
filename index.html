@@ -1327,7 +1327,7 @@
           cell(aLbl, p.amount, '원', Number(p.amount) ? '' : ' z') +
           cell(rLbl, p.revenue, '원', Number(p.revenue) ? ' hi' : ' z');
         var days = '';
-        var dayList = p.days || p.lines || [];
+        var dayList = (p.days && p.days.length) ? p.days : (p.lines || []);
         if (dayList.length){
           days = '<ul class="pt-days">' + dayList.map(function(x){
             if (x.d != null){
