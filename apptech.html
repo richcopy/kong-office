@@ -184,6 +184,70 @@
     background:var(--ticket); color:var(--ink); font-family:inherit; font-size:12px; font-weight:700; cursor:pointer;
   }
 
+  /* ── 🔁 중복 신청 ── */
+  .dup-intro{
+    margin:0 0 10px; padding:12px 14px; border-radius:14px; border:1px solid var(--line);
+    background:var(--ticket); box-shadow:var(--shadow); font-size:12px; color:var(--ink-2); line-height:1.6;
+  }
+  .dup-intro b{color:var(--ink)}
+  .dup-intro .dup-intro-k{display:block; margin-bottom:3px; font-size:12.5px; font-weight:800; color:var(--berry)}
+  .dup-sum{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:10px}
+  .dup-cell{padding:12px 11px; border-radius:14px; border:1px solid var(--line); background:var(--ticket); box-shadow:var(--shadow); min-width:0}
+  .dup-k{display:block; font-size:11px; font-weight:700; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .dup-v{display:block; margin-top:3px; font-family:"Do Hyeon","Pretendard",sans-serif; font-size:22px; line-height:1.1; color:var(--ink)}
+  .dup-v small{font-family:"Pretendard",sans-serif; font-size:11.5px; font-weight:700; color:var(--muted); margin-left:2px}
+  .dup-sub{display:block; margin-top:3px; font-size:10.5px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .dup-cell.c-dup .dup-v{color:var(--plum)}
+  .dup-cell.c-wait .dup-v{color:var(--accent)}
+  .dup-cell.c-win .dup-v{color:var(--gold)}
+  .dup-list{display:grid; gap:10px}
+  @media (min-width:860px){ .dup-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .dupc{
+    padding:13px 14px 12px; border-radius:16px; border:1px solid var(--line);
+    background:var(--ticket); box-shadow:var(--shadow); min-width:0;
+    border-left:3px solid var(--berry);
+  }
+  .dupc.is-win{border-left-color:var(--gold)}
+  .dupc-top{display:flex; align-items:center; gap:6px; margin-bottom:4px}
+  .dupc-badge{padding:2px 7px; border-radius:999px; background:var(--berry-soft); color:var(--berry); font-size:10.5px; font-weight:800}
+  .dupc-kind{padding:2px 6px; border-radius:999px; background:var(--line-2); color:var(--ink-2); font-size:10.5px; font-weight:800}
+  .dupc-dday{margin-left:auto; font-size:11px; font-weight:800; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+  .dupc-dday.hot{color:var(--accent)}
+  .dupc-dday.win{color:var(--gold)}
+  .dupc-title{margin:0; font-size:14.5px; font-weight:800; line-height:1.32; letter-spacing:-.01em}
+  .dupc-org{margin:1px 0 0; font-size:11.5px; color:var(--muted)}
+  .dupc-facts{display:flex; flex-wrap:wrap; gap:3px 12px; margin:7px 0 0; font-size:11.5px; color:var(--ink-2)}
+  .dupc-facts b{color:var(--muted); font-weight:800; margin-right:4px; font-size:10.5px}
+  .dupc-note{margin:5px 0 0; font-size:11px; color:var(--muted); line-height:1.5}
+  .dupc-sides{display:grid; gap:6px; margin-top:9px}
+  .dside{
+    display:flex; align-items:center; gap:6px; flex-wrap:wrap;
+    padding:7px 9px; border-radius:10px; background:var(--ticket-2); border:1px solid var(--line-2); min-width:0;
+  }
+  .dwho{font-size:11px; font-weight:800; white-space:nowrap; color:var(--ink)}
+  .dwho.me{color:var(--accent)}
+  .dwho.jp{color:var(--plum)}
+  .dmeta{flex:1 1 70px; min-width:0; font-size:10.5px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .pill{padding:2px 7px; border-radius:999px; font-size:10.5px; font-weight:800; white-space:nowrap; background:var(--line-2); color:var(--muted)}
+  .pill-wait{background:var(--accent-soft); color:var(--accent-2)}
+  .pill-win{background:var(--gold-soft); color:var(--gold)}
+  .pill-lose{background:var(--line-2); color:var(--ink-2)}
+  .pill-past{background:var(--berry-soft); color:var(--berry)}
+  .dbtn{
+    padding:3px 7px; border-radius:7px; border:1px solid var(--line); background:var(--ticket);
+    color:var(--ink-2); font-family:inherit; font-size:11px; font-weight:700; cursor:pointer; line-height:1.3;
+  }
+  .dbtn:active{transform:translateY(1px)}
+  .dbtn.on-win{background:var(--gold-soft); border-color:var(--gold); color:var(--gold)}
+  .dbtn.on-lose{background:var(--ink); border-color:var(--ink); color:var(--paper)}
+  .dlink{
+    font-size:10.5px; font-weight:800; color:var(--accent); text-decoration:none;
+    padding:2px 6px; border-radius:6px; border:1px dashed var(--accent); white-space:nowrap;
+  }
+  .dlink.none{color:var(--muted); border-color:var(--line); font-weight:700}
+  .dsub{flex:1 1 100%; min-width:0; margin-top:1px; font-size:10.5px; color:var(--muted); line-height:1.3}
+  .dup-legend{margin:10px 0 0; font-size:11px; color:var(--muted); line-height:1.6}
+
   /* list */
   .list{display:grid; grid-template-columns:1fr; gap:11px}
   @media (min-width:820px){ .list{grid-template-columns:repeat(2,minmax(0,1fr))} }
@@ -226,6 +290,7 @@
   .tag-fast{background:var(--pine-soft); color:var(--pine)}
   .tag-contest{background:var(--berry-soft); color:var(--berry)}
   .tag-owner{background:var(--plum-soft); color:var(--plum)}
+  .tag-dup{background:transparent; color:var(--berry); border:1px dashed var(--berry)}
   .tk-title{margin:0; font-size:15px; font-weight:800; line-height:1.32; letter-spacing:-.01em}
   .tk-org{margin:0; font-size:11.5px; color:var(--muted)}
   .tk-prize{margin:2px 0 0; font-size:13.5px; font-weight:700; color:var(--ink-2); line-height:1.35}
@@ -359,15 +424,18 @@
 
   /* ── 보기 탭 ── */
   .views{
-    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px;
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px;
     margin:0 0 12px; padding:4px; background:var(--ticket-2);
     border:1px solid var(--line); border-radius:14px;
   }
+  @media (max-width:560px){ .views{grid-template-columns:repeat(2,minmax(0,1fr))} }
   .vtab{
     padding:9px 4px; border-radius:10px; border:1px solid transparent; background:transparent;
     color:var(--ink-2); font-family:inherit; font-size:12.5px; font-weight:800; cursor:pointer;
     white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
   }
+  .vtab b{font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; margin-left:1px}
+  .vtab.is-on b{color:var(--accent)}
   .vtab.is-on{background:var(--ticket); border-color:var(--line); color:var(--ink); box-shadow:var(--shadow)}
 
   /* ── 자동화 루틴 ── */
@@ -450,7 +518,7 @@
           <button class="bigbtn js-refresh" type="button">🔄 현황 새로고침</button>
           <button class="bigbtn run js-run" type="button">⚡ 오늘 설문·공모전 바로 실행</button>
         </div>
-        <span class="stamp">자료 기준 12/08 17:03 · 이벤트 266건 · 매일 10:00 자동 갱신</span>
+        <span class="stamp">자료 기준 12/08 18:20 · 이벤트 266건 · 매일 10:00 자동 갱신</span>
       </div>
     </section>
 
@@ -458,6 +526,7 @@
       <button class="vtab is-on" data-view="apply" type="button" role="tab" aria-selected="true">🎁 응모 현황</button>
       <button class="vtab" data-view="money" type="button" role="tab" aria-selected="false">💰 일별 수익</button>
       <button class="vtab" data-view="routine" type="button" role="tab" aria-selected="false">⚙️ 자동 루틴</button>
+      <button class="vtab" data-view="dup" type="button" role="tab" aria-selected="false">🔁 중복 신청 <b id="dupTabN">12</b></button>
     </div>
 
     <section id="panelApply">
@@ -517,7 +586,7 @@
       <article class="tk is-direct" data-id="x22" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="2000" data-url="1"
+        data-dup="0" data-est="2000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -549,7 +618,7 @@
       <article class="tk is-direct" data-id="x23" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -581,7 +650,7 @@
       <article class="tk is-direct" data-id="x41" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -613,7 +682,7 @@
       <article class="tk is-direct" data-id="x42" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -645,7 +714,7 @@
       <article class="tk is-direct" data-id="x60" data-end="2026-12-07"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="direct"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -677,7 +746,7 @@
       <article class="tk is-direct" data-id="x29" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -709,7 +778,7 @@
       <article class="tk is-direct" data-id="x25" data-end="2026-12-10"
         data-kind="vote" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -741,7 +810,7 @@
       <article class="tk is-direct" data-id="x40" data-end="2026-12-10"
         data-kind="etc" data-big="1"
         data-owner="me" data-who="" data-res="direct"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -773,7 +842,7 @@
       <article class="tk is-direct" data-id="x68" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -805,7 +874,7 @@
       <article class="tk is-direct" data-id="c13" data-end="2026-12-13"
         data-kind="contest" data-big="1"
         data-owner="me" data-who="" data-res="direct"
-        data-est="300000" data-url="1"
+        data-dup="0" data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -837,7 +906,7 @@
       <article class="tk is-direct" data-id="x97" data-end="2026-12-13"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="direct"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -869,7 +938,7 @@
       <article class="tk is-direct" data-id="x113" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -901,7 +970,7 @@
       <article class="tk is-direct" data-id="x20" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -933,7 +1002,7 @@
       <article class="tk is-direct" data-id="x69" data-end="2026-12-16"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -965,7 +1034,7 @@
       <article class="tk is-direct" data-id="x18" data-end="2026-12-25"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="direct"
-        data-est="3000" data-url="1"
+        data-dup="0" data-est="3000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -997,7 +1066,7 @@
       <article class="tk is-done" data-id="s16" data-end="2026-12-02"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1029,7 +1098,7 @@
       <article class="tk is-done" data-id="s15" data-end="2026-12-02"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1061,7 +1130,7 @@
       <article class="tk is-done" data-id="s14" data-end="2026-12-02"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1093,7 +1162,7 @@
       <article class="tk is-done" data-id="s01" data-end="2026-12-03"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="60000" data-url="0"
+        data-dup="0" data-est="60000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1125,7 +1194,7 @@
       <article class="tk is-done" data-id="s50" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1157,7 +1226,7 @@
       <article class="tk is-done" data-id="s20" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1189,7 +1258,7 @@
       <article class="tk is-done" data-id="s04" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1221,7 +1290,7 @@
       <article class="tk is-done" data-id="s19" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1253,7 +1322,7 @@
       <article class="tk is-done" data-id="s18" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1285,7 +1354,7 @@
       <article class="tk is-done" data-id="s17" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1317,7 +1386,7 @@
       <article class="tk is-done" data-id="s45" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1349,7 +1418,7 @@
       <article class="tk is-done" data-id="s21" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1381,7 +1450,7 @@
       <article class="tk is-done" data-id="x52" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1413,7 +1482,7 @@
       <article class="tk is-done" data-id="c09" data-end="2026-12-06"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="300000" data-url="1"
+        data-dup="0" data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1445,7 +1514,7 @@
       <article class="tk is-done" data-id="x51" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1477,7 +1546,7 @@
       <article class="tk is-done" data-id="s67" data-end="2026-12-06"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1509,7 +1578,7 @@
       <article class="tk is-done" data-id="x72" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1541,7 +1610,7 @@
       <article class="tk is-done" data-id="s82" data-end="2026-12-06"
         data-kind="vote" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1573,7 +1642,7 @@
       <article class="tk is-done" data-id="s71" data-end="2026-12-06"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1605,7 +1674,7 @@
       <article class="tk is-done" data-id="s06" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="50000" data-url="0"
+        data-dup="0" data-est="50000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1637,7 +1706,7 @@
       <article class="tk is-done" data-id="s09" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1669,7 +1738,7 @@
       <article class="tk is-done" data-id="s81" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1701,7 +1770,7 @@
       <article class="tk is-done" data-id="s23" data-end="2026-12-06"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1733,7 +1802,7 @@
       <article class="tk is-done" data-id="x53" data-end="2026-12-06"
         data-kind="quiz" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1765,7 +1834,7 @@
       <article class="tk is-done" data-id="s48" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1797,7 +1866,7 @@
       <article class="tk is-done" data-id="c01" data-end="2026-12-06"
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="50000" data-url="1"
+        data-dup="0" data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1829,7 +1898,7 @@
       <article class="tk is-done" data-id="s05" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1861,7 +1930,7 @@
       <article class="tk is-done" data-id="s73" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1893,7 +1962,7 @@
       <article class="tk is-done" data-id="x28" data-end="2026-12-06"
         data-kind="vote" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1925,7 +1994,7 @@
       <article class="tk is-done" data-id="s91" data-end="2026-12-06"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1957,7 +2026,7 @@
       <article class="tk is-done" data-id="s22" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -1989,7 +2058,7 @@
       <article class="tk is-done" data-id="x121" data-end="2026-12-07"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2021,7 +2090,7 @@
       <article class="tk is-done" data-id="s99" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2053,7 +2122,7 @@
       <article class="tk is-done" data-id="s95" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2085,7 +2154,7 @@
       <article class="tk is-done" data-id="s98" data-end="2026-12-07"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="50000" data-url="1"
+        data-dup="0" data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2117,7 +2186,7 @@
       <article class="tk is-done" data-id="s56" data-end="2026-12-07"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2149,7 +2218,7 @@
       <article class="tk is-done" data-id="d02" data-end="2026-12-07"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="50000" data-url="1"
+        data-dup="0" data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2181,7 +2250,7 @@
       <article class="tk is-done" data-id="s60" data-end="2026-12-07"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2213,7 +2282,7 @@
       <article class="tk is-done" data-id="x44" data-end="2026-12-07"
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2245,7 +2314,7 @@
       <article class="tk is-done" data-id="x146" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2254,7 +2323,7 @@
           <span class="md">12/08</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">2026 고객만족도 조사</h3>
           <p class="tk-org">강원문화재단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰<span class="pr-cap">100명</span></p>
@@ -2277,7 +2346,7 @@
       <article class="tk is-done" data-id="x101" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="orig" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2286,7 +2355,7 @@
           <span class="md">12/08</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">2026 고객만족도 조사(외부)</h3>
           <p class="tk-org">강원문화재단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>커피 쿠폰 100명<span class="pr-cap">100명</span></p>
@@ -2309,7 +2378,7 @@
       <article class="tk is-done" data-id="x71" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2341,7 +2410,7 @@
       <article class="tk is-done" data-id="s70" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2373,7 +2442,7 @@
       <article class="tk is-done" data-id="s24" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2405,7 +2474,7 @@
       <article class="tk is-done" data-id="x73" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2437,7 +2506,7 @@
       <article class="tk is-done" data-id="x114" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2469,7 +2538,7 @@
       <article class="tk is-done" data-id="s74" data-end="2026-12-09"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2501,7 +2570,7 @@
       <article class="tk is-done" data-id="c12" data-end="2026-12-09"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="300000" data-url="1"
+        data-dup="0" data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2533,7 +2602,7 @@
       <article class="tk is-done" data-id="x147" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2542,7 +2611,7 @@
           <span class="md">12/09</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">SNS 채널 만족도 조사</h3>
           <p class="tk-org">경기아트센터</p>
           <p class="tk-prize"><span class="pr-label">경품</span>굽네치킨 5명·메가커피 195명<span class="pr-cap">200명</span></p>
@@ -2565,7 +2634,7 @@
       <article class="tk is-done" data-id="s25" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="orig" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2574,7 +2643,7 @@
           <span class="md">12/09</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">경기아트센터 SNS 만족도</h3>
           <p class="tk-org">경기아트센터</p>
           <p class="tk-prize"><span class="pr-label">경품</span>굽네치킨 5명 / 메가커피 195명<span class="pr-cap">200명</span></p>
@@ -2597,7 +2666,7 @@
       <article class="tk is-done" data-id="d03" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
         data-owner="me" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2629,7 +2698,7 @@
       <article class="tk is-done" data-id="x151" data-end="2026-12-09"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="20000" data-url="0"
+        data-dup="1" data-est="20000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2638,7 +2707,7 @@
           <span class="md">12/09</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">국민 제안 캠페인 건강 궁금증 톡(Talk)</h3>
           <p class="tk-org">질병관리청·국가건강정보포털</p>
           <p class="tk-prize"><span class="pr-label">경품</span>모바일 커피 쿠폰 2만원권<span class="pr-cap">50명</span></p>
@@ -2661,7 +2730,7 @@
       <article class="tk is-done" data-id="x76" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2693,7 +2762,7 @@
       <article class="tk is-done" data-id="s83" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2725,7 +2794,7 @@
       <article class="tk is-done" data-id="x30" data-end="2026-12-09"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2757,7 +2826,7 @@
       <article class="tk is-done" data-id="s46" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="orig" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2766,7 +2835,7 @@
           <span class="md">12/09</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">질병관리청 「건강 궁금증 톡」</h3>
           <p class="tk-org">질병관리청</p>
           <p class="tk-prize"><span class="pr-label">경품</span>모바일 커피 2만원<span class="pr-cap">50명</span></p>
@@ -2789,7 +2858,7 @@
       <article class="tk is-done" data-id="x148" data-end="2026-12-09"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2821,7 +2890,7 @@
       <article class="tk is-done" data-id="s08" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2853,7 +2922,7 @@
       <article class="tk is-done" data-id="x67" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2885,7 +2954,7 @@
       <article class="tk is-done" data-id="s75" data-end="2026-12-10"
         data-kind="vote" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2917,7 +2986,7 @@
       <article class="tk is-done" data-id="x124" data-end="2026-12-10"
         data-kind="comment" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2949,7 +3018,7 @@
       <article class="tk is-done" data-id="x63" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -2981,7 +3050,7 @@
       <article class="tk is-done" data-id="s07" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3013,7 +3082,7 @@
       <article class="tk is-done" data-id="s26" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3045,7 +3114,7 @@
       <article class="tk is-done" data-id="s27" data-end="2026-12-10"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3077,7 +3146,7 @@
       <article class="tk is-done" data-id="x118" data-end="2026-12-10"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3109,7 +3178,7 @@
       <article class="tk is-done" data-id="s54" data-end="2026-12-10"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3141,7 +3210,7 @@
       <article class="tk is-done" data-id="s79" data-end="2026-12-10"
         data-kind="vote" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3173,7 +3242,7 @@
       <article class="tk is-done" data-id="s78" data-end="2026-12-10"
         data-kind="quiz" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3205,7 +3274,7 @@
       <article class="tk is-done" data-id="x89" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="15000" data-url="1"
+        data-dup="0" data-est="15000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3237,7 +3306,7 @@
       <article class="tk is-done" data-id="s57" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3246,7 +3315,7 @@
           <span class="md">12/10</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">축산물품질평가원 홍보 만족도</h3>
           <p class="tk-org">축산물품질평가원</p>
           <p class="tk-prize"><span class="pr-label">경품</span>투썸 5,000원<span class="pr-cap">40명</span></p>
@@ -3269,7 +3338,7 @@
       <article class="tk is-done" data-id="s65" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3278,7 +3347,7 @@
           <span class="md">12/10</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">통영 대표 명품 수산물 선정 설문</h3>
           <p class="tk-org">통영시</p>
           <p class="tk-prize"><span class="pr-label">경품</span>스타벅스 5,000원 교환권<span class="pr-cap">100명</span></p>
@@ -3301,7 +3370,7 @@
       <article class="tk is-done" data-id="c06" data-end="2026-12-11"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="500000" data-url="1"
+        data-dup="0" data-est="500000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3333,7 +3402,7 @@
       <article class="tk is-done" data-id="s69" data-end="2026-12-11"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3365,7 +3434,7 @@
       <article class="tk is-done" data-id="x120" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3397,7 +3466,7 @@
       <article class="tk is-done" data-id="s96" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3429,7 +3498,7 @@
       <article class="tk is-done" data-id="x100" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3461,7 +3530,7 @@
       <article class="tk is-done" data-id="c11" data-end="2026-12-11"
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3493,7 +3562,7 @@
       <article class="tk is-done" data-id="d01" data-end="2026-12-12"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3525,7 +3594,7 @@
       <article class="tk is-done" data-id="s93" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3534,7 +3603,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">2026 고객 만족도조사</h3>
           <p class="tk-org">울산문화관광재단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>커피 5천원 200명<span class="pr-cap">200명</span></p>
@@ -3557,7 +3626,7 @@
       <article class="tk is-done" data-id="s97" data-end="2026-12-13"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="6000" data-url="1"
+        data-dup="0" data-est="6000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3589,7 +3658,7 @@
       <article class="tk is-done" data-id="x149" data-end="2026-12-13"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="1" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3598,7 +3667,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 소통채널 만족도 조사</h3>
           <p class="tk-org">국무총리실</p>
           <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 포인트 1만원권<span class="pr-cap">550명</span></p>
@@ -3621,7 +3690,7 @@
       <article class="tk is-done" data-id="s62" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="orig" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3630,7 +3699,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 소통채널(SNS) 만족도 조사</h3>
           <p class="tk-org">국무총리실</p>
           <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 1만원<span class="pr-cap">550명</span></p>
@@ -3653,7 +3722,7 @@
       <article class="tk is-done" data-id="s92" data-end="2026-12-13"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="30000" data-url="1"
+        data-dup="orig" data-est="30000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3662,7 +3731,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 정부 SNS 디지털 소통 활동 온라인 평가</h3>
           <p class="tk-org">문화체육관광부 국민소통실</p>
           <p class="tk-prize"><span class="pr-label">경품</span>디지털 온누리상품권 3만원 50명 + 커피 450명<span class="pr-cap">500명</span></p>
@@ -3685,7 +3754,7 @@
       <article class="tk is-done" data-id="x150" data-end="2026-12-13"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="30000" data-url="0"
+        data-dup="1" data-est="30000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3694,7 +3763,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 정부 디지털 소통 활동 온라인 평가</h3>
           <p class="tk-org">문화체육관광부 국민소통실</p>
           <p class="tk-prize"><span class="pr-label">경품</span>디지털 온누리상품권 3만원 50명·커피 교환권 450명<span class="pr-cap">500명</span></p>
@@ -3717,7 +3786,7 @@
       <article class="tk is-done" data-id="x99" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3749,7 +3818,7 @@
       <article class="tk is-done" data-id="s66" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3781,7 +3850,7 @@
       <article class="tk is-done" data-id="x64" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3790,7 +3859,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사</h3>
           <p class="tk-org">국립환경과학원</p>
           <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">50명</span></p>
@@ -3813,7 +3882,7 @@
       <article class="tk is-done" data-id="x70" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3845,7 +3914,7 @@
       <article class="tk is-done" data-id="x126" data-end="2026-12-13"
         data-kind="vote" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3877,7 +3946,7 @@
       <article class="tk is-done" data-id="x143" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3886,7 +3955,7 @@
           <span class="md">12/13</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">고객 만족도조사</h3>
           <p class="tk-org">울산문화관광재단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>투썸플레이스 5천원권<span class="pr-cap">200명</span></p>
@@ -3909,7 +3978,7 @@
       <article class="tk is-done" data-id="s47" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3941,7 +4010,7 @@
       <article class="tk is-done" data-id="s77" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -3973,7 +4042,7 @@
       <article class="tk is-done" data-id="x74" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4005,7 +4074,7 @@
       <article class="tk is-done" data-id="s68" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4037,7 +4106,7 @@
       <article class="tk is-done" data-id="s59" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4069,7 +4138,7 @@
       <article class="tk is-done" data-id="s58" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4101,7 +4170,7 @@
       <article class="tk is-done" data-id="s61" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4110,7 +4179,7 @@
           <span class="md">12/14</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 쌀력고사 듣기평가</h3>
           <p class="tk-org">사단법인 한국쌀산업연합회</p>
           <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 5,000원<span class="pr-cap">1,000명</span></p>
@@ -4133,7 +4202,7 @@
       <article class="tk is-done" data-id="x123" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4165,7 +4234,7 @@
       <article class="tk is-done" data-id="x117" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4197,7 +4266,7 @@
       <article class="tk is-done" data-id="s28" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4229,7 +4298,7 @@
       <article class="tk is-done" data-id="x66" data-end="2026-12-14"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="30000" data-url="1"
+        data-dup="0" data-est="30000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4261,7 +4330,7 @@
       <article class="tk is-done" data-id="x116" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4293,7 +4362,7 @@
       <article class="tk is-done" data-id="s52" data-end="2026-12-14"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4302,7 +4371,7 @@
           <span class="md">12/14</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">식품이력퀴즈 「이력제품 찾아보자!」</h3>
           <p class="tk-org">식품의약품안전처</p>
           <p class="tk-prize"><span class="pr-label">경품</span>아이스아메리카노<span class="pr-cap">100명</span></p>
@@ -4325,7 +4394,7 @@
       <article class="tk is-done" data-id="s72" data-end="2026-12-14"
         data-kind="vote" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4357,7 +4426,7 @@
       <article class="tk is-done" data-id="s94" data-end="2026-12-14"
         data-kind="quiz" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4389,7 +4458,7 @@
       <article class="tk is-done" data-id="x61" data-end="2026-12-15"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4421,7 +4490,7 @@
       <article class="tk is-done" data-id="x98" data-end="2026-12-15"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4453,7 +4522,7 @@
       <article class="tk is-done" data-id="s63" data-end="2026-12-15"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4485,7 +4554,7 @@
       <article class="tk is-done" data-id="x90" data-end="2026-12-15"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4517,7 +4586,7 @@
       <article class="tk is-done" data-id="s64" data-end="2026-12-16"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4549,7 +4618,7 @@
       <article class="tk is-done" data-id="x119" data-end="2026-12-16"
         data-kind="comment" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4581,7 +4650,7 @@
       <article class="tk is-done" data-id="s53" data-end="2026-12-16"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4613,7 +4682,7 @@
       <article class="tk is-done" data-id="c02" data-end="2026-12-17"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="1000000" data-url="1"
+        data-dup="0" data-est="1000000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4645,7 +4714,7 @@
       <article class="tk is-done" data-id="s10" data-end="2026-12-17"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4677,7 +4746,7 @@
       <article class="tk is-done" data-id="s85" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="4500" data-url="1"
+        data-dup="0" data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4709,7 +4778,7 @@
       <article class="tk is-done" data-id="x127" data-end="2026-12-18"
         data-kind="vote" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4741,7 +4810,7 @@
       <article class="tk is-done" data-id="s80" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4773,7 +4842,7 @@
       <article class="tk is-done" data-id="s84" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4805,7 +4874,7 @@
       <article class="tk is-done" data-id="c03" data-end="2026-12-18"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="500000" data-url="1"
+        data-dup="0" data-est="500000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4837,7 +4906,7 @@
       <article class="tk is-done" data-id="x96" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4869,7 +4938,7 @@
       <article class="tk is-done" data-id="x122" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4901,7 +4970,7 @@
       <article class="tk is-done" data-id="s86" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4933,7 +5002,7 @@
       <article class="tk is-done" data-id="x65" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4965,7 +5034,7 @@
       <article class="tk is-done" data-id="s90" data-end="2026-12-20"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -4997,7 +5066,7 @@
       <article class="tk is-done" data-id="s55" data-end="2026-12-20"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5029,7 +5098,7 @@
       <article class="tk is-done" data-id="c07" data-end="2026-12-20"
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5061,7 +5130,7 @@
       <article class="tk is-done" data-id="c08" data-end="2026-12-20"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="2000000" data-url="1"
+        data-dup="0" data-est="2000000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5093,7 +5162,7 @@
       <article class="tk is-done" data-id="x14" data-end="2026-12-20"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="done"
-        data-est="4500" data-url="1"
+        data-dup="0" data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5125,7 +5194,7 @@
       <article class="tk is-done" data-id="s12" data-end="2026-12-21"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="30000" data-url="0"
+        data-dup="0" data-est="30000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5157,7 +5226,7 @@
       <article class="tk is-done" data-id="x125" data-end="2026-12-22"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5189,7 +5258,7 @@
       <article class="tk is-done" data-id="s88" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="1"
+        data-dup="orig" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5198,7 +5267,7 @@
           <span class="md">12/25</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">&lt;내 곁에 국민연금&gt; 2026 하반기호 OX 퀴즈</h3>
           <p class="tk-org">국민연금공단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>편의점 기프티콘 1만원<span class="pr-cap">15명</span></p>
@@ -5221,7 +5290,7 @@
       <article class="tk is-done" data-id="s87" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="orig" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5230,7 +5299,7 @@
           <span class="md">12/25</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-state">응모완료</span><span class="tag tag-dup" title="저스틴 피클 응모와 겹친 건 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span></div>
           <h3 class="tk-title">&lt;내 곁에 국민연금&gt; 2026 하반기호 초성 퀴즈</h3>
           <p class="tk-org">국민연금공단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>커피 기프티콘<span class="pr-cap">15명</span></p>
@@ -5253,7 +5322,7 @@
       <article class="tk is-done" data-id="x31" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="4500" data-url="1"
+        data-dup="0" data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5285,7 +5354,7 @@
       <article class="tk is-done" data-id="s89" data-end="2026-12-31"
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5317,7 +5386,7 @@
       <article class="tk is-done" data-id="x91" data-end="2026-12-31"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5349,7 +5418,7 @@
       <article class="tk is-done" data-id="x05" data-end="2026-12-31"
         data-kind="fast" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5381,7 +5450,7 @@
       <article class="tk is-done" data-id="s13" data-end="2026-12-31"
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5413,7 +5482,7 @@
       <article class="tk is-done" data-id="s76" data-end="2027-01-04"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5445,7 +5514,7 @@
       <article class="tk is-done" data-id="c05" data-end="2027-01-15"
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="2000000" data-url="1"
+        data-dup="0" data-est="2000000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5477,7 +5546,7 @@
       <article class="tk is-done" data-id="x137" data-end=""
         data-kind="quiz" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5486,7 +5555,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">2026 쌀력고사 듣기평가 이벤트</h3>
           <p class="tk-org">한국쌀산업연합회</p>
           <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 포인트 5천원권<span class="pr-cap">1,000명</span></p>
@@ -5509,7 +5578,7 @@
       <article class="tk is-done" data-id="x141" data-end=""
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5518,7 +5587,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">2026 홍보 만족도 조사</h3>
           <p class="tk-org">축산물품질평가원</p>
           <p class="tk-prize"><span class="pr-label">경품</span>투썸플레이스 5천원권<span class="pr-cap">40명</span></p>
@@ -5541,7 +5610,7 @@
       <article class="tk is-done" data-id="c04" data-end=""
         data-kind="contest" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="1000000" data-url="1"
+        data-dup="0" data-est="1000000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5573,7 +5642,7 @@
       <article class="tk is-done" data-id="s03" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5605,7 +5674,7 @@
       <article class="tk is-done" data-id="x139" data-end=""
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5614,7 +5683,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">[식품이력퀴즈] 이력제품 찾아보자!</h3>
           <p class="tk-org">식품안전정보원</p>
           <p class="tk-prize"><span class="pr-label">경품</span>아이스 아메리카노 모바일 쿠폰<span class="pr-cap">100명</span></p>
@@ -5637,7 +5706,7 @@
       <article class="tk is-done" data-id="s43" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5669,7 +5738,7 @@
       <article class="tk is-done" data-id="s38" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5701,7 +5770,7 @@
       <article class="tk is-done" data-id="s35" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5733,7 +5802,7 @@
       <article class="tk is-done" data-id="x145" data-end=""
         data-kind="quiz" data-big="1"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="1" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5742,7 +5811,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
           <h3 class="tk-title">국민연금공단 웹진 206호 OX 퀴즈 및 초성 퀴즈</h3>
           <p class="tk-org">국민연금공단</p>
           <p class="tk-prize"><span class="pr-label">경품</span>편의점 1만원권 15명·커피 쿠폰 15명<span class="pr-cap">30명</span></p>
@@ -5765,7 +5834,7 @@
       <article class="tk is-done" data-id="s41" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5797,7 +5866,7 @@
       <article class="tk is-done" data-id="s02" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5829,7 +5898,7 @@
       <article class="tk is-done" data-id="x138" data-end=""
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5861,7 +5930,7 @@
       <article class="tk is-done" data-id="x144" data-end=""
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5870,7 +5939,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">대표 명품 수산물 선정 설문조사</h3>
           <p class="tk-org">통영시</p>
           <p class="tk-prize"><span class="pr-label">경품</span>스타벅스 5천원권<span class="pr-cap">100명</span></p>
@@ -5893,7 +5962,7 @@
       <article class="tk is-done" data-id="x142" data-end=""
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="1" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5902,7 +5971,7 @@
           <span class="md">미정</span>
         </div>
         <div class="tk-main">
-          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
+          <div class="tk-tags"><span class="tag tag-dup" title="근이님이 이미 응모한 이벤트와 겹친 응모 — 🔁 중복 신청 탭에서 함께 봐요">🔁 중복</span><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 응모</span><span class="tag tag-state">응모완료</span></div>
           <h3 class="tk-title">대표홈페이지 서비스 만족도 조사</h3>
           <p class="tk-org">국립환경과학원</p>
           <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">50명</span></p>
@@ -5925,7 +5994,7 @@
       <article class="tk is-done" data-id="s40" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5957,7 +6026,7 @@
       <article class="tk is-done" data-id="s42" data-end=""
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -5989,7 +6058,7 @@
       <article class="tk is-done" data-id="s44" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6021,7 +6090,7 @@
       <article class="tk is-done" data-id="s51" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6053,7 +6122,7 @@
       <article class="tk is-done" data-id="s32" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6085,7 +6154,7 @@
       <article class="tk is-done" data-id="s37" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6117,7 +6186,7 @@
       <article class="tk is-done" data-id="s33" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6149,7 +6218,7 @@
       <article class="tk is-done" data-id="x140" data-end=""
         data-kind="quiz" data-big="0"
         data-owner="hp" data-who="저스틴" data-res="done"
-        data-est="20000" data-url="0"
+        data-dup="0" data-est="20000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6181,7 +6250,7 @@
       <article class="tk is-done" data-id="s39" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6213,7 +6282,7 @@
       <article class="tk is-done" data-id="s30" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6245,7 +6314,7 @@
       <article class="tk is-done" data-id="s36" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6277,7 +6346,7 @@
       <article class="tk is-done" data-id="s11" data-end=""
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="done"
-        data-est="50000" data-url="0"
+        data-dup="0" data-est="50000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6309,7 +6378,7 @@
       <article class="tk is-done" data-id="s49" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6341,7 +6410,7 @@
       <article class="tk is-done" data-id="s31" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6373,7 +6442,7 @@
       <article class="tk is-done" data-id="s29" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6405,7 +6474,7 @@
       <article class="tk is-done" data-id="s34" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="done"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6437,7 +6506,7 @@
       <article class="tk" data-id="x01" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6469,7 +6538,7 @@
       <article class="tk" data-id="x09" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="20000" data-url="0"
+        data-dup="0" data-est="20000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6501,7 +6570,7 @@
       <article class="tk is-direct" data-id="x43" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6533,7 +6602,7 @@
       <article class="tk is-direct" data-id="x33" data-end="2026-12-06"
         data-kind="quiz" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="2000" data-url="0"
+        data-dup="0" data-est="2000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6565,7 +6634,7 @@
       <article class="tk is-direct" data-id="x54" data-end="2026-12-06"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6597,7 +6666,7 @@
       <article class="tk is-direct" data-id="x59" data-end="2026-12-06"
         data-kind="comment" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6629,7 +6698,7 @@
       <article class="tk is-direct" data-id="x58" data-end="2026-12-06"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6661,7 +6730,7 @@
       <article class="tk is-direct" data-id="x55" data-end="2026-12-07"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6693,7 +6762,7 @@
       <article class="tk is-direct" data-id="x21" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6725,7 +6794,7 @@
       <article class="tk is-direct" data-id="x88" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6757,7 +6826,7 @@
       <article class="tk" data-id="x07" data-end="2026-12-07"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6789,7 +6858,7 @@
       <article class="tk is-direct" data-id="x45" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6821,7 +6890,7 @@
       <article class="tk is-direct" data-id="x92" data-end="2026-12-07"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6853,7 +6922,7 @@
       <article class="tk" data-id="x130" data-end="2026-12-08"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6885,7 +6954,7 @@
       <article class="tk" data-id="x136" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6917,7 +6986,7 @@
       <article class="tk is-direct" data-id="x82" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6949,7 +7018,7 @@
       <article class="tk" data-id="x133" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -6981,7 +7050,7 @@
       <article class="tk is-direct" data-id="x47" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7013,7 +7082,7 @@
       <article class="tk is-direct" data-id="x93" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7045,7 +7114,7 @@
       <article class="tk is-direct" data-id="x10" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7077,7 +7146,7 @@
       <article class="tk is-direct" data-id="x46" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7109,7 +7178,7 @@
       <article class="tk is-direct" data-id="x24" data-end="2026-12-08"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="5000" data-url="1"
+        data-dup="0" data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7141,7 +7210,7 @@
       <article class="tk" data-id="x129" data-end="2026-12-09"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7173,7 +7242,7 @@
       <article class="tk" data-id="x134" data-end="2026-12-09"
         data-kind="survey" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7205,7 +7274,7 @@
       <article class="tk is-direct" data-id="x85" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7237,7 +7306,7 @@
       <article class="tk is-direct" data-id="x49" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7269,7 +7338,7 @@
       <article class="tk" data-id="x03" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7301,7 +7370,7 @@
       <article class="tk" data-id="x06" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7333,7 +7402,7 @@
       <article class="tk is-direct" data-id="x48" data-end="2026-12-09"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7365,7 +7434,7 @@
       <article class="tk" data-id="x02" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7397,7 +7466,7 @@
       <article class="tk is-direct" data-id="x132" data-end="2026-12-10"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7429,7 +7498,7 @@
       <article class="tk is-direct" data-id="x135" data-end="2026-12-10"
         data-kind="vote" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7461,7 +7530,7 @@
       <article class="tk" data-id="x131" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7493,7 +7562,7 @@
       <article class="tk is-direct" data-id="x80" data-end="2026-12-10"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7525,7 +7594,7 @@
       <article class="tk is-direct" data-id="x56" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7557,7 +7626,7 @@
       <article class="tk is-direct" data-id="x83" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7589,7 +7658,7 @@
       <article class="tk is-direct" data-id="x26" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7621,7 +7690,7 @@
       <article class="tk is-direct" data-id="x32" data-end="2026-12-11"
         data-kind="etc" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7653,7 +7722,7 @@
       <article class="tk is-direct" data-id="x111" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7685,7 +7754,7 @@
       <article class="tk" data-id="x115" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7717,7 +7786,7 @@
       <article class="tk is-direct" data-id="x103" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7749,7 +7818,7 @@
       <article class="tk is-direct" data-id="x11" data-end="2026-12-11"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7781,7 +7850,7 @@
       <article class="tk is-direct" data-id="x84" data-end="2026-12-11"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7813,7 +7882,7 @@
       <article class="tk is-direct" data-id="x34" data-end="2026-12-13"
         data-kind="quiz" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="3000" data-url="1"
+        data-dup="0" data-est="3000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7845,7 +7914,7 @@
       <article class="tk is-direct" data-id="x128" data-end="2026-12-13"
         data-kind="vote" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="20000" data-url="1"
+        data-dup="0" data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7877,7 +7946,7 @@
       <article class="tk is-direct" data-id="x39" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7909,7 +7978,7 @@
       <article class="tk is-direct" data-id="x15" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7941,7 +8010,7 @@
       <article class="tk is-direct" data-id="x86" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -7973,7 +8042,7 @@
       <article class="tk is-direct" data-id="x38" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8005,7 +8074,7 @@
       <article class="tk is-direct" data-id="x102" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8037,7 +8106,7 @@
       <article class="tk is-direct" data-id="x107" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8069,7 +8138,7 @@
       <article class="tk is-direct" data-id="x27" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="3000" data-url="0"
+        data-dup="0" data-est="3000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8101,7 +8170,7 @@
       <article class="tk is-direct" data-id="x87" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8133,7 +8202,7 @@
       <article class="tk is-direct" data-id="x105" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8165,7 +8234,7 @@
       <article class="tk is-direct" data-id="x94" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8197,7 +8266,7 @@
       <article class="tk is-direct" data-id="x108" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8229,7 +8298,7 @@
       <article class="tk" data-id="x08" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8261,7 +8330,7 @@
       <article class="tk is-direct" data-id="x78" data-end="2026-12-13"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8293,7 +8362,7 @@
       <article class="tk is-direct" data-id="x106" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8325,7 +8394,7 @@
       <article class="tk is-direct" data-id="x110" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8357,7 +8426,7 @@
       <article class="tk is-direct" data-id="x75" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8389,7 +8458,7 @@
       <article class="tk is-direct" data-id="x81" data-end="2026-12-14"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8421,7 +8490,7 @@
       <article class="tk is-direct" data-id="x37" data-end="2026-12-16"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8453,7 +8522,7 @@
       <article class="tk is-direct" data-id="x17" data-end="2026-12-16"
         data-kind="lottery" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8485,7 +8554,7 @@
       <article class="tk is-direct" data-id="x77" data-end="2026-12-17"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8517,7 +8586,7 @@
       <article class="tk is-direct" data-id="x50" data-end="2026-12-18"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8549,7 +8618,7 @@
       <article class="tk is-direct" data-id="x16" data-end="2026-12-18"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="10000" data-url="1"
+        data-dup="0" data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8581,7 +8650,7 @@
       <article class="tk is-direct" data-id="x104" data-end="2026-12-18"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8613,7 +8682,7 @@
       <article class="tk is-direct" data-id="x19" data-end="2026-12-20"
         data-kind="lottery" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="4500" data-url="1"
+        data-dup="0" data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8645,7 +8714,7 @@
       <article class="tk is-direct" data-id="x36" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8677,7 +8746,7 @@
       <article class="tk is-direct" data-id="x109" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8709,7 +8778,7 @@
       <article class="tk is-direct" data-id="x57" data-end="2026-12-20"
         data-kind="survey" data-big="1"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8741,7 +8810,7 @@
       <article class="tk is-direct" data-id="x35" data-end="2026-12-20"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8773,7 +8842,7 @@
       <article class="tk is-direct" data-id="x79" data-end="2026-12-21"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8805,7 +8874,7 @@
       <article class="tk is-direct" data-id="x95" data-end="2026-12-24"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8837,7 +8906,7 @@
       <article class="tk is-direct" data-id="x62" data-end="2026-12-31"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="1"
+        data-dup="0" data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8869,7 +8938,7 @@
       <article class="tk is-direct" data-id="c10" data-end="2026-12-31"
         data-kind="contest" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="50000" data-url="1"
+        data-dup="0" data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8901,7 +8970,7 @@
       <article class="tk is-direct" data-id="x112" data-end="2027-07-31"
         data-kind="survey" data-big="0"
         data-owner="me" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8933,7 +9002,7 @@
       <article class="tk" data-id="x12" data-end=""
         data-kind="lottery" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="0" data-url="0"
+        data-dup="0" data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8965,7 +9034,7 @@
       <article class="tk" data-id="x04" data-end=""
         data-kind="contest" data-big="0"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="5000" data-url="0"
+        data-dup="0" data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -8997,7 +9066,7 @@
       <article class="tk" data-id="x13" data-end=""
         data-kind="lottery" data-big="1"
         data-owner="hp" data-who="" data-res="skip"
-        data-est="10000" data-url="0"
+        data-dup="0" data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
         data-win-amt="">
@@ -9101,10 +9170,22 @@
     </div>
     </section>
 
+    <section id="panelDup" hidden aria-label="중복 신청">
+      <div class="dup-intro">
+        <span class="dup-intro-k">🔁 중복 신청 12건</span>
+        저스틴 피클이 보고한 응모 중 <b>근이님이 이미 응모한 이벤트</b>와 겹친 건만 모았어요.
+        같은 이벤트에 두 사람이 각각 응모한 것이라, 중복 당첨을 막는 이벤트는 발표 안내를 확인하세요.
+      </div>
+      <div class="dup-sum" id="dupSum"></div>
+      <div class="dup-list" id="dupList"></div>
+      <div class="rev-empty" id="dupEmpty" hidden></div>
+      <p class="dup-legend">🎉 당첨 · ✕ 미당첨을 누르면 응모 현황·수익에 같이 반영돼요. 발표일이 지난 건은 '발표 지남'으로 남아 결과를 확인할 수 있어요.<br>저스틴 응모 건은 근이님 수익 합계에 넣지 않고 따로 셉니다.</p>
+    </section>
+
     <footer>
       <p class="foot-note"><strong>💡 매일 오전 10:00 · 10:10</strong> 스레드에서 본인인증·사진인증 없는 공공기관 설문·퀴즈를 찾아 자동 응모하고, 공모전 1건도 함께 진행해요. 보안문자·로그인·실물 주소가 필요한 건만 <strong>내가 할 일</strong>로 남겨 둡니다.</p>
       <p class="foot-note dim">정렬: ① 내가 할 일 → ② 선착순·전원 → ③ 알짜 → ④ 추첨, 같은 순위는 마감 빠른 순. 완료 건은 이 페이지에서 빼고 <strong>응모완료</strong> 탭에만 두며, 패스 건은 목록에서 숨깁니다.</p>
-      <p class="foot-note">🤝 <strong>저스틴(@justin6203)</strong> 피클이 공유한 응모 건은 카드 맨 앞에 <strong>저스틴 응모</strong> 배지를 달고, 근이님 당첨 수익·발표대기 집계에서는 빼고 따로 셉니다. 진행 중인 건이 마무리되면 보내 준 내용 그대로 이어서 담을게요.</p>
+      <p class="foot-note">🤝 <strong>저스틴(@justin6203)</strong> 피클이 공유한 응모 건은 카드 맨 앞에 <strong>저스틴 응모</strong> 배지를 달고, 근이님 당첨 수익·발표대기 집계에서는 빼고 따로 셉니다. 근이님이 이미 응모한 이벤트와 겹치는 건은 <strong>🔁 중복 신청</strong> 탭에 모아 발표일·당첨 여부까지 같이 추적해요.</p>
       <div class="foot-acts">
         <button class="act js-refresh" type="button">🔄 현황 새로고침</button>
         <button class="act js-run" type="button">⚡ 바로 실행</button>
@@ -9121,6 +9202,7 @@
   <script>
 (function(){
   var OFFICE = true;
+  var DUP = [{"jid": "x146", "title": "2026 고객만족도 조사", "org": "강원문화재단", "prize": "커피 쿠폰", "kind": "설문", "end": "2026-12-08", "found": "2026-12-08", "announce": "2026-12-11", "announceTo": "", "announceNote": "", "orig": [{"id": "x101", "title": "2026 고객만족도 조사(외부)", "org": "강원문화재단", "prize": "커피 쿠폰 100명", "end": "2026-12-08", "found": "2026-12-07", "url": "https://forms.gle/YoSjWPHdbXJTMw3k6", "res": "done", "win": 0, "announce": "2026-12-11"}]}, {"jid": "x141", "title": "2026 홍보 만족도 조사", "org": "축산물품질평가원", "prize": "투썸플레이스 5천원권", "kind": "설문", "end": "", "found": "2026-12-08", "announce": "2026-12-11", "announceTo": "", "announceNote": "", "orig": [{"id": "s57", "title": "축산물품질평가원 홍보 만족도", "org": "축산물품질평가원", "prize": "투썸 5,000원", "end": "2026-12-10", "found": "2026-12-04", "url": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE", "res": "done", "win": 0, "announce": "2026-12-11"}]}, {"jid": "x142", "title": "대표홈페이지 서비스 만족도 조사", "org": "국립환경과학원", "prize": "기프티콘", "kind": "설문", "end": "", "found": "2026-12-08", "announce": "2026-12-14", "announceTo": "2026-12-20", "announceNote": "기간 내 발표", "orig": [{"id": "x64", "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사", "org": "국립환경과학원", "prize": "기프티콘", "end": "2026-12-13", "found": "2026-12-06", "url": "https://form.naver.com/response/AzVRgpv7cus", "res": "done", "win": 0, "announce": "2026-12-14"}]}, {"jid": "x149", "title": "2026 소통채널 만족도 조사", "org": "국무총리실", "prize": "네이버페이 포인트 1만원권", "kind": "설문", "end": "2026-12-13", "found": "2026-12-08", "announce": "2026-12-15", "announceTo": "", "announceNote": "개별 안내", "orig": [{"id": "s62", "title": "2026 소통채널(SNS) 만족도 조사", "org": "국무총리실", "prize": "네이버페이 1만원", "end": "2026-12-13", "found": "2026-12-05", "url": "https://form.naver.com/response/AOMyFsxvyFC", "res": "done", "win": 0, "announce": "2026-12-15"}]}, {"jid": "x151", "title": "국민 제안 캠페인 건강 궁금증 톡(Talk)", "org": "질병관리청·국가건강정보포털", "prize": "모바일 커피 쿠폰 2만원권", "kind": "설문", "end": "2026-12-09", "found": "2026-12-08", "announce": "2026-12-16", "announceTo": "", "announceNote": "개별 안내·블로그", "orig": [{"id": "s46", "title": "질병관리청 「건강 궁금증 톡」", "org": "질병관리청", "prize": "모바일 커피 2만원", "end": "2026-12-09", "found": "2026-12-02", "url": "https://form.naver.com/response/A9ez79gXKd2", "res": "done", "win": 0, "announce": "2026-12-16"}]}, {"jid": "x137", "title": "2026 쌀력고사 듣기평가 이벤트", "org": "한국쌀산업연합회", "prize": "네이버페이 포인트 5천원권", "kind": "퀴즈", "end": "", "found": "2026-12-08", "announce": "2026-12-17", "announceTo": "", "announceNote": "개별 발송", "orig": [{"id": "s61", "title": "2026 쌀력고사 듣기평가", "org": "사단법인 한국쌀산업연합회", "prize": "네이버페이 5,000원", "end": "2026-12-14", "found": "2026-12-05", "url": "https://vo.la/qCeD78L", "res": "done", "win": 0, "announce": "2026-12-17"}]}, {"jid": "x150", "title": "2026 정부 디지털 소통 활동 온라인 평가", "org": "문화체육관광부 국민소통실", "prize": "디지털 온누리상품권 3만원 50명·커피 교환권 450명", "kind": "설문", "end": "2026-12-13", "found": "2026-12-08", "announce": "2026-12-17", "announceTo": "", "announceNote": "경품 지급 12/23", "orig": [{"id": "s92", "title": "2026 정부 SNS 디지털 소통 활동 온라인 평가", "org": "문화체육관광부 국민소통실", "prize": "디지털 온누리상품권 3만원 50명 + 커피 450명", "end": "2026-12-13", "found": "2026-12-06", "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform", "res": "done", "win": 0, "announce": "2026-12-17"}]}, {"jid": "x139", "title": "[식품이력퀴즈] 이력제품 찾아보자!", "org": "식품안전정보원", "prize": "아이스 아메리카노 모바일 쿠폰", "kind": "퀴즈", "end": "", "found": "2026-12-08", "announce": "2026-12-18", "announceTo": "", "announceNote": "개별 연락", "orig": [{"id": "s52", "title": "식품이력퀴즈 「이력제품 찾아보자!」", "org": "식품의약품안전처", "prize": "아이스아메리카노", "end": "2026-12-14", "found": "2026-12-04", "url": "https://form.naver.com/response/HrPu3fyxJx1", "res": "done", "win": 0, "announce": "2026-12-18"}]}, {"jid": "x143", "title": "고객 만족도조사", "org": "울산문화관광재단", "prize": "투썸플레이스 5천원권", "kind": "설문", "end": "2026-12-13", "found": "2026-12-08", "announce": "2026-12-18", "announceTo": "", "announceNote": "", "orig": [{"id": "s93", "title": "2026 고객 만족도조사", "org": "울산문화관광재단", "prize": "커피 5천원 200명", "end": "2026-12-13", "found": "2026-12-06", "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1", "res": "done", "win": 0, "announce": "2026-12-18"}]}, {"jid": "x144", "title": "대표 명품 수산물 선정 설문조사", "org": "통영시", "prize": "스타벅스 5천원권", "kind": "설문", "end": "", "found": "2026-12-08", "announce": "2026-12-23", "announceTo": "", "announceNote": "누리집 게시·개별 문자", "orig": [{"id": "s65", "title": "통영 대표 명품 수산물 선정 설문", "org": "통영시", "prize": "스타벅스 5,000원 교환권", "end": "2026-12-10", "found": "2026-12-05", "url": "https://form.naver.com/response/JNGZ0eABOxH", "res": "done", "win": 0, "announce": "2026-12-23"}]}, {"jid": "x145", "title": "국민연금공단 웹진 206호 OX 퀴즈 및 초성 퀴즈", "org": "국민연금공단", "prize": "편의점 1만원권 15명·커피 쿠폰 15명", "kind": "퀴즈", "end": "", "found": "2026-12-08", "announce": "2026-12-31", "announceTo": "", "announceNote": "웹진 이벤트끼리 중복 당첨 불가", "orig": [{"id": "s87", "title": "<내 곁에 국민연금> 2026 하반기호 초성 퀴즈", "org": "국민연금공단", "prize": "커피 기프티콘", "end": "2026-12-25", "found": "2026-12-05", "url": "https://www.npswebzine.kr/html/vol206/event-02.php", "res": "done", "win": 0, "announce": "2026-12-31"}, {"id": "s88", "title": "<내 곁에 국민연금> 2026 하반기호 OX 퀴즈", "org": "국민연금공단", "prize": "편의점 기프티콘 1만원", "end": "2026-12-25", "found": "2026-12-05", "url": "https://form.naver.com/response/GPydxAZDVPH", "res": "done", "win": 0, "announce": "2026-12-31"}]}, {"jid": "x147", "title": "SNS 채널 만족도 조사", "org": "경기아트센터", "prize": "굽네치킨 5명·메가커피 195명", "kind": "설문", "end": "2026-12-09", "found": "2026-12-08", "announce": "", "announceTo": "", "announceNote": "발표일 미확인", "orig": [{"id": "s25", "title": "경기아트센터 SNS 만족도", "org": "경기아트센터", "prize": "굽네치킨 5명 / 메가커피 195명", "end": "2026-12-09", "found": "2026-12-02", "url": "", "res": "done", "win": 0, "announce": ""}]}];
   var cards = [].slice.call(document.querySelectorAll('.tk'));
   var list = document.getElementById('list');
   var empty = document.getElementById('empty');
@@ -9425,6 +9507,121 @@
     }
   }
 
+  /* ── 🔁 중복 신청 ── */
+  function escp(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function mdOf(d){ return d ? d.slice(5, 7) + '/' + d.slice(8, 10) : ''; }
+  function mdWd(d){
+    if (!d) return '';
+    return mdOf(d) + '(' + WD[new Date(d + 'T00:00:00').getDay()] + ')';
+  }
+  function annText(g){
+    if (!g.announce) return '미확인';
+    if (g.announceTo && g.announceTo !== g.announce) return mdOf(g.announce) + '~' + mdOf(g.announceTo);
+    return mdWd(g.announce);
+  }
+  var DUP_LABEL = { win:'당첨 🎉', lose:'미당첨', wait:'발표 대기', past:'발표 지남', skip:'패스', new:'응모 전' };
+
+  function dupSide(id, who, res, baseWin, ann){
+    var w = ls('win_' + id);
+    var st;
+    if (w === '1' || (w === null && baseWin === 1)) st = 'win';
+    else if (ls('lose_' + id) === '1') st = 'lose';
+    else if (res === 'skip') st = 'skip';
+    else if (res === 'done' || res === 'direct') st = (ann && ann < TODAY) ? 'past' : 'wait';
+    else st = 'new';
+    return { st: st, id: id, who: who };
+  }
+
+  function sideHtml(s, metaHtml, linkHtml, baseWin){
+    var onW = s.st === 'win' ? ' on-win' : '';
+    var onL = s.st === 'lose' ? ' on-lose' : '';
+    return '<div class="dside" data-side="' + escp(s.id) + '">' +
+      '<span class="dwho ' + (s.who === '근이' ? 'me' : 'jp') + '">' + escp(s.who) + '</span>' +
+      '<span class="pill pill-' + s.st + '">' + DUP_LABEL[s.st] + '</span>' +
+      metaHtml + linkHtml +
+      '<button class="dbtn' + onW + '" type="button" data-id="' + escp(s.id) + '" data-w="win" data-base="' + (baseWin ? 1 : 0) + '" aria-label="' + escp(s.who) + ' 응모 당첨으로 표시">🎉</button>' +
+      '<button class="dbtn' + onL + '" type="button" data-id="' + escp(s.id) + '" data-w="lose" aria-label="' + escp(s.who) + ' 응모 미당첨으로 표시">✕</button>' +
+    '</div>';
+  }
+
+  function renderDup(){
+    var host = document.getElementById('dupList');
+    if (!host) return;
+    var rows = (typeof DUP === 'undefined' || !DUP) ? [] : DUP;
+    var nWin = 0, nWait = 0, nLose = 0, nextAnn = null;
+
+    var html = rows.map(function(g){
+      var states = [], sides = [];
+      g.orig.forEach(function(o){
+        var s = dupSide(o.id, '근이', o.res, o.win, o.announce);
+        states.push(s.st);
+        var meta = '<span class="dmeta">보드 ' + (mdOf(o.found) || '—') + '</span>';
+        var link = o.url
+          ? '<a class="dlink" href="' + escp(o.url) + '" target="_blank" rel="noopener noreferrer">링크 ↗</a>'
+          : '<span class="dlink none">링크 없음</span>';
+        if (g.orig.length > 1) link += '<span class="dsub">' + escp(o.title) + '</span>';
+        sides.push(sideHtml(s, meta, link, o.win));
+      });
+      var js = dupSide(g.jid, '저스틴', 'done', 0, g.announceTo || g.announce);
+      states.push(js.st);
+      sides.push(sideHtml(js, '<span class="dmeta">보고 ' + (mdOf(g.found) || '—') + '</span>',
+        '<span class="dlink none">링크 없음</span>', 0));
+
+      var anyWin = states.indexOf('win') >= 0;
+      var allLose = states.every(function(x){ return x === 'lose' || x === 'skip'; });
+      if (anyWin) nWin++; else if (allLose) nLose++; else nWait++;
+
+      var dday = '', dcls = 'dupc-dday';
+      if (anyWin){ dday = '당첨'; dcls += ' win'; }
+      else if (g.announce){
+        var dl = daysLeft(g.announce);
+        if (dl === null) dday = '';
+        else if (dl > 0){ dday = 'D-' + dl; if (dl <= 3) dcls += ' hot'; }
+        else if (dl === 0){ dday = '오늘 발표'; dcls += ' hot'; }
+        else dday = '발표 지남';
+      }
+      if (!nextAnn && !anyWin && g.announce && g.announce >= TODAY) nextAnn = g.announce;
+
+      return '<article class="dupc' + (anyWin ? ' is-win' : '') + '" data-jid="' + escp(g.jid) + '">' +
+        '<div class="dupc-top">' +
+          '<span class="dupc-badge">🔁 중복</span>' +
+          '<span class="dupc-kind">' + escp(g.kind) + '</span>' +
+          '<span class="' + dcls + '">' + escp(dday) + '</span>' +
+        '</div>' +
+        '<h3 class="dupc-title">' + escp(g.title) + '</h3>' +
+        '<p class="dupc-org">' + escp(g.org) + '</p>' +
+        '<div class="dupc-facts">' +
+          '<span><b>경품</b>' + escp(g.prize || '—') + '</span>' +
+          '<span><b>발표</b>' + escp(annText(g)) + '</span>' +
+          '<span><b>마감</b>' + escp(g.end ? mdOf(g.end) : '미기재') + '</span>' +
+        '</div>' +
+        (g.announceNote ? '<p class="dupc-note">' + escp(g.announceNote) + '</p>' : '') +
+        '<div class="dupc-sides">' + sides.join('') + '</div>' +
+      '</article>';
+    }).join('');
+
+    host.innerHTML = html;
+    host.hidden = rows.length === 0;
+    var empty = document.getElementById('dupEmpty');
+    if (empty){
+      empty.hidden = rows.length > 0;
+      empty.innerHTML = '<b>중복 신청 건이 없어요</b>저스틴 피클이 보고한 응모 중 근이님이 이미 응모한 이벤트와 겹치는 건이 생기면<br>여기에 자동으로 모아 발표일까지 같이 추적해요.';
+    }
+    var sum = document.getElementById('dupSum');
+    if (sum){
+      sum.innerHTML =
+        '<div class="dup-cell c-dup"><span class="dup-k">중복 신청</span><span class="dup-v">' + rows.length + '<small>건</small></span><span class="dup-sub">저스틴 × 근이 같은 이벤트</span></div>' +
+        '<div class="dup-cell c-wait"><span class="dup-k">발표 대기</span><span class="dup-v">' + nWait + '<small>건</small></span><span class="dup-sub">' + (nextAnn ? '다음 발표 ' + mdWd(nextAnn) : '발표일 미확인') + '</span></div>' +
+        '<div class="dup-cell c-win"><span class="dup-k">당첨</span><span class="dup-v">' + nWin + '<small>건</small></span><span class="dup-sub">미당첨 ' + nLose + '건</span></div>';
+    }
+    var tn = document.getElementById('dupTabN');
+    if (tn) tn.textContent = rows.length;
+  }
+
   function switchView(v){
     S.view = v;
     S.keep = null;
@@ -9437,6 +9634,8 @@
     document.getElementById('panelApply').hidden = v !== 'apply';
     document.getElementById('panelMoney').hidden = v !== 'money';
     document.getElementById('panelRoutine').hidden = v !== 'routine';
+    var pd = document.getElementById('panelDup');
+    if (pd) pd.hidden = v !== 'dup';
   }
 
   function refresh(){
@@ -9466,6 +9665,7 @@
     var rev = revenue();
     renderHero(rev);
     renderRev(rev);
+    renderDup();
 
     var shown = 0;
     cards.forEach(function(c){
@@ -9650,6 +9850,29 @@
   }
   /*@office-end*/
 
+  /* 🔁 중복 신청 탭 — 당첨/미당첨 기록(응모 현황 카드와 같은 저장값을 씀) */
+  var dupList = document.getElementById('dupList');
+  if (dupList) dupList.addEventListener('click', function(e){
+    var b = e.target.closest('.dbtn');
+    if (!b) return;
+    var id = b.getAttribute('data-id');
+    var w = b.getAttribute('data-w');
+    var cur = ls('win_' + id);
+    var baseWin = b.getAttribute('data-base') === '1';
+    if (w === 'win'){
+      if (cur === '1' || (cur === null && baseWin)){
+        setk('win_' + id, '0'); say('당첨 기록을 취소했어요');
+      } else {
+        setk('win_' + id, '1'); setk('win_date_' + id, TODAY); setk('lose_' + id, null);
+        say('당첨 기록 완료 🎉');
+      }
+    } else {
+      if (ls('lose_' + id) === '1'){ setk('lose_' + id, null); say('미당첨 표시를 취소했어요'); }
+      else { setk('lose_' + id, '1'); setk('win_' + id, '0'); say('미당첨으로 기록했어요'); }
+    }
+    refresh();
+  });
+
   /* header date line */
   (function(){
     var d = new Date();
@@ -9659,7 +9882,7 @@
   })();
 
   var savedView = ss('apptech.view');
-  switchView(savedView === 'money' || savedView === 'routine' ? savedView : 'apply');
+  switchView(savedView === 'money' || savedView === 'routine' || savedView === 'dup' ? savedView : 'apply');
   refresh();
 })();
   </script>
