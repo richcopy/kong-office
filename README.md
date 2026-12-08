@@ -2,7 +2,7 @@
 
 근이님 전용 업무 대시보드 — **https://richcopy.github.io/kong-office/**
 
-이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 2027년 1월 모집 일정과 보라 추적 링크,
+이맛쇼 6개 채널·꿀템저장소 발행 현황, 쿠팡 파트너스·토스쇼핑 쉐어링크 실적, 쇼다마 2027년 1월 모집 일정과 보라 추적 링크,
 유튜브·애드센스 수익, 디지털 상품, 고정비·주요 일정을 한 화면에 모은 정적 페이지입니다.
 아이소메트릭 '콩이 비서실' 방은 SVG로 직접 그렸고, 방을 누르면 콩이가 한마디 합니다.
 
@@ -75,5 +75,6 @@ JSON(`title`·`body`·`tags`·`comment`·`images`·`zip`)만 새 원고와 이�
 - 채널: `channels` (오늘 글 링크 + 채널 홈)
 - 모집: `recruits.items` (날짜 `YYYY-MM-DD`, D-day는 브라우저에서 계산)
 - 수익: `revenue.youtube` / `revenue.adsense`
+- 제휴 실적: `partners.coupang`(쿠팡 파트너스) / `partners.toss`(토스쇼핑 쉐어링크) — `clicks`·`orders`·`amount`·`revenue` 누적, 최근 일별 확정은 `days`, 정산 대기·지급 이력은 `pending`·`history`, 지표 이름은 `labels`(구매/판매, 구매금액/실결제, 수익/예상 수익)
 - 고정비: `costs`, 일정: `agenda`
 - 콩이 멘트: `kong_lines` (탭할 때 순환)

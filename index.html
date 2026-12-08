@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>콩이 비서실 · 근이님 업무 대시보드</title>
-<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쇼다마 2027년 1월 모집, 유튜브·애드센스·애드포스트 수익과 일정을 한 화면에.">
+<meta name="description" content="이맛쇼 6개 채널·꿀템저장소 발행 현황, 쿠팡 파트너스·토스 쇼핑 실적, 쇼다마 2027년 1월 모집, 유튜브·애드센스·애드포스트 수익과 일정을 한 화면에.">
 <meta name="theme-color" content="#16233a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="콩이 비서실">
@@ -228,6 +228,33 @@
   .gg-links{display:flex;gap:6px;margin-top:7px;flex-wrap:wrap}
   .gg-links a{font-size:11.5px;font-weight:600;color:#7a6a55;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
   .gg-talk{font-size:12px;color:var(--muted)}
+
+  /* ── 제휴 실적 ── */
+  .grid-pt{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+  .pt{display:flex;flex-direction:column;padding:17px 18px 15px}
+  .pt-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .pt-h b{font-size:14px;letter-spacing:-.02em}
+  .pt-h span{font-size:11.5px;color:var(--muted)}
+  .pt-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:11px}
+  .pt-cell{background:var(--card-2);border:1px solid var(--line-2);border-radius:12px;padding:9px 3px;text-align:center;min-width:0}
+  .pt-cell .k{display:block;font-size:10.5px;color:var(--muted);line-height:1.35;min-height:15px}
+  .pt-cell .v{display:block;margin-top:2px;font-size:19px;font-weight:800;letter-spacing:-.035em;font-variant-numeric:tabular-nums;line-height:1.2}
+  .pt-cell .v small{font-size:11px;font-weight:600;color:var(--muted);margin-left:1px;letter-spacing:0}
+  .pt-cell.z .v{color:#a39684}
+  .pt-cell.hi{background:var(--accent-soft);border-color:#eed6c4}
+  .pt-cell.hi .v{color:var(--accent-2)}
+  .pt-days{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px dashed var(--line-2);display:grid;gap:3px}
+  .pt-day{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:12px}
+  .pt-day .d{color:var(--muted);white-space:nowrap}
+  .pt-day .n{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2);text-align:right}
+  .pt-day .n.z{color:#a89b8a;font-weight:600}
+  .pt-pend{display:flex;gap:7px;align-items:flex-start;margin-top:9px;padding:9px 10px;border:1px solid var(--line-2);border-radius:11px;background:#fdf9f1}
+  .pt-pend .tag{flex:0 0 auto;font-size:10.5px;font-weight:700;color:#7d5416;background:var(--gold-soft);border:1px solid #e8d3a6;border-radius:999px;padding:1px 7px;margin-top:1px;white-space:nowrap}
+  .pt-pend .tx{font-size:11.5px;color:var(--ink-2);line-height:1.5}
+  .pt-pend .when{display:block;color:var(--muted);font-size:11px;margin-top:1px}
+  .pt-foot{margin:auto 0 0;padding-top:9px;font-size:11px;color:var(--muted);line-height:1.55}
+  @media (max-width:900px){ .grid-pt{grid-template-columns:1fr} }
+  @media (max-width:430px){ .pt-4{grid-template-columns:repeat(2,minmax(0,1fr))} }
 
   /* ── 채널 ── */
   .grid-ch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -843,6 +870,7 @@
     <a class="note" href="https://adpost.naver.com/" target="_blank" rel="noopener">💰 애드포스트</a>
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
+    <a href="#partners">제휴 실적</a>
     <a href="#channels">채널</a>
     <a href="#recruit">1월 모집</a>
     <a href="#tracking">추적 링크</a>
@@ -888,6 +916,16 @@
       <a class="more" href="https://www.instagram.com/ggultem_pickbox" target="_blank" rel="noopener">계정 열기 →</a>
     </div>
     <div class="card gg" id="ggList"></div>
+  </section>
+
+  <!-- 제휴 실적 -->
+  <section id="partners" class="reveal">
+    <div class="sec-head">
+      <h2>쿠팡 파트너스 · 토스 쇼핑 실적</h2>
+      <span class="cnt" id="ptNote"></span>
+      <a class="more" href="https://partners.coupang.com/" target="_blank" rel="noopener">파트너스 열기 →</a>
+    </div>
+    <div class="grid-pt" id="ptGrid"></div>
   </section>
 
   <!-- 채널 -->
@@ -1265,6 +1303,47 @@
           (links ? '<div class="gg-links">' + links + '</div>' : '<div class="gg-talk">발행하면 링크가 붙어요</div>') +
           '</div>';
         gl.appendChild(box);
+      });
+    }
+
+    /* 제휴 실적 (쿠팡 파트너스 · 토스 쇼핑) */
+    var pt = d.partners;
+    if (pt){
+      var n0 = function(v){ return Number(v || 0).toLocaleString('ko-KR'); };
+      $('#ptNote').textContent = pt.note || '';
+      var ptg = $('#ptGrid');
+      ptg.innerHTML = '';
+      [pt.coupang, pt.toss].forEach(function(p){
+        if (!p) return;
+        var L = p.labels || {};
+        var oLbl = L.orders || '구매', aLbl = L.amount || '구매금액', rLbl = L.revenue || '수익';
+        var cell = function(label, val, unit, cls){
+          return '<div class="pt-cell' + cls + '"><span class="k">' + esc(label) + '</span>' +
+            '<span class="v num">' + n0(val) + '<small>' + unit + '</small></span></div>';
+        };
+        var cells =
+          cell('클릭', p.clicks, '', Number(p.clicks) ? '' : ' z') +
+          cell(oLbl, p.orders, '건', Number(p.orders) ? '' : ' z') +
+          cell(aLbl, p.amount, '원', Number(p.amount) ? '' : ' z') +
+          cell(rLbl, p.revenue, '원', Number(p.revenue) ? ' hi' : ' z');
+        var days = '';
+        if (p.days && p.days.length){
+          days = '<ul class="pt-days">' + p.days.map(function(x){
+            var zero = !Number(x.clicks) && !Number(x.orders) && !Number(x.revenue);
+            return '<li class="pt-day"><span class="d">' + esc(x.label) + '</span>' +
+              '<span class="n num' + (zero ? ' z' : '') + '">클릭 ' + n0(x.clicks) + ' · ' + esc(oLbl) + ' ' + n0(x.orders) + ' · ' + won(x.revenue || 0) + '</span></li>';
+          }).join('') + '</ul>';
+        }
+        var pend = '';
+        if (p.pending){
+          pend = '<div class="pt-pend"><span class="tag">' + esc(p.pending.tag || '') + '</span><span class="tx">' + esc(p.pending.text) +
+            (p.pending.when ? '<span class="when">' + esc(p.pending.when) + '</span>' : '') + '</span></div>';
+        }
+        var pcard = el('div', 'card pt',
+          '<div class="pt-h"><b>' + esc(p.name) + '</b><span>' + esc(p.period || '') + '</span></div>' +
+          '<div class="pt-4">' + cells + '</div>' + days + pend +
+          (p.history ? '<p class="pt-foot">' + esc(p.history) + '</p>' : ''));
+        ptg.appendChild(pcard);
       });
     }
 
