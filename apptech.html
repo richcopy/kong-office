@@ -14,6 +14,7 @@
     --gold:#b98a35; --gold-soft:#f8eed6;
     --pine:#2f5d46; --pine-soft:#e8f0e8;
     --berry:#b8423c; --berry-soft:#fbe9e5;
+    --plum:#6f5aa8; --plum-soft:#eee9f9;
     --shadow:0 1px 2px rgba(74,55,30,.05), 0 12px 30px -20px rgba(74,55,30,.45);
   }
   @media (prefers-color-scheme: dark){
@@ -25,6 +26,7 @@
       --gold:#e0b158; --gold-soft:#2e2718;
       --pine:#7fc7a6; --pine-soft:#1b2b24;
       --berry:#f08a7e; --berry-soft:#33201d;
+      --plum:#b9a6e6; --plum-soft:#272136;
       --shadow:0 1px 2px rgba(0,0,0,.35);
     }
   }
@@ -89,6 +91,7 @@
   .record b{color:var(--ink); font-weight:700}
   .record .sep{color:var(--line)}
   .record .win b{color:var(--pine)}
+  .record .own b{color:var(--plum)}
 
   /* date dropdown */
   .datebar{position:relative; margin-bottom:10px}
@@ -222,6 +225,7 @@
   .tag-big{background:var(--gold-soft); color:var(--gold)}
   .tag-fast{background:var(--pine-soft); color:var(--pine)}
   .tag-contest{background:var(--berry-soft); color:var(--berry)}
+  .tag-owner{background:var(--plum-soft); color:var(--plum)}
   .tk-title{margin:0; font-size:15px; font-weight:800; line-height:1.32; letter-spacing:-.01em}
   .tk-org{margin:0; font-size:11.5px; color:var(--muted)}
   .tk-prize{margin:2px 0 0; font-size:13.5px; font-weight:700; color:var(--ink-2); line-height:1.35}
@@ -446,7 +450,7 @@
           <button class="bigbtn js-refresh" type="button">🔄 현황 새로고침</button>
           <button class="bigbtn run js-run" type="button">⚡ 오늘 설문·공모전 바로 실행</button>
         </div>
-        <span class="stamp">자료 기준 12/08 10:24 · 이벤트 251건 · 매일 10:00 자동 갱신</span>
+        <span class="stamp">자료 기준 12/08 16:34 · 이벤트 260건 · 매일 10:00 자동 갱신</span>
       </div>
     </section>
 
@@ -483,6 +487,8 @@
           <span class="win">당첨 <b id="recWin">0건</b></span>
           <span class="sep">·</span>
           <span>수익 <b id="recRev">0원</b></span>
+          <span class="sep">·</span>
+          <span class="own">저스틴 몫 <b id="recOwner">9건</b></span>
         </div>
       </section>
 
@@ -510,7 +516,7 @@
       <main class="list" id="list">
       <article class="tk is-direct" data-id="x22" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="2000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -542,7 +548,7 @@
       </article>
       <article class="tk is-direct" data-id="x23" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -574,7 +580,7 @@
       </article>
       <article class="tk is-direct" data-id="x41" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -606,7 +612,7 @@
       </article>
       <article class="tk is-direct" data-id="x42" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -638,7 +644,7 @@
       </article>
       <article class="tk is-direct" data-id="x60" data-end="2026-12-07"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -670,7 +676,7 @@
       </article>
       <article class="tk is-direct" data-id="x29" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -702,7 +708,7 @@
       </article>
       <article class="tk is-direct" data-id="x25" data-end="2026-12-10"
         data-kind="vote" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -734,7 +740,7 @@
       </article>
       <article class="tk is-direct" data-id="x40" data-end="2026-12-10"
         data-kind="etc" data-big="1"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -766,7 +772,7 @@
       </article>
       <article class="tk is-direct" data-id="x68" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -798,7 +804,7 @@
       </article>
       <article class="tk is-direct" data-id="c13" data-end="2026-12-13"
         data-kind="contest" data-big="1"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -814,7 +820,7 @@
           <p class="tk-prize"><span class="pr-label">경품</span>상장 4매 · 총 120만원 상당 부상품<span class="pr-cap">4명</span></p>
           <p class="tk-meta"><span>마감 2026-12-13</span><span>발굴 12/08</span></p>
           
-          <p class="tk-note">「돌아올 곳을 먼저 칠한다 — 귀환선 3색 표지」 제안서 초안 완성(12/08) · 서식 4종에 자필서명 후 접수 필요 · 발표 12/18 · documents/2026-12-08-공모전-해양경찰청-CAPTED/</p>
+          <p class="tk-note">「돌아올 곳을 먼저 칠한다 — 귀환선 3색 표지」 12/08 12:44 이메일 접수 완료 (jinjin0525@naver.com · 서식1 참가신청서·서식2 작품설명서·A1 작품이미지 3종 첨부, 메시지 1a253bff687db852) · 발표 12/18 · documents/2026-12-08-공모전-해양경찰청-CAPTED/</p>
           
           <div class="tk-linkrow"><a class="go" href="https://linkareer.com/activity/365109" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">↗</span></a><input class="urlbox" type="text" readonly value="https://linkareer.com/activity/365109" aria-label="2026 CAPTED 연안안전 아이디어 공모전 참여 링크" spellcheck="false" /></div>
           <div class="tk-acts">
@@ -830,7 +836,7 @@
       </article>
       <article class="tk is-direct" data-id="x97" data-end="2026-12-13"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -862,7 +868,7 @@
       </article>
       <article class="tk is-direct" data-id="x113" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -894,7 +900,7 @@
       </article>
       <article class="tk is-direct" data-id="x20" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -926,7 +932,7 @@
       </article>
       <article class="tk is-direct" data-id="x69" data-end="2026-12-16"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -958,7 +964,7 @@
       </article>
       <article class="tk is-direct" data-id="x18" data-end="2026-12-25"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="direct"
+        data-owner="me" data-who="" data-res="direct"
         data-est="3000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -990,7 +996,7 @@
       </article>
       <article class="tk is-done" data-id="s16" data-end="2026-12-02"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1022,7 +1028,7 @@
       </article>
       <article class="tk is-done" data-id="s15" data-end="2026-12-02"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1054,7 +1060,7 @@
       </article>
       <article class="tk is-done" data-id="s14" data-end="2026-12-02"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1086,7 +1092,7 @@
       </article>
       <article class="tk is-done" data-id="s01" data-end="2026-12-03"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="60000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1118,7 +1124,7 @@
       </article>
       <article class="tk is-done" data-id="s50" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1150,7 +1156,7 @@
       </article>
       <article class="tk is-done" data-id="s20" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1182,7 +1188,7 @@
       </article>
       <article class="tk is-done" data-id="s04" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1214,7 +1220,7 @@
       </article>
       <article class="tk is-done" data-id="s19" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1246,7 +1252,7 @@
       </article>
       <article class="tk is-done" data-id="s18" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1278,7 +1284,7 @@
       </article>
       <article class="tk is-done" data-id="s17" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1310,7 +1316,7 @@
       </article>
       <article class="tk is-done" data-id="s45" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1342,7 +1348,7 @@
       </article>
       <article class="tk is-done" data-id="s21" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1374,7 +1380,7 @@
       </article>
       <article class="tk is-done" data-id="x52" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1406,7 +1412,7 @@
       </article>
       <article class="tk is-done" data-id="c09" data-end="2026-12-06"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1438,7 +1444,7 @@
       </article>
       <article class="tk is-done" data-id="x51" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1470,7 +1476,7 @@
       </article>
       <article class="tk is-done" data-id="s67" data-end="2026-12-06"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1502,7 +1508,7 @@
       </article>
       <article class="tk is-done" data-id="x72" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1534,7 +1540,7 @@
       </article>
       <article class="tk is-done" data-id="s82" data-end="2026-12-06"
         data-kind="vote" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1566,7 +1572,7 @@
       </article>
       <article class="tk is-done" data-id="s71" data-end="2026-12-06"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1598,7 +1604,7 @@
       </article>
       <article class="tk is-done" data-id="s06" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="50000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1630,7 +1636,7 @@
       </article>
       <article class="tk is-done" data-id="s09" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1662,7 +1668,7 @@
       </article>
       <article class="tk is-done" data-id="s81" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1694,7 +1700,7 @@
       </article>
       <article class="tk is-done" data-id="s23" data-end="2026-12-06"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1726,7 +1732,7 @@
       </article>
       <article class="tk is-done" data-id="x53" data-end="2026-12-06"
         data-kind="quiz" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1758,7 +1764,7 @@
       </article>
       <article class="tk is-done" data-id="s48" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1790,7 +1796,7 @@
       </article>
       <article class="tk is-done" data-id="c01" data-end="2026-12-06"
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1822,7 +1828,7 @@
       </article>
       <article class="tk is-done" data-id="s05" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1854,7 +1860,7 @@
       </article>
       <article class="tk is-done" data-id="s73" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1886,7 +1892,7 @@
       </article>
       <article class="tk is-done" data-id="x28" data-end="2026-12-06"
         data-kind="vote" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1918,7 +1924,7 @@
       </article>
       <article class="tk is-done" data-id="s91" data-end="2026-12-06"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -1950,7 +1956,7 @@
       </article>
       <article class="tk is-done" data-id="s22" data-end="2026-12-06"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -1982,7 +1988,7 @@
       </article>
       <article class="tk is-done" data-id="x121" data-end="2026-12-07"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2014,7 +2020,7 @@
       </article>
       <article class="tk is-done" data-id="s99" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2046,7 +2052,7 @@
       </article>
       <article class="tk is-done" data-id="s95" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2078,7 +2084,7 @@
       </article>
       <article class="tk is-done" data-id="s98" data-end="2026-12-07"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2110,7 +2116,7 @@
       </article>
       <article class="tk is-done" data-id="s56" data-end="2026-12-07"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2142,7 +2148,7 @@
       </article>
       <article class="tk is-done" data-id="d02" data-end="2026-12-07"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2174,7 +2180,7 @@
       </article>
       <article class="tk is-done" data-id="s60" data-end="2026-12-07"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2206,7 +2212,7 @@
       </article>
       <article class="tk is-done" data-id="x44" data-end="2026-12-07"
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2238,7 +2244,7 @@
       </article>
       <article class="tk is-done" data-id="x101" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2270,7 +2276,7 @@
       </article>
       <article class="tk is-done" data-id="x71" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2302,7 +2308,7 @@
       </article>
       <article class="tk is-done" data-id="s70" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2334,7 +2340,7 @@
       </article>
       <article class="tk is-done" data-id="s24" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2366,7 +2372,7 @@
       </article>
       <article class="tk is-done" data-id="x73" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2398,7 +2404,7 @@
       </article>
       <article class="tk is-done" data-id="x114" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2430,7 +2436,7 @@
       </article>
       <article class="tk is-done" data-id="s74" data-end="2026-12-09"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2462,7 +2468,7 @@
       </article>
       <article class="tk is-done" data-id="c12" data-end="2026-12-09"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="300000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2494,7 +2500,7 @@
       </article>
       <article class="tk is-done" data-id="s25" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2526,7 +2532,7 @@
       </article>
       <article class="tk is-done" data-id="d03" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
-        data-owner="me" data-res="done"
+        data-owner="me" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2558,7 +2564,7 @@
       </article>
       <article class="tk is-done" data-id="x76" data-end="2026-12-09"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2590,7 +2596,7 @@
       </article>
       <article class="tk is-done" data-id="s83" data-end="2026-12-09"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2622,7 +2628,7 @@
       </article>
       <article class="tk is-done" data-id="x30" data-end="2026-12-09"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2654,7 +2660,7 @@
       </article>
       <article class="tk is-done" data-id="s46" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2686,7 +2692,7 @@
       </article>
       <article class="tk is-done" data-id="s08" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2718,7 +2724,7 @@
       </article>
       <article class="tk is-done" data-id="x67" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2750,7 +2756,7 @@
       </article>
       <article class="tk is-done" data-id="s75" data-end="2026-12-10"
         data-kind="vote" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2782,7 +2788,7 @@
       </article>
       <article class="tk is-done" data-id="x124" data-end="2026-12-10"
         data-kind="comment" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2814,7 +2820,7 @@
       </article>
       <article class="tk is-done" data-id="x63" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2846,7 +2852,7 @@
       </article>
       <article class="tk is-done" data-id="s07" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2878,7 +2884,7 @@
       </article>
       <article class="tk is-done" data-id="s26" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2910,7 +2916,7 @@
       </article>
       <article class="tk is-done" data-id="s27" data-end="2026-12-10"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -2942,7 +2948,7 @@
       </article>
       <article class="tk is-done" data-id="x118" data-end="2026-12-10"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -2974,7 +2980,7 @@
       </article>
       <article class="tk is-done" data-id="s54" data-end="2026-12-10"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -3006,7 +3012,7 @@
       </article>
       <article class="tk is-done" data-id="s79" data-end="2026-12-10"
         data-kind="vote" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3038,7 +3044,7 @@
       </article>
       <article class="tk is-done" data-id="s78" data-end="2026-12-10"
         data-kind="quiz" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3070,7 +3076,7 @@
       </article>
       <article class="tk is-done" data-id="x89" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="15000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3102,7 +3108,7 @@
       </article>
       <article class="tk is-done" data-id="s57" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3134,7 +3140,7 @@
       </article>
       <article class="tk is-done" data-id="s65" data-end="2026-12-10"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3166,7 +3172,7 @@
       </article>
       <article class="tk is-done" data-id="c06" data-end="2026-12-11"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="500000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3198,7 +3204,7 @@
       </article>
       <article class="tk is-done" data-id="s69" data-end="2026-12-11"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3230,7 +3236,7 @@
       </article>
       <article class="tk is-done" data-id="x120" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3262,7 +3268,7 @@
       </article>
       <article class="tk is-done" data-id="s96" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3294,7 +3300,7 @@
       </article>
       <article class="tk is-done" data-id="x100" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3326,7 +3332,7 @@
       </article>
       <article class="tk is-done" data-id="c11" data-end="2026-12-11"
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3358,7 +3364,7 @@
       </article>
       <article class="tk is-done" data-id="d01" data-end="2026-12-12"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3390,7 +3396,7 @@
       </article>
       <article class="tk is-done" data-id="s93" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3422,7 +3428,7 @@
       </article>
       <article class="tk is-done" data-id="s97" data-end="2026-12-13"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="6000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3454,7 +3460,7 @@
       </article>
       <article class="tk is-done" data-id="s62" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3486,7 +3492,7 @@
       </article>
       <article class="tk is-done" data-id="s92" data-end="2026-12-13"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="30000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3518,7 +3524,7 @@
       </article>
       <article class="tk is-done" data-id="x99" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3550,7 +3556,7 @@
       </article>
       <article class="tk is-done" data-id="s66" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3582,7 +3588,7 @@
       </article>
       <article class="tk is-done" data-id="x64" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3614,7 +3620,7 @@
       </article>
       <article class="tk is-done" data-id="x70" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3646,7 +3652,7 @@
       </article>
       <article class="tk is-done" data-id="x126" data-end="2026-12-13"
         data-kind="vote" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3676,9 +3682,41 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x143" data-end="2026-12-13"
+        data-kind="survey" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">12/13</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">고객 만족도조사</h3>
+          <p class="tk-org">울산문화관광재단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸플레이스 5천원권<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 2026-12-13</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">마감 12/13 · 발표일 미확인 · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="s47" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3710,7 +3748,7 @@
       </article>
       <article class="tk is-done" data-id="s77" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3742,7 +3780,7 @@
       </article>
       <article class="tk is-done" data-id="x74" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3774,7 +3812,7 @@
       </article>
       <article class="tk is-done" data-id="s68" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3806,7 +3844,7 @@
       </article>
       <article class="tk is-done" data-id="s59" data-end="2026-12-13"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3838,7 +3876,7 @@
       </article>
       <article class="tk is-done" data-id="s58" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3870,7 +3908,7 @@
       </article>
       <article class="tk is-done" data-id="s61" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3902,7 +3940,7 @@
       </article>
       <article class="tk is-done" data-id="x123" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3934,7 +3972,7 @@
       </article>
       <article class="tk is-done" data-id="x117" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -3966,7 +4004,7 @@
       </article>
       <article class="tk is-done" data-id="s28" data-end="2026-12-14"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -3998,7 +4036,7 @@
       </article>
       <article class="tk is-done" data-id="x66" data-end="2026-12-14"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="30000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4030,7 +4068,7 @@
       </article>
       <article class="tk is-done" data-id="x116" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4062,7 +4100,7 @@
       </article>
       <article class="tk is-done" data-id="s52" data-end="2026-12-14"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4094,7 +4132,7 @@
       </article>
       <article class="tk is-done" data-id="s72" data-end="2026-12-14"
         data-kind="vote" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4126,7 +4164,7 @@
       </article>
       <article class="tk is-done" data-id="s94" data-end="2026-12-14"
         data-kind="quiz" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4158,7 +4196,7 @@
       </article>
       <article class="tk is-done" data-id="x61" data-end="2026-12-15"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4190,7 +4228,7 @@
       </article>
       <article class="tk is-done" data-id="x98" data-end="2026-12-15"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4222,7 +4260,7 @@
       </article>
       <article class="tk is-done" data-id="s63" data-end="2026-12-15"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4254,7 +4292,7 @@
       </article>
       <article class="tk is-done" data-id="x90" data-end="2026-12-15"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4286,7 +4324,7 @@
       </article>
       <article class="tk is-done" data-id="s64" data-end="2026-12-16"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4318,7 +4356,7 @@
       </article>
       <article class="tk is-done" data-id="x119" data-end="2026-12-16"
         data-kind="comment" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4350,7 +4388,7 @@
       </article>
       <article class="tk is-done" data-id="s53" data-end="2026-12-16"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4382,7 +4420,7 @@
       </article>
       <article class="tk is-done" data-id="c02" data-end="2026-12-17"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="1000000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4414,7 +4452,7 @@
       </article>
       <article class="tk is-done" data-id="s10" data-end="2026-12-17"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -4446,7 +4484,7 @@
       </article>
       <article class="tk is-done" data-id="s85" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4478,7 +4516,7 @@
       </article>
       <article class="tk is-done" data-id="x127" data-end="2026-12-18"
         data-kind="vote" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4510,7 +4548,7 @@
       </article>
       <article class="tk is-done" data-id="s80" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4542,7 +4580,7 @@
       </article>
       <article class="tk is-done" data-id="s84" data-end="2026-12-18"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4574,7 +4612,7 @@
       </article>
       <article class="tk is-done" data-id="c03" data-end="2026-12-18"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="500000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4606,7 +4644,7 @@
       </article>
       <article class="tk is-done" data-id="x96" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4638,7 +4676,7 @@
       </article>
       <article class="tk is-done" data-id="x122" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4670,7 +4708,7 @@
       </article>
       <article class="tk is-done" data-id="s86" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4702,7 +4740,7 @@
       </article>
       <article class="tk is-done" data-id="x65" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4734,7 +4772,7 @@
       </article>
       <article class="tk is-done" data-id="s90" data-end="2026-12-20"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4766,7 +4804,7 @@
       </article>
       <article class="tk is-done" data-id="s55" data-end="2026-12-20"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4798,7 +4836,7 @@
       </article>
       <article class="tk is-done" data-id="c07" data-end="2026-12-20"
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4830,7 +4868,7 @@
       </article>
       <article class="tk is-done" data-id="c08" data-end="2026-12-20"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="2000000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4862,7 +4900,7 @@
       </article>
       <article class="tk is-done" data-id="x14" data-end="2026-12-20"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="done"
+        data-owner="me" data-who="" data-res="done"
         data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4894,7 +4932,7 @@
       </article>
       <article class="tk is-done" data-id="s12" data-end="2026-12-21"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="30000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -4926,7 +4964,7 @@
       </article>
       <article class="tk is-done" data-id="x125" data-end="2026-12-22"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4958,7 +4996,7 @@
       </article>
       <article class="tk is-done" data-id="s88" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -4990,7 +5028,7 @@
       </article>
       <article class="tk is-done" data-id="s87" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5022,7 +5060,7 @@
       </article>
       <article class="tk is-done" data-id="x31" data-end="2026-12-25"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5054,7 +5092,7 @@
       </article>
       <article class="tk is-done" data-id="s89" data-end="2026-12-31"
         data-kind="quiz" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5086,7 +5124,7 @@
       </article>
       <article class="tk is-done" data-id="x91" data-end="2026-12-31"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5118,7 +5156,7 @@
       </article>
       <article class="tk is-done" data-id="x05" data-end="2026-12-31"
         data-kind="fast" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5150,7 +5188,7 @@
       </article>
       <article class="tk is-done" data-id="s13" data-end="2026-12-31"
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5182,7 +5220,7 @@
       </article>
       <article class="tk is-done" data-id="s76" data-end="2027-01-04"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5214,7 +5252,7 @@
       </article>
       <article class="tk is-done" data-id="c05" data-end="2027-01-15"
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="2000000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5244,9 +5282,73 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x137" data-end=""
+        data-kind="quiz" data-big="1"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">2026 쌀력고사 듣기평가 이벤트</h3>
+          <p class="tk-org">한국쌀산업연합회</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>네이버페이 포인트 5천원권<span class="pr-cap">1,000명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/17(목) 개별 발송 · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="x141" data-end=""
+        data-kind="survey" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">2026 홍보 만족도 조사</h3>
+          <p class="tk-org">축산물품질평가원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>투썸플레이스 5천원권<span class="pr-cap">40명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/11(금) · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="c04" data-end=""
         data-kind="contest" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="1000000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5278,7 +5380,7 @@
       </article>
       <article class="tk is-done" data-id="s03" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5308,9 +5410,41 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x139" data-end=""
+        data-kind="quiz" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">[식품이력퀴즈] 이력제품 찾아보자!</h3>
+          <p class="tk-org">식품안전정보원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>아이스 아메리카노 모바일 쿠폰<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/18(금) 개별 연락 · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="s43" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5342,7 +5476,7 @@
       </article>
       <article class="tk is-done" data-id="s38" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5374,7 +5508,7 @@
       </article>
       <article class="tk is-done" data-id="s35" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5404,9 +5538,41 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x145" data-end=""
+        data-kind="quiz" data-big="1"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="10000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span><span class="tag tag-big">알짜</span></div>
+          <h3 class="tk-title">국민연금공단 웹진 206호 OX 퀴즈 및 초성 퀴즈</h3>
+          <p class="tk-org">국민연금공단</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>편의점 1만원권 15명·커피 쿠폰 15명<span class="pr-cap">30명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">OX·초성 2건 모두 응모 · 발표 12/31(목) · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="s41" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5438,7 +5604,7 @@
       </article>
       <article class="tk is-done" data-id="s02" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5468,9 +5634,105 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x138" data-end=""
+        data-kind="survey" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사</h3>
+          <p class="tk-org">보건복지부·한국장애인개발원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>CU 모바일 상품권<span class="pr-cap">200명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/22 (이벤트하우스 표기 기준) · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="x144" data-end=""
+        data-kind="survey" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">대표 명품 수산물 선정 설문조사</h3>
+          <p class="tk-org">통영시</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>스타벅스 5천원권<span class="pr-cap">100명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/23(수) · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="tk is-done" data-id="x142" data-end=""
+        data-kind="survey" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="5000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">대표홈페이지 서비스 만족도 조사</h3>
+          <p class="tk-org">국립환경과학원</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>기프티콘<span class="pr-cap">50명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">발표 12/14~12/20 · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="s40" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5502,7 +5764,7 @@
       </article>
       <article class="tk is-done" data-id="s42" data-end=""
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5534,7 +5796,7 @@
       </article>
       <article class="tk is-done" data-id="s44" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="done"
+        data-owner="me" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5566,7 +5828,7 @@
       </article>
       <article class="tk is-done" data-id="s51" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5598,7 +5860,7 @@
       </article>
       <article class="tk is-done" data-id="s32" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5630,7 +5892,7 @@
       </article>
       <article class="tk is-done" data-id="s37" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5662,7 +5924,7 @@
       </article>
       <article class="tk is-done" data-id="s33" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5692,9 +5954,41 @@
           </div>
         </div>
       </article>
+      <article class="tk is-done" data-id="x140" data-end=""
+        data-kind="quiz" data-big="0"
+        data-owner="hp" data-who="저스틴" data-res="done"
+        data-est="20000" data-url="0"
+        data-win="0"
+        data-win-date=""
+        data-win-amt="">
+        <div class="tk-stub">
+          <span class="dd" data-role="dday">—</span>
+          <span class="md">미정</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-tags"><span class="tag tag-owner" title="저스틴님 피클이 공유한 응모 건">저스틴 · 몫</span><span class="tag tag-state">응모완료</span></div>
+          <h3 class="tk-title">쉽게 배우는 사회연대경제 공익캠페인 3종</h3>
+          <p class="tk-org">행정안전부×다음</p>
+          <p class="tk-prize"><span class="pr-label">경품</span>치킨 20명·피자 20명·커피 100명<span class="pr-cap">140명</span></p>
+          <p class="tk-meta"><span>마감 미확인</span><span>발굴 12/08</span></p>
+          
+          <p class="tk-note">능력고사·타입테스트·퍼즐 3종 모두 응모 · 발표 12/24(목) 11:00 캠페인 페이지 확인 · 저스틴 몫</p>
+          
+          <div class="tk-linkrow"><span class="nolink">링크 미확보 · 콩이에게 물어보세요</span></div>
+          <div class="tk-acts">
+            <button class="act act-done" data-act="done" type="button">완료</button>
+            <button class="act act-skip" data-act="skip" type="button">패스</button>
+            <div class="winrow">
+              <button class="act act-win" data-act="win" type="button">당첨 🎉</button>
+              <label class="amtwrap">금액<input class="amt" type="number" min="0" step="500" inputmode="numeric" aria-label="당첨 금액" /></label>
+              <label class="amtwrap">날짜<input class="wdate" type="date" aria-label="당첨 날짜" /></label>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="tk is-done" data-id="s39" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5726,7 +6020,7 @@
       </article>
       <article class="tk is-done" data-id="s30" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5758,7 +6052,7 @@
       </article>
       <article class="tk is-done" data-id="s36" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5790,7 +6084,7 @@
       </article>
       <article class="tk is-done" data-id="s11" data-end=""
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="50000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5822,7 +6116,7 @@
       </article>
       <article class="tk is-done" data-id="s49" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -5854,7 +6148,7 @@
       </article>
       <article class="tk is-done" data-id="s31" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5886,7 +6180,7 @@
       </article>
       <article class="tk is-done" data-id="s29" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5918,7 +6212,7 @@
       </article>
       <article class="tk is-done" data-id="s34" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="done"
+        data-owner="hp" data-who="" data-res="done"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5950,7 +6244,7 @@
       </article>
       <article class="tk" data-id="x01" data-end="2026-12-04"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -5982,7 +6276,7 @@
       </article>
       <article class="tk" data-id="x09" data-end="2026-12-04"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="20000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6014,7 +6308,7 @@
       </article>
       <article class="tk is-direct" data-id="x43" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -6046,7 +6340,7 @@
       </article>
       <article class="tk is-direct" data-id="x33" data-end="2026-12-06"
         data-kind="quiz" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="2000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6078,7 +6372,7 @@
       </article>
       <article class="tk is-direct" data-id="x54" data-end="2026-12-06"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6110,7 +6404,7 @@
       </article>
       <article class="tk is-direct" data-id="x59" data-end="2026-12-06"
         data-kind="comment" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6142,7 +6436,7 @@
       </article>
       <article class="tk is-direct" data-id="x58" data-end="2026-12-06"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6174,7 +6468,7 @@
       </article>
       <article class="tk is-direct" data-id="x55" data-end="2026-12-07"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6206,7 +6500,7 @@
       </article>
       <article class="tk is-direct" data-id="x21" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -6238,7 +6532,7 @@
       </article>
       <article class="tk is-direct" data-id="x88" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6270,7 +6564,7 @@
       </article>
       <article class="tk" data-id="x07" data-end="2026-12-07"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6302,7 +6596,7 @@
       </article>
       <article class="tk is-direct" data-id="x45" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6334,7 +6628,7 @@
       </article>
       <article class="tk is-direct" data-id="x92" data-end="2026-12-07"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -6366,7 +6660,7 @@
       </article>
       <article class="tk" data-id="x130" data-end="2026-12-08"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6398,7 +6692,7 @@
       </article>
       <article class="tk" data-id="x136" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6430,7 +6724,7 @@
       </article>
       <article class="tk is-direct" data-id="x82" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6462,7 +6756,7 @@
       </article>
       <article class="tk" data-id="x133" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6494,7 +6788,7 @@
       </article>
       <article class="tk is-direct" data-id="x47" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6526,7 +6820,7 @@
       </article>
       <article class="tk is-direct" data-id="x93" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -6558,7 +6852,7 @@
       </article>
       <article class="tk is-direct" data-id="x10" data-end="2026-12-08"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6590,7 +6884,7 @@
       </article>
       <article class="tk is-direct" data-id="x46" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6622,7 +6916,7 @@
       </article>
       <article class="tk is-direct" data-id="x24" data-end="2026-12-08"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="5000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -6654,7 +6948,7 @@
       </article>
       <article class="tk" data-id="x129" data-end="2026-12-09"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6686,7 +6980,7 @@
       </article>
       <article class="tk" data-id="x134" data-end="2026-12-09"
         data-kind="survey" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6718,7 +7012,7 @@
       </article>
       <article class="tk is-direct" data-id="x85" data-end="2026-12-09"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6750,7 +7044,7 @@
       </article>
       <article class="tk is-direct" data-id="x49" data-end="2026-12-09"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6782,7 +7076,7 @@
       </article>
       <article class="tk" data-id="x03" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6814,7 +7108,7 @@
       </article>
       <article class="tk" data-id="x06" data-end="2026-12-09"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6846,7 +7140,7 @@
       </article>
       <article class="tk is-direct" data-id="x48" data-end="2026-12-09"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6878,7 +7172,7 @@
       </article>
       <article class="tk" data-id="x02" data-end="2026-12-09"
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6910,7 +7204,7 @@
       </article>
       <article class="tk is-direct" data-id="x132" data-end="2026-12-10"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6942,7 +7236,7 @@
       </article>
       <article class="tk is-direct" data-id="x135" data-end="2026-12-10"
         data-kind="vote" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -6974,7 +7268,7 @@
       </article>
       <article class="tk" data-id="x131" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7006,7 +7300,7 @@
       </article>
       <article class="tk is-direct" data-id="x80" data-end="2026-12-10"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7038,7 +7332,7 @@
       </article>
       <article class="tk is-direct" data-id="x56" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7070,7 +7364,7 @@
       </article>
       <article class="tk is-direct" data-id="x83" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7102,7 +7396,7 @@
       </article>
       <article class="tk is-direct" data-id="x26" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7134,7 +7428,7 @@
       </article>
       <article class="tk is-direct" data-id="x32" data-end="2026-12-11"
         data-kind="etc" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7166,7 +7460,7 @@
       </article>
       <article class="tk is-direct" data-id="x111" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7198,7 +7492,7 @@
       </article>
       <article class="tk" data-id="x115" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7230,7 +7524,7 @@
       </article>
       <article class="tk is-direct" data-id="x103" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7262,7 +7556,7 @@
       </article>
       <article class="tk is-direct" data-id="x11" data-end="2026-12-11"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7294,7 +7588,7 @@
       </article>
       <article class="tk is-direct" data-id="x84" data-end="2026-12-11"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7326,7 +7620,7 @@
       </article>
       <article class="tk is-direct" data-id="x34" data-end="2026-12-13"
         data-kind="quiz" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="3000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7358,7 +7652,7 @@
       </article>
       <article class="tk is-direct" data-id="x128" data-end="2026-12-13"
         data-kind="vote" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="20000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7390,7 +7684,7 @@
       </article>
       <article class="tk is-direct" data-id="x39" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7422,7 +7716,7 @@
       </article>
       <article class="tk is-direct" data-id="x15" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7454,7 +7748,7 @@
       </article>
       <article class="tk is-direct" data-id="x86" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7486,7 +7780,7 @@
       </article>
       <article class="tk is-direct" data-id="x38" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7518,7 +7812,7 @@
       </article>
       <article class="tk is-direct" data-id="x102" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7550,7 +7844,7 @@
       </article>
       <article class="tk is-direct" data-id="x107" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7582,7 +7876,7 @@
       </article>
       <article class="tk is-direct" data-id="x27" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="3000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7614,7 +7908,7 @@
       </article>
       <article class="tk is-direct" data-id="x87" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7646,7 +7940,7 @@
       </article>
       <article class="tk is-direct" data-id="x105" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7678,7 +7972,7 @@
       </article>
       <article class="tk is-direct" data-id="x94" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7710,7 +8004,7 @@
       </article>
       <article class="tk is-direct" data-id="x108" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7742,7 +8036,7 @@
       </article>
       <article class="tk" data-id="x08" data-end="2026-12-13"
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7774,7 +8068,7 @@
       </article>
       <article class="tk is-direct" data-id="x78" data-end="2026-12-13"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7806,7 +8100,7 @@
       </article>
       <article class="tk is-direct" data-id="x106" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7838,7 +8132,7 @@
       </article>
       <article class="tk is-direct" data-id="x110" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7870,7 +8164,7 @@
       </article>
       <article class="tk is-direct" data-id="x75" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7902,7 +8196,7 @@
       </article>
       <article class="tk is-direct" data-id="x81" data-end="2026-12-14"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -7934,7 +8228,7 @@
       </article>
       <article class="tk is-direct" data-id="x37" data-end="2026-12-16"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7966,7 +8260,7 @@
       </article>
       <article class="tk is-direct" data-id="x17" data-end="2026-12-16"
         data-kind="lottery" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -7998,7 +8292,7 @@
       </article>
       <article class="tk is-direct" data-id="x77" data-end="2026-12-17"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8030,7 +8324,7 @@
       </article>
       <article class="tk is-direct" data-id="x50" data-end="2026-12-18"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8062,7 +8356,7 @@
       </article>
       <article class="tk is-direct" data-id="x16" data-end="2026-12-18"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="10000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8094,7 +8388,7 @@
       </article>
       <article class="tk is-direct" data-id="x104" data-end="2026-12-18"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8126,7 +8420,7 @@
       </article>
       <article class="tk is-direct" data-id="x19" data-end="2026-12-20"
         data-kind="lottery" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="4500" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8158,7 +8452,7 @@
       </article>
       <article class="tk is-direct" data-id="x36" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8190,7 +8484,7 @@
       </article>
       <article class="tk is-direct" data-id="x109" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8222,7 +8516,7 @@
       </article>
       <article class="tk is-direct" data-id="x57" data-end="2026-12-20"
         data-kind="survey" data-big="1"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8254,7 +8548,7 @@
       </article>
       <article class="tk is-direct" data-id="x35" data-end="2026-12-20"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8286,7 +8580,7 @@
       </article>
       <article class="tk is-direct" data-id="x79" data-end="2026-12-21"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8318,7 +8612,7 @@
       </article>
       <article class="tk is-direct" data-id="x95" data-end="2026-12-24"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8350,7 +8644,7 @@
       </article>
       <article class="tk is-direct" data-id="x62" data-end="2026-12-31"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8382,7 +8676,7 @@
       </article>
       <article class="tk is-direct" data-id="c10" data-end="2026-12-31"
         data-kind="contest" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="50000" data-url="1"
         data-win="0"
         data-win-date=""
@@ -8414,7 +8708,7 @@
       </article>
       <article class="tk is-direct" data-id="x112" data-end="2027-07-31"
         data-kind="survey" data-big="0"
-        data-owner="me" data-res="skip"
+        data-owner="me" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8446,7 +8740,7 @@
       </article>
       <article class="tk" data-id="x12" data-end=""
         data-kind="lottery" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="0" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8478,7 +8772,7 @@
       </article>
       <article class="tk" data-id="x04" data-end=""
         data-kind="contest" data-big="0"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="5000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8510,7 +8804,7 @@
       </article>
       <article class="tk" data-id="x13" data-end=""
         data-kind="lottery" data-big="1"
-        data-owner="hp" data-res="skip"
+        data-owner="hp" data-who="" data-res="skip"
         data-est="10000" data-url="0"
         data-win="0"
         data-win-date=""
@@ -8618,6 +8912,7 @@
     <footer>
       <p class="foot-note"><strong>💡 매일 오전 10:00 · 10:10</strong> 스레드에서 본인인증·사진인증 없는 공공기관 설문·퀴즈를 찾아 자동 응모하고, 공모전 1건도 함께 진행해요. 보안문자·로그인·실물 주소가 필요한 건만 <strong>내가 할 일</strong>로 남겨 둡니다.</p>
       <p class="foot-note dim">정렬: ① 내가 할 일 → ② 선착순·전원 → ③ 알짜 → ④ 추첨, 같은 순위는 마감 빠른 순. 완료 건은 이 페이지에서 빼고 <strong>응모완료</strong> 탭에만 두며, 패스 건은 목록에서 숨깁니다.</p>
+      <p class="foot-note">🤝 <strong>저스틴(@justin6203)</strong> 피클이 공유한 응모 건은 카드 맨 앞에 <strong>저스틴 · 몫</strong> 배지를 달고, 근이님 당첨 수익·발표대기 집계에서는 빼고 따로 셉니다. 진행 중인 건이 마무리되면 보내 준 내용 그대로 이어서 담을게요.</p>
       <div class="foot-acts">
         <button class="act js-refresh" type="button">🔄 현황 새로고침</button>
         <button class="act js-run" type="button">⚡ 바로 실행</button>
@@ -8691,6 +8986,8 @@
     var end = c.getAttribute('data-end');
     return !!end && end < TODAY;
   }
+  /* 저스틴님 몫으로 표시된 카드 — 근이님 집계와 섞지 않는다 */
+  function who(c){ return c.getAttribute('data-who') || ''; }
 
   function won(n){ return n.toLocaleString('ko-KR'); }
   function money(n){ return won(n) + '원'; }
@@ -8731,16 +9028,20 @@
 
   function counts(){
     var cnt = { all:0, me:0, fast:0, big:0, left:0, done:0, wait:0 };
-    var total = 0, doneAll = 0, wins = 0, rev = 0, nextEnd = null;
+    var total = 0, doneAll = 0, wins = 0, rev = 0, nextEnd = null, ownDone = 0, ownAll = 0;
     cards.forEach(function(c){
       var st = stateOf(c);
       if (st === 'skip') return;
-      total++;
-      if (st === 'done') doneAll++;
-      if (isWin(c)){ wins++; rev += winAmt(c); }
+      var own = !!who(c);
+      if (own){ ownAll++; if (st === 'done') ownDone++; }
+      else {
+        total++;
+        if (st === 'done') doneAll++;
+        if (isWin(c)){ wins++; rev += winAmt(c); }
+      }
       var end = c.getAttribute('data-end');
       if (S.date !== 'all' && end !== S.date) return;
-      if (st === 'done' && !isWin(c)) cnt.wait++;
+      if (st === 'done' && !isWin(c) && !own) cnt.wait++;
       if (expired(c)) return;
       if (st === 'done'){ cnt.done++; return; }
       cnt.all++; cnt.left++;
@@ -8749,7 +9050,8 @@
       if (c.getAttribute('data-big') === '1') cnt.big++;
       if (end && (!nextEnd || end < nextEnd)) nextEnd = end;
     });
-    return { cnt: cnt, total: total, doneAll: doneAll, wins: wins, rev: rev, nextEnd: nextEnd };
+    return { cnt: cnt, total: total, doneAll: doneAll, wins: wins, rev: rev, nextEnd: nextEnd,
+             ownDone: ownDone, ownAll: ownAll };
   }
 
   function paintCard(c){
@@ -8814,6 +9116,7 @@
     cards.forEach(function(c){
       var st = stateOf(c);
       if (st === 'skip') return;
+      if (who(c)) return;
       if (st === 'done' && !isWin(c)) wait++;
       if (!isWin(c)) return;
       wins++;
@@ -8964,6 +9267,8 @@
     document.getElementById('recDone').textContent = r.doneAll + '건';
     document.getElementById('recWin').textContent = r.wins + '건';
     document.getElementById('recRev').textContent = money(r.rev);
+    var ownEl = document.getElementById('recOwner');
+    if (ownEl) ownEl.textContent = r.ownDone + '건';
     document.getElementById('waitBadge').textContent = r.cnt.wait;
 
     var rev = revenue();
