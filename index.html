@@ -1327,8 +1327,12 @@
           cell(aLbl, p.amount, '원', Number(p.amount) ? '' : ' z') +
           cell(rLbl, p.revenue, '원', Number(p.revenue) ? ' hi' : ' z');
         var days = '';
-        if (p.days && p.days.length){
-          days = '<ul class="pt-days">' + p.days.map(function(x){
+        var dayList = p.days || p.lines || [];
+        if (dayList.length){
+          days = '<ul class="pt-days">' + dayList.map(function(x){
+            if (x.d != null){
+              return '<li class="pt-day"><span class="d">' + esc(x.d) + '</span><span class="n num z">' + esc(x.n) + '</span></li>';
+            }
             var zero = !Number(x.clicks) && !Number(x.orders) && !Number(x.revenue);
             return '<li class="pt-day"><span class="d">' + esc(x.label) + '</span>' +
               '<span class="n num' + (zero ? ' z' : '') + '">클릭 ' + n0(x.clicks) + ' · ' + esc(oLbl) + ' ' + n0(x.orders) + ' · ' + esc(rLbl) + ' ' + won(x.revenue || 0) + '</span></li>';

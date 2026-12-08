@@ -75,6 +75,6 @@ JSON(`title`·`body`·`tags`·`comment`·`images`·`zip`)만 새 원고와 이�
 - 채널: `channels` (오늘 글 링크 + 채널 홈)
 - 모집: `recruits.items` (날짜 `YYYY-MM-DD`, D-day는 브라우저에서 계산)
 - 수익: `revenue.youtube` / `revenue.adsense`
-- 제휴 실적: `partners.coupang`(쿠팡 파트너스) / `partners.toss`(토스쇼핑 쉐어링크) — `clicks`·`orders`·`amount`·`revenue` 누적, 최근 일별 확정은 `days`, 정산 대기·지급 이력은 `pending`·`history`, 지표 이름은 `labels`(구매/판매, 구매금액/실결제, 수익/예상 수익)
+- 제휴 실적: `partners.coupang`(쿠팡 파트너스) / `partners.toss`(토스쇼핑 쉐어링크) — `clicks`·`orders`·`amount`·`revenue` 누적, 최근 일별 확정은 `days`, 그 밖의 사실 한 줄은 `lines`(`d`·`n`), 정산 대기·지급 이력은 `pending`·`history`, 지표 이름은 `labels`(구매/판매, 구매금액/실결제, 수익/예상 수익)
 - 고정비: `costs`, 일정: `agenda`
 - 콩이 멘트: `kong_lines` (탭할 때 순환)
