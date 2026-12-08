@@ -1331,7 +1331,7 @@
           days = '<ul class="pt-days">' + p.days.map(function(x){
             var zero = !Number(x.clicks) && !Number(x.orders) && !Number(x.revenue);
             return '<li class="pt-day"><span class="d">' + esc(x.label) + '</span>' +
-              '<span class="n num' + (zero ? ' z' : '') + '">클릭 ' + n0(x.clicks) + ' · ' + esc(oLbl) + ' ' + n0(x.orders) + ' · ' + won(x.revenue || 0) + '</span></li>';
+              '<span class="n num' + (zero ? ' z' : '') + '">클릭 ' + n0(x.clicks) + ' · ' + esc(oLbl) + ' ' + n0(x.orders) + ' · ' + esc(rLbl) + ' ' + won(x.revenue || 0) + '</span></li>';
           }).join('') + '</ul>';
         }
         var pend = '';
