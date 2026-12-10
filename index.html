@@ -121,6 +121,16 @@
   }
   .top-desk:hover{background:linear-gradient(180deg,rgba(70,150,105,.5),rgba(70,150,105,.28));border-color:rgba(140,205,165,.85)}
   .top-desk:active{transform:translateY(1px)}
+  .top-team{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    color:#f7ddd9;border:1px solid rgba(214,124,116,.52);white-space:nowrap;
+    background:linear-gradient(180deg,rgba(184,66,60,.34),rgba(184,66,60,.16));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+    transition:background .18s ease,border-color .18s ease;
+  }
+  .top-team:hover{background:linear-gradient(180deg,rgba(184,66,60,.5),rgba(184,66,60,.28));border-color:rgba(226,146,138,.82)}
+  .top-team:active{transform:translateY(1px)}
   .topbar-in .clock{margin-left:2px}
 
   /* ── 카드 ── */
@@ -381,6 +391,12 @@
     box-shadow:0 1px 2px rgba(120,60,130,.12);
   }
   .jump a.desk:active{background:#e7d3ea}
+  .jump a.team{
+    color:#8d2f2a;border-color:#e6bcb8;
+    background:linear-gradient(180deg,#fdeeec,#f8dcd8);
+    box-shadow:0 1px 2px rgba(150,50,45,.12);
+  }
+  .jump a.team:active{background:#f3d0cc}
 
   /* ── 푸터 ── */
   footer{margin:26px 0 34px;color:var(--muted);font-size:11.5px;line-height:1.7;text-align:center}
@@ -470,6 +486,23 @@
   .wsn.w4{animation-duration:10s;animation-delay:-4.6s}
   .wsn.w5{animation-duration:8.8s;animation-delay:-6.2s}
 
+  /* ── 피클 3인 업무 분장 요약 ── */
+  .team-mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;padding:16px 18px}
+  .tm{min-width:0;padding-left:12px;border-left:3px solid var(--tc,#b98a35)}
+  .tm.kong{--tc:#b98a35}
+  .tm.justin{--tc:#3f6bb5}
+  .tm.gnigni{--tc:#3d7358}
+  .tm h3{margin:0;font-size:14px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tm h3 .hd{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .tm .rl{margin:2px 0 7px;font-size:11.5px;font-weight:700;color:var(--tc)}
+  .tm ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+  .tm li{font-size:12.5px;line-height:1.5;color:var(--ink-2);display:flex;gap:6px;word-break:keep-all}
+  .tm li::before{content:"·";color:var(--tc);font-weight:800;flex:0 0 auto}
+  .tm-note{margin:13px 0 0;padding-top:11px;border-top:1px dashed var(--line);font-size:12px;line-height:1.55;color:var(--muted);grid-column:1/-1}
+  .tm-note b{color:var(--ink-2)}
+  @media (max-width:760px){ .team-mini{grid-template-columns:1fr;gap:15px;padding:15px 16px} }
+  @media (prefers-color-scheme:dark){ .tm.gnigni{--tc:#6fae8a} }
+
   /* ── 반응형 ── */
   @media (max-width:900px){
     .grid-ch{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -483,8 +516,18 @@
     .top-gift{padding:6px 9px}
     .top-note{padding:6px 9px}
     .top-desk{padding:6px 9px}
+    .top-team{padding:6px 9px}
     .top-note .lb{display:none}
+    .top-team .lb{display:none}
     .topbar-in .clock span{display:none}
+  }
+  @media (max-width:430px){
+    .topbar-in{gap:6px}
+    .top-gift,.top-note,.top-desk,.top-team{padding:6px 8px}
+    .top-gift .lb,.top-note .lb,.top-desk .lb,.top-team .lb{display:none}
+    .brand b{font-size:14.5px}
+    .clock b{font-size:14px}
+    .clock span{display:none}
   }
   @media (max-width:600px){
     .topbar-in{gap:8px}
@@ -492,7 +535,9 @@
     .top-gift{padding:6px 10px}
     .top-desk{padding:6px 9px}
     .top-note{padding:6px 9px}
+    .top-team{padding:6px 9px}
     .top-note .lb{display:none}
+    .top-team .lb{display:none}
   }
   @media (max-width:680px){
     .wrap{padding:0 14px}
@@ -538,9 +583,10 @@
       <b>콩이 비서실</b>
       <span>근이님 전용 업무 대시보드</span>
     </div>
-    <a class="top-gift" href="./apptech.html" aria-label="앱테크·설문 수익 현황 열기"><span aria-hidden="true">🎁</span><span>앱테크</span></a>
+    <a class="top-gift" href="./apptech.html" aria-label="앱테크·설문 수익 현황 열기"><span aria-hidden="true">🎁</span><span class="lb">앱테크</span></a>
     <a class="top-note" href="./naver.html" aria-label="네이버 복붙함 열기"><span aria-hidden="true">📝</span><span class="lb">복붙함</span></a>
     <a class="top-desk" href="./desk.html" aria-label="콩이 데스크 열기"><span aria-hidden="true">💻</span><span class="lb">데스크</span></a>
+    <a class="top-team" href="./team.html" aria-label="피클 3인 업무 분장표 열기"><span aria-hidden="true">🤝</span><span class="lb">분장표</span></a>
     <div class="clock">
       <b id="clock" class="num">--:--</b>
       <span id="todayLabel">불러오는 중</span>
@@ -871,6 +917,7 @@
     <a class="note" href="./naver.html">📝 네이버 복붙함</a>
     <a class="growth" href="./growth.html">📈 채널 성장 그래프</a>
     <a class="desk" href="./desk.html">💻 콩이 데스크</a>
+    <a class="team" href="./team.html">🤝 피클 3인 업무 분장표</a>
     <a class="note" href="https://adpost.naver.com/" target="_blank" rel="noopener">💰 애드포스트</a>
     <a href="#today">오늘 루틴</a>
     <a href="#ggultem">꿀템저장소</a>
@@ -881,6 +928,45 @@
     <a href="#money">수익</a>
     <a href="#costs">주요 일정</a>
   </nav>
+
+  <!-- 피클 3인 업무 분장 -->
+  <section id="team" class="reveal">
+    <div class="sec-head">
+      <h2>피클 3인 업무 분장</h2>
+      <span class="cnt">누가 무엇을 맡는지</span>
+      <a class="more" href="./team.html">분장표 전체 보기 →</a>
+    </div>
+    <div class="card team-mini">
+      <div class="tm kong">
+        <h3>🟡 1콩이</h3>
+        <p class="rl">총괄 · 발행 · 실행</p>
+        <ul>
+          <li>저스틴·이맛쇼 작업 검수·피드백 → 21:30 취합 · 22:00 갱신</li>
+          <li>8개 채널 로그인·발행 · 쿠팡 파트너스 링크 · 리틀리</li>
+          <li>KDP 업로드·심사(09:20) · 이지어드민 발주 · 로또·세무</li>
+        </ul>
+      </div>
+      <div class="tm justin">
+        <h3>🔵 저스틴 <span class="hd">@justin6203</span></h3>
+        <p class="rl">콘텐츠 초안 · 새 스레드 · KDP 제작</p>
+        <ul>
+          <li>당근 카페 정보글 초안 — 매일 10:30 전</li>
+          <li>블로그(월~금)·카페(월·목) 초안 — 전날 21:30</li>
+          <li>지원금·경품 줍줍노트 개설 · KDP 주 2권 제작</li>
+        </ul>
+      </div>
+      <div class="tm gnigni">
+        <h3>🟢 이맛쇼 <span class="hd">@gnigni</span></h3>
+        <p class="rl">공모전·설문 · 꿀템 후보 · 정책자금</p>
+        <ul>
+          <li>공모전 1건 + 5천원 이상 설문 — 매일 21:30 보고</li>
+          <li>골드박스·로켓프레시 특가 후보·카피 — 19:15경</li>
+          <li>김포·해운대 정책자금 공고 탐색 — 매일 요약</li>
+        </ul>
+      </div>
+      <p class="tm-note">계정 로그인·발행·결제·서류 제출은 1콩이, 초안·제작·응모는 각자 계정에 저장된 본인 정보로 처리합니다. <b>비밀번호·로그인 세션은 공유하지 않아요.</b></p>
+    </div>
+  </section>
 
   <!-- 당근 카페 매일 미션 체크 -->
   <section id="daangnMission" class="reveal" style="margin-bottom:18px">

@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#16233a" />
+  <meta name="description" content="1콩이·저스틴·이맛쇼 세 피클이 각각 맡은 업무와 마감 시간을 한눈에 보는 업무 분장표" />
+  <title>🤝 업무 분장표 · 콩이 비서실</title>
+  <style>
+    :root {
+      --bg: #f5efe4;
+      --card: #fffdf8;
+      --card-2: #fbf6ec;
+      --line: #e8ddca;
+      --line-2: #f0e7d6;
+      --ink: #2c2620;
+      --ink-2: #5a5044;
+      --muted: #8d8171;
+      --night: #16233a;
+      --pine: #2f5d46;
+      --pine-2: #3d7358;
+      --pine-soft: #e8f0e8;
+      --berry: #b8423c;
+      --gold: #b98a35;
+      --gold-soft: #f8eed6;
+      --blue: #3f6bb5;
+      --blue-soft: #e8eef9;
+      --shadow: 0 1px 2px rgba(74, 55, 30, .05), 0 10px 28px -18px rgba(74, 55, 30, .35);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141c;
+        --card: #151b26;
+        --card-2: #1a2130;
+        --line: #26303f;
+        --line-2: #202836;
+        --ink: #e9eef7;
+        --ink-2: #b6c0d0;
+        --muted: #8b97a9;
+        --night: #0b1119;
+        --pine: #3d7358;
+        --pine-2: #4e8c6b;
+        --pine-soft: rgba(61, 115, 88, .2);
+        --berry: #e07068;
+        --gold: #e0b062;
+        --gold-soft: rgba(217, 169, 74, .16);
+        --blue: #7fa2e0;
+        --blue-soft: rgba(90, 130, 210, .18);
+        --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 14px 30px -20px rgba(0, 0, 0, .85);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1100px 520px at 12% -8%, #fff9ee 0%, rgba(255, 249, 238, 0) 62%),
+        radial-gradient(900px 480px at 100% 4%, #f8ecdc 0%, rgba(248, 236, 220, 0) 58%),
+        linear-gradient(180deg, #e7edf4 0px, #f2ece2 260px, rgba(245, 239, 228, 0) 520px),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        background:
+          radial-gradient(900px 460px at 12% -8%, rgba(38, 52, 76, .55) 0%, rgba(38, 52, 76, 0) 62%),
+          linear-gradient(180deg, #0d1622 0px, #0f141c 340px),
+          var(--bg);
+      }
+    }
+    #snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: .5; display: block; }
+    .wrap { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; padding: 16px 14px calc(34px + env(safe-area-inset-bottom)); }
+    .num { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── 헤더 ── */
+    header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .title-box h1 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.03em; }
+    .title-box p { margin: 3px 0 0; font-size: 12.5px; color: var(--ink-2); }
+    .wp {
+      display: inline-flex; align-items: center; gap: 5px; margin-top: 8px;
+      padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      color: #f3e3c0; background: linear-gradient(180deg, #2a405c, #1d2f44);
+      border: 1px solid rgba(217, 169, 74, .42);
+    }
+    .wp svg { width: 12px; height: 12px; }
+    .wp .dd { color: var(--gold); font-weight: 800; }
+    .header-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    @media (max-width: 520px) {
+      /* 폰에서는 아래 페이지 이동 줄(pagenav)이 같은 역할을 해서 버튼 줄은 숨김 */
+      .header-actions { display: none; }
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 7px 12px; border-radius: 11px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-size: 12.5px; font-weight: 700;
+      white-space: nowrap; transition: background .15s ease, border-color .15s ease;
+    }
+    .btn:hover { border-color: #d9c8a9; background: var(--card-2); }
+    .btn-home { background: var(--gold-soft); border-color: rgba(185, 138, 53, .45); color: var(--gold); }
+
+    /* ── 페이지 이동 ── */
+    .pagenav {
+      display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 10px;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    }
+    .pagenav::-webkit-scrollbar { display: none; }
+    .pagenav a {
+      flex: 0 0 auto; padding: 6px 12px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card);
+      font-size: 12.5px; font-weight: 700; color: var(--ink-2); white-space: nowrap;
+    }
+    .pagenav a.on { color: var(--gold); border-color: rgba(185, 138, 53, .5); background: var(--gold-soft); }
+
+    /* ── 카드 공통 ── */
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 19px; padding: 16px 17px; box-shadow: var(--shadow);
+    }
+    .sec-head { display: flex; align-items: baseline; gap: 9px; margin: 20px 2px 9px; }
+    .sec-head h2 { margin: 0; font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
+    .sec-head .cnt { font-size: 11.5px; font-weight: 700; color: var(--muted); }
+
+    /* ── 공통 원칙 ── */
+    .principle { display: flex; gap: 12px; align-items: flex-start; border-left: 4px solid var(--gold); }
+    .principle .ic { font-size: 19px; line-height: 1.35; flex: 0 0 auto; }
+    .principle b { color: var(--ink); font-weight: 800; }
+    .principle p { margin: 0; font-size: 13.5px; line-height: 1.62; color: var(--ink-2); }
+    .principle p + p { margin-top: 5px; }
+    .principle .sub { font-size: 12px; color: var(--muted); }
+
+    /* ── 역할 카드 3개 ── */
+    .roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 860px) { .roles { grid-template-columns: 1fr; } }
+    .role { position: relative; overflow: hidden; padding-top: 0; }
+    .role::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--rc); }
+    .role-head { display: flex; align-items: center; gap: 10px; padding: 13px 0 11px; border-bottom: 1px dashed var(--line); }
+    .role-head .av {
+      width: 38px; height: 38px; flex: 0 0 auto; border-radius: 12px;
+      display: grid; place-items: center; font-size: 17px;
+      background: var(--rs); border: 1px solid var(--rb);
+    }
+    .role-head .who { min-width: 0; }
+    .role-head .nm { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+    .role-head .nm b { font-size: 15.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .role-head .hd { font-size: 11.5px; font-weight: 700; color: var(--rc); }
+    .role-head .rl { font-size: 11.5px; font-weight: 700; color: var(--muted); margin-top: 1px; }
+    .role[data-who="kong"] { --rc: var(--gold); --rs: var(--gold-soft); --rb: rgba(185, 138, 53, .34); }
+    .role[data-who="justin"] { --rc: var(--blue); --rs: var(--blue-soft); --rb: rgba(63, 107, 181, .3); }
+    .role[data-who="gnigni"] { --rc: var(--pine-2); --rs: var(--pine-soft); --rb: rgba(47, 93, 70, .32); }
+
+    .duties { list-style: none; margin: 0; padding: 2px 0 0; }
+    .duties > li { padding: 9px 0; border-bottom: 1px solid var(--line-2); }
+    .duties > li:last-child { border-bottom: 0; padding-bottom: 2px; }
+    .duties .row { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+    .duties .dn { font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .duties .when {
+      margin-left: auto; flex: 0 0 auto; font-size: 10.5px; font-weight: 800; letter-spacing: 0;
+      padding: 1px 7px; border-radius: 6px; color: var(--rc); background: var(--rs);
+      border: 1px solid var(--rb); white-space: nowrap;
+    }
+    .duties .dd2 { margin: 2px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--ink-2); }
+    .duties .dd2 em { font-style: normal; font-weight: 700; color: var(--ink); }
+    .duties .dd2 b { font-weight: 800; color: var(--rc); }
+
+    /* ── 비교 표 ── */
+    .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 16px; border: 1px solid var(--line); }
+    table.mx { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 470px; background: var(--card); }
+    table.mx th, table.mx td { padding: 9px 10px; text-align: left; vertical-align: top; line-height: 1.42; }
+    table.mx thead th {
+      position: sticky; top: 0; background: var(--card-2); color: var(--ink-2);
+      font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid var(--line);
+      white-space: nowrap;
+    }
+    table.mx thead th:first-child { color: var(--muted); font-weight: 700; }
+    table.mx tbody tr + tr td { border-top: 1px solid var(--line-2); }
+    table.mx td.k { font-weight: 800; color: var(--ink); white-space: nowrap; background: var(--card-2); }
+    table.mx td .nn { display: block; font-weight: 800; color: var(--ink); }
+    table.mx td .hh { display: block; font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 1px; }
+    table.mx td.none { color: var(--muted); }
+    table.mx .tag {
+      display: inline-block; padding: 0 6px; border-radius: 5px;
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0;
+    }
+    .tag.kong { background: var(--gold-soft); color: var(--gold); }
+    .tag.justin { background: var(--blue-soft); color: var(--blue); }
+    .tag.gnigni { background: var(--pine-soft); color: var(--pine-2); }
+    @media (prefers-color-scheme: dark) { .tag.gnigni { color: #7fc39f; } }
+
+    /* ── 시간표 ── */
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline li {
+      display: grid; grid-template-columns: 48px 74px minmax(0, 1fr);
+      gap: 10px; align-items: baseline; padding: 8px 0;
+      border-bottom: 1px solid var(--line-2);
+    }
+    .timeline li:last-child { border-bottom: 0; }
+    .timeline .t { font-size: 12.5px; font-weight: 800; color: var(--ink); }
+    .timeline .o { font-size: 11px; font-weight: 800; text-align: left; }
+    .timeline .o.kong { color: var(--gold); }
+    .timeline .o.justin { color: var(--blue); }
+    .timeline .o.gnigni { color: var(--pine-2); }
+    @media (prefers-color-scheme: dark) { .timeline .o.gnigni { color: #7fc39f; } }
+    .timeline .w { font-size: 12.5px; color: var(--ink-2); }
+    .timeline .w .cy {
+      display: inline-block; margin-left: 5px; padding: 0 5px; border-radius: 5px;
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0;
+      color: var(--muted); background: var(--card-2); border: 1px solid var(--line);
+    }
+    @media (max-width: 520px) {
+      .timeline li { grid-template-columns: 44px minmax(0, 1fr); gap: 2px 9px; }
+      .timeline .o { grid-column: 2; grid-row: 1; font-size: 10.5px; }
+      .timeline .w { grid-column: 2; grid-row: 2; }
+      .timeline .t { grid-row: 1 / span 2; }
+    }
+
+    footer { margin: 24px 0 6px; text-align: center; font-size: 11.5px; line-height: 1.75; color: var(--muted); }
+    footer a { color: var(--gold); font-weight: 700; }
+    @media (prefers-reduced-motion: reduce) { #snow { display: none; } }
+  </style>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <header>
+      <div class="title-box">
+        <h1>🤝 피클 3인 업무 분장표</h1>
+        <p>누가 무엇을 맡고 언제까지 하는지 — 2026-12-10 확정</p>
+        <div class="wp" id="winterPill" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5v19M3.6 7.2l16.8 9.6M20.4 7.2L3.6 16.8M12 6.4 9.5 3.9M12 6.4l2.5-2.5M12 17.6l-2.5 2.5M12 17.6l2.5 2.5M4.9 10.6 3 9.9M19.1 13.4l1.9.7M4.9 13.4 3 14.1M19.1 10.6l1.9-.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span id="winterPillText">메리 크리스마스</span>
+          <span class="dd" id="winterPillDday"></span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-home" href="./index.html">🏠 비서실 홈</a>
+        <a class="btn" href="./naver.html">📝 네이버 복붙함</a>
+        <a class="btn" href="./apptech.html">🎁 앱테크·설문</a>
+        <a class="btn" href="./growth.html">📈 성장 그래프</a>
+      </div>
+    </header>
+
+    <nav class="pagenav" aria-label="페이지 이동">
+      <a href="./index.html">🏠 비서실 홈</a>
+      <a class="on" href="./team.html" aria-current="page">🤝 업무 분장표</a>
+      <a href="./naver.html">📝 네이버 복붙함</a>
+      <a href="./apptech.html">🎁 앱테크·설문</a>
+      <a href="./growth.html">📈 성장 그래프</a>
+      <a href="./desk.html">💻 콩이 데스크</a>
+    </nav>
+
+    <!-- 공통 원칙 -->
+    <section class="card principle" aria-label="공통 원칙">
+      <span class="ic" aria-hidden="true">📌</span>
+      <div>
+        <p>총괄·검수와 <b>계정 로그인·발행·결제·서류 제출</b>은 <b>1콩이</b>가 맡고, 저스틴·이맛쇼는 <b>각자 계정에 저장된 본인 연락처·이메일</b>로 독립 작업해 <b>초안·파일·결과</b>만 전달합니다.</p>
+        <p class="sub">계정 비밀번호·로그인 세션은 서로 공유하지 않습니다.</p>
+      </div>
+    </section>
+
+    <!-- 역할 3인 -->
+    <div class="sec-head">
+      <h2>역할별 담당 업무</h2>
+      <span class="cnt">1콩이 · 저스틴 · 이맛쇼</span>
+    </div>
+
+    <section class="roles" aria-label="역할별 담당 업무">
+      <!-- 1콩이 -->
+      <article class="card role" data-who="kong">
+        <div class="role-head">
+          <span class="av" aria-hidden="true">🟡</span>
+          <div class="who">
+            <div class="nm"><b>1콩이</b><span class="hd">총괄</span></div>
+            <div class="rl">총괄 · 발행 · 실행</div>
+          </div>
+        </div>
+        <ul class="duties">
+          <li>
+            <div class="row"><span class="dn">총괄·검수</span><span class="when">매일 21:30</span></div>
+            <p class="dd2">저스틴·이맛쇼 작업물 검수와 보완 피드백. 21:30 보고 취합 → <em>22:00 비서실·보드 갱신</em></p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">계정 발행·실행</span><span class="when">매일</span></div>
+            <p class="dd2">이맛쇼 블로그 · 쇼다마 카페 · 인스타 · 클립 · 틱톡 · 스레드 · 당근 카페 · 워드프레스 로그인과 발행</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">꿀템저장소</span><span class="when">매일</span></div>
+            <p class="dd2">쿠팡 파트너스 링크 발급, 리틀리·인스타·스레드 발행. 팔로우·인증샷 필수 이벤트는 대신 처리</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">아마존 KDP</span><span class="when">매일 09:20</span></div>
+            <p class="dd2">kdp.amazon.com 업로드 · 출간 심사 제출 · 판매와 심사 상태 확인</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">모두의광장</span><span class="when">수시</span></div>
+            <p class="dd2">본인인증이 필요한 설문 · 국민심사 직접 응모</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">생활·사업 행정</span><span class="when">매일 3회</span></div>
+            <p class="dd2">이지어드민 자동 발주, 로또(토 18:45)·연금복권(목 16:00), 고정비·세무·정책자금 신청</p>
+          </li>
+        </ul>
+      </article>
+
+      <!-- 저스틴 -->
+      <article class="card role" data-who="justin">
+        <div class="role-head">
+          <span class="av" aria-hidden="true">🔵</span>
+          <div class="who">
+            <div class="nm"><b>저스틴</b><span class="hd">@justin6203</span></div>
+            <div class="rl">콘텐츠 초안 · 새 스레드 · KDP 제작</div>
+          </div>
+        </div>
+        <ul class="duties">
+          <li>
+            <div class="row"><span class="dn">새 스레드 채널</span><span class="when">12/10 20:00</span></div>
+            <p class="dd2"><em>지원금·경품 줍줍노트</em>(@jupjup365 희망) 단독 운영 — 12/10 20:00 이후 개설</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">당근 카페 정보글 초안</span><span class="when">매일 10:30 전</span></div>
+            <p class="dd2">강의·홍보 흔적 없는 순수 셀러 실무 팁</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">블로그·카페 초안</span><span class="when">전날 21:30</span></div>
+            <p class="dd2">이맛쇼 블로그(월~금)와 쇼다마 카페(월·목) 다음 날 발행분을 전날 21:30 보고 때 전달</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">아마존 KDP 제작</span><span class="when">주 2권</span></div>
+            <p class="dd2">6권부터 매주 2권 규격 PDF·표지·메타데이터 제작 (12/10 6·7권 착수)</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">모두의광장 모니터링</span><span class="when">매일</span></div>
+            <p class="dd2">신규 설문·국민심사를 발견하면 1콩이에게 전달</p>
+          </li>
+        </ul>
+      </article>
+
+      <!-- 이맛쇼 -->
+      <article class="card role" data-who="gnigni">
+        <div class="role-head">
+          <span class="av" aria-hidden="true">🟢</span>
+          <div class="who">
+            <div class="nm"><b>이맛쇼</b><span class="hd">@gnigni</span></div>
+            <div class="rl">공모전·설문 · 꿀템 후보 · 정책자금</div>
+          </div>
+        </div>
+        <ul class="duties">
+          <li>
+            <div class="row"><span class="dn">공모전·설문 응모</span><span class="when">매일 21:30</span></div>
+            <p class="dd2">공모전 1건 이상 + 5,000원 이상 경품 설문·이벤트 직접 응모, 밤 21:30 일괄 보고</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">응모 계정 구분</span><span class="when">상시</span></div>
+            <p class="dd2">아이디 기입형은 <em>@ggultem_pickbox</em> 사용, 팔로우·인증샷 필수 건은 1콩이에게 전달</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">꿀템 특가 후보·초안</span><span class="when">매일 19:15경</span></div>
+            <p class="dd2">골드박스·로켓프레시 특가 후보 탐색, 카드뉴스·스레드 카피 초안 작성</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">정책자금·지원사업 탐색</span><span class="when">매일 21:30</span></div>
+            <p class="dd2">김포시(소매·물류)와 부산 해운대구(소매·전문과학기술) 새 공고를 매일 확인해 요약 보고</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 한눈에 비교 -->
+    <div class="sec-head">
+      <h2>영역별 담당 비교</h2>
+      <span class="cnt">회색 — 는 담당 없음</span>
+    </div>
+    <div class="tablewrap">
+      <table class="mx">
+        <thead>
+          <tr>
+            <th scope="col">업무 영역</th>
+            <th scope="col">1콩이</th>
+            <th scope="col">저스틴 @justin6203</th>
+            <th scope="col">이맛쇼 @gnigni</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="k">글 초안</td>
+            <td>검수·피드백</td>
+            <td><span class="nn">블로그·카페·당근</span><span class="hh">초안 작성</span></td>
+            <td class="none">—</td>
+          </tr>
+          <tr>
+            <td class="k">로그인·발행</td>
+            <td><span class="nn">전 채널</span><span class="hh">8개 채널</span></td>
+            <td class="none">— <span class="hh">본인 계정만</span></td>
+            <td class="none">— <span class="hh">본인 계정만</span></td>
+          </tr>
+          <tr>
+            <td class="k">꿀템 특가</td>
+            <td>링크 발급·발행</td>
+            <td class="none">—</td>
+            <td><span class="nn">후보·카피</span><span class="hh">19:15경</span></td>
+          </tr>
+          <tr>
+            <td class="k">아마존 KDP</td>
+            <td>업로드·심사</td>
+            <td><span class="nn">규격 제작</span><span class="hh">주 2권</span></td>
+            <td class="none">—</td>
+          </tr>
+          <tr>
+            <td class="k">공모전·설문</td>
+            <td>본인인증 건</td>
+            <td>모니터링</td>
+            <td><span class="nn">매일 응모</span><span class="hh">공모전 1 + 설문</span></td>
+          </tr>
+          <tr>
+            <td class="k">정책자금</td>
+            <td>신청·서류</td>
+            <td class="none">—</td>
+            <td><span class="nn">공고 탐색</span><span class="hh">김포·해운대</span></td>
+          </tr>
+          <tr>
+            <td class="k">보고</td>
+            <td>21:30 취합 → 22:00 갱신</td>
+            <td>21:30</td>
+            <td>21:30</td>
+          </tr>
+          <tr>
+            <td class="k">생활 행정</td>
+            <td>발주·로또·세무</td>
+            <td class="none">—</td>
+            <td class="none">—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 하루 시간표 -->
+    <div class="sec-head">
+      <h2>마감 시간대</h2>
+      <span class="cnt">매일 반복 기준</span>
+    </div>
+    <section class="card" aria-label="마감 시간대">
+      <ul class="timeline">
+        <li><span class="t num">09:20</span><span class="o kong">1콩이</span><span class="w">아마존 KDP 판매·심사 확인</span></li>
+        <li><span class="t num">09:30</span><span class="o kong">1콩이</span><span class="w">이지어드민 자동 발주<span class="cy">매일</span></span></li>
+        <li><span class="t num">10:30</span><span class="o justin">저스틴</span><span class="w">당근 카페 정보글 초안 마감<span class="cy">매일</span></span></li>
+        <li><span class="t num">14:00</span><span class="o kong">1콩이</span><span class="w">이지어드민 발주<span class="cy">매일</span></span></li>
+        <li><span class="t num">16:00</span><span class="o kong">1콩이</span><span class="w">카페 목요일 글 발행 · 연금복권 구매<span class="cy">목</span></span></li>
+        <li><span class="t num">18:45</span><span class="o kong">1콩이</span><span class="w">로또 6/45 구매<span class="cy">토</span></span></li>
+        <li><span class="t num">19:15</span><span class="o gnigni">이맛쇼</span><span class="w">골드박스·로켓프레시 특가 후보 탐색<span class="cy">매일</span></span></li>
+        <li><span class="t num">20:00</span><span class="o justin">저스틴</span><span class="w">새 스레드 채널 개설<span class="cy">12/10</span></span></li>
+        <li><span class="t num">20:00</span><span class="o kong">1콩이</span><span class="w">이지어드민 발주<span class="cy">매일</span></span></li>
+        <li><span class="t num">21:30</span><span class="o justin">저스틴·이맛쇼</span><span class="w">하루 결과 보고 → 1콩이 취합<span class="cy">매일</span></span></li>
+        <li><span class="t num">22:00</span><span class="o kong">1콩이</span><span class="w">비서실·할일 보드 갱신<span class="cy">매일</span></span></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>2026-12-10 확정 · <a href="https://github.com/richcopy/kong-office" target="_blank" rel="noopener">richcopy/kong-office</a></div>
+      <div>콩이 · 근이님 전용</div>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+    var $ = function (s) { return document.querySelector(s); };
+
+    /* ── 겨울 배지 ── */
+    function winterInfo() {
+      var now = new Date(), y = now.getFullYear();
+      var t0 = new Date(y, now.getMonth(), now.getDate());
+      var dX = Math.round((new Date(y, 11, 25) - t0) / 86400000);
+      var dN = Math.round((new Date(y + 1, 0, 1) - t0) / 86400000);
+      if (dX > 0) return { text: '메리 크리스마스', dday: 'D-' + dX };
+      if (dX === 0) return { text: '메리 크리스마스!', dday: '오늘' };
+      if (dN > 0) return { text: '새해 복 많이 받으세요', dday: 'D-' + dN };
+      if (now.getMonth() <= 1) return { text: '겨울 시즌', dday: '' };
+      return null;
+    }
+    (function () {
+      var pill = $('#winterPill');
+      if (!pill) return;
+      var info = winterInfo();
+      if (!info) { pill.hidden = true; return; }
+      pill.hidden = false;
+      $('#winterPillText').textContent = info.text;
+      $('#winterPillDday').textContent = info.dday;
+    })();
+
+    /* ── 눈 ── */
+    (function () {
+      var cv = $('#snow');
+      if (!cv || !cv.getContext) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var ctx = cv.getContext('2d');
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var W = 0, H = 0, flakes = [], last = 0;
+
+      function make(init) {
+        var r = 0.8 + Math.random() * 1.7;
+        return {
+          x: Math.random() * W,
+          y: init ? Math.random() * H : -12,
+          r: r,
+          vy: 0.18 + r * 0.18 + Math.random() * 0.28,
+          amp: 0.4 + Math.random() * 0.9,
+          ph: Math.random() * Math.PI * 2,
+          sp: 0.0004 + Math.random() * 0.0008,
+          a: 0.22 + Math.random() * 0.3
+        };
+      }
+      function resize() {
+        W = window.innerWidth; H = window.innerHeight;
+        cv.width = Math.round(W * dpr);
+        cv.height = Math.round(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        var n = Math.max(16, Math.min(52, Math.round(W * H / 26000)));
+        flakes = [];
+        for (var i = 0; i < n; i++) flakes.push(make(true));
+      }
+      function frame(ts) {
+        var dt = last ? Math.min(48, ts - last) : 16;
+        last = ts;
+        var k = dt / 16.67;
+        ctx.clearRect(0, 0, W, H);
+        for (var i = 0; i < flakes.length; i++) {
+          var f = flakes[i];
+          f.y += f.vy * k;
+          f.x += Math.sin(ts * f.sp + f.ph) * f.amp * 0.5 * k;
+          if (f.y > H + 10) { f.y = -10; f.x = Math.random() * W; }
+          ctx.beginPath();
+          ctx.fillStyle = 'rgba(255,255,255,' + Math.min(0.85, f.a + 0.28) + ')';
+          ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+          ctx.fill();
+        }
+        requestAnimationFrame(frame);
+      }
+      window.addEventListener('resize', resize);
+      resize();
+      requestAnimationFrame(frame);
+    })();
+  })();
+  </script>
+</body>
+</html>
