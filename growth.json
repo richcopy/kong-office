@@ -291,6 +291,32 @@
     "naver_cafe": "12/9 22:0x cafe.naver.com/emshow '카페멤버수 2,869'",
     "daangn_cafe": "12/9 22:1x 당근 카페 글 페이지 표시 '멤버 4'"
    }
+  },
+  {
+   "date": "2026-12-10",
+   "label": "12/10 (목)",
+   "values": {
+    "threads_imatshow": 18,
+    "threads_ggultem": 1,
+    "ig_imatshow": 173,
+    "ig_ggultem": 0,
+    "yt_imatshow": 6877,
+    "yt_ggultem": 1,
+    "naver_blog": 3076,
+    "naver_cafe": 2868,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/10 22:2x threads.com/@ematshow_official '팔로워 18명' · 30일 조회 3,238",
+    "threads_ggultem": "12/10 22:2x threads.com/@ggultem_pickbox '팔로워 1명'",
+    "ig_imatshow": "12/10 22:1x 인스타 @ematshow 프로필 '팔로워 173' · 게시물 232",
+    "ig_ggultem": "12/10 22:1x 인스타 @ggultem_pickbox 프로필 '팔로워 0' · 게시물 24",
+    "yt_imatshow": "12/10 22:1x 유튜브 스튜디오 '총 구독자 6,877명' (7일 6.3천회)",
+    "yt_ggultem": "12/10 22:1x 유튜브 @ggultem_pickbox 채널 '구독자 1명' · 동영상 9개",
+    "naver_blog": "12/10 22:08 블로그 활동정보 '블로그 이웃 3,076명' · 오늘 57 읽음",
+    "naver_cafe": "12/10 22:0x cafe.naver.com/emshow '카페멤버수 2,868'",
+    "daangn_cafe": "12/10 22:1x 당근 카페 글 페이지 표시 '멤버 4'"
+   }
   }
  ]
 }
