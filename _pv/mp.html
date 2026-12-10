@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>콩이 할일 보드</title>
+<style>
+  :root {
+    --bg: #f4f6fa;
+    --bg2: #e9edf6;
+    --card: #ffffff;
+    --text: #101828;
+    --sub: #667085;
+    --line: #e6eaf2;
+    --hub: #4b5bd6;
+    --hub2: #7a5cff;
+    --hub-ink: #3a47bd;
+    --hub-soft: #eceeff;
+    --track: #e9edf6;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 12px 28px -20px rgba(16, 24, 40, .30);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0e14;
+      --bg2: #111722;
+      --card: #151b26;
+      --text: #e8edf7;
+      --sub: #95a1b6;
+      --line: #252d3c;
+      --hub: #8b98ff;
+      --hub2: #b0a2ff;
+      --hub-ink: #b3bdff;
+      --hub-soft: rgba(139, 152, 255, .16);
+      --track: #232b39;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 14px 30px -20px rgba(0, 0, 0, .85);
+    }
+  }
+
+  /* 주제별 색 — 탭 버튼과 패널이 같은 값을 쓴다 */
+  .tab[data-tab="shodama"], .panel[data-tab="shodama"] {
+    --accent: #2b5cff; --accent2: #6d5efc; --accent-ink: #2247cc; --accent-soft: #eaf0ff;
+  }
+  .tab[data-tab="finance"], .panel[data-tab="finance"] {
+    --accent: #0f9d76; --accent2: #2fbf8f; --accent-ink: #0a7a5c; --accent-soft: #e4f7ef;
+  }
+  .tab[data-tab="ggultem"], .panel[data-tab="ggultem"] {
+    --accent: #f2681b; --accent2: #ff9a3d; --accent-ink: #c24d09; --accent-soft: #fff0e4;
+  }
+  .tab[data-tab="personal"], .panel[data-tab="personal"] {
+    --accent: #7a5cff; --accent2: #a78bfa; --accent-ink: #5735d6; --accent-soft: #f0ecff;
+  }
+  .tab[data-tab="team"], .panel[data-tab="team"] {
+    --accent: #b8423c; --accent2: #d9705f; --accent-ink: #96322d; --accent-soft: #fbebe7;
+  }
+  @media (prefers-color-scheme: dark) {
+    .tab[data-tab="shodama"], .panel[data-tab="shodama"] {
+      --accent: #6f8dff; --accent2: #9b8bff; --accent-ink: #aebfff; --accent-soft: rgba(111,141,255,.16);
+    }
+    .tab[data-tab="finance"], .panel[data-tab="finance"] {
+      --accent: #3ddc9b; --accent2: #68e7b6; --accent-ink: #8ef0c6; --accent-soft: rgba(61,220,155,.14);
+    }
+    .tab[data-tab="ggultem"], .panel[data-tab="ggultem"] {
+      --accent: #ff8f4d; --accent2: #ffb877; --accent-ink: #ffb184; --accent-soft: rgba(255,143,77,.15);
+    }
+    .tab[data-tab="personal"], .panel[data-tab="personal"] {
+      --accent: #9c86ff; --accent2: #c0aeff; --accent-ink: #c3b4ff; --accent-soft: rgba(156,134,255,.16);
+    }
+    .tab[data-tab="team"], .panel[data-tab="team"] {
+      --accent: #e58179; --accent2: #f0a094; --accent-ink: #ffb3aa; --accent-soft: rgba(229,129,121,.16);
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  [hidden] { display: none !important; }
+  html, body { max-width: 100%; }
+  body {
+    margin: 0;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 16px 14px calc(26px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* ── 헤더 ── */
+  .head { display: flex; align-items: center; gap: 11px; padding: 2px 2px 0; }
+  .badge {
+    width: 44px; height: 44px; flex: 0 0 44px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 21px; line-height: 1;
+    border-radius: 14px;
+    background: linear-gradient(140deg, var(--hub), var(--hub2));
+    box-shadow: 0 8px 18px -10px var(--hub);
+  }
+  .head h1 { margin: 0; font-size: 20.5px; font-weight: 800; letter-spacing: -0.035em; }
+  .head .sub { margin: 2px 0 0; font-size: 12.5px; color: var(--sub); }
+
+  /* ── 전체 진행 요약 ── */
+  .summary {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 14px;
+    box-shadow: var(--shadow);
+  }
+  .ringwrap { position: relative; flex: 0 0 auto; width: 82px; height: 82px; }
+  .ringsvg { width: 82px; height: 82px; display: block; transform: rotate(-90deg); }
+  .ringsvg circle { fill: none; stroke-width: 8; }
+  .ringbg { stroke: var(--track); }
+  .ringfg {
+    stroke: url(#hubgrad);
+    stroke-linecap: round;
+    transition: stroke-dashoffset .35s ease;
+  }
+  .ringlabel {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    line-height: 1.15; text-align: center;
+  }
+  .ringlabel b { font-size: 15.5px; font-weight: 800; letter-spacing: -0.03em; }
+  .ringlabel span { font-size: 10px; font-weight: 700; color: var(--sub); letter-spacing: 0; }
+
+  .sumside { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+  .sumtop { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .sumtop .big { font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; }
+  .sumtop .big b { color: var(--hub-ink); font-weight: 800; }
+  .sumtop .rest { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+
+  .sumrows {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+  }
+  .sumrow {
+    display: flex; align-items: center; gap: 6px;
+    background: transparent; border: 0; padding: 4px 2px; margin: 0;
+    font: inherit; color: var(--text); text-align: left; cursor: pointer;
+    border-radius: 8px;
+  }
+  .sumrow:active { background: var(--bg2); }
+  .sumrow .se { font-size: 12.5px; line-height: 1; flex: 0 0 auto; }
+  .sumrow .sn {
+    font-size: 11.5px; font-weight: 700; color: var(--text);
+    white-space: nowrap;
+    flex: 0 0 auto;
+  }
+  .sumrow .sbar {
+    flex: 1 1 20px; min-width: 10px; height: 3px; border-radius: 2px;
+    background: var(--track); overflow: hidden;
+  }
+  .sumrow .sbar i {
+    display: block; height: 100%; width: 0%; border-radius: 2px;
+    background: var(--rowaccent, var(--hub));
+    transition: width .3s ease;
+  }
+  .sumrow .sc { flex: 0 0 auto; font-size: 10.5px; font-weight: 800; color: var(--sub); letter-spacing: 0; }
+  .sumrow[data-tab="shodama"] { --rowaccent: #2b5cff; }
+  .sumrow[data-tab="finance"] { --rowaccent: #0f9d76; }
+  .sumrow[data-tab="ggultem"] { --rowaccent: #f2681b; }
+  .sumrow[data-tab="personal"] { --rowaccent: #7a5cff; }
+  @media (prefers-color-scheme: dark) {
+    .sumrow[data-tab="shodama"] { --rowaccent: #6f8dff; }
+    .sumrow[data-tab="finance"] { --rowaccent: #3ddc9b; }
+    .sumrow[data-tab="ggultem"] { --rowaccent: #ff8f4d; }
+    .sumrow[data-tab="personal"] { --rowaccent: #9c86ff; }
+  }
+
+  /* ── 폴더 탭 ── */
+  .tabs {
+    position: sticky; top: 0; z-index: 20;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%; max-width: 760px; align-self: center;
+    padding: 8px 0 9px;
+    background: var(--bg);
+  }
+  .tab {
+    display: flex; flex-direction: column; align-items: center; gap: 1px;
+    padding: 7px 3px 6px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font: inherit; color: var(--sub); cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .tab .temoji { font-size: 15px; line-height: 1.25; }
+  .tab .tname {
+    font-size: clamp(10.5px, 3.05vw, 11.5px);
+    font-weight: 800; letter-spacing: -0.03em;
+    white-space: nowrap; line-height: 1.25;
+  }
+  .tab .tcount { font-size: 10px; font-weight: 800; letter-spacing: 0; color: var(--sub); }
+  .tab .tbar {
+    width: 100%; height: 3px; margin-top: 3px;
+    border-radius: 2px; background: var(--track); overflow: hidden;
+  }
+  .tab .tbar i {
+    display: block; height: 100%; width: 0%; border-radius: 2px;
+    background: var(--accent); transition: width .3s ease;
+  }
+  .tab.on {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    box-shadow: 0 6px 16px -14px var(--accent);
+  }
+  .tab.on .tcount { color: var(--accent-ink); }
+
+  /* ── 패널 ── */
+  .panel { display: flex; flex-direction: column; gap: 12px; }
+  .pgrid { display: flex; flex-direction: column; gap: 12px; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    padding: 15px;
+    box-shadow: var(--shadow);
+  }
+  .card h2 {
+    margin: 0 0 11px;
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: var(--sub);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card h2::before {
+    content: '';
+    width: 4px; height: 13px; border-radius: 2px;
+    background: var(--accent, var(--hub));
+  }
+  .card h2 .count { margin-left: auto; font-weight: 800; color: var(--accent-ink, var(--hub-ink)); font-size: 11.5px; letter-spacing: 0; }
+  .card h2 .basis {
+    margin-left: auto; font-size: 10.5px; font-weight: 700; color: var(--sub);
+    background: var(--bg2); border-radius: 7px; padding: 1px 7px; letter-spacing: 0;
+  }
+
+  .facts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .facts li { display: flex; gap: 9px; align-items: baseline; font-size: 14.5px; word-break: keep-all; }
+  .facts li .k {
+    flex: 0 0 auto; min-width: 62px;
+    font-size: 12.5px; font-weight: 700; color: var(--accent-ink, var(--hub-ink));
+  }
+  .facts li .v { flex: 1 1 auto; color: var(--text); }
+  .facts li.solo { display: block; color: var(--text); }
+  .facts li.solo + li.solo { margin-top: 2px; }
+  .facts b { color: var(--accent-ink, var(--hub-ink)); font-weight: 800; }
+  .facts .tag {
+    display: inline-block; padding: 1px 7px; border-radius: 7px;
+    background: var(--accent-soft, var(--hub-soft)); color: var(--accent-ink, var(--hub-ink));
+    font-size: 11.5px; font-weight: 800;
+  }
+  .subrow {
+    margin: 11px 0 0; padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    font-size: 12.5px; color: var(--sub); word-break: keep-all;
+  }
+  .subrow b { color: var(--accent-ink, var(--hub-ink)); }
+
+  .todolist { list-style: none; margin: 0; padding: 0; }
+  .todolist li + li { border-top: 1px solid var(--line); }
+  .item {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 10px 2px; min-height: 44px;
+    cursor: pointer; user-select: none; margin: 0;
+  }
+  .item input {
+    flex: 0 0 auto;
+    appearance: none; -webkit-appearance: none;
+    width: 22px; height: 22px; margin: 1px 0 0;
+    border: 2px solid #c4ccdb; border-radius: 7px;
+    background: transparent;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: background .15s, border-color .15s;
+    position: relative;
+  }
+  @media (prefers-color-scheme: dark) { .item input { border-color: #3b465b; } }
+  .item input:checked { background: var(--accent); border-color: var(--accent); }
+  .item input:checked::after {
+    content: '';
+    width: 10px; height: 6px;
+    border-left: 2.5px solid #fff; border-bottom: 2.5px solid #fff;
+    transform: rotate(-45deg) translate(1px, -1px);
+  }
+  @media (prefers-color-scheme: dark) {
+    .item input:checked::after { border-left-color: #0a0f1a; border-bottom-color: #0a0f1a; }
+  }
+  .item .label { flex: 1 1 auto; font-size: 14.5px; line-height: 1.42; transition: opacity .15s; word-break: keep-all; }
+  .item input:checked ~ .label { text-decoration: line-through; color: var(--sub); opacity: .55; }
+  .item .label em { font-style: normal; color: var(--accent-ink, var(--hub-ink)); font-weight: 700; }
+  .item .label .soon {
+    display: inline-block; margin-left: 4px; padding: 0 6px;
+    border-radius: 6px; background: var(--accent-soft, var(--hub-soft));
+    color: var(--accent-ink, var(--hub-ink));
+    font-size: 10.5px; font-weight: 800; vertical-align: 1px;
+  }
+
+  .memo textarea {
+    width: 100%; min-height: 84px; resize: vertical;
+    border: 1px solid var(--line); border-radius: 12px;
+    background: var(--bg2); color: var(--text);
+    padding: 10px 12px; font: inherit; font-size: 14.5px; line-height: 1.5;
+    outline: none;
+  }
+  .memo textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .memo textarea::placeholder { color: var(--sub); opacity: .8; }
+  .memofoot { display: flex; align-items: center; gap: 10px; margin-top: 9px; }
+  .memostatus { font-size: 11.5px; font-weight: 700; color: var(--accent-ink, var(--hub-ink)); min-height: 16px; }
+  .memoclear {
+    margin-left: auto;
+    border: 1px solid var(--line); background: transparent; color: var(--sub);
+    font: inherit; font-size: 12.5px; font-weight: 700;
+    padding: 6px 13px; border-radius: 10px; cursor: pointer;
+  }
+  .memoclear:active { background: var(--bg2); }
+  .memoclear[data-armed="1"] { color: #d92d20; border-color: #f1b3ae; }
+  @media (prefers-color-scheme: dark) { .memoclear[data-armed="1"] { color: #ff8b80; border-color: #6d3a36; } }
+
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    margin-top: 2px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff; text-decoration: none;
+    font-weight: 800; font-size: 15px; letter-spacing: -0.02em;
+    box-shadow: 0 12px 26px -14px var(--accent);
+  }
+  .cta:active { transform: translateY(1px); }
+  @media (prefers-color-scheme: dark) { .cta { color: #0a0f1a; } }
+  .cta .arrow { font-size: 15px; opacity: .9; }
+
+  .foot { text-align: center; font-size: 11.5px; color: var(--sub); padding: 2px 0 0; }
+
+  /* ── 🦸 콩이 어벤져스 업무 분장표 (정적 표 · 체크 없음) ── */
+  .tprinciple { display: flex; gap: 10px; align-items: flex-start; border-left: 4px solid var(--accent); }
+  .tprinciple .ic { font-size: 18px; line-height: 1.3; flex: 0 0 auto; }
+  .tprinciple p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--text); word-break: keep-all; }
+  .tprinciple b { color: var(--accent-ink); font-weight: 800; }
+  .tprinciple .s { margin-top: 4px; font-size: 11.5px; color: var(--sub); }
+
+  .tgrid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .tcard {
+    background: var(--card); border: 1px solid var(--line); border-radius: 17px;
+    box-shadow: var(--shadow); padding: 0 15px 13px; position: relative; overflow: hidden;
+  }
+  .tcard::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--tc); }
+  .tcard.kong { --tc: #d9a95a; --ts: #f8eed7; --tb: rgba(185,138,53,.32); --tink: #a3762a; }
+  .tcard.justin { --tc: #6f9bd8; --ts: #eaf1fc; --tb: rgba(90,130,200,.3); --tink: #3a68ab; }
+  .tcard.gnigni { --tc: #5aa37d; --ts: #e9f4ee; --tb: rgba(70,140,105,.32); --tink: #2f7a55; }
+  @media (prefers-color-scheme: dark) {
+    .tcard.kong { --ts: rgba(217,169,90,.16); --tb: rgba(217,169,90,.3); --tink: #e6bd7d; }
+    .tcard.justin { --ts: rgba(111,155,216,.16); --tb: rgba(111,155,216,.3); --tink: #9dc0ee; }
+    .tcard.gnigni { --ts: rgba(90,163,125,.16); --tb: rgba(90,163,125,.3); --tink: #7fc39f; }
+  }
+  .tcard .th { display: flex; align-items: center; gap: 9px; padding: 13px 0 10px; border-bottom: 1px dashed var(--line); }
+  .tcard .th .em {
+    width: 34px; height: 34px; flex: 0 0 auto; border-radius: 11px;
+    display: grid; place-items: center; font-size: 16px;
+    background: var(--ts); border: 1px solid var(--tb);
+  }
+  .tcard .th .nn { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .tcard .th .hd { font-size: 10.5px; font-weight: 700; color: var(--sub); letter-spacing: 0; }
+  .tcard .th .rl { font-size: 11px; font-weight: 700; color: var(--tink); margin-top: 1px; }
+  .tduties { list-style: none; margin: 0; padding: 0; }
+  .tduties li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .tduties li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .tduties .r { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .tduties .n { font-size: 13px; font-weight: 800; letter-spacing: -0.02em; }
+  .tduties .w {
+    margin-left: auto; flex: 0 0 auto; white-space: nowrap;
+    font-size: 10px; font-weight: 800; letter-spacing: 0;
+    color: var(--tink); background: var(--ts); border: 1px solid var(--tb);
+    border-radius: 6px; padding: 1px 6px;
+  }
+  .tduties .d { margin: 2px 0 0; font-size: 12px; line-height: 1.5; color: var(--sub); word-break: keep-all; }
+  .tduties .d b { color: var(--tink); font-weight: 700; }
+
+  .tsched { list-style: none; margin: 0; padding: 0; }
+  .tsched li { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 0 10px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .tsched li:last-child { border-bottom: 0; }
+  .tsched .t { grid-row: 1 / span 2; font-size: 11.5px; font-weight: 800; letter-spacing: 0; color: var(--text); padding-top: 1px; }
+  .tsched .o { font-size: 10px; font-weight: 800; letter-spacing: 0; }
+  .tsched .o.kong { color: #a3762a; }
+  .tsched .o.justin { color: #3a68ab; }
+  .tsched .o.gnigni { color: #2f7a55; }
+  @media (prefers-color-scheme: dark) {
+    .tsched .o.kong { color: #e6bd7d; }
+    .tsched .o.justin { color: #9dc0ee; }
+    .tsched .o.gnigni { color: #7fc39f; }
+  }
+  .tsched .w { font-size: 12px; line-height: 1.45; color: var(--sub); word-break: keep-all; }
+  .tsched .w .cy {
+    display: inline-block; margin-left: 4px; padding: 0 5px; border-radius: 5px;
+    font-size: 9.5px; font-weight: 800; letter-spacing: 0;
+    color: var(--sub); background: var(--bg2); border: 1px solid var(--line);
+  }
+
+  /* ── 넓은 화면 ── */
+  @media (min-width: 520px) {
+    .sumrows { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 16px; }
+  }
+  @media (min-width: 820px) {
+    .wrap { max-width: 1040px; padding: 24px 24px calc(28px + env(safe-area-inset-bottom)); gap: 14px; }
+    .head h1 { font-size: 23px; }
+    .summary { padding: 16px 18px; gap: 18px; }
+    .ringwrap, .ringsvg { width: 92px; height: 92px; }
+    .ringlabel b { font-size: 17px; }
+    .sumrows { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 18px; }
+    .tabs { padding: 9px 0 10px; }
+    .tab { flex-direction: row; gap: 5px; padding: 9px 10px; }
+    .tab .tbar { display: none; }
+    .tab .tname { font-size: 12.5px; }
+    .card { padding: 17px; }
+    .pgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+    .facts li, .item .label { font-size: 15px; }
+    .tgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 14px; }
+    .tduties .n { font-size: 13.5px; }
+    .tduties .d { font-size: 12.5px; }
+    .cta { align-self: flex-start; padding-left: 26px; padding-right: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="badge">📋</div>
+    <div>
+      <h1>콩이 할일 보드</h1>
+      <p class="sub">4개 보드 + 콩이 어벤져스 · <span id="todayLabel">2026-12-05</span></p>
+    </div>
+  </header>
+
+  <section class="summary" aria-label="전체 진행률">
+    <div class="ringwrap">
+      <svg class="ringsvg" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="hubgrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4b5bd6" />
+            <stop offset="100%" stop-color="#7a5cff" />
+          </linearGradient>
+        </defs>
+        <circle class="ringbg" cx="50" cy="50" r="44" />
+        <circle class="ringfg" id="ringfg" cx="50" cy="50" r="44" />
+      </svg>
+      <div class="ringlabel">
+        <b id="ringNum">0/0</b>
+        <span id="ringPct">0% 완료</span>
+      </div>
+    </div>
+    <div class="sumside">
+      <p class="sumtop">
+        <span class="big">남은 할 일 <b id="sumLeft">0</b>개</span>
+        <span class="rest" id="sumDone">0 / 0 완료</span>
+      </p>
+      <div class="sumrows" id="sumrows"></div>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="보드 선택"></nav>
+
+  <!-- ─────────── 🎓 쇼다마 ─────────── -->
+  <section class="panel" data-tab="shodama" role="tabpanel" aria-label="쇼다마">
+    <div class="pgrid">
+      <section class="card">
+        <h2>지금 핵심 현황 <span class="basis">12/9 밤 기준</span></h2>
+        <ul class="facts">
+          <li><span class="k">일정</span><span class="v">12월 모집 마감 → <b>2027년 1월</b> 4개 반 개강 (4주 · 32시간)</span></li>
+          <li><span class="k">서울(토)</span><span class="v">1/9 · <span class="tag">1석</span></span></li>
+          <li><span class="k">부산(일)</span><span class="v">1/10 · <span class="tag">1석</span></span></li>
+          <li><span class="k">부산(월)</span><span class="v">1/11 · <span class="tag">2석</span> <small>카페에 신청 인사(12/7 21:19)</small></span></li>
+          <li><span class="k">서울(수)</span><span class="v">1/13 · <span class="tag">2석</span></span></li>
+          <li><span class="k">수업시간</span><span class="v">10:00 ~ 18:00</span></li>
+          <li><span class="k">캘린더</span><span class="v">12월 4건 → 1월로 <b>이동 완료</b></span></li>
+          <li><span class="k">최근 블로그</span><span class="v">12/9 「로켓그로스 단점 5단계」 <b>글 조회 11</b> · 오늘 <b>37 읽음 · 공감 15 · 댓글 3</b> · 이웃 <b>3,077</b></span></li>
+          <li><span class="k">카페 노하우</span><span class="v"><b>주 2회(월·목 16:00)로 변경</b>(12/9) — 수·금은 글 없음 · 12/8 「무료배송 7단계」 조회 5 · 멤버 <b>2,869</b> · 다음 글 12/10(목)</span></li>
+          <li><span class="k">네이버 클립</span><span class="v">오늘 3편 게시(1편 · 상세 첫화면 0:54 · VS WING) 각 <b>2~3회</b> · 콘텐츠 <b>189개</b> · 팔로워 1,989 — 3·4일차는 여전히 미게시(근이님 몫)</span></li>
+          <li><span class="k">워드프레스</span><span class="v"><b>ematshow.com 마무리 완료</b> — 상단 메뉴 6개 · 푸터 · Rank Math SEO · 모바일 본문 17.5px CSS · 글 2건(카테고리 5개는 아직 0건)</span></li>
+          <li><span class="k">수요일 루틴</span><span class="v">정기 주간 루틴 없음 (카페 전체 메일·유튜브 커뮤니티는 화요일)</span></li>
+        </ul>
+        <p class="subrow">블로그·카페 글은 <b>kong-office/naver.html</b> 복붙함 3탭(블로그 / 오늘 카페 / 12/3 카페)에서 바로 꺼내 쓸 수 있어요.</p>
+      </section>
+
+      <section class="card">
+        <h2>할 일 <span class="count" data-count="shodama"></span></h2>
+        <ul class="todolist">
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_1203" /><span class="label">네이버 복붙함에서 <em>카페 글 2건</em>(12/3·12/4) 올리기 <small>— 근이님 12/6 "일단 보류"</small></span></label></li>
+          <li><label class="item done"><input type="checkbox" data-key="todo_shodama_blog1204" checked /><span class="label">블로그 <em>12/4 글</em>(1688 샘플 검수 5단계) — <b>12/6 12:00 발행 완료</b></span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_blogcta" /><span class="label">블로그 8건 하단 CTA <em>12월 → 1월</em>로 교체 (네이버 로그인 필요)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_notice" /><span class="label">카페 상단 공지 <em>[쇼다마 12월 모집]</em> → 1월로 수정</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_detail" /><span class="label">상세페이지 3항목 확정 — 수강료 250/200/150 · 4주 커리큘럼 · LIVE 시간</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_pages" /><span class="label">전자책 <em>Showdama-books</em> GitHub Pages (<em>main / root</em>) 켜기</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_digital" /><span class="label">디지털 상품 4종 PC 엑셀 최종 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_clip1203" /><span class="label">클립 <em>3·4일차</em>(이지어드민 · 시스템) 게시 — 5일차·2일차는 완료, 복사용 파일 준비됨</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_seat1207" /><span class="label">12/7 카페 「부산 월요일반입니다」(<em>크랜베리스</em>) <b>신청 확인</b> — 12/8 잔여석 유지, 입금 확인은 근이님 몫</span></label></li>
+          <li><label class="item done"><input type="checkbox" data-key="todo_shodama_wp" checked /><span class="label">워드프레스 <em>ematshow.com</em> — <b>메뉴·푸터·SEO·모바일 CSS까지 완료</b>, 블로그 글 매일 동시 발행으로 정착 (12/9 2건)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_shodama_wpcat" /><span class="label">워드프레스 카테고리 5개가 <b>글 0건</b> — 메뉴를 누르면 빈 화면(발행 글 카테고리 맞추기)</span></label></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card memo">
+      <h2>메모</h2>
+      <textarea data-memo="memo_shodama" rows="3" placeholder="여기에 적어두면 자동으로 저장돼요."></textarea>
+      <div class="memofoot">
+        <span class="memostatus" data-status="memo_shodama"></span>
+        <button class="memoclear" type="button" data-clear="memo_shodama" data-target="shodama">지우기</button>
+      </div>
+    </section>
+
+    <a class="cta" href="prompt:콩이 할일 보드에서 쇼다마 1월 모집·강의 이어서 이야기하자"><span>쇼다마 이어서 이야기하기</span><span class="arrow">→</span></a>
+  </section>
+
+  <!-- ─────────── 💳 고정비·자금 ─────────── -->
+  <section class="panel" data-tab="finance" role="tabpanel" aria-label="고정비·자금" hidden>
+    <div class="pgrid">
+      <section class="card">
+        <h2>지금 핵심 현황 <span class="basis">12/9 밤 기준</span></h2>
+        <ul class="facts">
+          <li class="solo"><b>뷰트랩 199,800원 해지</b> → 12월 <b>80,970원</b>, 2027년 1월부터 <b>22,370원</b>. 12/6·12/7 청구 메일·카드 청구 <b>없음 — 해지 반영 최종 확인</b></li>
+          <li class="solo"><b>스카이라이프 슬림 유심 도착</b> (12/9) — 여유 폰에 개통하면 <b>월 2,900원</b> 추가(1월 25,270원), 개통 여부는 근이님 확인</li>
+          <li class="solo"><b>부산 에너지바우처 20만 원 입금</b> (12/8 근이님 확인) · <b>경영안정 바우처 25만 원은 2월에 이미 전액 사용</b>(잔액 0원) — 재신청 불가(1인 1사업체)</li>
+          <li class="solo"><b>해외플랫폼 입점지원 접수 완료</b> (소상공인24 · 12/8 16:23 · 라자다·쇼피 컨설팅 · 선정 시 자부담 최대 1,687,500원)</li>
+          <li class="solo"><b>경기 소상공인지원자금(12/10 18:00)은 신청 안 함</b> — 12/8 근이님 결정 · <b>김포 육성자금은 대상 아님</b>(제조업 요건)</li>
+          <li class="solo"><b>KT 듀얼번호 Lite 가입</b> (12/8 16:57) — 12월·1월 무료, <b>2027.02부터 월 3,300원</b> · 해지 시 재가입 불가 · 태블릿용 스카이라이프 슬림 유심(월 2,900원)은 <b>검토만</b></li>
+          <li class="solo">TVING <b>12/4 종료</b> · Tinder Platinum <b>12/15 종료</b> (1월부터 -54,200원)</li>
+          <li class="solo"><b>네이버 애드포스트 승인</b> — 첫 수익 500원부터 (12/4)</li>
+          <li class="solo">Google AI Plus 2TB는 <b>12/20 종료</b> → <b>12/21 오전 10시</b> 400GB(월 7,500원, 비씨 ••••4917)로 재가입 예정</li>
+          <li class="solo">만료 카드 <b>••••6935</b> — Google Ads · DetoxLock · <b>dcglobal-trade.com</b> 도메인 모두 <b>해지·만료 확정</b> (12/5 근이님 결정) → 2027-04-14 갱신 없음</li>
+          <li class="solo">남은 정책자금 일정 — 경기 1인 고용보험료 <b>12/31</b> · 경영안정 바우처 접수 마감 12/18(이미 사용완료)</li>
+          <li class="solo">부산신보 동부산지점은 전화로 <b>"직접 전화하세요"</b> 안내 — 잔여한도는 근이님 확인 몫</li>
+          <li class="solo">12월 고정비 <b>80,970원</b> → 2027년 1월 <b>22,370원</b> (+2월부터 KT 듀얼번호 3,300원)</li>
+        </ul>
+        <p class="subrow">12/6은 원래 뷰트랩 결제일(6~9일경)이었는데 <b>청구 메일이 오지 않았어요</b>. 카드 문자·명세서로만 한 번 봐 주시면 정리 끝입니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>할 일 <span class="count" data-count="finance"></span></h2>
+        <ul class="todolist">
+          <li><label class="item done"><input type="checkbox" data-key="todo_fin_energy" checked /><span class="label">부산 에너지바우처 20만 원 신청 — <b>12/7 완료</b></span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_fin_sbiz" /><span class="label">소상공인 경영안정 바우처 확인 (<em>voucher.sbiz24.kr</em>)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_fin_domain" /><span class="label"><em>dcglobal-trade.com</em> <b>만료 확정</b> (2027-04-14 갱신 안 함) — 추가 조치 없음</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_fin_card" /><span class="label">만료 카드(<em>••••6935</em>) Google Ads · DetoxLock <b>해지 확정</b> — 실제 해지 처리 상태만 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_fin_shinbo" /><span class="label">부산신보 동부산지점 특례보증 잔여한도 직접 확인 (보증드림/전화)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_fin_deadline" /><span class="label"><em>김포 육성자금은 제외</em>(제조업 요건) · <b>경기 소상공인지원자금 12/10 18:00</b> (매출·고금리 대출·고용보험 답 필요)</span></label></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card memo">
+      <h2>메모</h2>
+      <textarea data-memo="memo_finance" rows="3" placeholder="여기에 적어두면 자동으로 저장돼요."></textarea>
+      <div class="memofoot">
+        <span class="memostatus" data-status="memo_finance"></span>
+        <button class="memoclear" type="button" data-clear="memo_finance" data-target="finance">지우기</button>
+      </div>
+    </section>
+
+    <a class="cta" href="prompt:콩이 할일 보드에서 고정비·카드·정책자금 이어서 이야기하자"><span>고정비·자금 이어서 이야기하기</span><span class="arrow">→</span></a>
+  </section>
+
+  <!-- ─────────── 🛒 꿀템저장소 ─────────── -->
+  <section class="panel" data-tab="ggultem" role="tabpanel" aria-label="꿀템저장소" hidden>
+    <div class="pgrid">
+      <section class="card">
+        <h2>지금 핵심 현황 <span class="basis">12/9 밤 기준</span></h2>
+        <ul class="facts">
+          <li><span class="k">운영 중</span><span class="v">인스타 · 스레드 · 유튜브 · 리틀리 · 카톡 채널 (+ 틱톡 프로필 세팅 완료)</span></li>
+          <li><span class="k">오늘 특가</span><span class="v">도블레 항균도마 차콜 중형 <b>14,850원</b>(26,150원 차이·63%) · 광천김 도시락김 32봉 <b>9,590원</b>(6,310원 차이·한 봉 300원)</span></li>
+          <li><span class="k">유튜브</span><span class="v">도시락김 <b>94회/2시간</b> · 참기름 162 · 들깨탕 207 · 삼겹살 261 · 올리브 266 · 키친타월 215 · 생수 179 · 캡슐세제 108 · 구독자 <b>1명</b></span></li>
+          <li><span class="k">틱톡</span><span class="v">붙여넣은 같은 영상이 <b>265회·261회·435회</b> — 인스타보다 5~100배 · 팔로워 2,790</span></li>
+          <li><span class="k">스레드</span><span class="v">팔로워 1(12/7 확인) · 오늘 Buffer로 2세트 발행 · <b>threads.com 미접속</b>(신원확인)</span></li>
+          <li><span class="k">인스타</span><span class="v">릴스 조회 도시락김 <b>1</b> · 참기름 11 · 캡슐세제 13 · 키친타월 61 · 올리브 22 · 팔로워 0 · 게시물 22</span></li>
+          <li><span class="k">제휴</span><span class="v">쿠팡 12-08 확정 클릭 <b>0</b>(12월 누적 1) · 토스 12-01~09 누적 <b>0</b> · 12/9 토스는 가격 미노출로 <b>쿠팡으로 대체</b></span></li>
+        </ul>
+        <p class="subrow">결론은 <b>유튜브 쇼츠가 유일하게 도는 채널</b>이에요 — 도시락김 94회/2시간은 참기름(24시간 162회)보다 빨라요. 먹거리 + 절약액 숫자 후킹은 계속 통하고, 인스타·틱톡은 같은 영상이라도 <b>틱톡이 수십 배</b>라 틱톡을 먼저 봐야 합니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>할 일 <span class="count" data-count="ggultem"></span></h2>
+        <ul class="todolist">
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_yt" /><span class="label">꿀템저장소 유튜브 <em>3단계 인증 승인 완료</em> — 설명란 링크 넣은 쇼츠가 클릭을 만드는지 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_click" /><span class="label">꿀템 클릭 0 — <b>영상 3초 자막에 '프로필 링크'</b> + 첫 댓글 링크 1/2로 줄이기 (12/9 적용)</span></label></li>
+          <li><label class="item done"><input type="checkbox" data-key="todo_ggul_hook1209" checked /><span class="label">12/9 특가 첫 줄 후킹 — <b>먹거리 + 절약액 숫자</b> 유지 (도시락김 94회/2시간 · 참기름 162회)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_littly_dup" /><span class="label">리틀리 공개 페이지에 <b>광천김 카드가 2번 보임</b>(맨 아래 21번 ON) — 다음 08:30 실행에서 OFF</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_metricool" /><span class="label"><em>Metricool</em> 무료 계정 연결 (Buffer 3채널 대안, 월 20건)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_littlely" /><span class="label">리틀리 2번 해쉬브라운 카드 정리 여부 결정</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_googlepw" /><span class="label"><em>jungkn6203</em> 구글 비밀번호 유출 경고 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_coupang" /><span class="label">쿠팡 파트너스 활동 채널 등록(본인인증) 여부 결정</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_creator" /><span class="label">크리에이터샵(<em>worms5417</em>)은 여유 있을 때 후순위로 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_ggul_tiktoklink" /><span class="label">틱톡 <em>@ggultem_pickbox</em> 프로필 링크(리틀리) — <b>비즈니스 계정 전환 여부 결정</b>해야 링크 노출</span></label></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card memo">
+      <h2>메모</h2>
+      <textarea data-memo="memo_ggultem" rows="3" placeholder="여기에 적어두면 자동으로 저장돼요."></textarea>
+      <div class="memofoot">
+        <span class="memostatus" data-status="memo_ggultem"></span>
+        <button class="memoclear" type="button" data-clear="memo_ggultem" data-target="ggultem">지우기</button>
+      </div>
+    </section>
+
+    <a class="cta" href="prompt:콩이 할일 보드에서 꿀템저장소 채널 이어서 이야기하자"><span>꿀템저장소 이어서 이야기하기</span><span class="arrow">→</span></a>
+  </section>
+
+  <!-- ─────────── 📋 개인·대기 ─────────── -->
+  <section class="panel" data-tab="personal" role="tabpanel" aria-label="개인·대기" hidden>
+    <div class="pgrid">
+      <section class="card">
+        <h2>지금 핵심 현황 <span class="basis">12/9 밤 기준</span></h2>
+        <ul class="facts">
+          <li><span class="k">12/9(수)</span><span class="v"><b>아마존 KDP 계정 개설·신원 등록 완료</b> · <b>컬러링북 1·2·3권 완성</b>(각 102쪽 · $9.99) · 워드프레스 마무리 · 설문 12건 추가(누적 <b>385건</b>)</span></li>
+          <li><span class="k">12/10(목)</span><span class="v"><b>스레드 사람확인 해제 확인 20:00</b> · 예약 쇼츠 4·5편(08:05·20:05) · <b>카페 첫 목요일 글 16:00</b></span></li>
+          <li><span class="k">페이오니아</span><span class="v">비밀번호 재설정 완료 → 보안 30분 잠금, <b>22:20 재시도</b>. USD 계좌 → KDP 세금(W-8BEN) → 출간 심사</span></li>
+          <li><span class="k">예약 쇼츠</span><span class="v">12/9 3편(02:30·08:31·20:15) 처리 완료 → 12/10 2편 · 12/11 1편 남음</span></li>
+          <li><span class="k">유심</span><span class="v">스카이라이프 슬림 유심 <b>도착</b> — 여유 폰에 꽂아 개통 예정(개통 후 인스타·스레드 새 계정용)</span></li>
+          <li><span class="k">오늘 공모·설문</span><span class="v">보드 <b>총 385건</b> · 2콩이 86 · 3콩이 30 · 중복 62 — <b>21:30 새 보고 없음</b></span></li>
+          <li><span class="k">12/14(월)</span><span class="v">부산 재단 방문</span></li>
+          <li><span class="k">세종 AI 불씨</span><span class="v">Track 3 퀴즈 + Track 1 웹툰 「엄마의 불씨」 제출 · <b>Track 2 3분 영상은 결정 대기</b></span></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>할 일 <span class="count" data-count="personal"></span></h2>
+        <ul class="todolist">
+          <li><label class="item"><input type="checkbox" data-key="todo_me_call" /><span class="label">변해식 대표님 <em>12/4 12:30</em> 전화드리기</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_pt" /><span class="label">비즈니스 PT 해지 — <em>12/6</em> 뷰트랩 청구 메일 <b>없음</b>(정상). 카드 문자만 확인</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_apptech" /><span class="label">앱테크 <b>'내가 할 일'</b> — 통일+센터 · 저작권위 · 소비자원 (SNS 인증 필요)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_daangn" /><span class="label">당근 카페 — 오늘 글 <b>조회 2</b> · 댓글 0 · 새 회원 글 0건(답변할 것 없음) · 미션 5/6(초대는 앱 전용)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_shorts1209" /><span class="label">예약 쇼츠 12/9 3편까지 완료 — <b>12/10 08:05·20:05 2편</b>과 틱톡 첫 댓글 처리 (12/11 1편 남음)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_kdp" /><span class="label"><b>페이오니아 22:20 재시도</b> → USD 계좌·W-8BEN → KDP 컬러링북 3권 출간 심사 제출</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_usim" /><span class="label">스카이라이프 유심 <b>여유 폰 개통</b> (당일 21:50까지) — 인스타·스레드 새 계정용</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_aispark" /><span class="label">세종사이버대 <b>Track 2</b> 3분 영상 출품 결정 (본선작은 공개됨)</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_dm" /><span class="label"><em>@hey_jin_ai</em> DM에 로켓포인터 베타 캡처 전송</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_book" /><span class="label">김종길님 피클 시즌2 전자책 회신 기다리기</span></label></li>
+          <li><label class="item done"><input type="checkbox" data-key="todo_me_kps" checked /><span class="label">한전KPS 환경사랑 공모전 — <b>12/7 비밀글 접수 완료</b>(게시글 1384) · 발표 12월 중</span></label></li>
+          <li><label class="item"><input type="checkbox" data-key="todo_me_finance" /><span class="label"><em>12/14(월)</em> 부산 재단 방문<span class="soon" data-date="2026-12-14"></span></span></label></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card memo">
+      <h2>메모</h2>
+      <textarea data-memo="memo_personal" rows="3" placeholder="여기에 적어두면 자동으로 저장돼요."></textarea>
+      <div class="memofoot">
+        <span class="memostatus" data-status="memo_personal"></span>
+        <button class="memoclear" type="button" data-clear="memo_personal" data-target="personal">지우기</button>
+      </div>
+    </section>
+
+    <a class="cta" href="prompt:콩이 할일 보드에서 개인 일정·대기 건 이어서 이야기하자"><span>개인·대기 이어서 이야기하기</span><span class="arrow">→</span></a>
+  </section>
+
+  <!-- ─────────── 🦸 콩이 어벤져스 업무 분장표 ─────────── -->
+  <section class="panel" data-tab="team" role="tabpanel" aria-label="콩이 어벤져스 업무 분장표" hidden>
+    <section class="card tprinciple" aria-label="공통 원칙">
+      <span class="ic" aria-hidden="true">📌</span>
+      <div>
+        <p>총괄·검수와 <b>계정 로그인·본인인증·결제·최종 발행·서류 제출</b>은 <b>캡틴 콩이</b>가 맡고, <b>2콩이</b>(저스틴)·<b>3콩이</b>(이맛쇼)는 <b>각자 계정에 저장된 본인 연락처·이메일</b>로 작업해 초안·파일·결과만 전달해요.</p>
+        <p class="s">계정 비밀번호·로그인 세션은 공유하지 않아요.</p>
+      </div>
+    </section>
+
+    <div class="tgrid">
+      <article class="tcard kong">
+        <div class="th">
+          <span class="em" aria-hidden="true">🟡</span>
+          <div>
+            <div class="nn">캡틴 콩이 <span class="hd">대장·총괄</span></div>
+            <div class="rl">총괄 · 발행 · 인증</div>
+          </div>
+        </div>
+        <ul class="tduties">
+          <li>
+            <div class="r"><span class="n">총괄·검수</span><span class="w">매일 21:30</span></div>
+            <p class="d">2콩이·3콩이 작업물 검수·피드백 → <b>22:00 비서실·미니앱 일괄 갱신</b></p>
+          </li>
+          <li>
+            <div class="r"><span class="n">계정 발행·실행</span><span class="w">매일</span></div>
+            <p class="d">블로그 · 쇼다마 카페 · 당근 · 인스타 · 리틀리 · 스레드 · 클립 · 틱톡 · 워드프레스 로그인·업로드·최종 발행</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">AI 숏폼 영상</span><span class="w">매일</span></div>
+            <p class="d">꿀템저장소·채널용 숏폼 영상 제작 — 3콩이는 이미지·카피만, 클립 9:16 영상은 2콩이</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">꿀템저장소</span><span class="w">매일</span></div>
+            <p class="d">쿠팡 파트너스 링크 발급, 리틀리·인스타·스레드 발행, 팔로우·인증샷 이벤트 대행</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">아마존 KDP</span><span class="w">매일 09:20</span></div>
+            <p class="d">업로드 · 출간 심사 제출 · 판매와 심사 상태 확인</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">모두의광장</span><span class="w">수시</span></div>
+            <p class="d">모두의광장 본인인증 설문 · 국민심사 직접 응모</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">생활·사업 행정</span><span class="w">매일 3회</span></div>
+            <p class="d">이지어드민 발주(09:30·14:00·20:00), 로또(토)·연금복권(목), 고정비·세무·정책자금</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="tcard justin">
+        <div class="th">
+          <span class="em" aria-hidden="true">🔵</span>
+          <div>
+            <div class="nn">2콩이 <span class="hd">저스틴 @justin6203</span></div>
+            <div class="rl">초안 · 카드 이미지·영상 · KDP 제작</div>
+          </div>
+        </div>
+        <ul class="tduties">
+          <li>
+            <div class="r"><span class="n">새 스레드 채널</span><span class="w">12/10 20:00</span></div>
+            <p class="d"><b>지원금·경품 줍줍노트</b>(@jupjup365 희망) 단독 운영</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">당근 카페 정보글</span><span class="w">매일 10:30 전</span></div>
+            <p class="d">강의·홍보 흔적 없는 순수 셀러 실무 팁 초안</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">네이버 클립 숏폼 영상</span><span class="w">매일 10:30 전</span></div>
+            <p class="d">네이버 클립 9:16 세로 숏폼 영상(<b>.mp4</b>) + 설명문 제작</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">이맛쇼 인스타 피드·카드뉴스</span><span class="w">매일 13:00 전</span></div>
+            <p class="d">이맛쇼 인스타그램 피드·카드뉴스 이미지 <b>4~6장</b> 제작</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">블로그·카페 초안 + 카드 이미지</span><span class="w">전날 21:30</span></div>
+            <p class="d">블로그(월~금) · 쇼다마 카페(월·목) 다음 날 발행분 초안 + 블로그 정사각형 카드 이미지(800×800 JPG 8~10장) 제작</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">아마존 KDP 제작</span><span class="w">주 2권</span></div>
+            <p class="d">6권부터 규격 PDF·표지·메타데이터 (12/10 6·7권 착수)</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">모두의광장 신규 목록</span><span class="w">매일</span></div>
+            <p class="d">신규 설문·국민심사 목록을 매일 확인해 캡틴 콩이에게 공유</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="tcard gnigni">
+        <div class="th">
+          <span class="em" aria-hidden="true">🟢</span>
+          <div>
+            <div class="nn">3콩이 <span class="hd">이맛쇼 @gnigni</span></div>
+            <div class="rl">설문·공모전 · 꿀템 카드뉴스 · 정책자금</div>
+          </div>
+        </div>
+        <ul class="tduties">
+          <li>
+            <div class="r"><span class="n">공모전·설문 응모</span><span class="w">매일 21:30</span></div>
+            <p class="d">공모전 1건 이상 + 5,000원 이상 경품 설문·이벤트 직접 응모</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">응모 계정 구분</span><span class="w">상시</span></div>
+            <p class="d">아이디 기입형은 <b>@ggultem_pickbox</b>, 모두의광장·팔로우 필수 건은 분류해 캡틴 콩이에게</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">꿀템 특가 후보·카드뉴스</span><span class="w">19:15경</span></div>
+            <p class="d">골드박스·로켓프레시 후보·후킹 카피, 인스타·스레드 카드뉴스 이미지 4장 (AI 숏폼 영상 제외)</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">알리 특가 후보·카드뉴스</span><span class="w">매일</span></div>
+            <p class="d">알리익스프레스 어필리에이트 특가 후보와 카드뉴스 <b>추가 발굴</b></p>
+          </li>
+          <li>
+            <div class="r"><span class="n">워드프레스 SEO 정보글</span><span class="w">수시</span></div>
+            <p class="d"><b>ematshow.com</b> 빈 카테고리를 채울 SEO 정보글 초안 작성</p>
+          </li>
+          <li>
+            <div class="r"><span class="n">정책자금·지원사업</span><span class="w">매일 21:30</span></div>
+            <p class="d">김포·해운대 소상공인 정책자금·지원사업 새 공고 탐색과 요약</p>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="card">
+      <h2>마감 시간대</h2>
+      <ul class="tsched">
+        <li><span class="t">09:20</span><span class="o kong">캡틴 콩이</span><span class="w">아마존 KDP 판매·심사 확인</span></li>
+        <li><span class="t">09:30</span><span class="o kong">캡틴 콩이</span><span class="w">이지어드민 자동 발주<span class="cy">매일</span></span></li>
+        <li><span class="t">10:30</span><span class="o justin">2콩이</span><span class="w">당근 카페 정보글 초안 · 클립 숏폼 영상 마감<span class="cy">매일</span></span></li>
+        <li><span class="t">13:00</span><span class="o justin">2콩이</span><span class="w">이맛쇼 인스타 피드 이미지 4~6장 마감<span class="cy">매일</span></span></li>
+        <li><span class="t">14:00</span><span class="o kong">캡틴 콩이</span><span class="w">이지어드민 발주<span class="cy">매일</span></span></li>
+        <li><span class="t">16:00</span><span class="o kong">캡틴 콩이</span><span class="w">카페 목요일 글 발행 · 연금복권<span class="cy">목</span></span></li>
+        <li><span class="t">18:45</span><span class="o kong">캡틴 콩이</span><span class="w">로또 6/45 구매<span class="cy">토</span></span></li>
+        <li><span class="t">19:15</span><span class="o gnigni">3콩이</span><span class="w">골드박스·로켓프레시·알리 특가 후보 탐색<span class="cy">매일</span></span></li>
+        <li><span class="t">20:00</span><span class="o justin">2콩이</span><span class="w">새 스레드 채널 개설<span class="cy">12/10</span></span></li>
+        <li><span class="t">20:00</span><span class="o kong">캡틴 콩이</span><span class="w">이지어드민 발주<span class="cy">매일</span></span></li>
+        <li><span class="t">21:30</span><span class="o justin">2콩이·3콩이</span><span class="w">하루 결과 보고 → 캡틴 콩이가 취합<span class="cy">매일</span></span></li>
+        <li><span class="t">22:00</span><span class="o kong">캡틴 콩이</span><span class="w">비서실·미니앱 일괄 갱신<span class="cy">매일</span></span></li>
+      </ul>
+    </section>
+
+    <p class="foot">매일 보고는 여기에 쌓지 않아요 — 누가 무엇을 맡는지만 정리했어요.</p>
+  </section>
+
+  <p class="foot">체크와 메모는 이 보드에 자동으로 저장돼요.</p>
+</div>
+
+<script>
+(function () {
+  var TABS = [
+    { id: 'shodama',  emoji: '🎓', name: '쇼다마' },
+    { id: 'finance',  emoji: '💳', name: '고정비·자금' },
+    { id: 'ggultem',  emoji: '🛒', name: '꿀템저장소' },
+    { id: 'personal', emoji: '📋', name: '개인·대기' },
+    { id: 'team',     emoji: '🦸', name: '어벤져스', static: true }
+  ];
+  var STORE_KEY = 'boardhub_tab';
+
+  function read(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function write(key, val) {
+    try { localStorage.setItem(key, val); } catch (e) {}
+  }
+  function remove(key) {
+    try { localStorage.removeItem(key); } catch (e) {}
+  }
+
+  /* ── 날짜 배지 자동 계산 ── */
+  (function () {
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    Array.prototype.slice.call(document.querySelectorAll('.soon[data-date]')).forEach(function (el) {
+      var p = el.getAttribute('data-date').split('-');
+      if (p.length !== 3) return;
+      var target = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+      var diff = Math.round((target - today) / 86400000);
+      if (diff === 0) el.textContent = '오늘';
+      else if (diff === 1) el.textContent = '내일';
+      else if (diff > 1 && diff <= 14) el.textContent = 'D-' + diff;
+      else if (diff < 0) el.textContent = '지남';
+      else el.style.display = 'none';
+    });
+  })();
+
+  /* ── 탭 버튼 + 요약 줄 만들기 ── */
+  var tabsEl = document.getElementById('tabs');
+  var sumrowsEl = document.getElementById('sumrows');
+
+  tabsEl.innerHTML = TABS.map(function (t) {
+    return '<button class="tab" type="button" role="tab" data-tab="' + t.id + '" aria-selected="false">' +
+      '<span class="temoji">' + t.emoji + '</span>' +
+      '<span class="tname">' + t.name + '</span>' +
+      (t.static ? '' :
+        '<span class="tcount" data-count="' + t.id + '">0/0</span>' +
+        '<span class="tbar" aria-hidden="true"><i data-bar="' + t.id + '"></i></span>') +
+      '</button>';
+  }).join('');
+
+  sumrowsEl.innerHTML = TABS.filter(function (t) { return !t.static; }).map(function (t) {
+    return '<button class="sumrow" type="button" data-tab="' + t.id + '" aria-label="' + t.name + ' 보드 열기">' +
+      '<span class="se">' + t.emoji + '</span>' +
+      '<span class="sn">' + t.name + '</span>' +
+      '<span class="sbar" aria-hidden="true"><i data-sbar="' + t.id + '"></i></span>' +
+      '<span class="sc" data-sc="' + t.id + '">0/0</span>' +
+      '</button>';
+  }).join('');
+
+  var tabBtns = Array.prototype.slice.call(tabsEl.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+
+  /* ── 탭 전환 ── */
+  function selectTab(id, scroll) {
+    tabBtns.forEach(function (b) {
+      var on = b.getAttribute('data-tab') === id;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    panels.forEach(function (p) {
+      p.hidden = p.getAttribute('data-tab') !== id;
+    });
+    try { sessionStorage.setItem(STORE_KEY, id); } catch (e) {}
+    if (scroll && window.scrollY > 140) {
+      try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+    }
+  }
+
+  function wireSwitch(el) {
+    el.addEventListener('click', function () {
+      selectTab(el.getAttribute('data-tab'), true);
+    });
+  }
+  tabBtns.forEach(wireSwitch);
+  Array.prototype.slice.call(sumrowsEl.querySelectorAll('.sumrow')).forEach(wireSwitch);
+
+  /* ── 체크박스 ── */
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[type=checkbox][data-key]'));
+
+  boxes.forEach(function (box) {
+    if (read(box.getAttribute('data-key')) === '1') box.checked = true;
+    box.addEventListener('change', function () {
+      write(box.getAttribute('data-key'), box.checked ? '1' : '0');
+      refreshProgress();
+    });
+  });
+
+  /* ── 진행률 ── */
+  var RING_C = 2 * Math.PI * 44;
+  var ringFg = document.getElementById('ringfg');
+  if (ringFg) {
+    ringFg.style.strokeDasharray = RING_C.toFixed(1);
+    ringFg.style.strokeDashoffset = RING_C.toFixed(1);
+  }
+
+  function refreshProgress() {
+    var total = 0, done = 0;
+    var per = {};
+    TABS.forEach(function (t) { per[t.id] = { done: 0, total: 0 }; });
+
+    boxes.forEach(function (box) {
+      var panel = box.closest ? box.closest('.panel') : null;
+      var id = panel ? panel.getAttribute('data-tab') : '';
+      if (!per[id]) return;
+      per[id].total++;
+      total++;
+      if (box.checked) { per[id].done++; done++; }
+    });
+
+    var left = total - done;
+    var pct = total ? Math.round(done / total * 100) : 0;
+
+    document.getElementById('ringNum').textContent = done + '/' + total;
+    document.getElementById('ringPct').textContent = pct + '% 완료';
+    document.getElementById('sumLeft').textContent = left;
+    document.getElementById('sumDone').textContent = done + ' / ' + total + ' 완료';
+
+    if (ringFg) {
+      ringFg.style.strokeDashoffset = (RING_C * (1 - (total ? done / total : 0))).toFixed(1);
+    }
+
+    TABS.forEach(function (t) {
+      var p = per[t.id];
+      var w = p.total ? (p.done / p.total * 100) : 0;
+      var label = p.done + '/' + p.total;
+      document.querySelectorAll('[data-count="' + t.id + '"]').forEach(function (el) {
+        el.textContent = p.done + '/' + p.total + (el.classList.contains('tcount') ? '' : ' 완료');
+      });
+      document.querySelectorAll('[data-sc="' + t.id + '"]').forEach(function (el) {
+        el.textContent = label;
+      });
+      document.querySelectorAll('[data-bar="' + t.id + '"], [data-sbar="' + t.id + '"]').forEach(function (el) {
+        el.style.width = w + '%';
+      });
+    });
+  }
+  refreshProgress();
+
+  /* ── 메모 ── */
+  var clears = [];
+
+  Array.prototype.slice.call(document.querySelectorAll('textarea[data-memo]')).forEach(function (memo) {
+    var key = memo.getAttribute('data-memo');
+    var status = document.querySelector('[data-status="' + key + '"]');
+    var clearBtn = document.querySelector('[data-clear="' + key + '"]');
+    var timer = null, armTimer = null;
+
+    var saved = read(key);
+    if (saved !== null) memo.value = saved;
+
+    function flash(text) {
+      if (!status) return;
+      status.textContent = text;
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(function () { status.textContent = ''; }, 1400);
+    }
+
+    memo.addEventListener('input', function () {
+      write(key, memo.value);
+      flash('저장됨');
+    });
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        if (clearBtn.getAttribute('data-armed') === '1') {
+          memo.value = '';
+          remove(key);
+          clearBtn.setAttribute('data-armed', '0');
+          clearBtn.textContent = '지우기';
+          if (armTimer) clearTimeout(armTimer);
+          flash('지웠어요');
+          return;
+        }
+        clearBtn.setAttribute('data-armed', '1');
+        clearBtn.textContent = '정말 지우기?';
+        if (armTimer) clearTimeout(armTimer);
+        armTimer = setTimeout(function () {
+          clearBtn.setAttribute('data-armed', '0');
+          clearBtn.textContent = '지우기';
+        }, 3200);
+      });
+      clears.push(clearBtn);
+    }
+  });
+
+  /* ── 오늘 날짜 ── */
+  var todayEl = document.getElementById('todayLabel');
+  if (todayEl) {
+    var now = new Date();
+    var mm = String(now.getMonth() + 1);
+    var dd = String(now.getDate());
+    todayEl.textContent = now.getFullYear() + '-' + (mm.length < 2 ? '0' + mm : mm) + '-' + (dd.length < 2 ? '0' + dd : dd);
+  }
+
+  /* ── 시작 탭 ── */
+  var start = null;
+  try { start = sessionStorage.getItem(STORE_KEY); } catch (e) {}
+  var valid = TABS.some(function (t) { return t.id === start; });
+  selectTab(valid ? start : TABS[0].id, false);
+})();
+</script>
+</body>
+</html>
