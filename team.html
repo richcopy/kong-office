@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#16233a" />
-  <meta name="description" content="콩이 어벤져스 — 캡틴 콩이와 2콩이(저스틴)·3콩이(이맛쇼)가 각각 맡은 업무와 마감 시간을 한눈에 보는 업무 분장표" />
+  <meta name="description" content="콩이 어벤져스 — 캡틴 콩이와 2콩이(저스틴)·3콩이(이맛쇼)·4콩이(@4hokongi3)가 각각 맡은 업무와 마감 시간을 한눈에 보는 업무 분장표" />
   <title>🦸 콩이 어벤져스 업무 분장표 · 콩이 비서실</title>
   <style>
     :root {
@@ -25,6 +25,8 @@
       --gold-soft: #f8eed6;
       --blue: #3f6bb5;
       --blue-soft: #e8eef9;
+      --plum: #7a5aa8;
+      --plum-soft: #eee8f8;
       --shadow: 0 1px 2px rgba(74, 55, 30, .05), 0 10px 28px -18px rgba(74, 55, 30, .35);
     }
     @media (prefers-color-scheme: dark) {
@@ -46,6 +48,8 @@
         --gold-soft: rgba(217, 169, 74, .16);
         --blue: #7fa2e0;
         --blue-soft: rgba(90, 130, 210, .18);
+        --plum: #b79ae0;
+        --plum-soft: rgba(140, 105, 190, .2);
         --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 14px 30px -20px rgba(0, 0, 0, .85);
       }
     }
@@ -136,8 +140,9 @@
     .principle p + p { margin-top: 5px; }
     .principle .sub { font-size: 12px; color: var(--muted); }
 
-    /* ── 역할 카드 3개 ── */
-    .roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    /* ── 역할 카드 4개 ── */
+    .roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (min-width: 1180px) { .roles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     @media (max-width: 860px) { .roles { grid-template-columns: 1fr; } }
     .role { position: relative; overflow: hidden; padding-top: 0; }
     .role::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--rc); }
@@ -155,6 +160,7 @@
     .role[data-who="kong"] { --rc: var(--gold); --rs: var(--gold-soft); --rb: rgba(185, 138, 53, .34); }
     .role[data-who="justin"] { --rc: var(--blue); --rs: var(--blue-soft); --rb: rgba(63, 107, 181, .3); }
     .role[data-who="gnigni"] { --rc: var(--pine-2); --rs: var(--pine-soft); --rb: rgba(47, 93, 70, .32); }
+    .role[data-who="four"] { --rc: var(--plum); --rs: var(--plum-soft); --rb: rgba(122, 90, 168, .34); }
 
     .duties { list-style: none; margin: 0; padding: 2px 0 0; }
     .duties > li { padding: 9px 0; border-bottom: 1px solid var(--line-2); }
@@ -172,7 +178,7 @@
 
     /* ── 비교 표 ── */
     .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 16px; border: 1px solid var(--line); }
-    table.mx { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 470px; background: var(--card); }
+    table.mx { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 580px; background: var(--card); }
     table.mx th, table.mx td { padding: 9px 10px; text-align: left; vertical-align: top; line-height: 1.42; }
     table.mx thead th {
       position: sticky; top: 0; background: var(--card-2); color: var(--ink-2);
@@ -193,6 +199,7 @@
     .tag.kong { background: var(--gold-soft); color: var(--gold); }
     .tag.justin { background: var(--blue-soft); color: var(--blue); }
     .tag.gnigni { background: var(--pine-soft); color: var(--pine-2); }
+    .tag.four { background: var(--plum-soft); color: var(--plum); }
     @media (prefers-color-scheme: dark) { .tag.gnigni { color: #7fc39f; } }
 
     /* ── 시간표 ── */
@@ -208,6 +215,7 @@
     .timeline .o.kong { color: var(--gold); }
     .timeline .o.justin { color: var(--blue); }
     .timeline .o.gnigni { color: var(--pine-2); }
+    .timeline .o.four { color: var(--plum); }
     @media (prefers-color-scheme: dark) { .timeline .o.gnigni { color: #7fc39f; } }
     .timeline .w { font-size: 12.5px; color: var(--ink-2); }
     .timeline .w .cy {
@@ -233,7 +241,7 @@
     <header>
       <div class="title-box">
         <h1>🦸 콩이 어벤져스 업무 분장표</h1>
-        <p>캡틴 콩이 아래 2콩이(저스틴)·3콩이(이맛쇼)가 나눠 맡는 일 — 2026-12-10 13:15 추가 위임 반영</p>
+        <p>캡틴 콩이 아래 2콩이(저스틴)·3콩이(이맛쇼)·4콩이(@4hokongi3)가 나눠 맡는 일 — 2026-12-10 17:00 4콩이 합류 반영</p>
         <div class="wp" id="winterPill" hidden>
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5v19M3.6 7.2l16.8 9.6M20.4 7.2L3.6 16.8M12 6.4 9.5 3.9M12 6.4l2.5-2.5M12 17.6l-2.5 2.5M12 17.6l2.5 2.5M4.9 10.6 3 9.9M19.1 13.4l1.9.7M4.9 13.4 3 14.1M19.1 10.6l1.9-.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
           <span id="winterPillText">메리 크리스마스</span>
@@ -261,15 +269,15 @@
     <section class="card principle" aria-label="공통 원칙">
       <span class="ic" aria-hidden="true">📌</span>
       <div>
-        <p>총괄·검수와 <b>계정 로그인·본인인증·결제·최종 발행·서류 제출</b>은 <b>캡틴 콩이</b>가 맡고, <b>2콩이</b>(저스틴)·<b>3콩이</b>(이맛쇼)는 <b>각자 계정에 저장된 본인 연락처·이메일</b>로 독립 작업해 <b>초안·파일·결과</b>만 전달합니다.</p>
-        <p class="sub">계정 비밀번호·로그인 세션은 서로 공유하지 않습니다.</p>
+        <p>총괄·조율과 <b>계정 로그인·본인인증·결제·최종 발행·서류 제출</b>은 <b>캡틴 콩이</b>가 맡고, <b>2콩이</b>(저스틴)·<b>3콩이</b>(이맛쇼)·<b>4콩이</b>(@4hokongi3)는 <b>각자 계정에 저장된 본인 연락처·이메일</b>로 독립 작업해 <b>초안·파일·결과</b>만 전달합니다.</p>
+        <p class="sub">4콩이 업무 배분·일정 조율도 캡틴 콩이가 맡습니다. 계정 비밀번호·로그인 세션은 서로 공유하지 않습니다.</p>
       </div>
     </section>
 
     <!-- 역할 3인 -->
     <div class="sec-head">
       <h2>역할별 담당 업무</h2>
-      <span class="cnt">캡틴 콩이 · 2콩이 · 3콩이</span>
+      <span class="cnt">캡틴 콩이 · 2콩이 · 3콩이 · 4콩이</span>
     </div>
 
     <section class="roles" aria-label="역할별 담당 업무">
@@ -279,24 +287,24 @@
           <span class="av" aria-hidden="true">🟡</span>
           <div class="who">
             <div class="nm"><b>캡틴 콩이</b><span class="hd">대장 · 총괄</span></div>
-            <div class="rl">총괄 · 발행 · 인증</div>
+            <div class="rl">총괄·조율 · 최종 발행 · 인증</div>
           </div>
         </div>
         <ul class="duties">
           <li>
-            <div class="row"><span class="dn">총괄·검수</span><span class="when">매일 21:30</span></div>
-            <p class="dd2">2콩이·3콩이 작업물 검수와 보완 피드백. 21:30 보고 취합 → <em>22:00 비서실·미니앱 일괄 갱신</em></p>
+            <div class="row"><span class="dn">총괄·조율</span><span class="when">매일 21:30</span></div>
+            <p class="dd2">2콩이·3콩이·4콩이 업무 배분과 작업물 검수·피드백. 21:30 보고 취합 → <em>22:00 비서실·미니앱 일괄 갱신</em></p>
           </li>
           <li>
-            <div class="row"><span class="dn">로그인·발행·업로드</span><span class="when">매일</span></div>
-            <p class="dd2">이맛쇼 블로그 · 쇼다마 카페 · 당근 · 인스타 · 리틀리 · 스레드 · 클립 · 틱톡 · 워드프레스 로그인·업로드·최종 발행</p>
+            <div class="row"><span class="dn">최종 업로드·발행</span><span class="when">매일</span></div>
+            <p class="dd2">이맛쇼 블로그 · 쇼다마 카페 · 당근 · 인스타 · 리틀리 · 스레드 · 클립 · 틱톡 · 워드프레스 로그인·업로드·최종 발행 — 4콩이 숏폼 <em>.mp4</em>·2콩이 클립 영상 업로드 포함</p>
           </li>
           <li>
-            <div class="row"><span class="dn">AI 숏폼 영상</span><span class="when">매일</span></div>
-            <p class="dd2">꿀템저장소·채널용 AI 숏폼 영상 제작 — 3콩이는 이미지·카피만, 네이버 클립 9:16 영상은 2콩이 담당</p>
+            <div class="row"><span class="dn">수익화·보드 통합</span><span class="when">매일 22:00</span></div>
+            <p class="dd2">쿠팡 파트너스·토스·애드포스트 실적 점검, 비서실·미니앱 보드 통합 갱신, 주문·예약·세무 처리</p>
           </li>
           <li>
-            <div class="row"><span class="dn">꿀템저장소</span><span class="when">매일</span></div>
+            <div class="row"><span class="dn">꿀템저장소</span><span class="when">매일 19:15~20:00</span></div>
             <p class="dd2">쿠팡 파트너스 링크 발급, 리틀리·인스타·스레드 발행. 팔로우·인증샷 필수 이벤트 대행</p>
           </li>
           <li>
@@ -375,7 +383,7 @@
           </li>
           <li>
             <div class="row"><span class="dn">꿀템 특가 후보·카드뉴스</span><span class="when">매일 19:15경</span></div>
-            <p class="dd2">골드박스·로켓프레시 특가 후보와 후킹 카피, 인스타·스레드 카드뉴스 이미지 4장 제작 (AI 숏폼 영상은 제외)</p>
+            <p class="dd2">골드박스·로켓프레시 특가 후보와 후킹 카피, 인스타·스레드 카드뉴스 이미지 4장 제작 (AI 숏폼 영상은 4콩이 담당)</p>
           </li>
           <li>
             <div class="row"><span class="dn">알리 특가 후보·카드뉴스</span><span class="when">매일</span></div>
@@ -391,6 +399,32 @@
           </li>
         </ul>
       </article>
+
+      <!-- 4콩이 (@4hokongi3) -->
+      <article class="card role" data-who="four">
+        <div class="role-head">
+          <span class="av" aria-hidden="true">🟣</span>
+          <div class="who">
+            <div class="nm"><b>4콩이</b><span class="hd">@4hokongi3</span></div>
+            <div class="rl">AI 숏폼 영상 · 소재·트렌드 리서치</div>
+          </div>
+        </div>
+        <ul class="duties">
+          <li>
+            <div class="row"><span class="dn">AI 숏폼 영상(.mp4)</span><span class="when">매일 19:45 전</span></div>
+            <p class="dd2">꿀템저장소 문제 해결형·이맛쇼용 <em>9:16 세로 숏폼</em> 하루 1편 전담 제작. 19:15경 3콩이 특가 후보·소재를 받아 <em>19:45 전</em> 납품 → 캡틴 콩이가 20:00 특가 발행에 업로드</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">소재·키워드·트렌드 리서치</span><span class="when">매일 21:30</span></div>
+            <p class="dd2">① 12월 시즌 인기 상품·소싱 키워드 ② 쿠팡·스마트스토어 셀러 정책·수수료 변화 ③ 이커머스·제휴 숏폼 경쟁 채널 후킹 트렌드 조사 → 2콩이(글 초안)·캡틴 콩이에 전달</p>
+          </li>
+          <li>
+            <div class="row"><span class="dn">연락처·정보 원칙</span><span class="when">상시</span></div>
+            <p class="dd2">본인 계정에 저장된 본인 정보로 작업하고 <em>초안·파일(.mp4)·결과</em>만 전달. 업무 배분·조율·최종 발행은 캡틴 콩이</p>
+          </li>
+        </ul>
+      </article>
+
     </section>
 
     <!-- 한눈에 비교 -->
@@ -406,6 +440,7 @@
             <th scope="col">캡틴 콩이</th>
             <th scope="col">2콩이 <span class="hd2">저스틴</span></th>
             <th scope="col">3콩이 <span class="hd2">이맛쇼</span></th>
+            <th scope="col">4콩이 <span class="hd2">@4hokongi3</span></th>
           </tr>
         </thead>
         <tbody>
@@ -414,29 +449,41 @@
             <td>검수·피드백</td>
             <td><span class="nn">블로그·카페·당근·클립 설명문</span><span class="hh">초안 작성</span></td>
             <td><span class="nn">워드프레스 SEO</span><span class="hh">빈 카테고리 초안</span></td>
+            <td><span class="nn">소재·키워드 제공</span><span class="hh">리서치 결과</span></td>
           </tr>
           <tr>
             <td class="k">이미지·영상</td>
-            <td><span class="nn">AI 숏폼 영상</span><span class="hh">직접 제작</span></td>
+            <td><span class="nn">최종 업로드</span><span class="hh">4콩이 숏폼 포함</span></td>
             <td><span class="nn">블로그 카드·인스타 피드·클립 영상</span><span class="hh">800×800 8~10장 · 4~6장 · 9:16</span></td>
             <td><span class="nn">인스타·스레드 카드뉴스</span><span class="hh">4장 · 알리 발굴</span></td>
+            <td><span class="nn">AI 숏폼 영상(.mp4)</span><span class="hh">9:16 · 하루 1편 · 19:45 전</span></td>
+          </tr>
+          <tr>
+            <td class="k">리서치</td>
+            <td>반영 판단</td>
+            <td>초안에 반영</td>
+            <td class="none">—</td>
+            <td><span class="nn">시즌 키워드·셀러 정책·경쟁 채널</span><span class="hh">매일 21:30</span></td>
           </tr>
           <tr>
             <td class="k">로그인·발행</td>
             <td><span class="nn">전 채널</span><span class="hh">8개 채널</span></td>
             <td class="none">— <span class="hh">본인 계정만</span></td>
             <td class="none">— <span class="hh">본인 계정만</span></td>
+            <td class="none">— <span class="hh">파일만 전달</span></td>
           </tr>
           <tr>
             <td class="k">꿀템 특가</td>
             <td>링크 발급·발행</td>
             <td class="none">—</td>
             <td><span class="nn">후보·카피·알리 발굴</span><span class="hh">19:15경</span></td>
+            <td><span class="nn">특가 숏폼 영상</span><span class="hh">19:45 전</span></td>
           </tr>
           <tr>
             <td class="k">아마존 KDP</td>
             <td>업로드·심사</td>
             <td><span class="nn">규격 제작</span><span class="hh">주 2권</span></td>
+            <td class="none">—</td>
             <td class="none">—</td>
           </tr>
           <tr>
@@ -444,22 +491,26 @@
             <td><span class="nn">본인인증 건</span><span class="hh">모두의광장</span></td>
             <td>신규 목록 공유</td>
             <td><span class="nn">매일 응모</span><span class="hh">공모전 1 + 설문</span></td>
+            <td class="none">—</td>
           </tr>
           <tr>
             <td class="k">정책자금</td>
             <td>신청·서류</td>
             <td class="none">—</td>
             <td><span class="nn">소상공인 공고 탐색</span><span class="hh">김포·해운대</span></td>
+            <td class="none">—</td>
           </tr>
           <tr>
             <td class="k">보고</td>
             <td>21:30 취합 → 22:00 갱신</td>
             <td>21:30</td>
             <td>21:30</td>
+            <td>21:30</td>
           </tr>
           <tr>
             <td class="k">생활 행정</td>
             <td>발주·로또·세무</td>
+            <td class="none">—</td>
             <td class="none">—</td>
             <td class="none">—</td>
           </tr>
@@ -482,15 +533,16 @@
         <li><span class="t num">16:00</span><span class="o kong">캡틴 콩이</span><span class="w">카페 목요일 글 발행 · 연금복권 구매<span class="cy">목</span></span></li>
         <li><span class="t num">18:45</span><span class="o kong">캡틴 콩이</span><span class="w">로또 6/45 구매<span class="cy">토</span></span></li>
         <li><span class="t num">19:15</span><span class="o gnigni">3콩이</span><span class="w">골드박스·로켓프레시·알리 특가 후보 탐색<span class="cy">매일</span></span></li>
+        <li><span class="t num">19:45</span><span class="o four">4콩이</span><span class="w">AI 숏폼 영상(.mp4) 1편 납품 → 캡틴 콩이 20:00 발행<span class="cy">매일</span></span></li>
         <li><span class="t num">20:00</span><span class="o justin">2콩이</span><span class="w">새 스레드 채널 개설<span class="cy">12/10</span></span></li>
         <li><span class="t num">20:00</span><span class="o kong">캡틴 콩이</span><span class="w">이지어드민 발주<span class="cy">매일</span></span></li>
-        <li><span class="t num">21:30</span><span class="o justin">2콩이·3콩이</span><span class="w">하루 결과 보고 → 캡틴 콩이 취합<span class="cy">매일</span></span></li>
+        <li><span class="t num">21:30</span><span class="o justin">2콩이·3콩이</span><span class="w">하루 결과 보고 · 4콩이 리서치 보고 → 캡틴 콩이 취합<span class="cy">매일</span></span></li>
         <li><span class="t num">22:00</span><span class="o kong">캡틴 콩이</span><span class="w">비서실·미니앱 일괄 갱신<span class="cy">매일</span></span></li>
       </ul>
     </section>
 
     <footer>
-      <div>2026-12-10 13:15 갱신 · <a href="https://github.com/richcopy/kong-office" target="_blank" rel="noopener">richcopy/kong-office</a></div>
+      <div>2026-12-10 17:00 갱신 · 4콩이(@4hokongi3) 합류 반영 · <a href="https://github.com/richcopy/kong-office" target="_blank" rel="noopener">richcopy/kong-office</a></div>
       <div>콩이 어벤져스 · 근이님 전용</div>
     </footer>
   </div>

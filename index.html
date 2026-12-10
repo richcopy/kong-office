@@ -487,11 +487,13 @@
   .wsn.w5{animation-duration:8.8s;animation-delay:-6.2s}
 
   /* ── 피클 3인 업무 분장 요약 ── */
-  .team-mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;padding:16px 18px}
+  .team-mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px;padding:16px 18px}
+  @media (min-width:1080px){ .team-mini{grid-template-columns:repeat(4,minmax(0,1fr))} }
   .tm{min-width:0;padding-left:12px;border-left:3px solid var(--tc,#b98a35)}
   .tm.kong{--tc:#b98a35}
   .tm.justin{--tc:#3f6bb5}
   .tm.gnigni{--tc:#3d7358}
+  .tm.four{--tc:#7a5aa8}
   .tm h3{margin:0;font-size:14px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
   .tm h3 .hd{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:0}
   .tm .rl{margin:2px 0 7px;font-size:11.5px;font-weight:700;color:var(--tc)}
@@ -501,7 +503,7 @@
   .tm-note{margin:13px 0 0;padding-top:11px;border-top:1px dashed var(--line);font-size:12px;line-height:1.55;color:var(--muted);grid-column:1/-1}
   .tm-note b{color:var(--ink-2)}
   @media (max-width:760px){ .team-mini{grid-template-columns:1fr;gap:15px;padding:15px 16px} }
-  @media (prefers-color-scheme:dark){ .tm.gnigni{--tc:#6fae8a} }
+  @media (prefers-color-scheme:dark){ .tm.gnigni{--tc:#6fae8a} .tm.four{--tc:#b79ae0} }
 
   /* ── 반응형 ── */
   @media (max-width:900px){
@@ -939,12 +941,12 @@
     <div class="card team-mini">
       <div class="tm kong">
         <h3>🟡 캡틴 콩이 <span class="hd">대장</span></h3>
-        <p class="rl">총괄 · 발행 · 인증</p>
+        <p class="rl">총괄·조율 · 최종 발행 · 인증</p>
         <ul>
-          <li>2콩이·3콩이 작업 검수·피드백 → 21:30 취합 · 22:00 미니앱까지 일괄 갱신</li>
+          <li>2콩이·3콩이·4콩이 작업 검수·조율 → 21:30 취합 · 22:00 미니앱까지 일괄 갱신</li>
           <li>8개 채널 로그인·본인인증·결제·최종 발행 · 쿠팡 파트너스 링크 · 리틀리</li>
           <li>KDP 업로드·심사(09:20) · 이지어드민 발주 · 로또·세무</li>
-          <li>AI 숏폼 영상 제작 · 모두의광장 설문 · 팔로우/인증샷 이벤트 대행</li>
+          <li>수익화(애드포스트·제휴) 점검 · 보드 통합 · 모두의광장 설문 · 팔로우/인증샷 이벤트 대행</li>
         </ul>
       </div>
       <div class="tm justin">
@@ -969,7 +971,18 @@
           <li>김포·해운대 소상공인 정책자금 탐색 — 매일 요약</li>
         </ul>
       </div>
-      <p class="tm-note">계정 로그인·본인인증·결제·최종 발행·서류 제출은 캡틴 콩이, 초안·이미지·응모는 각자 계정에 저장된 본인 정보로 처리합니다. <b>비밀번호·로그인 세션은 공유하지 않아요.</b></p>
+      <div class="tm four">
+        <h3>🟣 4콩이 <span class="hd">@4hokongi3</span></h3>
+        <p class="rl">AI 숏폼 영상 · 소재·트렌드 리서치</p>
+        <ul>
+          <li>AI 숏폼 영상(.mp4) 9:16 하루 1편 — 19:15 소재 수령 → 19:45 전 납품</li>
+          <li>꿀템저장소 문제 해결형 · 이맛쇼 숏폼 전담 제작</li>
+          <li>시즌 인기 키워드·쿠팡/스마트스토어 정책 변화 — 매일 조사</li>
+          <li>경쟁 채널 트렌드 조사 → 2콩이·캡틴 콩이에 21:30 보고</li>
+          <li>본인 계정에 저장된 정보로 작업 · 업무 조율은 캡틴 콩이</li>
+        </ul>
+      </div>
+      <p class="tm-note">계정 로그인·본인인증·결제·최종 발행·서류 제출은 캡틴 콩이, 초안·이미지·응모·숏폼 영상은 각자 계정에 저장된 본인 정보로 처리합니다. <b>비밀번호·로그인 세션은 공유하지 않아요.</b></p>
     </div>
   </section>
 
