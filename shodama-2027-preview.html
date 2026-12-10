@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NEW 쇼다마+AI · 2027년 1월 모집 상세페이지 시안 (검수용)</title>
+<style>
+  :root{
+    --bg:#0b0f17;
+    --bar:#0e1421;
+    --line:rgba(255,255,255,.09);
+    --ink:#e8edf6;
+    --muted:#8894a8;
+    --mint:#35e0b2;
+    --w:860px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{background:var(--bg);-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ── 상단 안내 바 ── */
+  .bar{
+    position:sticky;top:0;z-index:20;
+    background:rgba(14,20,33,.92);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar-in{
+    display:flex;align-items:center;gap:14px;
+    max-width:1180px;margin:0 auto;
+    padding:10px 16px;
+    min-height:54px;
+  }
+  .ttl{min-width:0;flex:1}
+  .ttl .t{
+    display:flex;align-items:center;gap:7px;
+    font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .ttl .t .badge{
+    flex:none;
+    padding:2px 7px;border-radius:5px;
+    background:rgba(53,224,178,.12);
+    border:1px solid rgba(53,224,178,.35);
+    color:var(--mint);
+    font-size:10px;font-weight:800;letter-spacing:.04em;
+  }
+  .ttl .s{
+    margin-top:3px;
+    font-size:10.5px;color:var(--muted);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+
+  .seg{
+    flex:none;display:flex;gap:2px;
+    padding:2px;border-radius:8px;
+    background:rgba(255,255,255,.05);
+    border:1px solid var(--line);
+  }
+  .seg button{
+    appearance:none;cursor:pointer;
+    padding:6px 11px;border:0;border-radius:6px;
+    background:transparent;color:var(--muted);
+    font:inherit;font-size:11.5px;font-weight:700;letter-spacing:-.01em;
+    white-space:nowrap;
+  }
+  .seg button[aria-pressed="true"]{
+    background:rgba(53,224,178,.16);
+    color:#bffbea;
+    box-shadow:inset 0 0 0 1px rgba(53,224,178,.35);
+  }
+
+  .progress{height:2px;background:transparent}
+  .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#35e0b2,#5b93ff)}
+
+  /* ── 이미지 세로 연결 ── */
+  .stage{
+    width:var(--w);
+    max-width:100%;
+    margin:0 auto;
+    padding:22px 0 64px;
+    transition:width .18s ease;
+  }
+  .stage img{
+    display:block;
+    width:100%;height:auto;
+    margin:0;padding:0;
+    border:0;
+    background:#0b0f17;
+  }
+  .stage img + img{margin-top:0}
+
+  /* ── 보조 버튼 ── */
+  .jump{
+    position:fixed;right:16px;bottom:16px;z-index:15;
+    display:flex;flex-direction:column;gap:6px;
+  }
+  .jump a{
+    display:grid;place-items:center;
+    width:38px;height:38px;border-radius:10px;
+    background:rgba(20,28,44,.9);
+    border:1px solid var(--line);
+    color:var(--muted);
+    font-size:14px;font-weight:700;text-decoration:none;
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  }
+  .jump a:hover{color:var(--mint);border-color:rgba(53,224,178,.4)}
+
+  @media (max-width:640px){
+    .bar-in{padding:8px 12px;min-height:50px;gap:8px}
+    .ttl .s{display:none}
+    .seg button{padding:6px 9px;font-size:11px}
+    .stage{padding-top:12px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="ttl">
+      <div class="t"><span class="badge">검수용</span>NEW 쇼다마+AI · 2027년 1월 모집 상세페이지 시안</div>
+      <div class="s">임시 미리보기입니다 · 7장 이어보기 · 외부 검색 노출 없음(noindex)</div>
+    </div>
+    <div class="seg" role="group" aria-label="보기 폭 선택">
+      <button type="button" data-w="860" aria-pressed="true">PC 크게 보기 860px</button>
+      <button type="button" data-w="430" aria-pressed="false">모바일 430px</button>
+    </div>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+</div>
+
+<main class="stage" id="stage">
+  <img src="shodama-2027-preview/0-section-1.png" width="1720" height="2232" alt="2027 쇼다마 상세페이지 1장 — 표지" decoding="async">
+  <img src="shodama-2027-preview/1-section-2.png" width="1720" height="4226" alt="2장 — 문제 제기" loading="lazy" decoding="async">
+  <img src="shodama-2027-preview/2-section-3.png" width="1720" height="5328" alt="3장 — 해결, 두 개의 축" loading="lazy" decoding="async">
+  <img src="shodama-2027-preview/3-section-4.png" width="1720" height="6444" alt="4장 — 4주 커리큘럼" loading="lazy" decoding="async">
+  <img src="shodama-2027-preview/4-section-5.png" width="1720" height="2900" alt="5장 — 결과·후기" loading="lazy" decoding="async">
+  <img src="shodama-2027-preview/5-section-6.png" width="1720" height="3446" alt="6장 — 일정과 수강료" loading="lazy" decoding="async">
+  <img src="shodama-2027-preview/6-section-7.png" width="1720" height="2570" alt="7장 — 신청 안내" loading="lazy" decoding="async">
+</main>
+
+<div class="jump">
+  <a href="#" aria-label="맨 위로">↑</a>
+  <a href="#stage" aria-label="맨 아래로" id="toBottom">↓</a>
+</div>
+
+<script>
+(function(){
+  var stage = document.getElementById('stage');
+  var btns = document.querySelectorAll('.seg button');
+  var prog = document.getElementById('prog');
+
+  function apply(w){
+    document.documentElement.style.setProperty('--w', w + 'px');
+    document.body.dataset.w = w;
+    btns.forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.w === String(w)));
+    });
+    try{ localStorage.setItem('shodama-preview-w', w); }catch(e){}
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.dataset.w); });
+  });
+
+  var saved = '860';
+  try{ saved = localStorage.getItem('shodama-preview-w') || '860'; }catch(e){}
+  apply(saved);
+
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (h > 0 ? Math.min(100, window.scrollY / h * 100) : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  document.getElementById('toBottom').addEventListener('click', function(e){
+    e.preventDefault();
+    window.scrollTo({top: document.documentElement.scrollHeight, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
