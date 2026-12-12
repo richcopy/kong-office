@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-09T22:10:52+09:00",
-  "updated_label": "12월 9일 (수) 22:10",
+  "updated_at": "2026-12-12T17:47:00+09:00",
+  "updated_label": "12월 12일 (토) 17:47",
   "schema": 1,
   "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
   "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -316,6 +316,58 @@
     "naver_blog": "12/10 22:08 블로그 활동정보 '블로그 이웃 3,076명' · 오늘 57 읽음",
     "naver_cafe": "12/10 22:0x cafe.naver.com/emshow '카페멤버수 2,868'",
     "daangn_cafe": "12/10 22:1x 당근 카페 글 페이지 표시 '멤버 4'"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "label": "12/11 (금)",
+   "values": {
+    "threads_imatshow": null,
+    "threads_ggultem": null,
+    "ig_imatshow": 173,
+    "ig_ggultem": null,
+    "yt_imatshow": null,
+    "yt_ggultem": null,
+    "naver_blog": null,
+    "naver_cafe": null,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "미확인 — 12/11 22시 갱신이 사용량 소진으로 밀려 threads.com 미접속",
+    "threads_ggultem": "미확인 — 같은 이유로 미접속(12/12 확인 결과 Buffer 채널 연결 끊김)",
+    "ig_imatshow": "12/11 이맛쇼 인스타 발행 실행 기록 '프로필 팔로워 173 · 팔로우 166 · 게시물 232→234'",
+    "ig_ggultem": "미확인 — 12/11 미접속",
+    "yt_imatshow": "미확인 — 12/11 유튜브 스튜디오 미확인",
+    "yt_ggultem": "미확인",
+    "naver_blog": "미확인 — 12/11 블로그 활동정보 미확인",
+    "naver_cafe": "미확인 — 12/11 카페 멤버수 미확인",
+    "daangn_cafe": "12/11 당근 카페 관리 홈 '멤버 4명' · 가입·등업 요청 0"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "label": "12/12 (토)",
+   "values": {
+    "threads_imatshow": null,
+    "threads_ggultem": null,
+    "ig_imatshow": null,
+    "ig_ggultem": null,
+    "yt_imatshow": null,
+    "yt_ggultem": null,
+    "naver_blog": 3078,
+    "naver_cafe": null,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "미확인 — 12/14(월) 자동 포스팅 재개 전이라 미접속",
+    "threads_ggultem": "미확인 — Buffer 채널 연결 끊김",
+    "ig_imatshow": "미확인 — 12/12 17:43부터 인스타 릴스·피드 발행이 같은 세션을 쓰고 있어 확인 보류",
+    "ig_ggultem": "미확인 — 같은 이유로 확인 보류",
+    "yt_imatshow": "미확인 — 12/12 유튜브 스튜디오 미확인(12/10 값 6,877 유지)",
+    "yt_ggultem": "미확인",
+    "naver_blog": "12/12 17:45 m.blog.naver.com/ematshow '3,078명의 이웃' · 오늘 24 읽음",
+    "naver_cafe": "미확인 — 12/12 토요일 카페 미접속(12/10 값 2,868)",
+    "daangn_cafe": "12/12 11:2x 당근 1호점 글 페이지 '게시글 16 · 멤버 4' (2호점 멤버 3 · 3호점 멤버 1 별도)"
    }
   }
  ]
