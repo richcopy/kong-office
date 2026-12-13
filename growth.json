@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T22:08:20+09:00",
-    "updated_label": "12월 12일 (토) 22:08",
+    "updated_at": "2026-12-13T22:10:24+09:00",
+    "updated_label": "12월 13일 (일) 22:10",
     "schema": 1,
     "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
     "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -368,6 +368,32 @@
         "naver_blog": "12/12 22:3x m.blog.naver.com/ematshow '3,078명의 이웃' · 오늘 32 읽음 · 전체 13,014",
         "naver_cafe": "12/12 22:3x cafe.naver.com/emshow 비로그인 공개 화면 '멤버 2,869'",
         "daangn_cafe": "12/12 22:2x 카페 관리 홈 — 1호점(그래프 기준) 4명 · 2호점 6명 · 3호점 1명 (합계 11, 2호점은 15시 4명→+2)"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "label": "12/13 (일)",
+      "values": {
+        "threads_imatshow": 18,
+        "threads_ggultem": null,
+        "ig_imatshow": 171,
+        "ig_ggultem": 0,
+        "yt_imatshow": null,
+        "yt_ggultem": 1,
+        "naver_blog": null,
+        "naver_cafe": null,
+        "daangn_cafe": 4
+      },
+      "sources": {
+        "threads_imatshow": "12/13 22:1x threads.com/@ematshow_official '팔로워 18명' · 30일 조회 3,263·조회자 2,472·반응 82·순팔로워 +14",
+        "threads_ggultem": "미확인 — threads.com/@ggultem_pickbox 페이지가 '길을 잃었습니다'(존재하지 않음)로 열려 수치 확인 불가",
+        "ig_imatshow": "12/13 22:1x @ematshow 프로필 '게시물 239 · 팔로워 171 · 팔로우 165'",
+        "ig_ggultem": "12/13 22:1x @ggultem_pickbox 프로필 '게시물 30 · 팔로워 0 · 팔로우 24'",
+        "yt_imatshow": "12/13 22:2x @이맛쇼 공개 채널 '구독자 6.88천명' 반올림 표기 — 정확값 미확인이라 null(그래프 왜곡 방지)",
+        "yt_ggultem": "12/13 22:2x @ggultem_pickbox 채널 '구독자 1명' · 동영상 12개",
+        "naver_blog": "미확인 — 일요일 22시 네이버 로그인 세션 없이 활동정보 미접속",
+        "naver_cafe": "미확인 — 비로그인 공개 화면에서 멤버수 미표기",
+        "daangn_cafe": "12/13 22:1x 카페 홈 — 1호점(그래프 기준) 멤버 4 · 2호점 23(12/12 6 → +17) · 3호점 3 (합계 30)"
       }
     }
   ]
