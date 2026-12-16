@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T22:14:13+09:00",
-  "updated_label": "12월 15일 (화) 22:14",
+  "updated_at": "2026-12-16T22:12:00+09:00",
+  "updated_label": "12월 16일 (수) 22:12",
   "schema": 1,
   "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
   "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -420,6 +420,32 @@
     "naver_blog": "미확인 — 12/15 네이버 로그인 차단으로 활동정보 미접속(최근 확인 12/12 이웃 3,078)",
     "naver_cafe": "미확인 — 12/15 카페 스튜디오 로그인 차단으로 멤버수 미확인(최근 확인 12/10 2,868)",
     "daangn_cafe": "12/15 22:23 카페 관리 홈 — 1호점 4명 · 2호점 44명 · 3호점 4명 · 5호점 2명 (1호점 기준 값, 합계 54)"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "label": "12/16 (수)",
+   "values": {
+    "threads_imatshow": 18,
+    "threads_ggultem": null,
+    "ig_imatshow": 169,
+    "ig_ggultem": 0,
+    "yt_imatshow": null,
+    "yt_ggultem": 2,
+    "naver_blog": 3082,
+    "naver_cafe": 2869,
+    "daangn_cafe": 4
+   },
+   "sources": {
+    "threads_imatshow": "12/16 22:0x threads.com/@ematshow_official '팔로워 18명' · 30일 조회 3,285·조회자 2,474·반응 82·순팔로워 +14",
+    "threads_ggultem": "미확인 — 12/15 @ggultem_pickbox 스레드 계정 영구 비활성화(재검토 불가)",
+    "ig_imatshow": "12/16 22:0x @ematshow 프로필 '게시물 243 · 팔로워 169 · 팔로우 169'",
+    "ig_ggultem": "12/16 22:1x @ggultem_pickbox 프로필 '게시물 35 · 팔로워 0 · 팔로우 36'",
+    "yt_imatshow": "12/16 22:2x 공개 채널 '구독자 6.89천명 · 동영상 557개' 반올림 표기 — 정확값 미확인이라 null",
+    "yt_ggultem": "12/16 22:2x 쇼츠 페이지 '구독자 2명' (12/15 1명 → +1)",
+    "naver_blog": "12/16 22:1x m.blog.naver.com/ematshow '3,082명의 이웃' · 오늘 49 읽음 · 전체 13,150",
+    "naver_cafe": "12/16 22:1x cafe.naver.com/emshow 비로그인 공개 화면 '멤버수 2,869' · 전체글 1,677",
+    "daangn_cafe": "12/16 20:20 카페 관리 홈 실측 — 1호점(그래프 기준) 4명 · 11곳 합계 116명·148개"
    }
   }
  ]
