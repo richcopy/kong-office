@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 19일(토) 오후용 네이버 카페 글 3편(쇼다마 수강생 노트·피클뮤즈 2편)을 PC에서 제목·본문 서식째·대표 이미지 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 19일 (토) 오후 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 15px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 19일 (토) 오후</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 19일 (토) 오후 · PC용</span></h1>
+      <p class="sub">오후에 올릴 네이버 카페 글 3편(쇼다마 수강생 노트 1편 + 피클·뮤즈 카페 2편)이에요. 버튼 한 번으로 제목·본문(서식 그대로)을 복사하고, 대표 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>✨ 본문 서식째 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (파랑 소제목·강조, 빨강 주의, 빈 줄까지 그대로)</li>
+          <li>대표 이미지를 올리려면 <b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없어졌으니, 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+
+  <section class="art" id="art-shodama" aria-labelledby="ttl-shodama">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 자동화 실전 노트🅰️</strong> · <span class="vis">수강생 전용 · 멤버공개</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama">[수강생 노트 ②] 쇼핑몰 CS 응대 자동화 — 문의 분류·답장·리뷰 요약, 그대로 복사하는 AI 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama">✨ 본문 서식째 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-19-pm/shodama-student-cs-2026-12-19-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-19-pm/shodama-student-cs-2026-12-19-pm.png" alt="1번 글 대표 카드 이미지 — 쇼핑몰 CS 응대 자동화: 문의 분류·답장·리뷰 요약 AI 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">shodama-student-cs-2026-12-19-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-19-pm/shodama-student-cs-2026-12-19-pm.png" download="쇼다마-수강생노트-CS응대-2026-12-19.png" data-save-img="shodama">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 이맛쇼, 쇼핑몰 CS 응대, CS 자동화, 쇼핑몰자동화, AI 지시문, 스마트스토어, 사입셀러, AI비서</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>쇼핑몰 CS 응대가 힘든 건 시간이 많이 드는 일이 아니라, '매번 새로 써야 하는 일'이기 때문이에요.</p>
+<p><br></p>
+<p>스마트스토어·사입 셀러의 문의 유형은 다섯 가지 안쪽인데 답장은 매번 새로 써야 하니까요.<br>아래 AI 지시문 7개는 쇼핑몰 CS 자동화를 위해 문의 분류부터 답장 초안, 리뷰 요약까지 바로 복사해서 쓰는 것들입니다.</p>
+<p><br></p>
+<p>[ ] 안만 우리 가게 정보와 문의 원문으로 바꿔 쓰세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 CS 자동화 전에 먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p>① 개인정보는 지우고 붙여넣는다 — 고객 전화번호·주소·카드번호는 반드시 삭제합니다.<br>② 확정되지 않은 것은 약속하지 않게 한다 — 도착일·환불 금액은 '확인 후 안내'로 고정합니다.<br>③ 보내기 전 3가지를 검수한다 — 사실, 금액·날짜, 우리 정책 범위.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 쇼핑몰 CS 문의 분류·우선순위 지시문</b></span></p>
+<p><br></p>
+<p>언제: 아침에 몰아 둔 문의를 한 번에 정리할 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"너는 쇼핑몰 CS 담당자야. 아래 고객 문의들을 분류해 표로 정리해 줘.<br>· 유형: 배송 지연 / 파손·오배송 / 교환·반품 / 환불 / 상품 문의 / 기타<br>· 컬럼: 문의 요약 / 유형 / 긴급도(상·중·하) / 내가 먼저 확인할 것 / 답장 필요 여부<br>· 문의: [문의 원문 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 배송 지연 CS 답장 지시문</b></span></p>
+<p><br></p>
+<p>언제: 송장이 멈춰 있거나 도착이 늦어질 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 고객 문의에 답할 답장 초안을 써 줘.<br>· 순서: 공감 한 문장 → 현재 확인된 사실만 → 확인 후 안내하겠다는 말 → 짧은 사과 (총 4문장 이내)<br>· 확정되지 않은 도착일은 절대 약속하지 말고 '확인되는 즉시 안내드리겠습니다'로 쓸 것<br>· 고객 문의: [원문] / 현재 물류 상태: [운송장 조회 내용]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 파손·오배송 CS 답장 지시문</b></span></p>
+<p><br></p>
+<p>언제: 상품이 깨졌거나 다른 상품이 갔을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 파손(또는 오배송) 문의에 대한 답장 초안과 내부 처리 체크 목록을 만들어 줘.<br>· 답장: 사과 → 필요한 사진·정보 요청 → 처리 선택지 안내(교환/부분환불/반품) → 처리 기한<br>· 내부 처리 체크 목록: 사진 확인 / 택배사 접수 / 재고 확인 / 고객 재안내 시점<br>· 정책: 교환은 ○○일 이내, 부분환불은 ○○원까지 내가 결정<br>· 문의: [원문]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 교환·반품 안내문 지시문 — 쇼핑몰 CS 정책</b></span></p>
+<p><br></p>
+<p>언제: 정책을 고객이 읽기 쉬운 말로 바꾸고 싶을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"우리 쇼핑몰 교환·반품 기준을 고객이 읽기 쉬운 문장으로 정리해 줘.<br>· 기준: 단순 변심 ○일 이내(왕복 배송비 고객 부담), 상품 불량 ○일 이내(판매자 부담), 교환·반품 불가 조건(사용 흔적, 구성품 누락, 시즌 지난 상품 등)<br>· 형식: ① 한눈에 요약 3줄 ② 자주 묻는 질문 5개와 답변 ③ 상세페이지에 넣을 짧은 안내 문구"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 리뷰·문의 50건 요약 지시문 — 불만·칭찬 TOP 3</b></span></p>
+<p><br></p>
+<p>언제: 주 1회 상품 개선 포인트를 뽑을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 최근 리뷰(또는 문의)를 읽고 표로 정리해 줘.<br>· 반복 불만 TOP 3 (빈도·대표 문구)<br>· 칭찬 포인트 TOP 3<br>· 상품 또는 상세페이지에서 바로 고칠 점 5가지<br>· 새로 추가할 FAQ 3개<br>· 원문에 없는 내용은 추측하지 말고 실제 언급된 것만 인용<br>· 리뷰: [리뷰 원문 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ CS 답장 톤 다듬기 지시문</b></span></p>
+<p><br></p>
+<p>언제: 내가 쓴 초안을 더 부드럽게 다듬을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 내 답장 초안의 문장만 다듬어 줘. 3가지 버전으로: ① 친절하고 다정하게 ② 간결하고 정중하게 ③ 사과 중심으로.<br>· 원래 의미와 안내 내용(금액·날짜·정책)은 절대 바꾸지 말 것<br>· 초안: [내가 쓴 답장]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 클레임 판별 지시문 — 내가 직접 확인할 CS 문의</b></span></p>
+<p><br></p>
+<p>언제: 환불 요구가 반복되거나 안전 문제가 언급될 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 고객 문의가 내가 직접 확인해야 할 사안인지 판단할 기준표를 만들어 줘.<br>· 상황: 환불 요구 반복 / 상품 안전 문제(부상·화재·오작동) 언급 / 법적 조치 언급<br>· 컬럼: 구분 / 신호 문구 / 내가 해야 할 일 / 답장 전에 확인할 증빙<br>· 이 경우는 AI 답장을 바로 보내지 말고 내가 직접 확인한 뒤 답한다고 적어 줘.<br>· 문의: [원문]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 CS 자동화 팁 — 응대 시간을 줄이는 4가지</b></span></p>
+<p><br></p>
+<p>1. 하루 두 번 몰아서 처리하세요. 오전 11시와 오후 4시처럼 정해진 시간에 한 번에 분류하고 답합니다.<br>2. 같은 유형이 3번 이상 반복되면 FAQ에 바로 추가하세요. 그 문의는 다음부터 5초 만에 답장이 나옵니다.<br>3. 답장 초안은 '검수 대기' 폴더에 모아 두고, 내가 확인한 것만 보내세요.<br>4. 정기적으로 월요일 오전에 '지난주 리뷰 요약'을 반복하게 걸어 두세요. 개선 포인트가 쌓입니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>AI가 쓴 답장을 그대로 보내지 마세요. 사실·금액·약속 시간은 내가 확인한 뒤에만 발송합니다.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>고객 개인정보는 지우고 붙여넣으세요. 주문번호만 남기면 처리에는 충분합니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p>여러분 CS 응대에서 가장 줄이고 싶은 시간은 언제인가요?<br>· ① 밤에 몰아서 쓰는 답장<br>· ② 환불·교환 협의<br>· ③ 리뷰 읽고 고칠 점 찾기<br>· ④ 반복 문의 답하기</p>
+<p><br></p>
+<p>번호 하나와 함께, 자주 오는 문의 유형 하나만 적어 주시면<br>다음 노트에서 그 유형 전용 지시문을 더 구체적으로 만들어 올릴게요.</p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama" aria-hidden="true"><p>쇼핑몰 CS 응대가 힘든 건 시간이 많이 드는 일이 아니라, '매번 새로 써야 하는 일'이기 때문이에요.</p>
+<p><br></p>
+<p>스마트스토어·사입 셀러의 문의 유형은 다섯 가지 안쪽인데 답장은 매번 새로 써야 하니까요.<br>아래 AI 지시문 7개는 쇼핑몰 CS 자동화를 위해 문의 분류부터 답장 초안, 리뷰 요약까지 바로 복사해서 쓰는 것들입니다.</p>
+<p><br></p>
+<p>[ ] 안만 우리 가게 정보와 문의 원문으로 바꿔 쓰세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 CS 자동화 전에 먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p>① 개인정보는 지우고 붙여넣는다 — 고객 전화번호·주소·카드번호는 반드시 삭제합니다.<br>② 확정되지 않은 것은 약속하지 않게 한다 — 도착일·환불 금액은 '확인 후 안내'로 고정합니다.<br>③ 보내기 전 3가지를 검수한다 — 사실, 금액·날짜, 우리 정책 범위.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 쇼핑몰 CS 문의 분류·우선순위 지시문</b></span></p>
+<p><br></p>
+<p>언제: 아침에 몰아 둔 문의를 한 번에 정리할 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"너는 쇼핑몰 CS 담당자야. 아래 고객 문의들을 분류해 표로 정리해 줘.<br>· 유형: 배송 지연 / 파손·오배송 / 교환·반품 / 환불 / 상품 문의 / 기타<br>· 컬럼: 문의 요약 / 유형 / 긴급도(상·중·하) / 내가 먼저 확인할 것 / 답장 필요 여부<br>· 문의: [문의 원문 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 배송 지연 CS 답장 지시문</b></span></p>
+<p><br></p>
+<p>언제: 송장이 멈춰 있거나 도착이 늦어질 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 고객 문의에 답할 답장 초안을 써 줘.<br>· 순서: 공감 한 문장 → 현재 확인된 사실만 → 확인 후 안내하겠다는 말 → 짧은 사과 (총 4문장 이내)<br>· 확정되지 않은 도착일은 절대 약속하지 말고 '확인되는 즉시 안내드리겠습니다'로 쓸 것<br>· 고객 문의: [원문] / 현재 물류 상태: [운송장 조회 내용]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 파손·오배송 CS 답장 지시문</b></span></p>
+<p><br></p>
+<p>언제: 상품이 깨졌거나 다른 상품이 갔을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 파손(또는 오배송) 문의에 대한 답장 초안과 내부 처리 체크 목록을 만들어 줘.<br>· 답장: 사과 → 필요한 사진·정보 요청 → 처리 선택지 안내(교환/부분환불/반품) → 처리 기한<br>· 내부 처리 체크 목록: 사진 확인 / 택배사 접수 / 재고 확인 / 고객 재안내 시점<br>· 정책: 교환은 ○○일 이내, 부분환불은 ○○원까지 내가 결정<br>· 문의: [원문]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 교환·반품 안내문 지시문 — 쇼핑몰 CS 정책</b></span></p>
+<p><br></p>
+<p>언제: 정책을 고객이 읽기 쉬운 말로 바꾸고 싶을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"우리 쇼핑몰 교환·반품 기준을 고객이 읽기 쉬운 문장으로 정리해 줘.<br>· 기준: 단순 변심 ○일 이내(왕복 배송비 고객 부담), 상품 불량 ○일 이내(판매자 부담), 교환·반품 불가 조건(사용 흔적, 구성품 누락, 시즌 지난 상품 등)<br>· 형식: ① 한눈에 요약 3줄 ② 자주 묻는 질문 5개와 답변 ③ 상세페이지에 넣을 짧은 안내 문구"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 리뷰·문의 50건 요약 지시문 — 불만·칭찬 TOP 3</b></span></p>
+<p><br></p>
+<p>언제: 주 1회 상품 개선 포인트를 뽑을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 최근 리뷰(또는 문의)를 읽고 표로 정리해 줘.<br>· 반복 불만 TOP 3 (빈도·대표 문구)<br>· 칭찬 포인트 TOP 3<br>· 상품 또는 상세페이지에서 바로 고칠 점 5가지<br>· 새로 추가할 FAQ 3개<br>· 원문에 없는 내용은 추측하지 말고 실제 언급된 것만 인용<br>· 리뷰: [리뷰 원문 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ CS 답장 톤 다듬기 지시문</b></span></p>
+<p><br></p>
+<p>언제: 내가 쓴 초안을 더 부드럽게 다듬을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 내 답장 초안의 문장만 다듬어 줘. 3가지 버전으로: ① 친절하고 다정하게 ② 간결하고 정중하게 ③ 사과 중심으로.<br>· 원래 의미와 안내 내용(금액·날짜·정책)은 절대 바꾸지 말 것<br>· 초안: [내가 쓴 답장]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 클레임 판별 지시문 — 내가 직접 확인할 CS 문의</b></span></p>
+<p><br></p>
+<p>언제: 환불 요구가 반복되거나 안전 문제가 언급될 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 고객 문의가 내가 직접 확인해야 할 사안인지 판단할 기준표를 만들어 줘.<br>· 상황: 환불 요구 반복 / 상품 안전 문제(부상·화재·오작동) 언급 / 법적 조치 언급<br>· 컬럼: 구분 / 신호 문구 / 내가 해야 할 일 / 답장 전에 확인할 증빙<br>· 이 경우는 AI 답장을 바로 보내지 말고 내가 직접 확인한 뒤 답한다고 적어 줘.<br>· 문의: [원문]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 CS 자동화 팁 — 응대 시간을 줄이는 4가지</b></span></p>
+<p><br></p>
+<p>1. 하루 두 번 몰아서 처리하세요. 오전 11시와 오후 4시처럼 정해진 시간에 한 번에 분류하고 답합니다.<br>2. 같은 유형이 3번 이상 반복되면 FAQ에 바로 추가하세요. 그 문의는 다음부터 5초 만에 답장이 나옵니다.<br>3. 답장 초안은 '검수 대기' 폴더에 모아 두고, 내가 확인한 것만 보내세요.<br>4. 정기적으로 월요일 오전에 '지난주 리뷰 요약'을 반복하게 걸어 두세요. 개선 포인트가 쌓입니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>AI가 쓴 답장을 그대로 보내지 마세요. 사실·금액·약속 시간은 내가 확인한 뒤에만 발송합니다.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>고객 개인정보는 지우고 붙여넣으세요. 주문번호만 남기면 처리에는 충분합니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p>여러분 CS 응대에서 가장 줄이고 싶은 시간은 언제인가요?<br>· ① 밤에 몰아서 쓰는 답장<br>· ② 환불·교환 협의<br>· ③ 리뷰 읽고 고칠 점 찾기<br>· ④ 반복 문의 답하기</p>
+<p><br></p>
+<p>번호 하나와 함께, 자주 오는 문의 유형 하나만 적어 주시면<br>다음 노트에서 그 유형 전용 지시문을 더 구체적으로 만들어 올릴게요.</p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-picklemuse-company" aria-labelledby="ttl-picklemuse-company">
+    <div class="art-head">
+      <span class="num">2</span>
+      <span class="cafe">피클 · 뮤즈 카페</span>
+      <span class="host">cafe.naver.com/picklemuse</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 비서 실전 꿀팁 &amp; 프롬프트📚</strong>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-picklemuse-company">피클 AI 회사·대표 총정리 — &#x27;피클 코리아&#x27; 설립부터 12월 최신 소식·피클 플러스까지</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="picklemuse-company">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="picklemuse-company">✨ 본문 서식째 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-19-pm/picklemuse-company-2026-12-19-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-19-pm/picklemuse-company-2026-12-19-pm.png" alt="2번 글 대표 카드 이미지 — 피클 AI 회사·대표 총정리: 피클 코리아 설립부터 12월 최신 소식까지" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">picklemuse-company-2026-12-19-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-19-pm/picklemuse-company-2026-12-19-pm.png" download="피클뮤즈-피클AI회사대표-2026-12-19.png" data-save-img="picklemuse-company">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">피클AI, 피클AI회사, 피클대표, 피클코리아, 피클뮤즈, AI비서, 피클앱, ai비서피클, 피클에이전트, 피클플러스</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>‘피클 ai 회사’는 어디이고 ‘피클 대표’는 누구인지 궁금해서 검색하셨다면, 이 글이 한 번에 정리해 드립니다. ‘ai비서 피클’, ‘피클 뮤즈’, ‘피클 앱’ 같은 검색어로 들어오신 분들도 많더라고요. 2026년 12월 16일까지 공개된 언론 보도만 모아, 피클 AI 회사와 피클 앱의 정체, 12월 최신 소식을 시간 순으로 정리했습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 회사 한 줄 요약 — 한국인 6명이 만든 실리콘밸리 스타트업</b></span></p>
+<p><br></p>
+<p>· 회사 이름: Pickle, Inc. (피클)<br>· 창업: 2024년 9월, 미국 캘리포니아 실리콘밸리<br>· 창업진: 박채근 대표를 포함한 한국인 6명<br>· 대표: 박채근(Daniel Park) 대표 — 2024년 9월 피클을 창업한 인물입니다.<br>· 투자: 와이콤비네이터(YC) 등을 통해 시드 투자를 받았고, 2026년 12월 기준 시리즈A 투자 유치를 진행 중이에요.<br>· 팀: 소수 정예 6명 팀으로 시작해, 12월 15일 발표에 따르면 한국 인재 채용도 늘릴 예정입니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>'피클 코리아' 설립 — 한국이 가장 중요한 시장</b></span></p>
+<p><br></p>
+<p>12월 15일 전자신문·연합뉴스 등 여러 매체가 전한 소식입니다.<br>· 피클은 4분기에 '피클 코리아'로 국내 사업자 등록을 마쳤어요.<br>· 박채근 대표는 <span style="color:#0078cb;"><b>"한국이 피클의 메인이자 본질적으로 가장 중요한 시장"이라며 "한국에서 좋은 서비스가 되는 게 목표"라고 말했어요.</b></span><br>· '국민 AI 비서'로 자리매김하겠다는 포부도 밝혔습니다.<br>· 전체 이용자의 90% 이상이 국내 이용자예요. 미국에서 먼저 서비스를 시작했지만, 한국의 빠른 성장이 회사의 기업가치를 이끌고 있다고 합니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>2026년 12월, 숫자로 보는 피클 앱</b></span></p>
+<p><br></p>
+<p>· 10월 14일: 국내 시범 서비스 시작<br>· 12월 10일: 월간 활성 이용자 100만 명 돌파 (시범 서비스 시작 57일 만, 보도 기준)<br>· 12월 15일: 일간 활성 이용자(DAU) 150만 4,543명 — 와이즈앱·리테일 집계를 인용한 뉴스1 12월 16일 보도<br>· 같은 날 메타 '뮤즈' DAU 57만 6,829명, 앤트로픽 '클로드 듀엣' 13만 5,024명<br>· 11월 2일 6만 명대였던 DAU가 약 6주 만에 25배로 커졌어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>12월에 달라진 피클 AI 4가지 — PC 버전·미니앱·피클 플러스</b></span></p>
+<p><br></p>
+<p>1. PC 버전 출시 (12월 10일) — ‘피클 ai pc’ 버전이 나왔어요. 윈도우·맥에서 쓰는 설치형 앱입니다.<br>2. 영상·음악 생성 추가 (12월 10일) — 대리 통화 중 어색한 반응을 손본 업데이트도 함께 있었어요.<br>3. 미니앱 공개 (12월 2일) — 말로 부탁해 나만의 작은 앱을 만들고 공유하는 기능이에요. 출시 약 24시간 만에 10만 개 넘는 미니앱이 만들어졌다고 해요.<br>4. 유료 구독 '피클 플러스(Pickle Plus)' 예고 — 내년 상반기 출시 목표, 기존 무료 서비스는 유지한다고 밝혔습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 대표가 밝힌 회사의 방향 — 하드웨어에서 AI 비서로</b></span></p>
+<p><br></p>
+<p>피클은 2026년 1월 AI 안경 '피클 1'을 공개했다가 배송 지연과 전액 환불로 마무리했어요. 이후 개인용 AI 비서 서비스로 방향을 틀었고, 지금의 피클 AI가 그 결과물입니다.<br>'피클 에이전트'라는 검색어처럼, 말로 부탁하면 대신 전화를 걸고 쇼핑·예약·정리를 처리해 주는 개인 비서가 지금 피클의 중심이에요. 피클 앱은 아이폰·안드로이드 스마트폰에서 시작해 PC 앱까지 넓어졌습니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>참고: 회사 정보·이용자 수·투자 소식은 2026년 12월 16일까지 공개된 언론 보도 기준이며, 집계 기관과 기간에 따라 숫자가 달라질 수 있습니다. 요금과 정책은 피클 앱 안의 최신 안내를 확인해 주세요.</b></span></p>
+<p><br></p>
+<p>피클 AI 회사 이야기를 읽고 나니, ‘피클 대표’가 내년에 내놓겠다는 유료 구독이 궁금해지지 않나요? 앞으로 어떤 소식을 가장 먼저 듣고 싶으신지 댓글로 남겨 주세요!</p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-picklemuse-company" aria-hidden="true"><p>‘피클 ai 회사’는 어디이고 ‘피클 대표’는 누구인지 궁금해서 검색하셨다면, 이 글이 한 번에 정리해 드립니다. ‘ai비서 피클’, ‘피클 뮤즈’, ‘피클 앱’ 같은 검색어로 들어오신 분들도 많더라고요. 2026년 12월 16일까지 공개된 언론 보도만 모아, 피클 AI 회사와 피클 앱의 정체, 12월 최신 소식을 시간 순으로 정리했습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 회사 한 줄 요약 — 한국인 6명이 만든 실리콘밸리 스타트업</b></span></p>
+<p><br></p>
+<p>· 회사 이름: Pickle, Inc. (피클)<br>· 창업: 2024년 9월, 미국 캘리포니아 실리콘밸리<br>· 창업진: 박채근 대표를 포함한 한국인 6명<br>· 대표: 박채근(Daniel Park) 대표 — 2024년 9월 피클을 창업한 인물입니다.<br>· 투자: 와이콤비네이터(YC) 등을 통해 시드 투자를 받았고, 2026년 12월 기준 시리즈A 투자 유치를 진행 중이에요.<br>· 팀: 소수 정예 6명 팀으로 시작해, 12월 15일 발표에 따르면 한국 인재 채용도 늘릴 예정입니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>'피클 코리아' 설립 — 한국이 가장 중요한 시장</b></span></p>
+<p><br></p>
+<p>12월 15일 전자신문·연합뉴스 등 여러 매체가 전한 소식입니다.<br>· 피클은 4분기에 '피클 코리아'로 국내 사업자 등록을 마쳤어요.<br>· 박채근 대표는 <span style="color:#0078cb;"><b>"한국이 피클의 메인이자 본질적으로 가장 중요한 시장"이라며 "한국에서 좋은 서비스가 되는 게 목표"라고 말했어요.</b></span><br>· '국민 AI 비서'로 자리매김하겠다는 포부도 밝혔습니다.<br>· 전체 이용자의 90% 이상이 국내 이용자예요. 미국에서 먼저 서비스를 시작했지만, 한국의 빠른 성장이 회사의 기업가치를 이끌고 있다고 합니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>2026년 12월, 숫자로 보는 피클 앱</b></span></p>
+<p><br></p>
+<p>· 10월 14일: 국내 시범 서비스 시작<br>· 12월 10일: 월간 활성 이용자 100만 명 돌파 (시범 서비스 시작 57일 만, 보도 기준)<br>· 12월 15일: 일간 활성 이용자(DAU) 150만 4,543명 — 와이즈앱·리테일 집계를 인용한 뉴스1 12월 16일 보도<br>· 같은 날 메타 '뮤즈' DAU 57만 6,829명, 앤트로픽 '클로드 듀엣' 13만 5,024명<br>· 11월 2일 6만 명대였던 DAU가 약 6주 만에 25배로 커졌어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>12월에 달라진 피클 AI 4가지 — PC 버전·미니앱·피클 플러스</b></span></p>
+<p><br></p>
+<p>1. PC 버전 출시 (12월 10일) — ‘피클 ai pc’ 버전이 나왔어요. 윈도우·맥에서 쓰는 설치형 앱입니다.<br>2. 영상·음악 생성 추가 (12월 10일) — 대리 통화 중 어색한 반응을 손본 업데이트도 함께 있었어요.<br>3. 미니앱 공개 (12월 2일) — 말로 부탁해 나만의 작은 앱을 만들고 공유하는 기능이에요. 출시 약 24시간 만에 10만 개 넘는 미니앱이 만들어졌다고 해요.<br>4. 유료 구독 '피클 플러스(Pickle Plus)' 예고 — 내년 상반기 출시 목표, 기존 무료 서비스는 유지한다고 밝혔습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 대표가 밝힌 회사의 방향 — 하드웨어에서 AI 비서로</b></span></p>
+<p><br></p>
+<p>피클은 2026년 1월 AI 안경 '피클 1'을 공개했다가 배송 지연과 전액 환불로 마무리했어요. 이후 개인용 AI 비서 서비스로 방향을 틀었고, 지금의 피클 AI가 그 결과물입니다.<br>'피클 에이전트'라는 검색어처럼, 말로 부탁하면 대신 전화를 걸고 쇼핑·예약·정리를 처리해 주는 개인 비서가 지금 피클의 중심이에요. 피클 앱은 아이폰·안드로이드 스마트폰에서 시작해 PC 앱까지 넓어졌습니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>참고: 회사 정보·이용자 수·투자 소식은 2026년 12월 16일까지 공개된 언론 보도 기준이며, 집계 기관과 기간에 따라 숫자가 달라질 수 있습니다. 요금과 정책은 피클 앱 안의 최신 안내를 확인해 주세요.</b></span></p>
+<p><br></p>
+<p>피클 AI 회사 이야기를 읽고 나니, ‘피클 대표’가 내년에 내놓겠다는 유료 구독이 궁금해지지 않나요? 앞으로 어떤 소식을 가장 먼저 듣고 싶으신지 댓글로 남겨 주세요!</p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-picklemuse-call" aria-labelledby="ttl-picklemuse-call">
+    <div class="art-head">
+      <span class="num">3</span>
+      <span class="cafe">피클 · 뮤즈 카페</span>
+      <span class="host">cafe.naver.com/picklemuse</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 비서 실전 꿀팁 &amp; 프롬프트📚</strong>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-picklemuse-call">피클 AI 전화 대행 사용법 — 예약·문의 전화 맡기는 법과 꼭 알아 둘 주의사항</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="picklemuse-call">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="picklemuse-call">✨ 본문 서식째 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-19-pm/picklemuse-call-2026-12-19-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-19-pm/picklemuse-call-2026-12-19-pm.png" alt="3번 글 대표 카드 이미지 — 피클 AI 전화 대행 사용법: 예약·문의 전화 맡기는 법과 주의사항" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">picklemuse-call-2026-12-19-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-19-pm/picklemuse-call-2026-12-19-pm.png" download="피클뮤즈-전화대행사용법-2026-12-19.png" data-save-img="picklemuse-call">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">피클AI, 피클전화대행, 피클AI사용법, ai비서피클, 피클앱, AI비서, 피클대표, 피클뮤즈</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>피클 AI의 대표 기능이 '대신 전화 걸기', 즉 피클 AI 전화 대행이에요. 'ai비서 피클'을 찾는 분들이 가장 궁금해하는 기능이기도 하고요. '피클 뮤즈'를 비교할 때 가장 크게 갈리는 지점도 바로 이 전화 기능이에요. 공개 도움말과 사용 후기, 보도를 바탕으로 피클 AI 전화 대행을 맡기는 순서와 잘 되는 일, 주의사항을 정리했습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 구분 — '피클과 통화'와 '피클이 대신 거는 전화'는 달라요</b></span></p>
+<p><br></p>
+<p>· 피클과 직접 통화 — 기본 채팅 입력창이 비어 있을 때 보내기 버튼 자리에 통화 버튼이 보여요. 내가 피클과 음성으로 이야기하는 기능이고, 말한 내용은 글자로 바뀌어 채팅에 남아요. (녹음은 하지 않아요)<br>· 피클이 대신 거는 전화 — 내가 식당·병원·고객센터 등 바깥에 전화를 걸어 달라고 부탁하는 기능이에요. 결과는 기본 채팅으로 오고, 통화 기록은 메뉴의 '추가 대화'에 쌓여요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 전화 대행 맡기는 순서 5단계</b></span></p>
+<p><br></p>
+<p>1. 기본 채팅에 하고 싶은 일을 평소 말투로 보내요. 예) "○○ 근처 한식당 3곳에 오늘 저녁 7시 4명 자리 있는지 전화로 물어봐 줘."<br>2. 인원·날짜처럼 꼭 필요한 조건만 피클이 되물어요.<br>3. 진행 전에 무엇을 어떤 조건으로 할지 카드로 보여 주고 확인을 받아요.<br>4. 맡긴 일은 채팅에 작업 카드로 보이고, 앱을 닫아도 계속 진행돼요.<br>5. 끝나면 결과를 알려 주고, 예약이면 확인 링크나 확인 화면을 함께 보내요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>전화 대행 부탁 문장에 꼭 넣을 4가지 — '어디에·무엇을·조건·방법'</b></span></p>
+<p><br></p>
+<p>· 어디에: 기관·가게 이름, 지점·동네 (예: 광화문 근처 한식당 / 철도고객센터)<br>· 무엇을: 물어볼 것 (예: 빈자리 있는지 / 예약 가능 여부 / 환불 규정)<br>· 조건: 날짜·시간·인원 (예: 12월 20일 일요일 저녁 7시, 4명)<br>· 방법: "전화로 물어봐 줘" / "전화하지 말고 웹에서만 찾아 줘"<br>· <span style="color:#0078cb;"><b>예시: "○○ 근처 고깃집 3곳에 12월 20일 일요일 저녁 7시 4명 자리 있는지 전화로 물어봐 줘. 예약은 하지 말고 가능 여부만 알려 줘."</b></span><br>· 조건을 다 적으면 되묻는 단계가 줄어요. 같은 채팅에서 새 일을 맡길 때는 "다른 날", "새로"처럼 앞 요청과 다른 일이라고 밝혀 주세요.<br>· <span style="color:#0078cb;"><b>처음에는 "예약은 하지 말고 가능 여부만"처럼 확인만 부탁해 보세요. 마음에 드는 곳이 정해지면 그때 예약을 맡기면 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>전화 대행이 잘 되는 일 vs 막히는 곳 — AI 통화 거절하는 고객센터</b></span></p>
+<p><br></p>
+<p>· 잘 되는 일: 예약 페이지가 없는 식당·병원 접수처에 빈자리·영업 여부 묻기, 집주인·고객센터에 문의하기, 정기 결제 해지 요청, 물건 주문·반품 문의.<br>· 막히는 곳: AI 통화 상담을 거절하는 고객센터가 늘고 있어요. 코레일 철도고객센터, 통신 3사, 국민건강보험공단 등은 AI 비서 상담을 제한하거나 안내 후 종료해요. 상담원이 "AI 비서는 상담할 수 없다"고 안내하면 피클은 웹에서 다시 찾아보는 식으로 대안을 제시해요.<br>· <span style="color:#e53935;"><b>돈·사과·거절이 오가는 중요한 전화는 직접 하는 게 안전해요. 대리 전화는 '가능 여부 확인'처럼 부담이 적은 용건부터 시작하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>통화 기록·횟수·사용량 한도 — '추가 대화'에서 확인</b></span></p>
+<p><br></p>
+<p>· 통화 기록은 메뉴의 '추가 대화'에서 볼 수 있어요. 결과는 '통화 종료 / 응답 없음 / 거절됨 / 연결 실패'처럼 표시돼요.<br>· 통화 중에는 오가는 말이 실시간 글자로 보이고 '통화 끊기' 버튼이 있어요.<br>· 피클이 대신 거는 전화는 하루 횟수 제한이 따로 있어요. 정확한 횟수는 공개 도움말에 숫자로 안내돼 있지 않아요. 사용량 한도와 함께 매일 새벽 4시에 초기화돼요.<br>· 대신 거는 전화는 사용량 한도도 써요. 한도가 꽉 차면 새벽 4시 전에는 새 일을 시작할 수 없어요.<br>· 전화 상대는 피클이 'AI 비서'임을 밝히고, 상대방 말은 글로 바뀌어 작업 기록과 함께 보관돼요(오디오는 보관하지 않아요). 피클은 이용자 번호가 아니라 회사의 번호로 전화를 걸어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>받는 입장이라면? — '피클 AI 비서' 전화를 받았을 때</b></span></p>
+<p><br></p>
+<p>· 예약 확인이나 영업 여부 문의 전화일 수 있어요. 용건이 맞으면 평소 손님 응대처럼 답하면 됩니다.<br>· 인증번호·계좌 비밀번호는 누가 묻든 알려 주지 마세요.<br>· 원치 않는 전화가 계속 오면 피클 회사에 문의해 차단을 요청할 수 있어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 전화 대행을 더 잘 쓰는 팁 4가지</b></span></p>
+<p><br></p>
+<p>1. 후보는 2~3곳으로 — 너무 많이 넣으면 시간과 사용량 한도를 더 써요.<br>2. 결과는 원본에서 한 번 더 확인 — 잔여석·운영시간처럼 바뀌는 정보는 예약처 화면·문자 확인이 안전해요.<br>3. AI가 건 전화가 상대에게 부담이 될 수 있어요 — 꼭 필요한 용건에만 쓰고, 장난·반복 전화는 하지 마세요.<br>4. 조건이 바뀌면 채팅으로 말하기 — "7시 말고 6시로 해 줘"처럼 같은 대화에서 바로 바꿔 달라고 하세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>주의: 결제·예약이 걸린 일은 확인 카드에서 내용을 꼭 확인하고 승인하세요. '피클 ai 사용법'에서 전화 대행은 "내가 할 말을 짧고 분명하게 적어 주는 것"이 핵심이에요.</b></span></p>
+<p><br></p>
+<p>전화 대행으로 가장 먼저 맡겨 보고 싶은 전화는 어떤 건가요? 식당 예약인지, 병원·고객센터 문의인지 댓글로 알려 주세요!</p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-picklemuse-call" aria-hidden="true"><p>피클 AI의 대표 기능이 '대신 전화 걸기', 즉 피클 AI 전화 대행이에요. 'ai비서 피클'을 찾는 분들이 가장 궁금해하는 기능이기도 하고요. '피클 뮤즈'를 비교할 때 가장 크게 갈리는 지점도 바로 이 전화 기능이에요. 공개 도움말과 사용 후기, 보도를 바탕으로 피클 AI 전화 대행을 맡기는 순서와 잘 되는 일, 주의사항을 정리했습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 구분 — '피클과 통화'와 '피클이 대신 거는 전화'는 달라요</b></span></p>
+<p><br></p>
+<p>· 피클과 직접 통화 — 기본 채팅 입력창이 비어 있을 때 보내기 버튼 자리에 통화 버튼이 보여요. 내가 피클과 음성으로 이야기하는 기능이고, 말한 내용은 글자로 바뀌어 채팅에 남아요. (녹음은 하지 않아요)<br>· 피클이 대신 거는 전화 — 내가 식당·병원·고객센터 등 바깥에 전화를 걸어 달라고 부탁하는 기능이에요. 결과는 기본 채팅으로 오고, 통화 기록은 메뉴의 '추가 대화'에 쌓여요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 전화 대행 맡기는 순서 5단계</b></span></p>
+<p><br></p>
+<p>1. 기본 채팅에 하고 싶은 일을 평소 말투로 보내요. 예) "○○ 근처 한식당 3곳에 오늘 저녁 7시 4명 자리 있는지 전화로 물어봐 줘."<br>2. 인원·날짜처럼 꼭 필요한 조건만 피클이 되물어요.<br>3. 진행 전에 무엇을 어떤 조건으로 할지 카드로 보여 주고 확인을 받아요.<br>4. 맡긴 일은 채팅에 작업 카드로 보이고, 앱을 닫아도 계속 진행돼요.<br>5. 끝나면 결과를 알려 주고, 예약이면 확인 링크나 확인 화면을 함께 보내요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>전화 대행 부탁 문장에 꼭 넣을 4가지 — '어디에·무엇을·조건·방법'</b></span></p>
+<p><br></p>
+<p>· 어디에: 기관·가게 이름, 지점·동네 (예: 광화문 근처 한식당 / 철도고객센터)<br>· 무엇을: 물어볼 것 (예: 빈자리 있는지 / 예약 가능 여부 / 환불 규정)<br>· 조건: 날짜·시간·인원 (예: 12월 20일 일요일 저녁 7시, 4명)<br>· 방법: "전화로 물어봐 줘" / "전화하지 말고 웹에서만 찾아 줘"<br>· <span style="color:#0078cb;"><b>예시: "○○ 근처 고깃집 3곳에 12월 20일 일요일 저녁 7시 4명 자리 있는지 전화로 물어봐 줘. 예약은 하지 말고 가능 여부만 알려 줘."</b></span><br>· 조건을 다 적으면 되묻는 단계가 줄어요. 같은 채팅에서 새 일을 맡길 때는 "다른 날", "새로"처럼 앞 요청과 다른 일이라고 밝혀 주세요.<br>· <span style="color:#0078cb;"><b>처음에는 "예약은 하지 말고 가능 여부만"처럼 확인만 부탁해 보세요. 마음에 드는 곳이 정해지면 그때 예약을 맡기면 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>전화 대행이 잘 되는 일 vs 막히는 곳 — AI 통화 거절하는 고객센터</b></span></p>
+<p><br></p>
+<p>· 잘 되는 일: 예약 페이지가 없는 식당·병원 접수처에 빈자리·영업 여부 묻기, 집주인·고객센터에 문의하기, 정기 결제 해지 요청, 물건 주문·반품 문의.<br>· 막히는 곳: AI 통화 상담을 거절하는 고객센터가 늘고 있어요. 코레일 철도고객센터, 통신 3사, 국민건강보험공단 등은 AI 비서 상담을 제한하거나 안내 후 종료해요. 상담원이 "AI 비서는 상담할 수 없다"고 안내하면 피클은 웹에서 다시 찾아보는 식으로 대안을 제시해요.<br>· <span style="color:#e53935;"><b>돈·사과·거절이 오가는 중요한 전화는 직접 하는 게 안전해요. 대리 전화는 '가능 여부 확인'처럼 부담이 적은 용건부터 시작하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>통화 기록·횟수·사용량 한도 — '추가 대화'에서 확인</b></span></p>
+<p><br></p>
+<p>· 통화 기록은 메뉴의 '추가 대화'에서 볼 수 있어요. 결과는 '통화 종료 / 응답 없음 / 거절됨 / 연결 실패'처럼 표시돼요.<br>· 통화 중에는 오가는 말이 실시간 글자로 보이고 '통화 끊기' 버튼이 있어요.<br>· 피클이 대신 거는 전화는 하루 횟수 제한이 따로 있어요. 정확한 횟수는 공개 도움말에 숫자로 안내돼 있지 않아요. 사용량 한도와 함께 매일 새벽 4시에 초기화돼요.<br>· 대신 거는 전화는 사용량 한도도 써요. 한도가 꽉 차면 새벽 4시 전에는 새 일을 시작할 수 없어요.<br>· 전화 상대는 피클이 'AI 비서'임을 밝히고, 상대방 말은 글로 바뀌어 작업 기록과 함께 보관돼요(오디오는 보관하지 않아요). 피클은 이용자 번호가 아니라 회사의 번호로 전화를 걸어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>받는 입장이라면? — '피클 AI 비서' 전화를 받았을 때</b></span></p>
+<p><br></p>
+<p>· 예약 확인이나 영업 여부 문의 전화일 수 있어요. 용건이 맞으면 평소 손님 응대처럼 답하면 됩니다.<br>· 인증번호·계좌 비밀번호는 누가 묻든 알려 주지 마세요.<br>· 원치 않는 전화가 계속 오면 피클 회사에 문의해 차단을 요청할 수 있어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>피클 AI 전화 대행을 더 잘 쓰는 팁 4가지</b></span></p>
+<p><br></p>
+<p>1. 후보는 2~3곳으로 — 너무 많이 넣으면 시간과 사용량 한도를 더 써요.<br>2. 결과는 원본에서 한 번 더 확인 — 잔여석·운영시간처럼 바뀌는 정보는 예약처 화면·문자 확인이 안전해요.<br>3. AI가 건 전화가 상대에게 부담이 될 수 있어요 — 꼭 필요한 용건에만 쓰고, 장난·반복 전화는 하지 마세요.<br>4. 조건이 바뀌면 채팅으로 말하기 — "7시 말고 6시로 해 줘"처럼 같은 대화에서 바로 바꿔 달라고 하세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>주의: 결제·예약이 걸린 일은 확인 카드에서 내용을 꼭 확인하고 승인하세요. '피클 ai 사용법'에서 전화 대행은 "내가 할 말을 짧고 분명하게 적어 주는 것"이 핵심이에요.</b></span></p>
+<p><br></p>
+<p>전화 대행으로 가장 먼저 맡겨 보고 싶은 전화는 어떤 건가요? 식당 예약인지, 병원·고객센터 문의인지 댓글로 알려 주세요!</p>
+<p><br></p></div>
+  </section>
+<footer>
+      2026-12-19 (토) 오후 네이버 카페 글 3편 전용 페이지 · <a href="../">콩이 비서실</a> · <a href="../naver.html">📝 네이버 복붙함</a> · <a href="copy-2026-12-19.html">☀️ 오전 페이지</a>
+    </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-19", "slot": "pm", "articles": [{"id": "shodama", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "AI 자동화 실전 노트🅰️", "visibility": "수강생 전용 · 멤버공개", "title": "[수강생 노트 ②] 쇼핑몰 CS 응대 자동화 — 문의 분류·답장·리뷰 요약, 그대로 복사하는 AI 지시문 7개", "tags": "쇼다마, 이맛쇼, 쇼핑몰 CS 응대, CS 자동화, 쇼핑몰자동화, AI 지시문, 스마트스토어, 사입셀러, AI비서", "img": "assets/2026-12-19-pm/shodama-student-cs-2026-12-19-pm.png", "imgName": "쇼다마-수강생노트-CS응대-2026-12-19.png", "imgAlt": "1번 글 대표 카드 이미지 — 쇼핑몰 CS 응대 자동화: 문의 분류·답장·리뷰 요약 AI 지시문 7개", "blocks": [{"t": "B", "lines": ["쇼핑몰 CS 응대가 힘든 건 시간이 많이 드는 일이 아니라, '매번 새로 써야 하는 일'이기 때문이에요."]}, {"t": "B", "lines": ["스마트스토어·사입 셀러의 문의 유형은 다섯 가지 안쪽인데 답장은 매번 새로 써야 하니까요.", "아래 AI 지시문 7개는 쇼핑몰 CS 자동화를 위해 문의 분류부터 답장 초안, 리뷰 요약까지 바로 복사해서 쓰는 것들입니다."]}, {"t": "B", "lines": ["[ ] 안만 우리 가게 정보와 문의 원문으로 바꿔 쓰세요."]}, {"t": "H", "lines": ["쇼핑몰 CS 자동화 전에 먼저 지킬 원칙 3가지"]}, {"t": "B", "lines": ["① 개인정보는 지우고 붙여넣는다 — 고객 전화번호·주소·카드번호는 반드시 삭제합니다.", "② 확정되지 않은 것은 약속하지 않게 한다 — 도착일·환불 금액은 '확인 후 안내'로 고정합니다.", "③ 보내기 전 3가지를 검수한다 — 사실, 금액·날짜, 우리 정책 범위."]}, {"t": "H", "lines": ["① 쇼핑몰 CS 문의 분류·우선순위 지시문"]}, {"t": "B", "lines": ["언제: 아침에 몰아 둔 문의를 한 번에 정리할 때"]}, {"t": "P", "lines": ["\"너는 쇼핑몰 CS 담당자야. 아래 고객 문의들을 분류해 표로 정리해 줘.", "· 유형: 배송 지연 / 파손·오배송 / 교환·반품 / 환불 / 상품 문의 / 기타", "· 컬럼: 문의 요약 / 유형 / 긴급도(상·중·하) / 내가 먼저 확인할 것 / 답장 필요 여부", "· 문의: [문의 원문 붙여넣기]\""]}, {"t": "H", "lines": ["② 배송 지연 CS 답장 지시문"]}, {"t": "B", "lines": ["언제: 송장이 멈춰 있거나 도착이 늦어질 때"]}, {"t": "P", "lines": ["\"아래 고객 문의에 답할 답장 초안을 써 줘.", "· 순서: 공감 한 문장 → 현재 확인된 사실만 → 확인 후 안내하겠다는 말 → 짧은 사과 (총 4문장 이내)", "· 확정되지 않은 도착일은 절대 약속하지 말고 '확인되는 즉시 안내드리겠습니다'로 쓸 것", "· 고객 문의: [원문] / 현재 물류 상태: [운송장 조회 내용]\""]}, {"t": "H", "lines": ["③ 파손·오배송 CS 답장 지시문"]}, {"t": "B", "lines": ["언제: 상품이 깨졌거나 다른 상품이 갔을 때"]}, {"t": "P", "lines": ["\"아래 파손(또는 오배송) 문의에 대한 답장 초안과 내부 처리 체크 목록을 만들어 줘.", "· 답장: 사과 → 필요한 사진·정보 요청 → 처리 선택지 안내(교환/부분환불/반품) → 처리 기한", "· 내부 처리 체크 목록: 사진 확인 / 택배사 접수 / 재고 확인 / 고객 재안내 시점", "· 정책: 교환은 ○○일 이내, 부분환불은 ○○원까지 내가 결정", "· 문의: [원문]\""]}, {"t": "H", "lines": ["④ 교환·반품 안내문 지시문 — 쇼핑몰 CS 정책"]}, {"t": "B", "lines": ["언제: 정책을 고객이 읽기 쉬운 말로 바꾸고 싶을 때"]}, {"t": "P", "lines": ["\"우리 쇼핑몰 교환·반품 기준을 고객이 읽기 쉬운 문장으로 정리해 줘.", "· 기준: 단순 변심 ○일 이내(왕복 배송비 고객 부담), 상품 불량 ○일 이내(판매자 부담), 교환·반품 불가 조건(사용 흔적, 구성품 누락, 시즌 지난 상품 등)", "· 형식: ① 한눈에 요약 3줄 ② 자주 묻는 질문 5개와 답변 ③ 상세페이지에 넣을 짧은 안내 문구\""]}, {"t": "H", "lines": ["⑤ 리뷰·문의 50건 요약 지시문 — 불만·칭찬 TOP 3"]}, {"t": "B", "lines": ["언제: 주 1회 상품 개선 포인트를 뽑을 때"]}, {"t": "P", "lines": ["\"아래 최근 리뷰(또는 문의)를 읽고 표로 정리해 줘.", "· 반복 불만 TOP 3 (빈도·대표 문구)", "· 칭찬 포인트 TOP 3", "· 상품 또는 상세페이지에서 바로 고칠 점 5가지", "· 새로 추가할 FAQ 3개", "· 원문에 없는 내용은 추측하지 말고 실제 언급된 것만 인용", "· 리뷰: [리뷰 원문 붙여넣기]\""]}, {"t": "H", "lines": ["⑥ CS 답장 톤 다듬기 지시문"]}, {"t": "B", "lines": ["언제: 내가 쓴 초안을 더 부드럽게 다듬을 때"]}, {"t": "P", "lines": ["\"아래 내 답장 초안의 문장만 다듬어 줘. 3가지 버전으로: ① 친절하고 다정하게 ② 간결하고 정중하게 ③ 사과 중심으로.", "· 원래 의미와 안내 내용(금액·날짜·정책)은 절대 바꾸지 말 것", "· 초안: [내가 쓴 답장]\""]}, {"t": "H", "lines": ["⑦ 클레임 판별 지시문 — 내가 직접 확인할 CS 문의"]}, {"t": "B", "lines": ["언제: 환불 요구가 반복되거나 안전 문제가 언급될 때"]}, {"t": "P", "lines": ["\"아래 고객 문의가 내가 직접 확인해야 할 사안인지 판단할 기준표를 만들어 줘.", "· 상황: 환불 요구 반복 / 상품 안전 문제(부상·화재·오작동) 언급 / 법적 조치 언급", "· 컬럼: 구분 / 신호 문구 / 내가 해야 할 일 / 답장 전에 확인할 증빙", "· 이 경우는 AI 답장을 바로 보내지 말고 내가 직접 확인한 뒤 답한다고 적어 줘.", "· 문의: [원문]\""]}, {"t": "H", "lines": ["쇼핑몰 CS 자동화 팁 — 응대 시간을 줄이는 4가지"]}, {"t": "B", "lines": ["1. 하루 두 번 몰아서 처리하세요. 오전 11시와 오후 4시처럼 정해진 시간에 한 번에 분류하고 답합니다.", "2. 같은 유형이 3번 이상 반복되면 FAQ에 바로 추가하세요. 그 문의는 다음부터 5초 만에 답장이 나옵니다.", "3. 답장 초안은 '검수 대기' 폴더에 모아 두고, 내가 확인한 것만 보내세요.", "4. 정기적으로 월요일 오전에 '지난주 리뷰 요약'을 반복하게 걸어 두세요. 개선 포인트가 쌓입니다."]}, {"t": "R", "lines": ["AI가 쓴 답장을 그대로 보내지 마세요. 사실·금액·약속 시간은 내가 확인한 뒤에만 발송합니다."]}, {"t": "R", "lines": ["고객 개인정보는 지우고 붙여넣으세요. 주문번호만 남기면 처리에는 충분합니다."]}, {"t": "H", "lines": ["💬 댓글로 한 줄"]}, {"t": "B", "lines": ["여러분 CS 응대에서 가장 줄이고 싶은 시간은 언제인가요?", "· ① 밤에 몰아서 쓰는 답장", "· ② 환불·교환 협의", "· ③ 리뷰 읽고 고칠 점 찾기", "· ④ 반복 문의 답하기"]}, {"t": "B", "lines": ["번호 하나와 함께, 자주 오는 문의 유형 하나만 적어 주시면", "다음 노트에서 그 유형 전용 지시문을 더 구체적으로 만들어 올릴게요."]}], "html": "<p>쇼핑몰 CS 응대가 힘든 건 시간이 많이 드는 일이 아니라, '매번 새로 써야 하는 일'이기 때문이에요.<\/p>\n<p><br><\/p>\n<p>스마트스토어·사입 셀러의 문의 유형은 다섯 가지 안쪽인데 답장은 매번 새로 써야 하니까요.<br>아래 AI 지시문 7개는 쇼핑몰 CS 자동화를 위해 문의 분류부터 답장 초안, 리뷰 요약까지 바로 복사해서 쓰는 것들입니다.<\/p>\n<p><br><\/p>\n<p>[ ] 안만 우리 가게 정보와 문의 원문으로 바꿔 쓰세요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰 CS 자동화 전에 먼저 지킬 원칙 3가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>① 개인정보는 지우고 붙여넣는다 — 고객 전화번호·주소·카드번호는 반드시 삭제합니다.<br>② 확정되지 않은 것은 약속하지 않게 한다 — 도착일·환불 금액은 '확인 후 안내'로 고정합니다.<br>③ 보내기 전 3가지를 검수한다 — 사실, 금액·날짜, 우리 정책 범위.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 쇼핑몰 CS 문의 분류·우선순위 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 아침에 몰아 둔 문의를 한 번에 정리할 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"너는 쇼핑몰 CS 담당자야. 아래 고객 문의들을 분류해 표로 정리해 줘.<br>· 유형: 배송 지연 / 파손·오배송 / 교환·반품 / 환불 / 상품 문의 / 기타<br>· 컬럼: 문의 요약 / 유형 / 긴급도(상·중·하) / 내가 먼저 확인할 것 / 답장 필요 여부<br>· 문의: [문의 원문 붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 배송 지연 CS 답장 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 송장이 멈춰 있거나 도착이 늦어질 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 고객 문의에 답할 답장 초안을 써 줘.<br>· 순서: 공감 한 문장 → 현재 확인된 사실만 → 확인 후 안내하겠다는 말 → 짧은 사과 (총 4문장 이내)<br>· 확정되지 않은 도착일은 절대 약속하지 말고 '확인되는 즉시 안내드리겠습니다'로 쓸 것<br>· 고객 문의: [원문] / 현재 물류 상태: [운송장 조회 내용]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 파손·오배송 CS 답장 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 상품이 깨졌거나 다른 상품이 갔을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 파손(또는 오배송) 문의에 대한 답장 초안과 내부 처리 체크 목록을 만들어 줘.<br>· 답장: 사과 → 필요한 사진·정보 요청 → 처리 선택지 안내(교환/부분환불/반품) → 처리 기한<br>· 내부 처리 체크 목록: 사진 확인 / 택배사 접수 / 재고 확인 / 고객 재안내 시점<br>· 정책: 교환은 ○○일 이내, 부분환불은 ○○원까지 내가 결정<br>· 문의: [원문]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 교환·반품 안내문 지시문 — 쇼핑몰 CS 정책<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 정책을 고객이 읽기 쉬운 말로 바꾸고 싶을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"우리 쇼핑몰 교환·반품 기준을 고객이 읽기 쉬운 문장으로 정리해 줘.<br>· 기준: 단순 변심 ○일 이내(왕복 배송비 고객 부담), 상품 불량 ○일 이내(판매자 부담), 교환·반품 불가 조건(사용 흔적, 구성품 누락, 시즌 지난 상품 등)<br>· 형식: ① 한눈에 요약 3줄 ② 자주 묻는 질문 5개와 답변 ③ 상세페이지에 넣을 짧은 안내 문구\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 리뷰·문의 50건 요약 지시문 — 불만·칭찬 TOP 3<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 주 1회 상품 개선 포인트를 뽑을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 최근 리뷰(또는 문의)를 읽고 표로 정리해 줘.<br>· 반복 불만 TOP 3 (빈도·대표 문구)<br>· 칭찬 포인트 TOP 3<br>· 상품 또는 상세페이지에서 바로 고칠 점 5가지<br>· 새로 추가할 FAQ 3개<br>· 원문에 없는 내용은 추측하지 말고 실제 언급된 것만 인용<br>· 리뷰: [리뷰 원문 붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ CS 답장 톤 다듬기 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 내가 쓴 초안을 더 부드럽게 다듬을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 내 답장 초안의 문장만 다듬어 줘. 3가지 버전으로: ① 친절하고 다정하게 ② 간결하고 정중하게 ③ 사과 중심으로.<br>· 원래 의미와 안내 내용(금액·날짜·정책)은 절대 바꾸지 말 것<br>· 초안: [내가 쓴 답장]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 클레임 판별 지시문 — 내가 직접 확인할 CS 문의<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 환불 요구가 반복되거나 안전 문제가 언급될 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 고객 문의가 내가 직접 확인해야 할 사안인지 판단할 기준표를 만들어 줘.<br>· 상황: 환불 요구 반복 / 상품 안전 문제(부상·화재·오작동) 언급 / 법적 조치 언급<br>· 컬럼: 구분 / 신호 문구 / 내가 해야 할 일 / 답장 전에 확인할 증빙<br>· 이 경우는 AI 답장을 바로 보내지 말고 내가 직접 확인한 뒤 답한다고 적어 줘.<br>· 문의: [원문]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰 CS 자동화 팁 — 응대 시간을 줄이는 4가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 하루 두 번 몰아서 처리하세요. 오전 11시와 오후 4시처럼 정해진 시간에 한 번에 분류하고 답합니다.<br>2. 같은 유형이 3번 이상 반복되면 FAQ에 바로 추가하세요. 그 문의는 다음부터 5초 만에 답장이 나옵니다.<br>3. 답장 초안은 '검수 대기' 폴더에 모아 두고, 내가 확인한 것만 보내세요.<br>4. 정기적으로 월요일 오전에 '지난주 리뷰 요약'을 반복하게 걸어 두세요. 개선 포인트가 쌓입니다.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>AI가 쓴 답장을 그대로 보내지 마세요. 사실·금액·약속 시간은 내가 확인한 뒤에만 발송합니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>고객 개인정보는 지우고 붙여넣으세요. 주문번호만 남기면 처리에는 충분합니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄<\/b><\/span><\/p>\n<p><br><\/p>\n<p>여러분 CS 응대에서 가장 줄이고 싶은 시간은 언제인가요?<br>· ① 밤에 몰아서 쓰는 답장<br>· ② 환불·교환 협의<br>· ③ 리뷰 읽고 고칠 점 찾기<br>· ④ 반복 문의 답하기<\/p>\n<p><br><\/p>\n<p>번호 하나와 함께, 자주 오는 문의 유형 하나만 적어 주시면<br>다음 노트에서 그 유형 전용 지시문을 더 구체적으로 만들어 올릴게요.<\/p>\n<p><br><\/p>", "plain": "쇼핑몰 CS 응대가 힘든 건 시간이 많이 드는 일이 아니라, '매번 새로 써야 하는 일'이기 때문이에요.\n\n스마트스토어·사입 셀러의 문의 유형은 다섯 가지 안쪽인데 답장은 매번 새로 써야 하니까요.\n아래 AI 지시문 7개는 쇼핑몰 CS 자동화를 위해 문의 분류부터 답장 초안, 리뷰 요약까지 바로 복사해서 쓰는 것들입니다.\n\n[ ] 안만 우리 가게 정보와 문의 원문으로 바꿔 쓰세요.\n\n쇼핑몰 CS 자동화 전에 먼저 지킬 원칙 3가지\n\n① 개인정보는 지우고 붙여넣는다 — 고객 전화번호·주소·카드번호는 반드시 삭제합니다.\n② 확정되지 않은 것은 약속하지 않게 한다 — 도착일·환불 금액은 '확인 후 안내'로 고정합니다.\n③ 보내기 전 3가지를 검수한다 — 사실, 금액·날짜, 우리 정책 범위.\n\n① 쇼핑몰 CS 문의 분류·우선순위 지시문\n\n언제: 아침에 몰아 둔 문의를 한 번에 정리할 때\n\n\"너는 쇼핑몰 CS 담당자야. 아래 고객 문의들을 분류해 표로 정리해 줘.\n· 유형: 배송 지연 / 파손·오배송 / 교환·반품 / 환불 / 상품 문의 / 기타\n· 컬럼: 문의 요약 / 유형 / 긴급도(상·중·하) / 내가 먼저 확인할 것 / 답장 필요 여부\n· 문의: [문의 원문 붙여넣기]\"\n\n② 배송 지연 CS 답장 지시문\n\n언제: 송장이 멈춰 있거나 도착이 늦어질 때\n\n\"아래 고객 문의에 답할 답장 초안을 써 줘.\n· 순서: 공감 한 문장 → 현재 확인된 사실만 → 확인 후 안내하겠다는 말 → 짧은 사과 (총 4문장 이내)\n· 확정되지 않은 도착일은 절대 약속하지 말고 '확인되는 즉시 안내드리겠습니다'로 쓸 것\n· 고객 문의: [원문] / 현재 물류 상태: [운송장 조회 내용]\"\n\n③ 파손·오배송 CS 답장 지시문\n\n언제: 상품이 깨졌거나 다른 상품이 갔을 때\n\n\"아래 파손(또는 오배송) 문의에 대한 답장 초안과 내부 처리 체크 목록을 만들어 줘.\n· 답장: 사과 → 필요한 사진·정보 요청 → 처리 선택지 안내(교환/부분환불/반품) → 처리 기한\n· 내부 처리 체크 목록: 사진 확인 / 택배사 접수 / 재고 확인 / 고객 재안내 시점\n· 정책: 교환은 ○○일 이내, 부분환불은 ○○원까지 내가 결정\n· 문의: [원문]\"\n\n④ 교환·반품 안내문 지시문 — 쇼핑몰 CS 정책\n\n언제: 정책을 고객이 읽기 쉬운 말로 바꾸고 싶을 때\n\n\"우리 쇼핑몰 교환·반품 기준을 고객이 읽기 쉬운 문장으로 정리해 줘.\n· 기준: 단순 변심 ○일 이내(왕복 배송비 고객 부담), 상품 불량 ○일 이내(판매자 부담), 교환·반품 불가 조건(사용 흔적, 구성품 누락, 시즌 지난 상품 등)\n· 형식: ① 한눈에 요약 3줄 ② 자주 묻는 질문 5개와 답변 ③ 상세페이지에 넣을 짧은 안내 문구\"\n\n⑤ 리뷰·문의 50건 요약 지시문 — 불만·칭찬 TOP 3\n\n언제: 주 1회 상품 개선 포인트를 뽑을 때\n\n\"아래 최근 리뷰(또는 문의)를 읽고 표로 정리해 줘.\n· 반복 불만 TOP 3 (빈도·대표 문구)\n· 칭찬 포인트 TOP 3\n· 상품 또는 상세페이지에서 바로 고칠 점 5가지\n· 새로 추가할 FAQ 3개\n· 원문에 없는 내용은 추측하지 말고 실제 언급된 것만 인용\n· 리뷰: [리뷰 원문 붙여넣기]\"\n\n⑥ CS 답장 톤 다듬기 지시문\n\n언제: 내가 쓴 초안을 더 부드럽게 다듬을 때\n\n\"아래 내 답장 초안의 문장만 다듬어 줘. 3가지 버전으로: ① 친절하고 다정하게 ② 간결하고 정중하게 ③ 사과 중심으로.\n· 원래 의미와 안내 내용(금액·날짜·정책)은 절대 바꾸지 말 것\n· 초안: [내가 쓴 답장]\"\n\n⑦ 클레임 판별 지시문 — 내가 직접 확인할 CS 문의\n\n언제: 환불 요구가 반복되거나 안전 문제가 언급될 때\n\n\"아래 고객 문의가 내가 직접 확인해야 할 사안인지 판단할 기준표를 만들어 줘.\n· 상황: 환불 요구 반복 / 상품 안전 문제(부상·화재·오작동) 언급 / 법적 조치 언급\n· 컬럼: 구분 / 신호 문구 / 내가 해야 할 일 / 답장 전에 확인할 증빙\n· 이 경우는 AI 답장을 바로 보내지 말고 내가 직접 확인한 뒤 답한다고 적어 줘.\n· 문의: [원문]\"\n\n쇼핑몰 CS 자동화 팁 — 응대 시간을 줄이는 4가지\n\n1. 하루 두 번 몰아서 처리하세요. 오전 11시와 오후 4시처럼 정해진 시간에 한 번에 분류하고 답합니다.\n2. 같은 유형이 3번 이상 반복되면 FAQ에 바로 추가하세요. 그 문의는 다음부터 5초 만에 답장이 나옵니다.\n3. 답장 초안은 '검수 대기' 폴더에 모아 두고, 내가 확인한 것만 보내세요.\n4. 정기적으로 월요일 오전에 '지난주 리뷰 요약'을 반복하게 걸어 두세요. 개선 포인트가 쌓입니다.\n\nAI가 쓴 답장을 그대로 보내지 마세요. 사실·금액·약속 시간은 내가 확인한 뒤에만 발송합니다.\n\n고객 개인정보는 지우고 붙여넣으세요. 주문번호만 남기면 처리에는 충분합니다.\n\n💬 댓글로 한 줄\n\n여러분 CS 응대에서 가장 줄이고 싶은 시간은 언제인가요?\n· ① 밤에 몰아서 쓰는 답장\n· ② 환불·교환 협의\n· ③ 리뷰 읽고 고칠 점 찾기\n· ④ 반복 문의 답하기\n\n번호 하나와 함께, 자주 오는 문의 유형 하나만 적어 주시면\n다음 노트에서 그 유형 전용 지시문을 더 구체적으로 만들어 올릴게요."}, {"id": "picklemuse-company", "n": "2", "cafe": "피클 · 뮤즈 카페", "cafeHost": "cafe.naver.com/picklemuse", "cafeUrl": "https://cafe.naver.com/picklemuse", "board": "AI 비서 실전 꿀팁 & 프롬프트📚", "visibility": "", "title": "피클 AI 회사·대표 총정리 — '피클 코리아' 설립부터 12월 최신 소식·피클 플러스까지", "tags": "피클AI, 피클AI회사, 피클대표, 피클코리아, 피클뮤즈, AI비서, 피클앱, ai비서피클, 피클에이전트, 피클플러스", "img": "assets/2026-12-19-pm/picklemuse-company-2026-12-19-pm.png", "imgName": "피클뮤즈-피클AI회사대표-2026-12-19.png", "imgAlt": "2번 글 대표 카드 이미지 — 피클 AI 회사·대표 총정리: 피클 코리아 설립부터 12월 최신 소식까지", "blocks": [{"t": "B", "lines": ["‘피클 ai 회사’는 어디이고 ‘피클 대표’는 누구인지 궁금해서 검색하셨다면, 이 글이 한 번에 정리해 드립니다. ‘ai비서 피클’, ‘피클 뮤즈’, ‘피클 앱’ 같은 검색어로 들어오신 분들도 많더라고요. 2026년 12월 16일까지 공개된 언론 보도만 모아, 피클 AI 회사와 피클 앱의 정체, 12월 최신 소식을 시간 순으로 정리했습니다."]}, {"t": "H", "lines": ["피클 AI 회사 한 줄 요약 — 한국인 6명이 만든 실리콘밸리 스타트업"]}, {"t": "B", "lines": ["· 회사 이름: Pickle, Inc. (피클)", "· 창업: 2024년 9월, 미국 캘리포니아 실리콘밸리", "· 창업진: 박채근 대표를 포함한 한국인 6명", "· 대표: 박채근(Daniel Park) 대표 — 2024년 9월 피클을 창업한 인물입니다.", "· 투자: 와이콤비네이터(YC) 등을 통해 시드 투자를 받았고, 2026년 12월 기준 시리즈A 투자 유치를 진행 중이에요.", "· 팀: 소수 정예 6명 팀으로 시작해, 12월 15일 발표에 따르면 한국 인재 채용도 늘릴 예정입니다."]}, {"t": "H", "lines": ["'피클 코리아' 설립 — 한국이 가장 중요한 시장"]}, {"t": "B", "lines": ["12월 15일 전자신문·연합뉴스 등 여러 매체가 전한 소식입니다.", "· 피클은 4분기에 '피클 코리아'로 국내 사업자 등록을 마쳤어요.", "· 박채근 대표는 [강조: 파랑/볼드] \"한국이 피클의 메인이자 본질적으로 가장 중요한 시장\"이라며 \"한국에서 좋은 서비스가 되는 게 목표\"라고 말했어요.", "· '국민 AI 비서'로 자리매김하겠다는 포부도 밝혔습니다.", "· 전체 이용자의 90% 이상이 국내 이용자예요. 미국에서 먼저 서비스를 시작했지만, 한국의 빠른 성장이 회사의 기업가치를 이끌고 있다고 합니다."]}, {"t": "H", "lines": ["2026년 12월, 숫자로 보는 피클 앱"]}, {"t": "B", "lines": ["· 10월 14일: 국내 시범 서비스 시작", "· 12월 10일: 월간 활성 이용자 100만 명 돌파 (시범 서비스 시작 57일 만, 보도 기준)", "· 12월 15일: 일간 활성 이용자(DAU) 150만 4,543명 — 와이즈앱·리테일 집계를 인용한 뉴스1 12월 16일 보도", "· 같은 날 메타 '뮤즈' DAU 57만 6,829명, 앤트로픽 '클로드 듀엣' 13만 5,024명", "· 11월 2일 6만 명대였던 DAU가 약 6주 만에 25배로 커졌어요."]}, {"t": "H", "lines": ["12월에 달라진 피클 AI 4가지 — PC 버전·미니앱·피클 플러스"]}, {"t": "B", "lines": ["1. PC 버전 출시 (12월 10일) — ‘피클 ai pc’ 버전이 나왔어요. 윈도우·맥에서 쓰는 설치형 앱입니다.", "2. 영상·음악 생성 추가 (12월 10일) — 대리 통화 중 어색한 반응을 손본 업데이트도 함께 있었어요.", "3. 미니앱 공개 (12월 2일) — 말로 부탁해 나만의 작은 앱을 만들고 공유하는 기능이에요. 출시 약 24시간 만에 10만 개 넘는 미니앱이 만들어졌다고 해요.", "4. 유료 구독 '피클 플러스(Pickle Plus)' 예고 — 내년 상반기 출시 목표, 기존 무료 서비스는 유지한다고 밝혔습니다."]}, {"t": "H", "lines": ["피클 대표가 밝힌 회사의 방향 — 하드웨어에서 AI 비서로"]}, {"t": "B", "lines": ["피클은 2026년 1월 AI 안경 '피클 1'을 공개했다가 배송 지연과 전액 환불로 마무리했어요. 이후 개인용 AI 비서 서비스로 방향을 틀었고, 지금의 피클 AI가 그 결과물입니다.", "'피클 에이전트'라는 검색어처럼, 말로 부탁하면 대신 전화를 걸고 쇼핑·예약·정리를 처리해 주는 개인 비서가 지금 피클의 중심이에요. 피클 앱은 아이폰·안드로이드 스마트폰에서 시작해 PC 앱까지 넓어졌습니다."]}, {"t": "R", "lines": ["참고: 회사 정보·이용자 수·투자 소식은 2026년 12월 16일까지 공개된 언론 보도 기준이며, 집계 기관과 기간에 따라 숫자가 달라질 수 있습니다. 요금과 정책은 피클 앱 안의 최신 안내를 확인해 주세요."]}, {"t": "B", "lines": ["피클 AI 회사 이야기를 읽고 나니, ‘피클 대표’가 내년에 내놓겠다는 유료 구독이 궁금해지지 않나요? 앞으로 어떤 소식을 가장 먼저 듣고 싶으신지 댓글로 남겨 주세요!"]}], "html": "<p>‘피클 ai 회사’는 어디이고 ‘피클 대표’는 누구인지 궁금해서 검색하셨다면, 이 글이 한 번에 정리해 드립니다. ‘ai비서 피클’, ‘피클 뮤즈’, ‘피클 앱’ 같은 검색어로 들어오신 분들도 많더라고요. 2026년 12월 16일까지 공개된 언론 보도만 모아, 피클 AI 회사와 피클 앱의 정체, 12월 최신 소식을 시간 순으로 정리했습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>피클 AI 회사 한 줄 요약 — 한국인 6명이 만든 실리콘밸리 스타트업<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 회사 이름: Pickle, Inc. (피클)<br>· 창업: 2024년 9월, 미국 캘리포니아 실리콘밸리<br>· 창업진: 박채근 대표를 포함한 한국인 6명<br>· 대표: 박채근(Daniel Park) 대표 — 2024년 9월 피클을 창업한 인물입니다.<br>· 투자: 와이콤비네이터(YC) 등을 통해 시드 투자를 받았고, 2026년 12월 기준 시리즈A 투자 유치를 진행 중이에요.<br>· 팀: 소수 정예 6명 팀으로 시작해, 12월 15일 발표에 따르면 한국 인재 채용도 늘릴 예정입니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>'피클 코리아' 설립 — 한국이 가장 중요한 시장<\/b><\/span><\/p>\n<p><br><\/p>\n<p>12월 15일 전자신문·연합뉴스 등 여러 매체가 전한 소식입니다.<br>· 피클은 4분기에 '피클 코리아'로 국내 사업자 등록을 마쳤어요.<br>· 박채근 대표는 <span style=\"color:#0078cb;\"><b>\"한국이 피클의 메인이자 본질적으로 가장 중요한 시장\"이라며 \"한국에서 좋은 서비스가 되는 게 목표\"라고 말했어요.<\/b><\/span><br>· '국민 AI 비서'로 자리매김하겠다는 포부도 밝혔습니다.<br>· 전체 이용자의 90% 이상이 국내 이용자예요. 미국에서 먼저 서비스를 시작했지만, 한국의 빠른 성장이 회사의 기업가치를 이끌고 있다고 합니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>2026년 12월, 숫자로 보는 피클 앱<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 10월 14일: 국내 시범 서비스 시작<br>· 12월 10일: 월간 활성 이용자 100만 명 돌파 (시범 서비스 시작 57일 만, 보도 기준)<br>· 12월 15일: 일간 활성 이용자(DAU) 150만 4,543명 — 와이즈앱·리테일 집계를 인용한 뉴스1 12월 16일 보도<br>· 같은 날 메타 '뮤즈' DAU 57만 6,829명, 앤트로픽 '클로드 듀엣' 13만 5,024명<br>· 11월 2일 6만 명대였던 DAU가 약 6주 만에 25배로 커졌어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>12월에 달라진 피클 AI 4가지 — PC 버전·미니앱·피클 플러스<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. PC 버전 출시 (12월 10일) — ‘피클 ai pc’ 버전이 나왔어요. 윈도우·맥에서 쓰는 설치형 앱입니다.<br>2. 영상·음악 생성 추가 (12월 10일) — 대리 통화 중 어색한 반응을 손본 업데이트도 함께 있었어요.<br>3. 미니앱 공개 (12월 2일) — 말로 부탁해 나만의 작은 앱을 만들고 공유하는 기능이에요. 출시 약 24시간 만에 10만 개 넘는 미니앱이 만들어졌다고 해요.<br>4. 유료 구독 '피클 플러스(Pickle Plus)' 예고 — 내년 상반기 출시 목표, 기존 무료 서비스는 유지한다고 밝혔습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>피클 대표가 밝힌 회사의 방향 — 하드웨어에서 AI 비서로<\/b><\/span><\/p>\n<p><br><\/p>\n<p>피클은 2026년 1월 AI 안경 '피클 1'을 공개했다가 배송 지연과 전액 환불로 마무리했어요. 이후 개인용 AI 비서 서비스로 방향을 틀었고, 지금의 피클 AI가 그 결과물입니다.<br>'피클 에이전트'라는 검색어처럼, 말로 부탁하면 대신 전화를 걸고 쇼핑·예약·정리를 처리해 주는 개인 비서가 지금 피클의 중심이에요. 피클 앱은 아이폰·안드로이드 스마트폰에서 시작해 PC 앱까지 넓어졌습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>참고: 회사 정보·이용자 수·투자 소식은 2026년 12월 16일까지 공개된 언론 보도 기준이며, 집계 기관과 기간에 따라 숫자가 달라질 수 있습니다. 요금과 정책은 피클 앱 안의 최신 안내를 확인해 주세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p>피클 AI 회사 이야기를 읽고 나니, ‘피클 대표’가 내년에 내놓겠다는 유료 구독이 궁금해지지 않나요? 앞으로 어떤 소식을 가장 먼저 듣고 싶으신지 댓글로 남겨 주세요!<\/p>\n<p><br><\/p>", "plain": "‘피클 ai 회사’는 어디이고 ‘피클 대표’는 누구인지 궁금해서 검색하셨다면, 이 글이 한 번에 정리해 드립니다. ‘ai비서 피클’, ‘피클 뮤즈’, ‘피클 앱’ 같은 검색어로 들어오신 분들도 많더라고요. 2026년 12월 16일까지 공개된 언론 보도만 모아, 피클 AI 회사와 피클 앱의 정체, 12월 최신 소식을 시간 순으로 정리했습니다.\n\n피클 AI 회사 한 줄 요약 — 한국인 6명이 만든 실리콘밸리 스타트업\n\n· 회사 이름: Pickle, Inc. (피클)\n· 창업: 2024년 9월, 미국 캘리포니아 실리콘밸리\n· 창업진: 박채근 대표를 포함한 한국인 6명\n· 대표: 박채근(Daniel Park) 대표 — 2024년 9월 피클을 창업한 인물입니다.\n· 투자: 와이콤비네이터(YC) 등을 통해 시드 투자를 받았고, 2026년 12월 기준 시리즈A 투자 유치를 진행 중이에요.\n· 팀: 소수 정예 6명 팀으로 시작해, 12월 15일 발표에 따르면 한국 인재 채용도 늘릴 예정입니다.\n\n'피클 코리아' 설립 — 한국이 가장 중요한 시장\n\n12월 15일 전자신문·연합뉴스 등 여러 매체가 전한 소식입니다.\n· 피클은 4분기에 '피클 코리아'로 국내 사업자 등록을 마쳤어요.\n· 박채근 대표는 [강조: 파랑/볼드] \"한국이 피클의 메인이자 본질적으로 가장 중요한 시장\"이라며 \"한국에서 좋은 서비스가 되는 게 목표\"라고 말했어요.\n· '국민 AI 비서'로 자리매김하겠다는 포부도 밝혔습니다.\n· 전체 이용자의 90% 이상이 국내 이용자예요. 미국에서 먼저 서비스를 시작했지만, 한국의 빠른 성장이 회사의 기업가치를 이끌고 있다고 합니다.\n\n2026년 12월, 숫자로 보는 피클 앱\n\n· 10월 14일: 국내 시범 서비스 시작\n· 12월 10일: 월간 활성 이용자 100만 명 돌파 (시범 서비스 시작 57일 만, 보도 기준)\n· 12월 15일: 일간 활성 이용자(DAU) 150만 4,543명 — 와이즈앱·리테일 집계를 인용한 뉴스1 12월 16일 보도\n· 같은 날 메타 '뮤즈' DAU 57만 6,829명, 앤트로픽 '클로드 듀엣' 13만 5,024명\n· 11월 2일 6만 명대였던 DAU가 약 6주 만에 25배로 커졌어요.\n\n12월에 달라진 피클 AI 4가지 — PC 버전·미니앱·피클 플러스\n\n1. PC 버전 출시 (12월 10일) — ‘피클 ai pc’ 버전이 나왔어요. 윈도우·맥에서 쓰는 설치형 앱입니다.\n2. 영상·음악 생성 추가 (12월 10일) — 대리 통화 중 어색한 반응을 손본 업데이트도 함께 있었어요.\n3. 미니앱 공개 (12월 2일) — 말로 부탁해 나만의 작은 앱을 만들고 공유하는 기능이에요. 출시 약 24시간 만에 10만 개 넘는 미니앱이 만들어졌다고 해요.\n4. 유료 구독 '피클 플러스(Pickle Plus)' 예고 — 내년 상반기 출시 목표, 기존 무료 서비스는 유지한다고 밝혔습니다.\n\n피클 대표가 밝힌 회사의 방향 — 하드웨어에서 AI 비서로\n\n피클은 2026년 1월 AI 안경 '피클 1'을 공개했다가 배송 지연과 전액 환불로 마무리했어요. 이후 개인용 AI 비서 서비스로 방향을 틀었고, 지금의 피클 AI가 그 결과물입니다.\n'피클 에이전트'라는 검색어처럼, 말로 부탁하면 대신 전화를 걸고 쇼핑·예약·정리를 처리해 주는 개인 비서가 지금 피클의 중심이에요. 피클 앱은 아이폰·안드로이드 스마트폰에서 시작해 PC 앱까지 넓어졌습니다.\n\n참고: 회사 정보·이용자 수·투자 소식은 2026년 12월 16일까지 공개된 언론 보도 기준이며, 집계 기관과 기간에 따라 숫자가 달라질 수 있습니다. 요금과 정책은 피클 앱 안의 최신 안내를 확인해 주세요.\n\n피클 AI 회사 이야기를 읽고 나니, ‘피클 대표’가 내년에 내놓겠다는 유료 구독이 궁금해지지 않나요? 앞으로 어떤 소식을 가장 먼저 듣고 싶으신지 댓글로 남겨 주세요!"}, {"id": "picklemuse-call", "n": "3", "cafe": "피클 · 뮤즈 카페", "cafeHost": "cafe.naver.com/picklemuse", "cafeUrl": "https://cafe.naver.com/picklemuse", "board": "AI 비서 실전 꿀팁 & 프롬프트📚", "visibility": "", "title": "피클 AI 전화 대행 사용법 — 예약·문의 전화 맡기는 법과 꼭 알아 둘 주의사항", "tags": "피클AI, 피클전화대행, 피클AI사용법, ai비서피클, 피클앱, AI비서, 피클대표, 피클뮤즈", "img": "assets/2026-12-19-pm/picklemuse-call-2026-12-19-pm.png", "imgName": "피클뮤즈-전화대행사용법-2026-12-19.png", "imgAlt": "3번 글 대표 카드 이미지 — 피클 AI 전화 대행 사용법: 예약·문의 전화 맡기는 법과 주의사항", "blocks": [{"t": "B", "lines": ["피클 AI의 대표 기능이 '대신 전화 걸기', 즉 피클 AI 전화 대행이에요. 'ai비서 피클'을 찾는 분들이 가장 궁금해하는 기능이기도 하고요. '피클 뮤즈'를 비교할 때 가장 크게 갈리는 지점도 바로 이 전화 기능이에요. 공개 도움말과 사용 후기, 보도를 바탕으로 피클 AI 전화 대행을 맡기는 순서와 잘 되는 일, 주의사항을 정리했습니다."]}, {"t": "H", "lines": ["먼저 구분 — '피클과 통화'와 '피클이 대신 거는 전화'는 달라요"]}, {"t": "B", "lines": ["· 피클과 직접 통화 — 기본 채팅 입력창이 비어 있을 때 보내기 버튼 자리에 통화 버튼이 보여요. 내가 피클과 음성으로 이야기하는 기능이고, 말한 내용은 글자로 바뀌어 채팅에 남아요. (녹음은 하지 않아요)", "· 피클이 대신 거는 전화 — 내가 식당·병원·고객센터 등 바깥에 전화를 걸어 달라고 부탁하는 기능이에요. 결과는 기본 채팅으로 오고, 통화 기록은 메뉴의 '추가 대화'에 쌓여요."]}, {"t": "H", "lines": ["피클 AI 전화 대행 맡기는 순서 5단계"]}, {"t": "B", "lines": ["1. 기본 채팅에 하고 싶은 일을 평소 말투로 보내요. 예) \"○○ 근처 한식당 3곳에 오늘 저녁 7시 4명 자리 있는지 전화로 물어봐 줘.\"", "2. 인원·날짜처럼 꼭 필요한 조건만 피클이 되물어요.", "3. 진행 전에 무엇을 어떤 조건으로 할지 카드로 보여 주고 확인을 받아요.", "4. 맡긴 일은 채팅에 작업 카드로 보이고, 앱을 닫아도 계속 진행돼요.", "5. 끝나면 결과를 알려 주고, 예약이면 확인 링크나 확인 화면을 함께 보내요."]}, {"t": "H", "lines": ["전화 대행 부탁 문장에 꼭 넣을 4가지 — '어디에·무엇을·조건·방법'"]}, {"t": "B", "lines": ["· 어디에: 기관·가게 이름, 지점·동네 (예: 광화문 근처 한식당 / 철도고객센터)", "· 무엇을: 물어볼 것 (예: 빈자리 있는지 / 예약 가능 여부 / 환불 규정)", "· 조건: 날짜·시간·인원 (예: 12월 20일 일요일 저녁 7시, 4명)", "· 방법: \"전화로 물어봐 줘\" / \"전화하지 말고 웹에서만 찾아 줘\"", "· [강조: 파랑/볼드] 예시: \"○○ 근처 고깃집 3곳에 12월 20일 일요일 저녁 7시 4명 자리 있는지 전화로 물어봐 줘. 예약은 하지 말고 가능 여부만 알려 줘.\"", "· 조건을 다 적으면 되묻는 단계가 줄어요. 같은 채팅에서 새 일을 맡길 때는 \"다른 날\", \"새로\"처럼 앞 요청과 다른 일이라고 밝혀 주세요.", "· [강조: 파랑/볼드] 처음에는 \"예약은 하지 말고 가능 여부만\"처럼 확인만 부탁해 보세요. 마음에 드는 곳이 정해지면 그때 예약을 맡기면 됩니다."]}, {"t": "H", "lines": ["전화 대행이 잘 되는 일 vs 막히는 곳 — AI 통화 거절하는 고객센터"]}, {"t": "B", "lines": ["· 잘 되는 일: 예약 페이지가 없는 식당·병원 접수처에 빈자리·영업 여부 묻기, 집주인·고객센터에 문의하기, 정기 결제 해지 요청, 물건 주문·반품 문의.", "· 막히는 곳: AI 통화 상담을 거절하는 고객센터가 늘고 있어요. 코레일 철도고객센터, 통신 3사, 국민건강보험공단 등은 AI 비서 상담을 제한하거나 안내 후 종료해요. 상담원이 \"AI 비서는 상담할 수 없다\"고 안내하면 피클은 웹에서 다시 찾아보는 식으로 대안을 제시해요.", "· [핵심: 빨강/볼드] 돈·사과·거절이 오가는 중요한 전화는 직접 하는 게 안전해요. 대리 전화는 '가능 여부 확인'처럼 부담이 적은 용건부터 시작하세요."]}, {"t": "H", "lines": ["통화 기록·횟수·사용량 한도 — '추가 대화'에서 확인"]}, {"t": "B", "lines": ["· 통화 기록은 메뉴의 '추가 대화'에서 볼 수 있어요. 결과는 '통화 종료 / 응답 없음 / 거절됨 / 연결 실패'처럼 표시돼요.", "· 통화 중에는 오가는 말이 실시간 글자로 보이고 '통화 끊기' 버튼이 있어요.", "· 피클이 대신 거는 전화는 하루 횟수 제한이 따로 있어요. 정확한 횟수는 공개 도움말에 숫자로 안내돼 있지 않아요. 사용량 한도와 함께 매일 새벽 4시에 초기화돼요.", "· 대신 거는 전화는 사용량 한도도 써요. 한도가 꽉 차면 새벽 4시 전에는 새 일을 시작할 수 없어요.", "· 전화 상대는 피클이 'AI 비서'임을 밝히고, 상대방 말은 글로 바뀌어 작업 기록과 함께 보관돼요(오디오는 보관하지 않아요). 피클은 이용자 번호가 아니라 회사의 번호로 전화를 걸어요."]}, {"t": "H", "lines": ["받는 입장이라면? — '피클 AI 비서' 전화를 받았을 때"]}, {"t": "B", "lines": ["· 예약 확인이나 영업 여부 문의 전화일 수 있어요. 용건이 맞으면 평소 손님 응대처럼 답하면 됩니다.", "· 인증번호·계좌 비밀번호는 누가 묻든 알려 주지 마세요.", "· 원치 않는 전화가 계속 오면 피클 회사에 문의해 차단을 요청할 수 있어요."]}, {"t": "H", "lines": ["피클 AI 전화 대행을 더 잘 쓰는 팁 4가지"]}, {"t": "B", "lines": ["1. 후보는 2~3곳으로 — 너무 많이 넣으면 시간과 사용량 한도를 더 써요.", "2. 결과는 원본에서 한 번 더 확인 — 잔여석·운영시간처럼 바뀌는 정보는 예약처 화면·문자 확인이 안전해요.", "3. AI가 건 전화가 상대에게 부담이 될 수 있어요 — 꼭 필요한 용건에만 쓰고, 장난·반복 전화는 하지 마세요.", "4. 조건이 바뀌면 채팅으로 말하기 — \"7시 말고 6시로 해 줘\"처럼 같은 대화에서 바로 바꿔 달라고 하세요."]}, {"t": "R", "lines": ["주의: 결제·예약이 걸린 일은 확인 카드에서 내용을 꼭 확인하고 승인하세요. '피클 ai 사용법'에서 전화 대행은 \"내가 할 말을 짧고 분명하게 적어 주는 것\"이 핵심이에요."]}, {"t": "B", "lines": ["전화 대행으로 가장 먼저 맡겨 보고 싶은 전화는 어떤 건가요? 식당 예약인지, 병원·고객센터 문의인지 댓글로 알려 주세요!"]}], "html": "<p>피클 AI의 대표 기능이 '대신 전화 걸기', 즉 피클 AI 전화 대행이에요. 'ai비서 피클'을 찾는 분들이 가장 궁금해하는 기능이기도 하고요. '피클 뮤즈'를 비교할 때 가장 크게 갈리는 지점도 바로 이 전화 기능이에요. 공개 도움말과 사용 후기, 보도를 바탕으로 피클 AI 전화 대행을 맡기는 순서와 잘 되는 일, 주의사항을 정리했습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>먼저 구분 — '피클과 통화'와 '피클이 대신 거는 전화'는 달라요<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 피클과 직접 통화 — 기본 채팅 입력창이 비어 있을 때 보내기 버튼 자리에 통화 버튼이 보여요. 내가 피클과 음성으로 이야기하는 기능이고, 말한 내용은 글자로 바뀌어 채팅에 남아요. (녹음은 하지 않아요)<br>· 피클이 대신 거는 전화 — 내가 식당·병원·고객센터 등 바깥에 전화를 걸어 달라고 부탁하는 기능이에요. 결과는 기본 채팅으로 오고, 통화 기록은 메뉴의 '추가 대화'에 쌓여요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>피클 AI 전화 대행 맡기는 순서 5단계<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 기본 채팅에 하고 싶은 일을 평소 말투로 보내요. 예) \"○○ 근처 한식당 3곳에 오늘 저녁 7시 4명 자리 있는지 전화로 물어봐 줘.\"<br>2. 인원·날짜처럼 꼭 필요한 조건만 피클이 되물어요.<br>3. 진행 전에 무엇을 어떤 조건으로 할지 카드로 보여 주고 확인을 받아요.<br>4. 맡긴 일은 채팅에 작업 카드로 보이고, 앱을 닫아도 계속 진행돼요.<br>5. 끝나면 결과를 알려 주고, 예약이면 확인 링크나 확인 화면을 함께 보내요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>전화 대행 부탁 문장에 꼭 넣을 4가지 — '어디에·무엇을·조건·방법'<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 어디에: 기관·가게 이름, 지점·동네 (예: 광화문 근처 한식당 / 철도고객센터)<br>· 무엇을: 물어볼 것 (예: 빈자리 있는지 / 예약 가능 여부 / 환불 규정)<br>· 조건: 날짜·시간·인원 (예: 12월 20일 일요일 저녁 7시, 4명)<br>· 방법: \"전화로 물어봐 줘\" / \"전화하지 말고 웹에서만 찾아 줘\"<br>· <span style=\"color:#0078cb;\"><b>예시: \"○○ 근처 고깃집 3곳에 12월 20일 일요일 저녁 7시 4명 자리 있는지 전화로 물어봐 줘. 예약은 하지 말고 가능 여부만 알려 줘.\"<\/b><\/span><br>· 조건을 다 적으면 되묻는 단계가 줄어요. 같은 채팅에서 새 일을 맡길 때는 \"다른 날\", \"새로\"처럼 앞 요청과 다른 일이라고 밝혀 주세요.<br>· <span style=\"color:#0078cb;\"><b>처음에는 \"예약은 하지 말고 가능 여부만\"처럼 확인만 부탁해 보세요. 마음에 드는 곳이 정해지면 그때 예약을 맡기면 됩니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>전화 대행이 잘 되는 일 vs 막히는 곳 — AI 통화 거절하는 고객센터<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 잘 되는 일: 예약 페이지가 없는 식당·병원 접수처에 빈자리·영업 여부 묻기, 집주인·고객센터에 문의하기, 정기 결제 해지 요청, 물건 주문·반품 문의.<br>· 막히는 곳: AI 통화 상담을 거절하는 고객센터가 늘고 있어요. 코레일 철도고객센터, 통신 3사, 국민건강보험공단 등은 AI 비서 상담을 제한하거나 안내 후 종료해요. 상담원이 \"AI 비서는 상담할 수 없다\"고 안내하면 피클은 웹에서 다시 찾아보는 식으로 대안을 제시해요.<br>· <span style=\"color:#e53935;\"><b>돈·사과·거절이 오가는 중요한 전화는 직접 하는 게 안전해요. 대리 전화는 '가능 여부 확인'처럼 부담이 적은 용건부터 시작하세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>통화 기록·횟수·사용량 한도 — '추가 대화'에서 확인<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 통화 기록은 메뉴의 '추가 대화'에서 볼 수 있어요. 결과는 '통화 종료 / 응답 없음 / 거절됨 / 연결 실패'처럼 표시돼요.<br>· 통화 중에는 오가는 말이 실시간 글자로 보이고 '통화 끊기' 버튼이 있어요.<br>· 피클이 대신 거는 전화는 하루 횟수 제한이 따로 있어요. 정확한 횟수는 공개 도움말에 숫자로 안내돼 있지 않아요. 사용량 한도와 함께 매일 새벽 4시에 초기화돼요.<br>· 대신 거는 전화는 사용량 한도도 써요. 한도가 꽉 차면 새벽 4시 전에는 새 일을 시작할 수 없어요.<br>· 전화 상대는 피클이 'AI 비서'임을 밝히고, 상대방 말은 글로 바뀌어 작업 기록과 함께 보관돼요(오디오는 보관하지 않아요). 피클은 이용자 번호가 아니라 회사의 번호로 전화를 걸어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>받는 입장이라면? — '피클 AI 비서' 전화를 받았을 때<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 예약 확인이나 영업 여부 문의 전화일 수 있어요. 용건이 맞으면 평소 손님 응대처럼 답하면 됩니다.<br>· 인증번호·계좌 비밀번호는 누가 묻든 알려 주지 마세요.<br>· 원치 않는 전화가 계속 오면 피클 회사에 문의해 차단을 요청할 수 있어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>피클 AI 전화 대행을 더 잘 쓰는 팁 4가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 후보는 2~3곳으로 — 너무 많이 넣으면 시간과 사용량 한도를 더 써요.<br>2. 결과는 원본에서 한 번 더 확인 — 잔여석·운영시간처럼 바뀌는 정보는 예약처 화면·문자 확인이 안전해요.<br>3. AI가 건 전화가 상대에게 부담이 될 수 있어요 — 꼭 필요한 용건에만 쓰고, 장난·반복 전화는 하지 마세요.<br>4. 조건이 바뀌면 채팅으로 말하기 — \"7시 말고 6시로 해 줘\"처럼 같은 대화에서 바로 바꿔 달라고 하세요.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>주의: 결제·예약이 걸린 일은 확인 카드에서 내용을 꼭 확인하고 승인하세요. '피클 ai 사용법'에서 전화 대행은 \"내가 할 말을 짧고 분명하게 적어 주는 것\"이 핵심이에요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p>전화 대행으로 가장 먼저 맡겨 보고 싶은 전화는 어떤 건가요? 식당 예약인지, 병원·고객센터 문의인지 댓글로 알려 주세요!<\/p>\n<p><br><\/p>", "plain": "피클 AI의 대표 기능이 '대신 전화 걸기', 즉 피클 AI 전화 대행이에요. 'ai비서 피클'을 찾는 분들이 가장 궁금해하는 기능이기도 하고요. '피클 뮤즈'를 비교할 때 가장 크게 갈리는 지점도 바로 이 전화 기능이에요. 공개 도움말과 사용 후기, 보도를 바탕으로 피클 AI 전화 대행을 맡기는 순서와 잘 되는 일, 주의사항을 정리했습니다.\n\n먼저 구분 — '피클과 통화'와 '피클이 대신 거는 전화'는 달라요\n\n· 피클과 직접 통화 — 기본 채팅 입력창이 비어 있을 때 보내기 버튼 자리에 통화 버튼이 보여요. 내가 피클과 음성으로 이야기하는 기능이고, 말한 내용은 글자로 바뀌어 채팅에 남아요. (녹음은 하지 않아요)\n· 피클이 대신 거는 전화 — 내가 식당·병원·고객센터 등 바깥에 전화를 걸어 달라고 부탁하는 기능이에요. 결과는 기본 채팅으로 오고, 통화 기록은 메뉴의 '추가 대화'에 쌓여요.\n\n피클 AI 전화 대행 맡기는 순서 5단계\n\n1. 기본 채팅에 하고 싶은 일을 평소 말투로 보내요. 예) \"○○ 근처 한식당 3곳에 오늘 저녁 7시 4명 자리 있는지 전화로 물어봐 줘.\"\n2. 인원·날짜처럼 꼭 필요한 조건만 피클이 되물어요.\n3. 진행 전에 무엇을 어떤 조건으로 할지 카드로 보여 주고 확인을 받아요.\n4. 맡긴 일은 채팅에 작업 카드로 보이고, 앱을 닫아도 계속 진행돼요.\n5. 끝나면 결과를 알려 주고, 예약이면 확인 링크나 확인 화면을 함께 보내요.\n\n전화 대행 부탁 문장에 꼭 넣을 4가지 — '어디에·무엇을·조건·방법'\n\n· 어디에: 기관·가게 이름, 지점·동네 (예: 광화문 근처 한식당 / 철도고객센터)\n· 무엇을: 물어볼 것 (예: 빈자리 있는지 / 예약 가능 여부 / 환불 규정)\n· 조건: 날짜·시간·인원 (예: 12월 20일 일요일 저녁 7시, 4명)\n· 방법: \"전화로 물어봐 줘\" / \"전화하지 말고 웹에서만 찾아 줘\"\n· [강조: 파랑/볼드] 예시: \"○○ 근처 고깃집 3곳에 12월 20일 일요일 저녁 7시 4명 자리 있는지 전화로 물어봐 줘. 예약은 하지 말고 가능 여부만 알려 줘.\"\n· 조건을 다 적으면 되묻는 단계가 줄어요. 같은 채팅에서 새 일을 맡길 때는 \"다른 날\", \"새로\"처럼 앞 요청과 다른 일이라고 밝혀 주세요.\n· [강조: 파랑/볼드] 처음에는 \"예약은 하지 말고 가능 여부만\"처럼 확인만 부탁해 보세요. 마음에 드는 곳이 정해지면 그때 예약을 맡기면 됩니다.\n\n전화 대행이 잘 되는 일 vs 막히는 곳 — AI 통화 거절하는 고객센터\n\n· 잘 되는 일: 예약 페이지가 없는 식당·병원 접수처에 빈자리·영업 여부 묻기, 집주인·고객센터에 문의하기, 정기 결제 해지 요청, 물건 주문·반품 문의.\n· 막히는 곳: AI 통화 상담을 거절하는 고객센터가 늘고 있어요. 코레일 철도고객센터, 통신 3사, 국민건강보험공단 등은 AI 비서 상담을 제한하거나 안내 후 종료해요. 상담원이 \"AI 비서는 상담할 수 없다\"고 안내하면 피클은 웹에서 다시 찾아보는 식으로 대안을 제시해요.\n· [핵심: 빨강/볼드] 돈·사과·거절이 오가는 중요한 전화는 직접 하는 게 안전해요. 대리 전화는 '가능 여부 확인'처럼 부담이 적은 용건부터 시작하세요.\n\n통화 기록·횟수·사용량 한도 — '추가 대화'에서 확인\n\n· 통화 기록은 메뉴의 '추가 대화'에서 볼 수 있어요. 결과는 '통화 종료 / 응답 없음 / 거절됨 / 연결 실패'처럼 표시돼요.\n· 통화 중에는 오가는 말이 실시간 글자로 보이고 '통화 끊기' 버튼이 있어요.\n· 피클이 대신 거는 전화는 하루 횟수 제한이 따로 있어요. 정확한 횟수는 공개 도움말에 숫자로 안내돼 있지 않아요. 사용량 한도와 함께 매일 새벽 4시에 초기화돼요.\n· 대신 거는 전화는 사용량 한도도 써요. 한도가 꽉 차면 새벽 4시 전에는 새 일을 시작할 수 없어요.\n· 전화 상대는 피클이 'AI 비서'임을 밝히고, 상대방 말은 글로 바뀌어 작업 기록과 함께 보관돼요(오디오는 보관하지 않아요). 피클은 이용자 번호가 아니라 회사의 번호로 전화를 걸어요.\n\n받는 입장이라면? — '피클 AI 비서' 전화를 받았을 때\n\n· 예약 확인이나 영업 여부 문의 전화일 수 있어요. 용건이 맞으면 평소 손님 응대처럼 답하면 됩니다.\n· 인증번호·계좌 비밀번호는 누가 묻든 알려 주지 마세요.\n· 원치 않는 전화가 계속 오면 피클 회사에 문의해 차단을 요청할 수 있어요.\n\n피클 AI 전화 대행을 더 잘 쓰는 팁 4가지\n\n1. 후보는 2~3곳으로 — 너무 많이 넣으면 시간과 사용량 한도를 더 써요.\n2. 결과는 원본에서 한 번 더 확인 — 잔여석·운영시간처럼 바뀌는 정보는 예약처 화면·문자 확인이 안전해요.\n3. AI가 건 전화가 상대에게 부담이 될 수 있어요 — 꼭 필요한 용건에만 쓰고, 장난·반복 전화는 하지 마세요.\n4. 조건이 바뀌면 채팅으로 말하기 — \"7시 말고 6시로 해 줘\"처럼 같은 대화에서 바로 바꿔 달라고 하세요.\n\n주의: 결제·예약이 걸린 일은 확인 카드에서 내용을 꼭 확인하고 승인하세요. '피클 ai 사용법'에서 전화 대행은 \"내가 할 말을 짧고 분명하게 적어 주는 것\"이 핵심이에요.\n\n전화 대행으로 가장 먼저 맡겨 보고 싶은 전화는 어떤 건가요? 식당 예약인지, 병원·고객센터 문의인지 댓글로 알려 주세요!"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveImage(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'image.png';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        // fetch가 막히면 download 속성이 붙은 링크의 기본 다운로드로 폴백
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 미리보기를 눌러 원본을 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveImage(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
