@@ -127,6 +127,31 @@
   }
   .btn-primary.done { background: var(--ok); color: #fff; }
 
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
   .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
   .hint strong { font-weight: 800; }
   kbd {
@@ -199,13 +224,14 @@
   <div class="wrap">
     <div class="hero">
       <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 19일 (토) · PC용</span></h1>
-      <p class="sub">오늘 올릴 네이버 카페 글 2편이에요. 버튼 한 번으로 제목·본문(서식 그대로)·태그를 복사해 붙여넣으세요.</p>
+      <p class="sub">오늘 올릴 네이버 카페 글 2편이에요. 버튼 한 번으로 제목·본문(서식 그대로)·태그를 복사하고, 대표 이미지도 바로 저장하세요.</p>
       <div class="howto">
         <ol>
           <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 고릅니다.</li>
           <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
           <li><b>✨ 본문 서식째 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (파랑 소제목·강조, 빨강 주의, 빈 줄까지 그대로)</li>
           <li><b>🏷️ 태그 복사</b> → 태그 칸이 있으면 <kbd>Ctrl</kbd>+<kbd>V</kbd> (태그 입력 칸이 없으면 넘어가셔도 돼요)</li>
+          <li>대표 이미지를 올리려면 <b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
         </ol>
       </div>
     </div>
@@ -230,6 +256,18 @@
     <div class="actions">
       <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama">✨ 본문 서식째 복사</button>
       <button class="btn btn-copy" type="button" data-copy="tags" data-art="shodama">🏷️ 태그 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-19/shodama-cs-2026-12-19.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-19/shodama-cs-2026-12-19.png" alt="1번 글 대표 카드 이미지 — 실전 후기: 사입 셀러 CS 응대, 답장 초안 30초에 받고 검수만 하는 법" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">shodama-cs-2026-12-19.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-19/shodama-cs-2026-12-19.png" download="쇼다마-AI게시판-CS응대-2026-12-19.png" data-save-img="shodama">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
     </div>
     <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
 
@@ -375,6 +413,18 @@
     <div class="actions">
       <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="picklemuse">✨ 본문 서식째 복사</button>
       <button class="btn btn-copy" type="button" data-copy="tags" data-art="picklemuse">🏷️ 태그 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-19/picklemuse-mail-2026-12-19.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-19/picklemuse-mail-2026-12-19.png" alt="2번 글 대표 카드 이미지 — 피클 AI로 메일·택배·마감일 놓치지 않는 부탁 문장 모음" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">picklemuse-mail-2026-12-19.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-19/picklemuse-mail-2026-12-19.png" download="피클뮤즈-AI비서-부탁문장-2026-12-19.png" data-save-img="picklemuse">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
     </div>
     <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
 
@@ -550,15 +600,55 @@
       toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
     }
 
-    function flash(btn) {
+    function flash(btn, label) {
       if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
       btn.classList.add('done');
-      btn.textContent = '✅ 복사 완료!';
+      btn.textContent = label || '✅ 복사 완료!';
       clearTimeout(btn._t);
       btn._t = setTimeout(function () {
         btn.classList.remove('done');
         btn.textContent = btn.getAttribute('data-label');
       }, 2000);
+    }
+
+    function saveImage(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'image.png';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        // fetch가 막히면 download 속성이 붙은 링크의 기본 다운로드로 폴백
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 미리보기를 눌러 원본을 열어 저장해 주세요');
+        }
+      });
     }
 
     function copyRich(a, btn) {
@@ -598,6 +688,12 @@
     }
 
     document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveImage(imgLink, imgLink);
+        return;
+      }
       var btn = e.target.closest('button[data-copy]');
       if (!btn) return;
       var a = ART[btn.getAttribute('data-art')];
