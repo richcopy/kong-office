@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T22:10:02+09:00",
-    "updated_label": "12월 18일 (금) 22:10",
+    "updated_at": "2026-12-19T22:14:00+09:00",
+    "updated_label": "12월 19일 (토) 22:14",
     "schema": 1,
     "note": "날짜별로 확인한 수치만 쌓습니다. 확인하지 못한 값은 null 이고 그 채널 막대가 비어 있습니다(추측값 없음).",
     "collect_note": "매일 22:00 콩이 비서실 data.json 갱신 때 채널 수치를 확인해 growth.json 에 그날 값을 더합니다.",
@@ -498,6 +498,32 @@
         "naver_blog": "12/18 22:1x m.blog.naver.com/ematshow '3,087명의 이웃' · 오늘 42 읽음 · 전체 13,239",
         "naver_cafe": "12/18 22:2x cafe.naver.com/emshow 공개 화면 '카페멤버수 2,872' · 전체글 1,680",
         "daangn_cafe": "12/18 18:36 카페 관리 홈 실측 — 1호점(그래프 기준) 4명·게시글 26 · 17곳 합계 239명·253개(신규 3곳 포함)"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "label": "12/19 (토)",
+      "values": {
+        "threads_imatshow": 18,
+        "threads_ggultem": null,
+        "ig_imatshow": 169,
+        "ig_ggultem": 0,
+        "yt_imatshow": null,
+        "yt_ggultem": 2,
+        "naver_blog": 3088,
+        "naver_cafe": 2873,
+        "daangn_cafe": 4
+      },
+      "sources": {
+        "threads_imatshow": "12/19 22:1x threads.com/@ematshow_official '팔로워 18명' · 30일 조회 3,310·조회자 2,484·반응 85·순팔로워 +15 · 낮 글 조회 2·저녁 글 10",
+        "threads_ggultem": "미확인 — @ggultem_pickbox 스레드 계정 영구 비활성화(12/15 확인) · 꿀템저장소 12-18부로 중지",
+        "ig_imatshow": "12/19 22:1x @ematshow 프로필 '게시물 249 · 팔로워 169 · 팔로우 169' · 오늘 릴스 조회 111·피드 조회 7",
+        "ig_ggultem": "12/19 22:1x @ggultem_pickbox 프로필 '게시물 40 · 팔로워 0 · 팔로우 39' (오늘 발행 없음 · 중지)",
+        "yt_imatshow": "미확인 — 12/19 공개 채널 '구독자 6.89천명 · 동영상 557개' 반올림 표기라 null 유지",
+        "yt_ggultem": "12/19 22:2x @ggultem_pickbox 채널 '구독자 2명 · 동영상 16개' · 마지막 쇼츠(12/18) 누적 8회",
+        "naver_blog": "12/19 22:1x m.blog.naver.com/ematshow '3,088명의 이웃' · 오늘 18 읽음 · 전체 13,260 (최신글 12/17)",
+        "naver_cafe": "12/19 22:2x cafe.naver.com/emshow 공개 화면 '카페멤버수 2,873' · 전체글 1,682",
+        "daangn_cafe": "12/19 18:30 카페 관리 홈 실측 — 1호점(그래프 기준) 4명·게시글 27 · 20곳 합계 325명·336개(신규 3곳 포함)"
       }
     }
   ]
