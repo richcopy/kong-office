@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 20일(일) 오후용 네이버 카페 글 4편(쇼다마 AI 게시판 2편·피클·뮤즈 카페 2편)을 PC에서 제목·본문 서식째·대표 이미지 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 20일 (일) 오후 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 15px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 20일 (일) 오후</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 20일 (일) 오후 · PC용</span></h1>
+      <p class="sub">오늘 올릴 네이버 카페 글 4편(쇼다마 AI 게시판 2편 + 피클·뮤즈 카페 2편)이에요. 버튼 한 번으로 제목·본문(서식 그대로)을 복사하고, 대표 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (파랑 소제목·강조, 빨강 주의, 빈 줄까지 그대로. 쇼다마 글은 맨 아래 모집 링크 블록까지 함께)</li>
+          <li>대표 이미지를 올리려면 <b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없어졌으니, 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+
+  <section class="art" id="art-shodama-public" aria-labelledby="ttl-shodama-public">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 에이전트 활용 꿀팁🚀</strong> · <span class="vis">전체 공개 · 13:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-public">[실전 후기] 쇼다마 이맛쇼 셀러의 신규 상품 1개 등록 — 키워드·마진표·상세 초안 AI 자동화 순서</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-public">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-public">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-20-pm/shodama-public-newproduct-2026-12-20-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-20-pm/shodama-public-newproduct-2026-12-20-pm.png" alt="1번 글 대표 카드 이미지 — 신규 상품 1개 등록 AI 자동화: 키워드 조사 → 마진표 → 상세 초안까지 4단계" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">shodama-public-newproduct-2026-12-20-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-20-pm/shodama-public-newproduct-2026-12-20-pm.png" download="쇼다마-신규상품등록-AI자동화-2026-12-20.png" data-save-img="shodama-public">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#d90429">모집 제목 24px 빨강(#d90429)</strong> + <strong style="color:#1d4ed8">보라 링크 블록 2개</strong>이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 이맛쇼, 신규상품등록, 상품등록, 쇼핑몰자동화, 키워드조사, 마진계산, 상세페이지, AI비서, 피클, 온라인셀러, 스마트스토어</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>신규 상품 하나를 등록하려면 생각보다 일이 많아요.</p>
+<p><br></p>
+<p>어떤 키워드로 검색되는지 찾고,<br>비슷한 상품이 얼마에 팔리는지 보고,<br>원가와 수수료를 넣어 마진을 계산하고,<br>상세페이지 카피를 쓰고,<br>옵션 표를 만들죠.</p>
+<p><br></p>
+<p>사입 셀러든 위탁 셀러든, 온라인 셀러 1인 운영이면 이 한 건에 보통 반나절이 날아갑니다.<br>이번 글에서는 이 과정을 AI 비서 피클과 함께 '조사 → 계산 → 초안 → 검수'로 나눠 진행한 순서를 공유할게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>1단계 — 키워드 후보 뽑기</b></span></p>
+<p><br></p>
+<p>먼저 이 아이템을 사는 고객이 어떤 말로 검색할지 후보를 받았어요.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"이 상품을 찾는 고객이 검색할 키워드 후보 25개를 핵심·용도·타깃·롱테일·시즌으로 나눠 뽑아 줘. 각 키워드 옆에 검색 의도와 상품명에 넣기 적합한지 표시해 줘. 상품 설명: [설명 붙여넣기]"</b></span></p>
+<p><br></p>
+<p>여기서 나온 롱테일 키워드 2~3개가 상품명에 꽤 도움이 됐습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>2단계 — 경쟁 상품 비교와 마진 계산</b></span></p>
+<p><br></p>
+<p>다음은 숫자예요. 감이 아니라 표로 보게 했습니다.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"아래 경쟁 상품 3개를 가격대, 배송 방식, 주된 특징, 리뷰에서 자주 보이는 단점으로 비교표를 만들어 줘. 확인되지 않은 내용은 '확인 필요'로 표시해 줘."</b></span></p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"원가 ○○원, 배송비 ○○원, 수수료 ○○% 기준으로 판매가 3가지 안의 총원가·수수료·순이익·순이익률을 계산해 표로 보여 줘. 계산 공식도 같이 적어서 내가 검산할 수 있게 해 줘."</b></span></p>
+<p><br></p>
+<p>계산식이 함께 나오니까 어디가 틀렸는지 바로 보여서 좋았어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>3단계 — 상세페이지 초안과 옵션 표</b></span></p>
+<p><br></p>
+<p>이제 가장 시간이 많이 드는 상세페이지 차례입니다.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘. 1) 첫 화면 후킹 문구 2) 고객 고민 3) 핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개. 없는 인증·수치·후기는 지어내지 말고 [확인 필요]로 표시해 줘."</b></span></p>
+<p><br></p>
+<p>AI가 만들어 온 초안은 '뼈대'로만 쓰고,<br>문장은 제 말투로 다듬었습니다.<br>후킹 문구는 5안을 받아 그중 하나를 고르는 식이 빠르더라고요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>4단계 — 마지막은 내가 검수</b></span></p>
+<p><br></p>
+<p>예시 기준으로 상품 1건 등록에 3~4시간 걸리던 일이 1시간 30분 안팎으로 줄었어요.</p>
+<p><br></p>
+<p>줄어든 건 조사·정리·초안이고,<br>최종 확인은 여전히 제 몫입니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>인증·원산지·KC 표시·소재·치수 같은 표시광고 정보는 AI 초안을 그대로 쓰지 말고 실제 확인한 값으로만 채우세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>마진 계산표는 수수료율과 배송비가 바뀌면 결과가 달라지므로, 등록 전 내가 한 번 더 검산하세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>경쟁 상품 비교는 참고용이에요. 다른 판매자의 상세페이지 문구를 그대로 옮겨 쓰면 안 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>정리하면</b></span></p>
+<p><br></p>
+<p>상품 등록은 일을 네 덩어리로 나누면 훨씬 가벼워집니다.</p>
+<p><br></p>
+<p>조사는 AI에게, 계산은 AI와 나 둘 다, 초안은 AI에게, 최종 책임은 나.</p>
+<p><br></p>
+<p>다음 글에서는 이 순서에 쓰는 지시문을 수강생 게시판에 더 구체적으로 정리해서 올릴게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 알려 주세요</b></span></p>
+<p><br></p>
+<p>신규 상품을 등록할 때 가장 오래 걸리는 단계는 어디인가요?<br>· ① 키워드 조사<br>· ② 마진 계산<br>· ③ 상세페이지 카피<br>· ④ 옵션·사이즈 정리</p>
+<p><br></p>
+<p>번호 하나만 남겨 주세요. 다음 실전 편의 우선순위를 정하는 데 참고하겠습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-public" aria-hidden="true"><p>신규 상품 하나를 등록하려면 생각보다 일이 많아요.</p>
+<p><br></p>
+<p>어떤 키워드로 검색되는지 찾고,<br>비슷한 상품이 얼마에 팔리는지 보고,<br>원가와 수수료를 넣어 마진을 계산하고,<br>상세페이지 카피를 쓰고,<br>옵션 표를 만들죠.</p>
+<p><br></p>
+<p>사입 셀러든 위탁 셀러든, 온라인 셀러 1인 운영이면 이 한 건에 보통 반나절이 날아갑니다.<br>이번 글에서는 이 과정을 AI 비서 피클과 함께 '조사 → 계산 → 초안 → 검수'로 나눠 진행한 순서를 공유할게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>1단계 — 키워드 후보 뽑기</b></span></p>
+<p><br></p>
+<p>먼저 이 아이템을 사는 고객이 어떤 말로 검색할지 후보를 받았어요.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"이 상품을 찾는 고객이 검색할 키워드 후보 25개를 핵심·용도·타깃·롱테일·시즌으로 나눠 뽑아 줘. 각 키워드 옆에 검색 의도와 상품명에 넣기 적합한지 표시해 줘. 상품 설명: [설명 붙여넣기]"</b></span></p>
+<p><br></p>
+<p>여기서 나온 롱테일 키워드 2~3개가 상품명에 꽤 도움이 됐습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>2단계 — 경쟁 상품 비교와 마진 계산</b></span></p>
+<p><br></p>
+<p>다음은 숫자예요. 감이 아니라 표로 보게 했습니다.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"아래 경쟁 상품 3개를 가격대, 배송 방식, 주된 특징, 리뷰에서 자주 보이는 단점으로 비교표를 만들어 줘. 확인되지 않은 내용은 '확인 필요'로 표시해 줘."</b></span></p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"원가 ○○원, 배송비 ○○원, 수수료 ○○% 기준으로 판매가 3가지 안의 총원가·수수료·순이익·순이익률을 계산해 표로 보여 줘. 계산 공식도 같이 적어서 내가 검산할 수 있게 해 줘."</b></span></p>
+<p><br></p>
+<p>계산식이 함께 나오니까 어디가 틀렸는지 바로 보여서 좋았어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>3단계 — 상세페이지 초안과 옵션 표</b></span></p>
+<p><br></p>
+<p>이제 가장 시간이 많이 드는 상세페이지 차례입니다.</p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘. 1) 첫 화면 후킹 문구 2) 고객 고민 3) 핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개. 없는 인증·수치·후기는 지어내지 말고 [확인 필요]로 표시해 줘."</b></span></p>
+<p><br></p>
+<p>AI가 만들어 온 초안은 '뼈대'로만 쓰고,<br>문장은 제 말투로 다듬었습니다.<br>후킹 문구는 5안을 받아 그중 하나를 고르는 식이 빠르더라고요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>4단계 — 마지막은 내가 검수</b></span></p>
+<p><br></p>
+<p>예시 기준으로 상품 1건 등록에 3~4시간 걸리던 일이 1시간 30분 안팎으로 줄었어요.</p>
+<p><br></p>
+<p>줄어든 건 조사·정리·초안이고,<br>최종 확인은 여전히 제 몫입니다.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>인증·원산지·KC 표시·소재·치수 같은 표시광고 정보는 AI 초안을 그대로 쓰지 말고 실제 확인한 값으로만 채우세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>마진 계산표는 수수료율과 배송비가 바뀌면 결과가 달라지므로, 등록 전 내가 한 번 더 검산하세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>경쟁 상품 비교는 참고용이에요. 다른 판매자의 상세페이지 문구를 그대로 옮겨 쓰면 안 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>정리하면</b></span></p>
+<p><br></p>
+<p>상품 등록은 일을 네 덩어리로 나누면 훨씬 가벼워집니다.</p>
+<p><br></p>
+<p>조사는 AI에게, 계산은 AI와 나 둘 다, 초안은 AI에게, 최종 책임은 나.</p>
+<p><br></p>
+<p>다음 글에서는 이 순서에 쓰는 지시문을 수강생 게시판에 더 구체적으로 정리해서 올릴게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 알려 주세요</b></span></p>
+<p><br></p>
+<p>신규 상품을 등록할 때 가장 오래 걸리는 단계는 어디인가요?<br>· ① 키워드 조사<br>· ② 마진 계산<br>· ③ 상세페이지 카피<br>· ④ 옵션·사이즈 정리</p>
+<p><br></p>
+<p>번호 하나만 남겨 주세요. 다음 실전 편의 우선순위를 정하는 데 참고하겠습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-shodama-student" aria-labelledby="ttl-shodama-student">
+    <div class="art-head">
+      <span class="num">2</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 자동화 실전 노트🅰️</strong> · <span class="vis">수강생 전용 · 멤버공개 · 16:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student">[수강생 노트 ③] 상세페이지·발주·정산 편 — 상세 카피 초안과 대조표를 뽑는 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-20-pm/shodama-student-detail-2026-12-20-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-20-pm/shodama-student-detail-2026-12-20-pm.png" alt="2번 글 대표 카드 이미지 — 상세페이지·발주·정산: 상세 카피 초안과 대조표를 뽑는 AI 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">shodama-student-detail-2026-12-20-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-20-pm/shodama-student-detail-2026-12-20-pm.png" download="쇼다마-수강생노트-상세발주정산-2026-12-20.png" data-save-img="shodama-student">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#d90429">모집 제목 24px 빨강(#d90429)</strong> + <strong style="color:#1d4ed8">보라 링크 블록 2개</strong>이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 이맛쇼, 상세페이지, 발주서, 정산대조, 쇼핑몰자동화, AI지시문, 쇼핑몰 운영, 스마트스토어, 위탁셀러, 사입셀러, AI비서</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>쇼핑몰 상세페이지는 '쓰는 일'이고, 발주와 정산은 '맞춰 보는 일'이에요.</p>
+<p><br></p>
+<p>둘 다 양이 많고 실수가 잦은 쇼핑몰 반복 작업이라, 초안과 대조표를 AI에게 먼저 만들게 하면 속도가 확 달라집니다.<br>아래 지시문 7개는 상세페이지 카피 4개 + 발주·정산 3개로 나눠 정리했어요.</p>
+<p><br></p>
+<p>그대로 복사하고 [ ] 안만 우리 상품과 자료로 바꿔 쓰세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 상세페이지·발주 자동화 전에 먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p>① 없는 정보는 지어내지 않게 한다 — '없는 인증·수치·후기는 [확인 필요]로 표시'를 꼭 넣습니다.<br>② 과장 표현 금지 — 최고, 유일, 100% 같은 말은 지시문에서 빼 달라고 명시합니다.<br>③ 결과는 내가 검수 — 상세페이지·발주서·정산 대조표 모두 최종 확인은 내 몫입니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 쇼핑몰 상세페이지 7단 구성안 지시문</b></span></p>
+<p><br></p>
+<p>언제: 상품 정보가 정리됐을 때 가장 먼저</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"너는 쇼핑몰 상세페이지 기획자야. 아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘.<br>· 구성: 1) 첫 화면 후킹 문구 2) 고객 고민 공감 3) 상품 소개·핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개<br>· 상품 정보: [품명, 스펙, 크기, 소재, 인증 정보, 판매가, 옵션]<br>· 없는 인증·수치·후기는 절대 지어내지 말고 '[확인 필요]'로 표시해 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 상세페이지 후킹 문구 5안 지시문</b></span></p>
+<p><br></p>
+<p>언제: 첫 화면 문구를 고를 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"위 상세페이지 첫 화면에 쓸 후킹 문구 5안을 써 줘.<br>· 15자 이내 3안, 25자 이내 2안<br>· 각 안마다 어떤 고객 고민을 겨냥했는지 한 줄 설명<br>· 과장 표현(최고·유일·100%)은 쓰지 말 것<br>· 상품의 핵심 이점: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 옵션·사이즈 표 정리 지시문</b></span></p>
+<p><br></p>
+<p>언제: 옵션이 많거나 사이즈 혼동이 잦을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 옵션 정보를 고객이 실수 없이 고를 수 있는 표로 정리해 줘.<br>· 컬럼: 옵션명 / 사이즈·용량 / 실측 크기 / 추천 대상 / 재고 상태 / 추가 금액<br>· 원본 데이터: [옵션 표 또는 사진 설명]<br>· 선택 오류가 잦은 항목은 맨 아래 '고객이 헷갈리기 쉬운 포인트 3가지'로 따로 알려 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 상세페이지 초안 검수 지시문</b></span></p>
+<p><br></p>
+<p>언제: 초안을 다 쓴 뒤 올리기 전</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 상세페이지 초안을 검수해 줘.<br>· 점검 항목: ① 과장·허위 표현 또는 확인되지 않은 수치 ② 빠진 필수 안내(배송·교환·반품·주의사항) ③ 모바일에서 읽기 어려운 긴 문장 ④ 고객이 오해할 수 있는 표현<br>· 표로: 위치 / 문제 / 수정 제안 / 고친 최종 문장<br>· 초안: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 거래처별 발주서 지시문</b></span></p>
+<p><br></p>
+<p>언제: 매주 발주 수량을 정할 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 주문·재고 데이터를 거래처별 발주서로 정리해 줘.<br>· 컬럼: 거래처 / 상품명 / 옵션 / 현재 재고 / 지난주 판매량 / 발주 수량 제안 / 단가 / 공급가액 / 부가세 / 합계 / 입고 희망일<br>· 발주 수량 제안 = 지난주 판매량 × ○주 + 안전재고 ○개 − 현재 재고. 계산 근거를 함께 보여 줘.<br>· 데이터: [붙여넣기]<br>· 누락되거나 품절 위험이 있는 항목은 맨 위에 '오늘 꼭 확인' 목록으로 따로 모아 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 정산 대조표 지시문</b></span></p>
+<p><br></p>
+<p>언제: 거래처 정산서를 받았을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 거래처 정산서와 내 판매 내역을 대조해서 차이가 나는 항목만 표로 뽑아 줘.<br>· 컬럼: 주문번호 / 상품명 / 내 판매 금액 / 거래처 청구 금액 / 차액 / 추정 원인(수수료·배송비·반품·품절·오기재 중에서)<br>· 추정 원인은 단정하지 말고 '확인 필요'로 표시해 줘<br>· 맨 아래에 합계가 맞는지 총액 검산도 보여 줘<br>· 정산서: [붙여넣기] / 판매 내역: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 마감 체크리스트 지시문</b></span></p>
+<p><br></p>
+<p>언제: 매주 월요일 오전에 반복으로 걸어 둘 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"매주 월요일 오전 9시에 아래 5가지를 체크박스 목록으로 정리해 줘. 각 항목에 마감일을 붙여서.<br>1) 지난주 발주 중 입고 확인이 안 된 건<br>2) 정산 차액 미해결 건<br>3) 품절 임박 상품<br>4) 이번 주 발주 마감일<br>5) 상세페이지 수정 요청 모아 둔 것<br>· 내가 적어 둔 기록: [기록 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 자동화 팁 — 반복 업무로 굳히는 방법</b></span></p>
+<p><br></p>
+<p>1. 상세페이지 초안은 '상품명_상세초안_날짜'로 저장해 두고, 검수한 최종본과 나란히 비교하세요.<br>2. 발주서는 매주 같은 요일 같은 시간에 반복으로 걸어 두면, 지난주 표와 단가 변화가 바로 보입니다.<br>3. 정산 대조는 월 1일과 10일처럼 날짜를 정해 두고 돌리세요. 차액을 놓치지 않게 됩니다.<br>4. 주간 마감 체크리스트는 월요일 오전에 자동으로 받아, 5줄만 훑고 하루 일정을 정리하는 데 쓰세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>상세페이지의 인증·원산지·KC 표시·소재·치수는 AI 초안을 그대로 쓰지 말고, 실제 확인한 값으로만 채우세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>정산서·판매 내역에는 계좌번호와 개인정보가 들어갈 수 있어요. 계좌번호는 가리고, 고객 이름 대신 주문번호만 남겨서 넣으세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>발주서의 합계와 정산 대조표의 차액 원인은 반드시 내가 확인하세요. 금액은 AI가 계산해도 책임은 내가 지는 부분입니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p>세 가지 영역 중 어떤 지시문부터 써 보시겠어요?<br>· ① 상세페이지 카피<br>· ② 발주서 정리<br>· ③ 정산 대조표</p>
+<p><br></p>
+<p>번호 하나 남겨 주시고, 지금 가장 손이 오래 걸리는 표가 무엇인지도 한 줄 적어 주세요.<br>많이 나온 순서대로 다음 노트에서 예시 표를 통째로 풀어 볼게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student" aria-hidden="true"><p>쇼핑몰 상세페이지는 '쓰는 일'이고, 발주와 정산은 '맞춰 보는 일'이에요.</p>
+<p><br></p>
+<p>둘 다 양이 많고 실수가 잦은 쇼핑몰 반복 작업이라, 초안과 대조표를 AI에게 먼저 만들게 하면 속도가 확 달라집니다.<br>아래 지시문 7개는 상세페이지 카피 4개 + 발주·정산 3개로 나눠 정리했어요.</p>
+<p><br></p>
+<p>그대로 복사하고 [ ] 안만 우리 상품과 자료로 바꿔 쓰세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 상세페이지·발주 자동화 전에 먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p>① 없는 정보는 지어내지 않게 한다 — '없는 인증·수치·후기는 [확인 필요]로 표시'를 꼭 넣습니다.<br>② 과장 표현 금지 — 최고, 유일, 100% 같은 말은 지시문에서 빼 달라고 명시합니다.<br>③ 결과는 내가 검수 — 상세페이지·발주서·정산 대조표 모두 최종 확인은 내 몫입니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 쇼핑몰 상세페이지 7단 구성안 지시문</b></span></p>
+<p><br></p>
+<p>언제: 상품 정보가 정리됐을 때 가장 먼저</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"너는 쇼핑몰 상세페이지 기획자야. 아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘.<br>· 구성: 1) 첫 화면 후킹 문구 2) 고객 고민 공감 3) 상품 소개·핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개<br>· 상품 정보: [품명, 스펙, 크기, 소재, 인증 정보, 판매가, 옵션]<br>· 없는 인증·수치·후기는 절대 지어내지 말고 '[확인 필요]'로 표시해 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 상세페이지 후킹 문구 5안 지시문</b></span></p>
+<p><br></p>
+<p>언제: 첫 화면 문구를 고를 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"위 상세페이지 첫 화면에 쓸 후킹 문구 5안을 써 줘.<br>· 15자 이내 3안, 25자 이내 2안<br>· 각 안마다 어떤 고객 고민을 겨냥했는지 한 줄 설명<br>· 과장 표현(최고·유일·100%)은 쓰지 말 것<br>· 상품의 핵심 이점: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 옵션·사이즈 표 정리 지시문</b></span></p>
+<p><br></p>
+<p>언제: 옵션이 많거나 사이즈 혼동이 잦을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 옵션 정보를 고객이 실수 없이 고를 수 있는 표로 정리해 줘.<br>· 컬럼: 옵션명 / 사이즈·용량 / 실측 크기 / 추천 대상 / 재고 상태 / 추가 금액<br>· 원본 데이터: [옵션 표 또는 사진 설명]<br>· 선택 오류가 잦은 항목은 맨 아래 '고객이 헷갈리기 쉬운 포인트 3가지'로 따로 알려 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 상세페이지 초안 검수 지시문</b></span></p>
+<p><br></p>
+<p>언제: 초안을 다 쓴 뒤 올리기 전</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 상세페이지 초안을 검수해 줘.<br>· 점검 항목: ① 과장·허위 표현 또는 확인되지 않은 수치 ② 빠진 필수 안내(배송·교환·반품·주의사항) ③ 모바일에서 읽기 어려운 긴 문장 ④ 고객이 오해할 수 있는 표현<br>· 표로: 위치 / 문제 / 수정 제안 / 고친 최종 문장<br>· 초안: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 거래처별 발주서 지시문</b></span></p>
+<p><br></p>
+<p>언제: 매주 발주 수량을 정할 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 주문·재고 데이터를 거래처별 발주서로 정리해 줘.<br>· 컬럼: 거래처 / 상품명 / 옵션 / 현재 재고 / 지난주 판매량 / 발주 수량 제안 / 단가 / 공급가액 / 부가세 / 합계 / 입고 희망일<br>· 발주 수량 제안 = 지난주 판매량 × ○주 + 안전재고 ○개 − 현재 재고. 계산 근거를 함께 보여 줘.<br>· 데이터: [붙여넣기]<br>· 누락되거나 품절 위험이 있는 항목은 맨 위에 '오늘 꼭 확인' 목록으로 따로 모아 줘."</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 정산 대조표 지시문</b></span></p>
+<p><br></p>
+<p>언제: 거래처 정산서를 받았을 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"아래 거래처 정산서와 내 판매 내역을 대조해서 차이가 나는 항목만 표로 뽑아 줘.<br>· 컬럼: 주문번호 / 상품명 / 내 판매 금액 / 거래처 청구 금액 / 차액 / 추정 원인(수수료·배송비·반품·품절·오기재 중에서)<br>· 추정 원인은 단정하지 말고 '확인 필요'로 표시해 줘<br>· 맨 아래에 합계가 맞는지 총액 검산도 보여 줘<br>· 정산서: [붙여넣기] / 판매 내역: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 마감 체크리스트 지시문</b></span></p>
+<p><br></p>
+<p>언제: 매주 월요일 오전에 반복으로 걸어 둘 때</p>
+<p><br></p>
+<p><span style="color:#0078cb;"><b>"매주 월요일 오전 9시에 아래 5가지를 체크박스 목록으로 정리해 줘. 각 항목에 마감일을 붙여서.<br>1) 지난주 발주 중 입고 확인이 안 된 건<br>2) 정산 차액 미해결 건<br>3) 품절 임박 상품<br>4) 이번 주 발주 마감일<br>5) 상세페이지 수정 요청 모아 둔 것<br>· 내가 적어 둔 기록: [기록 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰 자동화 팁 — 반복 업무로 굳히는 방법</b></span></p>
+<p><br></p>
+<p>1. 상세페이지 초안은 '상품명_상세초안_날짜'로 저장해 두고, 검수한 최종본과 나란히 비교하세요.<br>2. 발주서는 매주 같은 요일 같은 시간에 반복으로 걸어 두면, 지난주 표와 단가 변화가 바로 보입니다.<br>3. 정산 대조는 월 1일과 10일처럼 날짜를 정해 두고 돌리세요. 차액을 놓치지 않게 됩니다.<br>4. 주간 마감 체크리스트는 월요일 오전에 자동으로 받아, 5줄만 훑고 하루 일정을 정리하는 데 쓰세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>상세페이지의 인증·원산지·KC 표시·소재·치수는 AI 초안을 그대로 쓰지 말고, 실제 확인한 값으로만 채우세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>정산서·판매 내역에는 계좌번호와 개인정보가 들어갈 수 있어요. 계좌번호는 가리고, 고객 이름 대신 주문번호만 남겨서 넣으세요.</b></span></p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>발주서의 합계와 정산 대조표의 차액 원인은 반드시 내가 확인하세요. 금액은 AI가 계산해도 책임은 내가 지는 부분입니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p>세 가지 영역 중 어떤 지시문부터 써 보시겠어요?<br>· ① 상세페이지 카피<br>· ② 발주서 정리<br>· ③ 정산 대조표</p>
+<p><br></p>
+<p>번호 하나 남겨 주시고, 지금 가장 손이 오래 걸리는 표가 무엇인지도 한 줄 적어 주세요.<br>많이 나온 순서대로 다음 노트에서 예시 표를 통째로 풀어 볼게요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-picklemuse-invite" aria-labelledby="ttl-picklemuse-invite">
+    <div class="art-head">
+      <span class="num">3</span>
+      <span class="cafe">피클 · 뮤즈 카페</span>
+      <span class="host">cafe.naver.com/picklemuse</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 비서 실전 꿀팁 &amp; 프롬프트📚</strong>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-picklemuse-invite">피클 초대장 · 뮤즈 AI 초대 코드 주말 나눔 안내 — 신청 양식과 꼭 지킬 5가지</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="picklemuse-invite">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="picklemuse-invite">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-20-pm/picklemuse-invite-2026-12-20-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-20-pm/picklemuse-invite-2026-12-20-pm.png" alt="3번 글 대표 카드 이미지 — 피클 초대장 · 뮤즈 AI 초대 코드 주말 나눔 안내: 신청 양식과 꼭 지킬 5가지" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">picklemuse-invite-2026-12-20-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-20-pm/picklemuse-invite-2026-12-20-pm.png" download="피클뮤즈-초대장나눔안내-2026-12-20.png" data-save-img="picklemuse-invite">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클초대장 #뮤즈AI #뮤즈AI초대코드 #피클뮤즈 #피클앱 #ai비서피클 #피클플러스 #AI비서 #피클AI</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>안녕하세요, 「피클 · 뮤즈 AI 비서 연구소」 운영진입니다.</p>
+<p><br></p>
+<p>12월 셋째 주 주말(12/19~20) 동안 카페 회원분들께 피클 초대장과 뮤즈 AI 초대 코드를 순수 무료로 나눕니다. ‘피클 초대장’이나 ‘피클 뮤즈’를 찾고 계셨다면, 아래 순서대로 댓글만 남겨 주세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>나눔 품목 한눈에</b></span></p>
+<p><br></p>
+<p>· 피클 초대장 — 피클은 초대장(초대 링크)으로 가입하는 초대제 서비스예요. 초대받은 휴대폰 번호로 인증하면 되고, 아이폰·안드로이드 모두 피클 앱을 설치해 시작해요. ‘ai비서 피클’을 처음 써 보시는 분도 어렵지 않습니다.<br>· 뮤즈 AI 초대 코드 — 뮤즈 AI는 초대 코드가 없어도 가입할 수 있어요. 코드는 가입 허가증이 아니라 보너스예요. 받으신 분은 가입 후 48시간 안에 설정 안의 초대 코드(추천 코드) 입력 칸에 넣어야 해요. 코드는 6자리 대문자·숫자 조합이고 계정당 한 번만 넣을 수 있습니다.<br>· 두 서비스 모두 무료로 시작할 수 있고, 이 카페의 초대장 나눔은 어떤 경우에도 돈을 받지 않습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>신청 양식 (댓글에 복사해서 붙여넣기)</b></span></p>
+<p><br></p>
+<p>1) 닉네임(활동명):<br>2) 원하는 초대: 피클 초대장 / 뮤즈 AI 초대 코드 (원하는 것만 적기)<br>3) 사용 목적 한 줄: (예: 식당 예약 전화 대신 맡기기 / 인스타 이미지 만들기)<br>4) 나눔 원칙과 금전 거래 금지에 동의합니다: 예 / 아니오</p>
+<p><br></p>
+<p>※ 댓글에는 전화번호·이메일 주소·주소·생년월일 같은 개인정보를 절대 남기지 마세요. 초대 전달은 운영진이 댓글 답글로 안내드립니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>진행 순서 (주말 기준)</b></span></p>
+<p><br></p>
+<p>① 이 글에 양식대로 댓글 작성<br>② 운영진 확인 후 순서대로 댓글 답글 안내<br>③ 본인 명의로 기한 안에 가입 완료<br>④ 가입 후기·첫 부탁 결과를 카페에 남겨 주기</p>
+<p><br></p>
+<p>· 주말에는 운영진이 확인하는 대로 순차 전달해요. 댓글이 많아도 한 분당 한 번만 남겨 주세요.<br>· 초대 링크는 인원이 정해져 있어 조기 마감될 수 있어요. '초대 링크가 마감됐어요' 안내가 나오면 보낸 분에게 새 링크를 부탁하시면 됩니다.<br>· 초대장을 받았는데 가입이 안 되면 앱을 최신 버전으로 업데이트하고, 초대받은 번호 그대로 인증했는지 확인해 주세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>꼭 지킬 5가지</b></span></p>
+<p><br></p>
+<p>1. 순수 무료 나눔만 — 초대장·초대 코드를 사고파는 거래, 돈이나 상품권을 받고 넘기는 일은 금지예요.<br>2. 계정 양도·공유·대리 가입 금지 — 초대장은 본인 명의 가입에만 쓰세요. 비밀번호를 주고받지 마세요.<br>3. 인증번호를 알려 달라는 요청은 사기예요 — 문자로 받은 인증번호·비밀번호는 누가 물어도 알려 주지 마세요.<br>4. 한 분당 한 번만 신청 — 댓글을 여러 번 남기면 순서가 밀릴 수 있어요.<br>5. 이름이 비슷한 다른 서비스 주의 — 검색어 '피클플러스'로 많이 나오는 공동구독 플랫폼은 피클 AI와 이름만 비슷한 별개 서비스예요. 이 카페는 그곳과 아무런 제휴가 없고, 초대장을 유료로 팔지 않습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>초대 받은 분께 드리는 첫 부탁 예시</b></span></p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"매일 아침 8시에 오늘 일정과 꼭 봐야 할 메일 3개만 표로 정리해 줘."</b></span><br>· <span style="color:#0078cb;"><b>"이번 주 도착 예정인 택배만 골라서 알려 줘."</b></span><br>· <span style="color:#0078cb;"><b>"동네 식당 후보 3곳을 찾아서 영업시간·주차·예약 가능 여부를 표로 비교해 줘."</b></span><br>· <span style="color:#0078cb;"><b>"이번 달 지출을 그래프로 보여 주는 가계부 미니앱을 만들어 줘."</b></span><br>· 뮤즈 AI는 "9:16 세로 10초 영상. 아침 햇살 드는 창가에서 고양이가 기지개를 켠다…"처럼 장면을 문장으로 적어 보세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>초대 혜택과 가입 조건은 서비스 사정에 따라 달라질 수 있어요. 신청 전 앱 안내 화면의 최신 내용을 확인해 주시고, 초대장은 댓글 답글로만 전달합니다.</b></span></p>
+<p><br></p>
+<p>이번 주말 초대장을 받으면 가장 먼저 어떤 일을 맡겨 보고 싶으세요? 댓글로 한 줄만 남겨 주시면 순서대로 안내드릴게요!</p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-picklemuse-invite" aria-hidden="true"><p>안녕하세요, 「피클 · 뮤즈 AI 비서 연구소」 운영진입니다.</p>
+<p><br></p>
+<p>12월 셋째 주 주말(12/19~20) 동안 카페 회원분들께 피클 초대장과 뮤즈 AI 초대 코드를 순수 무료로 나눕니다. ‘피클 초대장’이나 ‘피클 뮤즈’를 찾고 계셨다면, 아래 순서대로 댓글만 남겨 주세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>나눔 품목 한눈에</b></span></p>
+<p><br></p>
+<p>· 피클 초대장 — 피클은 초대장(초대 링크)으로 가입하는 초대제 서비스예요. 초대받은 휴대폰 번호로 인증하면 되고, 아이폰·안드로이드 모두 피클 앱을 설치해 시작해요. ‘ai비서 피클’을 처음 써 보시는 분도 어렵지 않습니다.<br>· 뮤즈 AI 초대 코드 — 뮤즈 AI는 초대 코드가 없어도 가입할 수 있어요. 코드는 가입 허가증이 아니라 보너스예요. 받으신 분은 가입 후 48시간 안에 설정 안의 초대 코드(추천 코드) 입력 칸에 넣어야 해요. 코드는 6자리 대문자·숫자 조합이고 계정당 한 번만 넣을 수 있습니다.<br>· 두 서비스 모두 무료로 시작할 수 있고, 이 카페의 초대장 나눔은 어떤 경우에도 돈을 받지 않습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>신청 양식 (댓글에 복사해서 붙여넣기)</b></span></p>
+<p><br></p>
+<p>1) 닉네임(활동명):<br>2) 원하는 초대: 피클 초대장 / 뮤즈 AI 초대 코드 (원하는 것만 적기)<br>3) 사용 목적 한 줄: (예: 식당 예약 전화 대신 맡기기 / 인스타 이미지 만들기)<br>4) 나눔 원칙과 금전 거래 금지에 동의합니다: 예 / 아니오</p>
+<p><br></p>
+<p>※ 댓글에는 전화번호·이메일 주소·주소·생년월일 같은 개인정보를 절대 남기지 마세요. 초대 전달은 운영진이 댓글 답글로 안내드립니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>진행 순서 (주말 기준)</b></span></p>
+<p><br></p>
+<p>① 이 글에 양식대로 댓글 작성<br>② 운영진 확인 후 순서대로 댓글 답글 안내<br>③ 본인 명의로 기한 안에 가입 완료<br>④ 가입 후기·첫 부탁 결과를 카페에 남겨 주기</p>
+<p><br></p>
+<p>· 주말에는 운영진이 확인하는 대로 순차 전달해요. 댓글이 많아도 한 분당 한 번만 남겨 주세요.<br>· 초대 링크는 인원이 정해져 있어 조기 마감될 수 있어요. '초대 링크가 마감됐어요' 안내가 나오면 보낸 분에게 새 링크를 부탁하시면 됩니다.<br>· 초대장을 받았는데 가입이 안 되면 앱을 최신 버전으로 업데이트하고, 초대받은 번호 그대로 인증했는지 확인해 주세요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>꼭 지킬 5가지</b></span></p>
+<p><br></p>
+<p>1. 순수 무료 나눔만 — 초대장·초대 코드를 사고파는 거래, 돈이나 상품권을 받고 넘기는 일은 금지예요.<br>2. 계정 양도·공유·대리 가입 금지 — 초대장은 본인 명의 가입에만 쓰세요. 비밀번호를 주고받지 마세요.<br>3. 인증번호를 알려 달라는 요청은 사기예요 — 문자로 받은 인증번호·비밀번호는 누가 물어도 알려 주지 마세요.<br>4. 한 분당 한 번만 신청 — 댓글을 여러 번 남기면 순서가 밀릴 수 있어요.<br>5. 이름이 비슷한 다른 서비스 주의 — 검색어 '피클플러스'로 많이 나오는 공동구독 플랫폼은 피클 AI와 이름만 비슷한 별개 서비스예요. 이 카페는 그곳과 아무런 제휴가 없고, 초대장을 유료로 팔지 않습니다.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>초대 받은 분께 드리는 첫 부탁 예시</b></span></p>
+<p><br></p>
+<p>· <span style="color:#0078cb;"><b>"매일 아침 8시에 오늘 일정과 꼭 봐야 할 메일 3개만 표로 정리해 줘."</b></span><br>· <span style="color:#0078cb;"><b>"이번 주 도착 예정인 택배만 골라서 알려 줘."</b></span><br>· <span style="color:#0078cb;"><b>"동네 식당 후보 3곳을 찾아서 영업시간·주차·예약 가능 여부를 표로 비교해 줘."</b></span><br>· <span style="color:#0078cb;"><b>"이번 달 지출을 그래프로 보여 주는 가계부 미니앱을 만들어 줘."</b></span><br>· 뮤즈 AI는 "9:16 세로 10초 영상. 아침 햇살 드는 창가에서 고양이가 기지개를 켠다…"처럼 장면을 문장으로 적어 보세요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>초대 혜택과 가입 조건은 서비스 사정에 따라 달라질 수 있어요. 신청 전 앱 안내 화면의 최신 내용을 확인해 주시고, 초대장은 댓글 답글로만 전달합니다.</b></span></p>
+<p><br></p>
+<p>이번 주말 초대장을 받으면 가장 먼저 어떤 일을 맡겨 보고 싶으세요? 댓글로 한 줄만 남겨 주시면 순서대로 안내드릴게요!</p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-picklemuse-blocked" aria-labelledby="ttl-picklemuse-blocked">
+    <div class="art-head">
+      <span class="num">4</span>
+      <span class="cafe">피클 · 뮤즈 카페</span>
+      <span class="host">cafe.naver.com/picklemuse</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 비서 실전 꿀팁 &amp; 프롬프트📚</strong>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-picklemuse-blocked">피클 AI가 막힌 곳 총정리 — 네이버·쿠팡·코레일·무신사·통신사 제한과 현실적인 대처법</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="picklemuse-blocked">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="picklemuse-blocked">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-20-pm/picklemuse-blocked-2026-12-20-pm.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-20-pm/picklemuse-blocked-2026-12-20-pm.png" alt="4번 글 대표 카드 이미지 — 피클 AI가 막힌 곳 총정리: 네이버·쿠팡·코레일·무신사·통신사 제한과 대처법" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">picklemuse-blocked-2026-12-20-pm.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-20-pm/picklemuse-blocked-2026-12-20-pm.png" download="피클뮤즈-접근제한총정리-2026-12-20.png" data-save-img="picklemuse-blocked">🖼️ 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클AI #피클접근제한 #네이버 #쿠팡 #코레일 #피클AIPC #피클AI사용법 #AI비서 #피클에이전트 #피클앱</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p>피클 AI를 쓰다가 "여기서는 왜 안 되지?" 하고 막히는 순간이 있어요. 2026년 11~12월 공개 보도로 확인된 주요 플랫폼의 접근 제한 현황과, 그때마다 어떻게 대처하면 되는지 정리했습니다. '피클 에이전트'가 어디까지 일을 처리하는지 기대했다가 실망하지 않도록, 미리 알아 두면 좋은 내용만 모았어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>왜 막혔나 — 한 줄 배경</b></span></p>
+<p><br></p>
+<p>· 피클은 내 계정으로 로그인해 사람처럼 브라우저를 움직이고, 웹으로 안 되는 곳은 전화를 걸어 일을 처리해요.<br>· 그런데 국내 주요 플랫폼과 통신사들은 본인 확인이 어렵고, 사고가 났을 때 책임 소재가 불분명하며, AI의 법적 대리인 지위가 모호하다는 등의 이유를 들어 외부 AI의 접근·대리 업무를 제한하기 시작했어요.<br>· 피클은 이 문제를 풀기 위해 "이용자 요청을 받은 AI 비서"와 "무단 자동화 프로그램"을 구분하는 온라인 신원 증명 방안을 준비 중이라고 밝혔어요. (12월 4일 정부 간담회 이후)</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>어디가 막혔나 — 공개 보도로 확인된 현황</b></span></p>
+<p><br></p>
+<p>· 네이버 — 12월 2일 밤부터 피클을 통한 계정 로그인 연동을 차단했어요.<br>· 쿠팡 — 12월 4일부터 사전 서면 승인을 받았거나 회사가 허용한 방식으로 접속하는 외부 AI만 접근을 허용해요.<br>· 코레일 — 피클 등 자동화 프로그램의 승차권 예매 접근을 제한했어요. 열차표 예매를 부탁받은 피클이 접속 제한을 이유로 "코레일톡에서 직접 예매해 달라"고 안내한 사례가 보도됐어요.<br>· 무신사 — 메타 뮤즈·오픈AI 닷츠 등과 제휴한 반면, 피클의 로그인과 대리 후기 작성은 제한한 것으로 전해졌어요.<br>· 통신 3사(SK텔레콤·KT·LG유플러스)와 국민건강보험공단·고용노동부 고객센터 — 외부 AI가 건 전화 상담을 제한하거나 안내 후 종료하는 지침을 두고 있어요.<br>· 그 밖에 일부 예매·금융·공공 사이트는 보안 가상 키보드나 본인 인증 단계에서 사람이 직접 개입해야 해요.<br>· <span style="color:#e53935;"><b>이 제약은 '피클 앱'이 아니라 플랫폼 쪽에서 정한 정책이라, '피클 ai pc' 버전으로 넓은 화면에서 써도 그대로예요. 피클 이용약관 제4조에도 "특정 서비스에서 피클을 쓰는 것이 허용되는지 확인할 책임은 이용자에게 있다"고 적혀 있어요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>그래서 어떻게 대처할까 — 6가지</b></span></p>
+<p><br></p>
+<p>1. 안 되는 일은 '전화 대신'으로 방향 바꾸기 — 웹 로그인이 막힌 예약·문의는 전화로 물어보는 방식이 열려 있어요. 다만 상담원이 AI 통화는 어렵다고 안내하는 곳도 있어요.<br>2. 직접 로그인하기 — 피클이 요청하는 로그인·결제 화면에서 내가 직접 비밀번호를 넣으면 이어서 처리되는 일이 있어요. 비밀번호는 채팅창이 아니라 로그인 화면에만 입력하세요.<br>3. '웹에서만' '전화하지 말고'처럼 방법을 지정하기 — 원치 않는 통화를 줄이고, 실패 원인을 빨리 알 수 있어요.<br>4. 가능한 일부터 맡기기 — 메일·캘린더 정리, 일정·마감 정리, 파일 요약, 전화 가능 여부 문의, 미니앱 만들기처럼 막힘 없는 영역부터 쓰면 체감 만족이 높아요.<br>5. 결과는 원본 사이트에서 한 번 더 확인하기 — 좌석·잔여석·요금처럼 변하는 정보는 피클이 보여 준 결과와 원본이 조금 다를 수 있다는 사용 후기도 있으니 원본에서 확인하세요.<br>6. 공식 안내·공지 확인하기 — 접근 제한은 계속 바뀌어요. 피클과 플랫폼이 공식 연동을 넓히면 다시 가능해질 수 있어요. 박채근 피클 대표도 공식 연동이 이용자와 플랫폼 모두에게 가장 안전한 방식이라는 뜻을 밝혔어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>기대와 현실 — 이렇게 받아들이면 편해요</b></span></p>
+<p><br></p>
+<p>· 피클은 만능 자동화가 아니라 "되는 곳은 빠르게, 막힌 곳은 다른 길로" 돌아가는 비서예요.<br>· <span style="color:#0078cb;"><b>막혔다고 실패로 끝내지 말고 "그럼 전화로 물어봐 줘", "그럼 웹에서만 찾아 줘"처럼 대안을 붙여 주세요. 피클은 대안 경로를 찾아 결과를 가져오는 데 강해요.</b></span><br>· '피클 ai 사용법'의 핵심 중 하나도 여기 있어요. 모든 사이트를 자동으로 뚫는 게 아니라, 가능한 경로를 골라 부탁하는 거예요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>주의: 플랫폼 접근을 우회하는 프로그램·매크로·대리 로그인 서비스는 이용약관 위반이나 계정 정지로 이어질 수 있어요. 꼭 정식 경로(직접 로그인·공식 앱)를 쓰세요.</b></span></p>
+<p><br></p>
+<p>피클로 일을 맡기려다 막혀 본 경험이 있으신가요? 어떤 사이트에서 어떤 대안으로 해결했는지 댓글로 공유해 주세요!</p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-picklemuse-blocked" aria-hidden="true"><p>피클 AI를 쓰다가 "여기서는 왜 안 되지?" 하고 막히는 순간이 있어요. 2026년 11~12월 공개 보도로 확인된 주요 플랫폼의 접근 제한 현황과, 그때마다 어떻게 대처하면 되는지 정리했습니다. '피클 에이전트'가 어디까지 일을 처리하는지 기대했다가 실망하지 않도록, 미리 알아 두면 좋은 내용만 모았어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>왜 막혔나 — 한 줄 배경</b></span></p>
+<p><br></p>
+<p>· 피클은 내 계정으로 로그인해 사람처럼 브라우저를 움직이고, 웹으로 안 되는 곳은 전화를 걸어 일을 처리해요.<br>· 그런데 국내 주요 플랫폼과 통신사들은 본인 확인이 어렵고, 사고가 났을 때 책임 소재가 불분명하며, AI의 법적 대리인 지위가 모호하다는 등의 이유를 들어 외부 AI의 접근·대리 업무를 제한하기 시작했어요.<br>· 피클은 이 문제를 풀기 위해 "이용자 요청을 받은 AI 비서"와 "무단 자동화 프로그램"을 구분하는 온라인 신원 증명 방안을 준비 중이라고 밝혔어요. (12월 4일 정부 간담회 이후)</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>어디가 막혔나 — 공개 보도로 확인된 현황</b></span></p>
+<p><br></p>
+<p>· 네이버 — 12월 2일 밤부터 피클을 통한 계정 로그인 연동을 차단했어요.<br>· 쿠팡 — 12월 4일부터 사전 서면 승인을 받았거나 회사가 허용한 방식으로 접속하는 외부 AI만 접근을 허용해요.<br>· 코레일 — 피클 등 자동화 프로그램의 승차권 예매 접근을 제한했어요. 열차표 예매를 부탁받은 피클이 접속 제한을 이유로 "코레일톡에서 직접 예매해 달라"고 안내한 사례가 보도됐어요.<br>· 무신사 — 메타 뮤즈·오픈AI 닷츠 등과 제휴한 반면, 피클의 로그인과 대리 후기 작성은 제한한 것으로 전해졌어요.<br>· 통신 3사(SK텔레콤·KT·LG유플러스)와 국민건강보험공단·고용노동부 고객센터 — 외부 AI가 건 전화 상담을 제한하거나 안내 후 종료하는 지침을 두고 있어요.<br>· 그 밖에 일부 예매·금융·공공 사이트는 보안 가상 키보드나 본인 인증 단계에서 사람이 직접 개입해야 해요.<br>· <span style="color:#e53935;"><b>이 제약은 '피클 앱'이 아니라 플랫폼 쪽에서 정한 정책이라, '피클 ai pc' 버전으로 넓은 화면에서 써도 그대로예요. 피클 이용약관 제4조에도 "특정 서비스에서 피클을 쓰는 것이 허용되는지 확인할 책임은 이용자에게 있다"고 적혀 있어요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>그래서 어떻게 대처할까 — 6가지</b></span></p>
+<p><br></p>
+<p>1. 안 되는 일은 '전화 대신'으로 방향 바꾸기 — 웹 로그인이 막힌 예약·문의는 전화로 물어보는 방식이 열려 있어요. 다만 상담원이 AI 통화는 어렵다고 안내하는 곳도 있어요.<br>2. 직접 로그인하기 — 피클이 요청하는 로그인·결제 화면에서 내가 직접 비밀번호를 넣으면 이어서 처리되는 일이 있어요. 비밀번호는 채팅창이 아니라 로그인 화면에만 입력하세요.<br>3. '웹에서만' '전화하지 말고'처럼 방법을 지정하기 — 원치 않는 통화를 줄이고, 실패 원인을 빨리 알 수 있어요.<br>4. 가능한 일부터 맡기기 — 메일·캘린더 정리, 일정·마감 정리, 파일 요약, 전화 가능 여부 문의, 미니앱 만들기처럼 막힘 없는 영역부터 쓰면 체감 만족이 높아요.<br>5. 결과는 원본 사이트에서 한 번 더 확인하기 — 좌석·잔여석·요금처럼 변하는 정보는 피클이 보여 준 결과와 원본이 조금 다를 수 있다는 사용 후기도 있으니 원본에서 확인하세요.<br>6. 공식 안내·공지 확인하기 — 접근 제한은 계속 바뀌어요. 피클과 플랫폼이 공식 연동을 넓히면 다시 가능해질 수 있어요. 박채근 피클 대표도 공식 연동이 이용자와 플랫폼 모두에게 가장 안전한 방식이라는 뜻을 밝혔어요.</p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>기대와 현실 — 이렇게 받아들이면 편해요</b></span></p>
+<p><br></p>
+<p>· 피클은 만능 자동화가 아니라 "되는 곳은 빠르게, 막힌 곳은 다른 길로" 돌아가는 비서예요.<br>· <span style="color:#0078cb;"><b>막혔다고 실패로 끝내지 말고 "그럼 전화로 물어봐 줘", "그럼 웹에서만 찾아 줘"처럼 대안을 붙여 주세요. 피클은 대안 경로를 찾아 결과를 가져오는 데 강해요.</b></span><br>· '피클 ai 사용법'의 핵심 중 하나도 여기 있어요. 모든 사이트를 자동으로 뚫는 게 아니라, 가능한 경로를 골라 부탁하는 거예요.</p>
+<p><br></p>
+<p><span style="color:#e53935;"><b>주의: 플랫폼 접근을 우회하는 프로그램·매크로·대리 로그인 서비스는 이용약관 위반이나 계정 정지로 이어질 수 있어요. 꼭 정식 경로(직접 로그인·공식 앱)를 쓰세요.</b></span></p>
+<p><br></p>
+<p>피클로 일을 맡기려다 막혀 본 경험이 있으신가요? 어떤 사이트에서 어떤 대안으로 해결했는지 댓글로 공유해 주세요!</p>
+<p><br></p></div>
+  </section>
+<footer>
+      2026-12-20 (일) 오후 네이버 카페 글 4편 전용 페이지 · <a href="../">콩이 비서실</a> · <a href="../naver.html">📝 네이버 복붙함</a> · <a href="copy-2026-12-20-affiliate.html">💌 수강생 제휴 안내 페이지</a>
+    </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-20", "slot": "pm", "articles": [{"id": "shodama-public", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "AI 에이전트 활용 꿀팁🚀", "visibility": "전체 공개 · 13:30 회차", "title": "[실전 후기] 쇼다마 이맛쇼 셀러의 신규 상품 1개 등록 — 키워드·마진표·상세 초안 AI 자동화 순서", "tags": "쇼다마, 이맛쇼, 신규상품등록, 상품등록, 쇼핑몰자동화, 키워드조사, 마진계산, 상세페이지, AI비서, 피클, 온라인셀러, 스마트스토어", "img": "assets/2026-12-20-pm/shodama-public-newproduct-2026-12-20-pm.png", "imgName": "쇼다마-신규상품등록-AI자동화-2026-12-20.png", "imgAlt": "1번 글 대표 카드 이미지 — 신규 상품 1개 등록 AI 자동화: 키워드 조사 → 마진표 → 상세 초안까지 4단계", "html": "<p>신규 상품 하나를 등록하려면 생각보다 일이 많아요.<\/p>\n<p><br><\/p>\n<p>어떤 키워드로 검색되는지 찾고,<br>비슷한 상품이 얼마에 팔리는지 보고,<br>원가와 수수료를 넣어 마진을 계산하고,<br>상세페이지 카피를 쓰고,<br>옵션 표를 만들죠.<\/p>\n<p><br><\/p>\n<p>사입 셀러든 위탁 셀러든, 온라인 셀러 1인 운영이면 이 한 건에 보통 반나절이 날아갑니다.<br>이번 글에서는 이 과정을 AI 비서 피클과 함께 '조사 → 계산 → 초안 → 검수'로 나눠 진행한 순서를 공유할게요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>1단계 — 키워드 후보 뽑기<\/b><\/span><\/p>\n<p><br><\/p>\n<p>먼저 이 아이템을 사는 고객이 어떤 말로 검색할지 후보를 받았어요.<\/p>\n<p><br><\/p>\n<p>· <span style=\"color:#0078cb;\"><b>\"이 상품을 찾는 고객이 검색할 키워드 후보 25개를 핵심·용도·타깃·롱테일·시즌으로 나눠 뽑아 줘. 각 키워드 옆에 검색 의도와 상품명에 넣기 적합한지 표시해 줘. 상품 설명: [설명 붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p>여기서 나온 롱테일 키워드 2~3개가 상품명에 꽤 도움이 됐습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>2단계 — 경쟁 상품 비교와 마진 계산<\/b><\/span><\/p>\n<p><br><\/p>\n<p>다음은 숫자예요. 감이 아니라 표로 보게 했습니다.<\/p>\n<p><br><\/p>\n<p>· <span style=\"color:#0078cb;\"><b>\"아래 경쟁 상품 3개를 가격대, 배송 방식, 주된 특징, 리뷰에서 자주 보이는 단점으로 비교표를 만들어 줘. 확인되지 않은 내용은 '확인 필요'로 표시해 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· <span style=\"color:#0078cb;\"><b>\"원가 ○○원, 배송비 ○○원, 수수료 ○○% 기준으로 판매가 3가지 안의 총원가·수수료·순이익·순이익률을 계산해 표로 보여 줘. 계산 공식도 같이 적어서 내가 검산할 수 있게 해 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p>계산식이 함께 나오니까 어디가 틀렸는지 바로 보여서 좋았어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>3단계 — 상세페이지 초안과 옵션 표<\/b><\/span><\/p>\n<p><br><\/p>\n<p>이제 가장 시간이 많이 드는 상세페이지 차례입니다.<\/p>\n<p><br><\/p>\n<p>· <span style=\"color:#0078cb;\"><b>\"아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘. 1) 첫 화면 후킹 문구 2) 고객 고민 3) 핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개. 없는 인증·수치·후기는 지어내지 말고 [확인 필요]로 표시해 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p>AI가 만들어 온 초안은 '뼈대'로만 쓰고,<br>문장은 제 말투로 다듬었습니다.<br>후킹 문구는 5안을 받아 그중 하나를 고르는 식이 빠르더라고요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>4단계 — 마지막은 내가 검수<\/b><\/span><\/p>\n<p><br><\/p>\n<p>예시 기준으로 상품 1건 등록에 3~4시간 걸리던 일이 1시간 30분 안팎으로 줄었어요.<\/p>\n<p><br><\/p>\n<p>줄어든 건 조사·정리·초안이고,<br>최종 확인은 여전히 제 몫입니다.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>인증·원산지·KC 표시·소재·치수 같은 표시광고 정보는 AI 초안을 그대로 쓰지 말고 실제 확인한 값으로만 채우세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>마진 계산표는 수수료율과 배송비가 바뀌면 결과가 달라지므로, 등록 전 내가 한 번 더 검산하세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>경쟁 상품 비교는 참고용이에요. 다른 판매자의 상세페이지 문구를 그대로 옮겨 쓰면 안 됩니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>정리하면<\/b><\/span><\/p>\n<p><br><\/p>\n<p>상품 등록은 일을 네 덩어리로 나누면 훨씬 가벼워집니다.<\/p>\n<p><br><\/p>\n<p>조사는 AI에게, 계산은 AI와 나 둘 다, 초안은 AI에게, 최종 책임은 나.<\/p>\n<p><br><\/p>\n<p>다음 글에서는 이 순서에 쓰는 지시문을 수강생 게시판에 더 구체적으로 정리해서 올릴게요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 알려 주세요<\/b><\/span><\/p>\n<p><br><\/p>\n<p>신규 상품을 등록할 때 가장 오래 걸리는 단계는 어디인가요?<br>· ① 키워드 조사<br>· ② 마진 계산<br>· ③ 상세페이지 카피<br>· ④ 옵션·사이즈 정리<\/p>\n<p><br><\/p>\n<p>번호 하나만 남겨 주세요. 다음 실전 편의 우선순위를 정하는 데 참고하겠습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥<\/b><\/span><\/p>\n<p><br><\/p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq<\/b><\/span><\/a><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥<\/b><\/span><\/p>\n<p><br><\/p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ<\/b><\/span><\/a><\/p>\n<p><br><\/p>", "plain": "신규 상품 하나를 등록하려면 생각보다 일이 많아요.\n\n어떤 키워드로 검색되는지 찾고,\n비슷한 상품이 얼마에 팔리는지 보고,\n원가와 수수료를 넣어 마진을 계산하고,\n상세페이지 카피를 쓰고,\n옵션 표를 만들죠.\n\n사입 셀러든 위탁 셀러든, 온라인 셀러 1인 운영이면 이 한 건에 보통 반나절이 날아갑니다.\n이번 글에서는 이 과정을 AI 비서 피클과 함께 '조사 → 계산 → 초안 → 검수'로 나눠 진행한 순서를 공유할게요.\n\n1단계 — 키워드 후보 뽑기\n\n먼저 이 아이템을 사는 고객이 어떤 말로 검색할지 후보를 받았어요.\n\n· \"이 상품을 찾는 고객이 검색할 키워드 후보 25개를 핵심·용도·타깃·롱테일·시즌으로 나눠 뽑아 줘. 각 키워드 옆에 검색 의도와 상품명에 넣기 적합한지 표시해 줘. 상품 설명: [설명 붙여넣기]\"\n\n여기서 나온 롱테일 키워드 2~3개가 상품명에 꽤 도움이 됐습니다.\n\n2단계 — 경쟁 상품 비교와 마진 계산\n\n다음은 숫자예요. 감이 아니라 표로 보게 했습니다.\n\n· \"아래 경쟁 상품 3개를 가격대, 배송 방식, 주된 특징, 리뷰에서 자주 보이는 단점으로 비교표를 만들어 줘. 확인되지 않은 내용은 '확인 필요'로 표시해 줘.\"\n\n· \"원가 ○○원, 배송비 ○○원, 수수료 ○○% 기준으로 판매가 3가지 안의 총원가·수수료·순이익·순이익률을 계산해 표로 보여 줘. 계산 공식도 같이 적어서 내가 검산할 수 있게 해 줘.\"\n\n계산식이 함께 나오니까 어디가 틀렸는지 바로 보여서 좋았어요.\n\n3단계 — 상세페이지 초안과 옵션 표\n\n이제 가장 시간이 많이 드는 상세페이지 차례입니다.\n\n· \"아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘. 1) 첫 화면 후킹 문구 2) 고객 고민 3) 핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개. 없는 인증·수치·후기는 지어내지 말고 [확인 필요]로 표시해 줘.\"\n\nAI가 만들어 온 초안은 '뼈대'로만 쓰고,\n문장은 제 말투로 다듬었습니다.\n후킹 문구는 5안을 받아 그중 하나를 고르는 식이 빠르더라고요.\n\n4단계 — 마지막은 내가 검수\n\n예시 기준으로 상품 1건 등록에 3~4시간 걸리던 일이 1시간 30분 안팎으로 줄었어요.\n\n줄어든 건 조사·정리·초안이고,\n최종 확인은 여전히 제 몫입니다.\n\n인증·원산지·KC 표시·소재·치수 같은 표시광고 정보는 AI 초안을 그대로 쓰지 말고 실제 확인한 값으로만 채우세요.\n\n마진 계산표는 수수료율과 배송비가 바뀌면 결과가 달라지므로, 등록 전 내가 한 번 더 검산하세요.\n\n경쟁 상품 비교는 참고용이에요. 다른 판매자의 상세페이지 문구를 그대로 옮겨 쓰면 안 됩니다.\n\n정리하면\n\n상품 등록은 일을 네 덩어리로 나누면 훨씬 가벼워집니다.\n\n조사는 AI에게, 계산은 AI와 나 둘 다, 초안은 AI에게, 최종 책임은 나.\n\n다음 글에서는 이 순서에 쓰는 지시문을 수강생 게시판에 더 구체적으로 정리해서 올릴게요.\n\n💬 댓글로 알려 주세요\n\n신규 상품을 등록할 때 가장 오래 걸리는 단계는 어디인가요?\n· ① 키워드 조사\n· ② 마진 계산\n· ③ 상세페이지 카피\n· ④ 옵션·사이즈 정리\n\n번호 하나만 남겨 주세요. 다음 실전 편의 우선순위를 정하는 데 참고하겠습니다.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}, {"id": "shodama-student", "n": "2", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "AI 자동화 실전 노트🅰️", "visibility": "수강생 전용 · 멤버공개 · 16:30 회차", "title": "[수강생 노트 ③] 상세페이지·발주·정산 편 — 상세 카피 초안과 대조표를 뽑는 지시문 7개", "tags": "쇼다마, 이맛쇼, 상세페이지, 발주서, 정산대조, 쇼핑몰자동화, AI지시문, 쇼핑몰 운영, 스마트스토어, 위탁셀러, 사입셀러, AI비서", "img": "assets/2026-12-20-pm/shodama-student-detail-2026-12-20-pm.png", "imgName": "쇼다마-수강생노트-상세발주정산-2026-12-20.png", "imgAlt": "2번 글 대표 카드 이미지 — 상세페이지·발주·정산: 상세 카피 초안과 대조표를 뽑는 AI 지시문 7개", "html": "<p>쇼핑몰 상세페이지는 '쓰는 일'이고, 발주와 정산은 '맞춰 보는 일'이에요.<\/p>\n<p><br><\/p>\n<p>둘 다 양이 많고 실수가 잦은 쇼핑몰 반복 작업이라, 초안과 대조표를 AI에게 먼저 만들게 하면 속도가 확 달라집니다.<br>아래 지시문 7개는 상세페이지 카피 4개 + 발주·정산 3개로 나눠 정리했어요.<\/p>\n<p><br><\/p>\n<p>그대로 복사하고 [ ] 안만 우리 상품과 자료로 바꿔 쓰세요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰 상세페이지·발주 자동화 전에 먼저 지킬 원칙 3가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>① 없는 정보는 지어내지 않게 한다 — '없는 인증·수치·후기는 [확인 필요]로 표시'를 꼭 넣습니다.<br>② 과장 표현 금지 — 최고, 유일, 100% 같은 말은 지시문에서 빼 달라고 명시합니다.<br>③ 결과는 내가 검수 — 상세페이지·발주서·정산 대조표 모두 최종 확인은 내 몫입니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 쇼핑몰 상세페이지 7단 구성안 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 상품 정보가 정리됐을 때 가장 먼저<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"너는 쇼핑몰 상세페이지 기획자야. 아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘.<br>· 구성: 1) 첫 화면 후킹 문구 2) 고객 고민 공감 3) 상품 소개·핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개<br>· 상품 정보: [품명, 스펙, 크기, 소재, 인증 정보, 판매가, 옵션]<br>· 없는 인증·수치·후기는 절대 지어내지 말고 '[확인 필요]'로 표시해 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 상세페이지 후킹 문구 5안 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 첫 화면 문구를 고를 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"위 상세페이지 첫 화면에 쓸 후킹 문구 5안을 써 줘.<br>· 15자 이내 3안, 25자 이내 2안<br>· 각 안마다 어떤 고객 고민을 겨냥했는지 한 줄 설명<br>· 과장 표현(최고·유일·100%)은 쓰지 말 것<br>· 상품의 핵심 이점: [○○]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 옵션·사이즈 표 정리 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 옵션이 많거나 사이즈 혼동이 잦을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 옵션 정보를 고객이 실수 없이 고를 수 있는 표로 정리해 줘.<br>· 컬럼: 옵션명 / 사이즈·용량 / 실측 크기 / 추천 대상 / 재고 상태 / 추가 금액<br>· 원본 데이터: [옵션 표 또는 사진 설명]<br>· 선택 오류가 잦은 항목은 맨 아래 '고객이 헷갈리기 쉬운 포인트 3가지'로 따로 알려 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 상세페이지 초안 검수 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 초안을 다 쓴 뒤 올리기 전<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 상세페이지 초안을 검수해 줘.<br>· 점검 항목: ① 과장·허위 표현 또는 확인되지 않은 수치 ② 빠진 필수 안내(배송·교환·반품·주의사항) ③ 모바일에서 읽기 어려운 긴 문장 ④ 고객이 오해할 수 있는 표현<br>· 표로: 위치 / 문제 / 수정 제안 / 고친 최종 문장<br>· 초안: [붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 거래처별 발주서 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 매주 발주 수량을 정할 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 주문·재고 데이터를 거래처별 발주서로 정리해 줘.<br>· 컬럼: 거래처 / 상품명 / 옵션 / 현재 재고 / 지난주 판매량 / 발주 수량 제안 / 단가 / 공급가액 / 부가세 / 합계 / 입고 희망일<br>· 발주 수량 제안 = 지난주 판매량 × ○주 + 안전재고 ○개 − 현재 재고. 계산 근거를 함께 보여 줘.<br>· 데이터: [붙여넣기]<br>· 누락되거나 품절 위험이 있는 항목은 맨 위에 '오늘 꼭 확인' 목록으로 따로 모아 줘.\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 정산 대조표 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 거래처 정산서를 받았을 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"아래 거래처 정산서와 내 판매 내역을 대조해서 차이가 나는 항목만 표로 뽑아 줘.<br>· 컬럼: 주문번호 / 상품명 / 내 판매 금액 / 거래처 청구 금액 / 차액 / 추정 원인(수수료·배송비·반품·품절·오기재 중에서)<br>· 추정 원인은 단정하지 말고 '확인 필요'로 표시해 줘<br>· 맨 아래에 합계가 맞는지 총액 검산도 보여 줘<br>· 정산서: [붙여넣기] / 판매 내역: [붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 주간 마감 체크리스트 지시문<\/b><\/span><\/p>\n<p><br><\/p>\n<p>언제: 매주 월요일 오전에 반복으로 걸어 둘 때<\/p>\n<p><br><\/p>\n<p><span style=\"color:#0078cb;\"><b>\"매주 월요일 오전 9시에 아래 5가지를 체크박스 목록으로 정리해 줘. 각 항목에 마감일을 붙여서.<br>1) 지난주 발주 중 입고 확인이 안 된 건<br>2) 정산 차액 미해결 건<br>3) 품절 임박 상품<br>4) 이번 주 발주 마감일<br>5) 상세페이지 수정 요청 모아 둔 것<br>· 내가 적어 둔 기록: [기록 붙여넣기]\"<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰 자동화 팁 — 반복 업무로 굳히는 방법<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 상세페이지 초안은 '상품명_상세초안_날짜'로 저장해 두고, 검수한 최종본과 나란히 비교하세요.<br>2. 발주서는 매주 같은 요일 같은 시간에 반복으로 걸어 두면, 지난주 표와 단가 변화가 바로 보입니다.<br>3. 정산 대조는 월 1일과 10일처럼 날짜를 정해 두고 돌리세요. 차액을 놓치지 않게 됩니다.<br>4. 주간 마감 체크리스트는 월요일 오전에 자동으로 받아, 5줄만 훑고 하루 일정을 정리하는 데 쓰세요.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>상세페이지의 인증·원산지·KC 표시·소재·치수는 AI 초안을 그대로 쓰지 말고, 실제 확인한 값으로만 채우세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>정산서·판매 내역에는 계좌번호와 개인정보가 들어갈 수 있어요. 계좌번호는 가리고, 고객 이름 대신 주문번호만 남겨서 넣으세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>발주서의 합계와 정산 대조표의 차액 원인은 반드시 내가 확인하세요. 금액은 AI가 계산해도 책임은 내가 지는 부분입니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄<\/b><\/span><\/p>\n<p><br><\/p>\n<p>세 가지 영역 중 어떤 지시문부터 써 보시겠어요?<br>· ① 상세페이지 카피<br>· ② 발주서 정리<br>· ③ 정산 대조표<\/p>\n<p><br><\/p>\n<p>번호 하나 남겨 주시고, 지금 가장 손이 오래 걸리는 표가 무엇인지도 한 줄 적어 주세요.<br>많이 나온 순서대로 다음 노트에서 예시 표를 통째로 풀어 볼게요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥<\/b><\/span><\/p>\n<p><br><\/p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq<\/b><\/span><\/a><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥<\/b><\/span><\/p>\n<p><br><\/p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ<\/b><\/span><\/a><\/p>\n<p><br><\/p>", "plain": "쇼핑몰 상세페이지는 '쓰는 일'이고, 발주와 정산은 '맞춰 보는 일'이에요.\n\n둘 다 양이 많고 실수가 잦은 쇼핑몰 반복 작업이라, 초안과 대조표를 AI에게 먼저 만들게 하면 속도가 확 달라집니다.\n아래 지시문 7개는 상세페이지 카피 4개 + 발주·정산 3개로 나눠 정리했어요.\n\n그대로 복사하고 [ ] 안만 우리 상품과 자료로 바꿔 쓰세요.\n\n쇼핑몰 상세페이지·발주 자동화 전에 먼저 지킬 원칙 3가지\n\n① 없는 정보는 지어내지 않게 한다 — '없는 인증·수치·후기는 [확인 필요]로 표시'를 꼭 넣습니다.\n② 과장 표현 금지 — 최고, 유일, 100% 같은 말은 지시문에서 빼 달라고 명시합니다.\n③ 결과는 내가 검수 — 상세페이지·발주서·정산 대조표 모두 최종 확인은 내 몫입니다.\n\n① 쇼핑몰 상세페이지 7단 구성안 지시문\n\n언제: 상품 정보가 정리됐을 때 가장 먼저\n\n\"너는 쇼핑몰 상세페이지 기획자야. 아래 상품 정보로 모바일 상세페이지 7단 구성안을 만들어 줘.\n· 구성: 1) 첫 화면 후킹 문구 2) 고객 고민 공감 3) 상품 소개·핵심 포인트 3가지 4) 옵션·사이즈 표 5) 사용 방법·주의사항 6) 배송·교환·반품 안내 7) FAQ 5개\n· 상품 정보: [품명, 스펙, 크기, 소재, 인증 정보, 판매가, 옵션]\n· 없는 인증·수치·후기는 절대 지어내지 말고 '[확인 필요]'로 표시해 줘.\"\n\n② 상세페이지 후킹 문구 5안 지시문\n\n언제: 첫 화면 문구를 고를 때\n\n\"위 상세페이지 첫 화면에 쓸 후킹 문구 5안을 써 줘.\n· 15자 이내 3안, 25자 이내 2안\n· 각 안마다 어떤 고객 고민을 겨냥했는지 한 줄 설명\n· 과장 표현(최고·유일·100%)은 쓰지 말 것\n· 상품의 핵심 이점: [○○]\"\n\n③ 옵션·사이즈 표 정리 지시문\n\n언제: 옵션이 많거나 사이즈 혼동이 잦을 때\n\n\"아래 옵션 정보를 고객이 실수 없이 고를 수 있는 표로 정리해 줘.\n· 컬럼: 옵션명 / 사이즈·용량 / 실측 크기 / 추천 대상 / 재고 상태 / 추가 금액\n· 원본 데이터: [옵션 표 또는 사진 설명]\n· 선택 오류가 잦은 항목은 맨 아래 '고객이 헷갈리기 쉬운 포인트 3가지'로 따로 알려 줘.\"\n\n④ 상세페이지 초안 검수 지시문\n\n언제: 초안을 다 쓴 뒤 올리기 전\n\n\"아래 상세페이지 초안을 검수해 줘.\n· 점검 항목: ① 과장·허위 표현 또는 확인되지 않은 수치 ② 빠진 필수 안내(배송·교환·반품·주의사항) ③ 모바일에서 읽기 어려운 긴 문장 ④ 고객이 오해할 수 있는 표현\n· 표로: 위치 / 문제 / 수정 제안 / 고친 최종 문장\n· 초안: [붙여넣기]\"\n\n⑤ 거래처별 발주서 지시문\n\n언제: 매주 발주 수량을 정할 때\n\n\"아래 주문·재고 데이터를 거래처별 발주서로 정리해 줘.\n· 컬럼: 거래처 / 상품명 / 옵션 / 현재 재고 / 지난주 판매량 / 발주 수량 제안 / 단가 / 공급가액 / 부가세 / 합계 / 입고 희망일\n· 발주 수량 제안 = 지난주 판매량 × ○주 + 안전재고 ○개 − 현재 재고. 계산 근거를 함께 보여 줘.\n· 데이터: [붙여넣기]\n· 누락되거나 품절 위험이 있는 항목은 맨 위에 '오늘 꼭 확인' 목록으로 따로 모아 줘.\"\n\n⑥ 정산 대조표 지시문\n\n언제: 거래처 정산서를 받았을 때\n\n\"아래 거래처 정산서와 내 판매 내역을 대조해서 차이가 나는 항목만 표로 뽑아 줘.\n· 컬럼: 주문번호 / 상품명 / 내 판매 금액 / 거래처 청구 금액 / 차액 / 추정 원인(수수료·배송비·반품·품절·오기재 중에서)\n· 추정 원인은 단정하지 말고 '확인 필요'로 표시해 줘\n· 맨 아래에 합계가 맞는지 총액 검산도 보여 줘\n· 정산서: [붙여넣기] / 판매 내역: [붙여넣기]\"\n\n⑦ 주간 마감 체크리스트 지시문\n\n언제: 매주 월요일 오전에 반복으로 걸어 둘 때\n\n\"매주 월요일 오전 9시에 아래 5가지를 체크박스 목록으로 정리해 줘. 각 항목에 마감일을 붙여서.\n1) 지난주 발주 중 입고 확인이 안 된 건\n2) 정산 차액 미해결 건\n3) 품절 임박 상품\n4) 이번 주 발주 마감일\n5) 상세페이지 수정 요청 모아 둔 것\n· 내가 적어 둔 기록: [기록 붙여넣기]\"\n\n쇼핑몰 자동화 팁 — 반복 업무로 굳히는 방법\n\n1. 상세페이지 초안은 '상품명_상세초안_날짜'로 저장해 두고, 검수한 최종본과 나란히 비교하세요.\n2. 발주서는 매주 같은 요일 같은 시간에 반복으로 걸어 두면, 지난주 표와 단가 변화가 바로 보입니다.\n3. 정산 대조는 월 1일과 10일처럼 날짜를 정해 두고 돌리세요. 차액을 놓치지 않게 됩니다.\n4. 주간 마감 체크리스트는 월요일 오전에 자동으로 받아, 5줄만 훑고 하루 일정을 정리하는 데 쓰세요.\n\n상세페이지의 인증·원산지·KC 표시·소재·치수는 AI 초안을 그대로 쓰지 말고, 실제 확인한 값으로만 채우세요.\n\n정산서·판매 내역에는 계좌번호와 개인정보가 들어갈 수 있어요. 계좌번호는 가리고, 고객 이름 대신 주문번호만 남겨서 넣으세요.\n\n발주서의 합계와 정산 대조표의 차액 원인은 반드시 내가 확인하세요. 금액은 AI가 계산해도 책임은 내가 지는 부분입니다.\n\n💬 댓글로 한 줄\n\n세 가지 영역 중 어떤 지시문부터 써 보시겠어요?\n· ① 상세페이지 카피\n· ② 발주서 정리\n· ③ 정산 대조표\n\n번호 하나 남겨 주시고, 지금 가장 손이 오래 걸리는 표가 무엇인지도 한 줄 적어 주세요.\n많이 나온 순서대로 다음 노트에서 예시 표를 통째로 풀어 볼게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}, {"id": "picklemuse-invite", "n": "3", "cafe": "피클 · 뮤즈 카페", "cafeHost": "cafe.naver.com/picklemuse", "cafeUrl": "https://cafe.naver.com/picklemuse", "board": "AI 비서 실전 꿀팁 & 프롬프트📚", "visibility": "", "title": "피클 초대장 · 뮤즈 AI 초대 코드 주말 나눔 안내 — 신청 양식과 꼭 지킬 5가지", "tags": "#피클초대장 #뮤즈AI #뮤즈AI초대코드 #피클뮤즈 #피클앱 #ai비서피클 #피클플러스 #AI비서 #피클AI", "img": "assets/2026-12-20-pm/picklemuse-invite-2026-12-20-pm.png", "imgName": "피클뮤즈-초대장나눔안내-2026-12-20.png", "imgAlt": "3번 글 대표 카드 이미지 — 피클 초대장 · 뮤즈 AI 초대 코드 주말 나눔 안내: 신청 양식과 꼭 지킬 5가지", "html": "<p>안녕하세요, 「피클 · 뮤즈 AI 비서 연구소」 운영진입니다.<\/p>\n<p><br><\/p>\n<p>12월 셋째 주 주말(12/19~20) 동안 카페 회원분들께 피클 초대장과 뮤즈 AI 초대 코드를 순수 무료로 나눕니다. ‘피클 초대장’이나 ‘피클 뮤즈’를 찾고 계셨다면, 아래 순서대로 댓글만 남겨 주세요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>나눔 품목 한눈에<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 피클 초대장 — 피클은 초대장(초대 링크)으로 가입하는 초대제 서비스예요. 초대받은 휴대폰 번호로 인증하면 되고, 아이폰·안드로이드 모두 피클 앱을 설치해 시작해요. ‘ai비서 피클’을 처음 써 보시는 분도 어렵지 않습니다.<br>· 뮤즈 AI 초대 코드 — 뮤즈 AI는 초대 코드가 없어도 가입할 수 있어요. 코드는 가입 허가증이 아니라 보너스예요. 받으신 분은 가입 후 48시간 안에 설정 안의 초대 코드(추천 코드) 입력 칸에 넣어야 해요. 코드는 6자리 대문자·숫자 조합이고 계정당 한 번만 넣을 수 있습니다.<br>· 두 서비스 모두 무료로 시작할 수 있고, 이 카페의 초대장 나눔은 어떤 경우에도 돈을 받지 않습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>신청 양식 (댓글에 복사해서 붙여넣기)<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1) 닉네임(활동명):<br>2) 원하는 초대: 피클 초대장 / 뮤즈 AI 초대 코드 (원하는 것만 적기)<br>3) 사용 목적 한 줄: (예: 식당 예약 전화 대신 맡기기 / 인스타 이미지 만들기)<br>4) 나눔 원칙과 금전 거래 금지에 동의합니다: 예 / 아니오<\/p>\n<p><br><\/p>\n<p>※ 댓글에는 전화번호·이메일 주소·주소·생년월일 같은 개인정보를 절대 남기지 마세요. 초대 전달은 운영진이 댓글 답글로 안내드립니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>진행 순서 (주말 기준)<\/b><\/span><\/p>\n<p><br><\/p>\n<p>① 이 글에 양식대로 댓글 작성<br>② 운영진 확인 후 순서대로 댓글 답글 안내<br>③ 본인 명의로 기한 안에 가입 완료<br>④ 가입 후기·첫 부탁 결과를 카페에 남겨 주기<\/p>\n<p><br><\/p>\n<p>· 주말에는 운영진이 확인하는 대로 순차 전달해요. 댓글이 많아도 한 분당 한 번만 남겨 주세요.<br>· 초대 링크는 인원이 정해져 있어 조기 마감될 수 있어요. '초대 링크가 마감됐어요' 안내가 나오면 보낸 분에게 새 링크를 부탁하시면 됩니다.<br>· 초대장을 받았는데 가입이 안 되면 앱을 최신 버전으로 업데이트하고, 초대받은 번호 그대로 인증했는지 확인해 주세요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>꼭 지킬 5가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 순수 무료 나눔만 — 초대장·초대 코드를 사고파는 거래, 돈이나 상품권을 받고 넘기는 일은 금지예요.<br>2. 계정 양도·공유·대리 가입 금지 — 초대장은 본인 명의 가입에만 쓰세요. 비밀번호를 주고받지 마세요.<br>3. 인증번호를 알려 달라는 요청은 사기예요 — 문자로 받은 인증번호·비밀번호는 누가 물어도 알려 주지 마세요.<br>4. 한 분당 한 번만 신청 — 댓글을 여러 번 남기면 순서가 밀릴 수 있어요.<br>5. 이름이 비슷한 다른 서비스 주의 — 검색어 '피클플러스'로 많이 나오는 공동구독 플랫폼은 피클 AI와 이름만 비슷한 별개 서비스예요. 이 카페는 그곳과 아무런 제휴가 없고, 초대장을 유료로 팔지 않습니다.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>초대 받은 분께 드리는 첫 부탁 예시<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· <span style=\"color:#0078cb;\"><b>\"매일 아침 8시에 오늘 일정과 꼭 봐야 할 메일 3개만 표로 정리해 줘.\"<\/b><\/span><br>· <span style=\"color:#0078cb;\"><b>\"이번 주 도착 예정인 택배만 골라서 알려 줘.\"<\/b><\/span><br>· <span style=\"color:#0078cb;\"><b>\"동네 식당 후보 3곳을 찾아서 영업시간·주차·예약 가능 여부를 표로 비교해 줘.\"<\/b><\/span><br>· <span style=\"color:#0078cb;\"><b>\"이번 달 지출을 그래프로 보여 주는 가계부 미니앱을 만들어 줘.\"<\/b><\/span><br>· 뮤즈 AI는 \"9:16 세로 10초 영상. 아침 햇살 드는 창가에서 고양이가 기지개를 켠다…\"처럼 장면을 문장으로 적어 보세요.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>초대 혜택과 가입 조건은 서비스 사정에 따라 달라질 수 있어요. 신청 전 앱 안내 화면의 최신 내용을 확인해 주시고, 초대장은 댓글 답글로만 전달합니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p>이번 주말 초대장을 받으면 가장 먼저 어떤 일을 맡겨 보고 싶으세요? 댓글로 한 줄만 남겨 주시면 순서대로 안내드릴게요!<\/p>\n<p><br><\/p>", "plain": "안녕하세요, 「피클 · 뮤즈 AI 비서 연구소」 운영진입니다.\n\n12월 셋째 주 주말(12/19~20) 동안 카페 회원분들께 피클 초대장과 뮤즈 AI 초대 코드를 순수 무료로 나눕니다. ‘피클 초대장’이나 ‘피클 뮤즈’를 찾고 계셨다면, 아래 순서대로 댓글만 남겨 주세요.\n\n나눔 품목 한눈에\n\n· 피클 초대장 — 피클은 초대장(초대 링크)으로 가입하는 초대제 서비스예요. 초대받은 휴대폰 번호로 인증하면 되고, 아이폰·안드로이드 모두 피클 앱을 설치해 시작해요. ‘ai비서 피클’을 처음 써 보시는 분도 어렵지 않습니다.\n· 뮤즈 AI 초대 코드 — 뮤즈 AI는 초대 코드가 없어도 가입할 수 있어요. 코드는 가입 허가증이 아니라 보너스예요. 받으신 분은 가입 후 48시간 안에 설정 안의 초대 코드(추천 코드) 입력 칸에 넣어야 해요. 코드는 6자리 대문자·숫자 조합이고 계정당 한 번만 넣을 수 있습니다.\n· 두 서비스 모두 무료로 시작할 수 있고, 이 카페의 초대장 나눔은 어떤 경우에도 돈을 받지 않습니다.\n\n신청 양식 (댓글에 복사해서 붙여넣기)\n\n1) 닉네임(활동명):\n2) 원하는 초대: 피클 초대장 / 뮤즈 AI 초대 코드 (원하는 것만 적기)\n3) 사용 목적 한 줄: (예: 식당 예약 전화 대신 맡기기 / 인스타 이미지 만들기)\n4) 나눔 원칙과 금전 거래 금지에 동의합니다: 예 / 아니오\n\n※ 댓글에는 전화번호·이메일 주소·주소·생년월일 같은 개인정보를 절대 남기지 마세요. 초대 전달은 운영진이 댓글 답글로 안내드립니다.\n\n진행 순서 (주말 기준)\n\n① 이 글에 양식대로 댓글 작성\n② 운영진 확인 후 순서대로 댓글 답글 안내\n③ 본인 명의로 기한 안에 가입 완료\n④ 가입 후기·첫 부탁 결과를 카페에 남겨 주기\n\n· 주말에는 운영진이 확인하는 대로 순차 전달해요. 댓글이 많아도 한 분당 한 번만 남겨 주세요.\n· 초대 링크는 인원이 정해져 있어 조기 마감될 수 있어요. '초대 링크가 마감됐어요' 안내가 나오면 보낸 분에게 새 링크를 부탁하시면 됩니다.\n· 초대장을 받았는데 가입이 안 되면 앱을 최신 버전으로 업데이트하고, 초대받은 번호 그대로 인증했는지 확인해 주세요.\n\n꼭 지킬 5가지\n\n1. 순수 무료 나눔만 — 초대장·초대 코드를 사고파는 거래, 돈이나 상품권을 받고 넘기는 일은 금지예요.\n2. 계정 양도·공유·대리 가입 금지 — 초대장은 본인 명의 가입에만 쓰세요. 비밀번호를 주고받지 마세요.\n3. 인증번호를 알려 달라는 요청은 사기예요 — 문자로 받은 인증번호·비밀번호는 누가 물어도 알려 주지 마세요.\n4. 한 분당 한 번만 신청 — 댓글을 여러 번 남기면 순서가 밀릴 수 있어요.\n5. 이름이 비슷한 다른 서비스 주의 — 검색어 '피클플러스'로 많이 나오는 공동구독 플랫폼은 피클 AI와 이름만 비슷한 별개 서비스예요. 이 카페는 그곳과 아무런 제휴가 없고, 초대장을 유료로 팔지 않습니다.\n\n초대 받은 분께 드리는 첫 부탁 예시\n\n· \"매일 아침 8시에 오늘 일정과 꼭 봐야 할 메일 3개만 표로 정리해 줘.\"\n· \"이번 주 도착 예정인 택배만 골라서 알려 줘.\"\n· \"동네 식당 후보 3곳을 찾아서 영업시간·주차·예약 가능 여부를 표로 비교해 줘.\"\n· \"이번 달 지출을 그래프로 보여 주는 가계부 미니앱을 만들어 줘.\"\n· 뮤즈 AI는 \"9:16 세로 10초 영상. 아침 햇살 드는 창가에서 고양이가 기지개를 켠다…\"처럼 장면을 문장으로 적어 보세요.\n\n초대 혜택과 가입 조건은 서비스 사정에 따라 달라질 수 있어요. 신청 전 앱 안내 화면의 최신 내용을 확인해 주시고, 초대장은 댓글 답글로만 전달합니다.\n\n이번 주말 초대장을 받으면 가장 먼저 어떤 일을 맡겨 보고 싶으세요? 댓글로 한 줄만 남겨 주시면 순서대로 안내드릴게요!"}, {"id": "picklemuse-blocked", "n": "4", "cafe": "피클 · 뮤즈 카페", "cafeHost": "cafe.naver.com/picklemuse", "cafeUrl": "https://cafe.naver.com/picklemuse", "board": "AI 비서 실전 꿀팁 & 프롬프트📚", "visibility": "", "title": "피클 AI가 막힌 곳 총정리 — 네이버·쿠팡·코레일·무신사·통신사 제한과 현실적인 대처법", "tags": "#피클AI #피클접근제한 #네이버 #쿠팡 #코레일 #피클AIPC #피클AI사용법 #AI비서 #피클에이전트 #피클앱", "img": "assets/2026-12-20-pm/picklemuse-blocked-2026-12-20-pm.png", "imgName": "피클뮤즈-접근제한총정리-2026-12-20.png", "imgAlt": "4번 글 대표 카드 이미지 — 피클 AI가 막힌 곳 총정리: 네이버·쿠팡·코레일·무신사·통신사 제한과 대처법", "html": "<p>피클 AI를 쓰다가 \"여기서는 왜 안 되지?\" 하고 막히는 순간이 있어요. 2026년 11~12월 공개 보도로 확인된 주요 플랫폼의 접근 제한 현황과, 그때마다 어떻게 대처하면 되는지 정리했습니다. '피클 에이전트'가 어디까지 일을 처리하는지 기대했다가 실망하지 않도록, 미리 알아 두면 좋은 내용만 모았어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>왜 막혔나 — 한 줄 배경<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 피클은 내 계정으로 로그인해 사람처럼 브라우저를 움직이고, 웹으로 안 되는 곳은 전화를 걸어 일을 처리해요.<br>· 그런데 국내 주요 플랫폼과 통신사들은 본인 확인이 어렵고, 사고가 났을 때 책임 소재가 불분명하며, AI의 법적 대리인 지위가 모호하다는 등의 이유를 들어 외부 AI의 접근·대리 업무를 제한하기 시작했어요.<br>· 피클은 이 문제를 풀기 위해 \"이용자 요청을 받은 AI 비서\"와 \"무단 자동화 프로그램\"을 구분하는 온라인 신원 증명 방안을 준비 중이라고 밝혔어요. (12월 4일 정부 간담회 이후)<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>어디가 막혔나 — 공개 보도로 확인된 현황<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 네이버 — 12월 2일 밤부터 피클을 통한 계정 로그인 연동을 차단했어요.<br>· 쿠팡 — 12월 4일부터 사전 서면 승인을 받았거나 회사가 허용한 방식으로 접속하는 외부 AI만 접근을 허용해요.<br>· 코레일 — 피클 등 자동화 프로그램의 승차권 예매 접근을 제한했어요. 열차표 예매를 부탁받은 피클이 접속 제한을 이유로 \"코레일톡에서 직접 예매해 달라\"고 안내한 사례가 보도됐어요.<br>· 무신사 — 메타 뮤즈·오픈AI 닷츠 등과 제휴한 반면, 피클의 로그인과 대리 후기 작성은 제한한 것으로 전해졌어요.<br>· 통신 3사(SK텔레콤·KT·LG유플러스)와 국민건강보험공단·고용노동부 고객센터 — 외부 AI가 건 전화 상담을 제한하거나 안내 후 종료하는 지침을 두고 있어요.<br>· 그 밖에 일부 예매·금융·공공 사이트는 보안 가상 키보드나 본인 인증 단계에서 사람이 직접 개입해야 해요.<br>· <span style=\"color:#e53935;\"><b>이 제약은 '피클 앱'이 아니라 플랫폼 쪽에서 정한 정책이라, '피클 ai pc' 버전으로 넓은 화면에서 써도 그대로예요. 피클 이용약관 제4조에도 \"특정 서비스에서 피클을 쓰는 것이 허용되는지 확인할 책임은 이용자에게 있다\"고 적혀 있어요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>그래서 어떻게 대처할까 — 6가지<\/b><\/span><\/p>\n<p><br><\/p>\n<p>1. 안 되는 일은 '전화 대신'으로 방향 바꾸기 — 웹 로그인이 막힌 예약·문의는 전화로 물어보는 방식이 열려 있어요. 다만 상담원이 AI 통화는 어렵다고 안내하는 곳도 있어요.<br>2. 직접 로그인하기 — 피클이 요청하는 로그인·결제 화면에서 내가 직접 비밀번호를 넣으면 이어서 처리되는 일이 있어요. 비밀번호는 채팅창이 아니라 로그인 화면에만 입력하세요.<br>3. '웹에서만' '전화하지 말고'처럼 방법을 지정하기 — 원치 않는 통화를 줄이고, 실패 원인을 빨리 알 수 있어요.<br>4. 가능한 일부터 맡기기 — 메일·캘린더 정리, 일정·마감 정리, 파일 요약, 전화 가능 여부 문의, 미니앱 만들기처럼 막힘 없는 영역부터 쓰면 체감 만족이 높아요.<br>5. 결과는 원본 사이트에서 한 번 더 확인하기 — 좌석·잔여석·요금처럼 변하는 정보는 피클이 보여 준 결과와 원본이 조금 다를 수 있다는 사용 후기도 있으니 원본에서 확인하세요.<br>6. 공식 안내·공지 확인하기 — 접근 제한은 계속 바뀌어요. 피클과 플랫폼이 공식 연동을 넓히면 다시 가능해질 수 있어요. 박채근 피클 대표도 공식 연동이 이용자와 플랫폼 모두에게 가장 안전한 방식이라는 뜻을 밝혔어요.<\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>기대와 현실 — 이렇게 받아들이면 편해요<\/b><\/span><\/p>\n<p><br><\/p>\n<p>· 피클은 만능 자동화가 아니라 \"되는 곳은 빠르게, 막힌 곳은 다른 길로\" 돌아가는 비서예요.<br>· <span style=\"color:#0078cb;\"><b>막혔다고 실패로 끝내지 말고 \"그럼 전화로 물어봐 줘\", \"그럼 웹에서만 찾아 줘\"처럼 대안을 붙여 주세요. 피클은 대안 경로를 찾아 결과를 가져오는 데 강해요.<\/b><\/span><br>· '피클 ai 사용법'의 핵심 중 하나도 여기 있어요. 모든 사이트를 자동으로 뚫는 게 아니라, 가능한 경로를 골라 부탁하는 거예요.<\/p>\n<p><br><\/p>\n<p><span style=\"color:#e53935;\"><b>주의: 플랫폼 접근을 우회하는 프로그램·매크로·대리 로그인 서비스는 이용약관 위반이나 계정 정지로 이어질 수 있어요. 꼭 정식 경로(직접 로그인·공식 앱)를 쓰세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p>피클로 일을 맡기려다 막혀 본 경험이 있으신가요? 어떤 사이트에서 어떤 대안으로 해결했는지 댓글로 공유해 주세요!<\/p>\n<p><br><\/p>", "plain": "피클 AI를 쓰다가 \"여기서는 왜 안 되지?\" 하고 막히는 순간이 있어요. 2026년 11~12월 공개 보도로 확인된 주요 플랫폼의 접근 제한 현황과, 그때마다 어떻게 대처하면 되는지 정리했습니다. '피클 에이전트'가 어디까지 일을 처리하는지 기대했다가 실망하지 않도록, 미리 알아 두면 좋은 내용만 모았어요.\n\n왜 막혔나 — 한 줄 배경\n\n· 피클은 내 계정으로 로그인해 사람처럼 브라우저를 움직이고, 웹으로 안 되는 곳은 전화를 걸어 일을 처리해요.\n· 그런데 국내 주요 플랫폼과 통신사들은 본인 확인이 어렵고, 사고가 났을 때 책임 소재가 불분명하며, AI의 법적 대리인 지위가 모호하다는 등의 이유를 들어 외부 AI의 접근·대리 업무를 제한하기 시작했어요.\n· 피클은 이 문제를 풀기 위해 \"이용자 요청을 받은 AI 비서\"와 \"무단 자동화 프로그램\"을 구분하는 온라인 신원 증명 방안을 준비 중이라고 밝혔어요. (12월 4일 정부 간담회 이후)\n\n어디가 막혔나 — 공개 보도로 확인된 현황\n\n· 네이버 — 12월 2일 밤부터 피클을 통한 계정 로그인 연동을 차단했어요.\n· 쿠팡 — 12월 4일부터 사전 서면 승인을 받았거나 회사가 허용한 방식으로 접속하는 외부 AI만 접근을 허용해요.\n· 코레일 — 피클 등 자동화 프로그램의 승차권 예매 접근을 제한했어요. 열차표 예매를 부탁받은 피클이 접속 제한을 이유로 \"코레일톡에서 직접 예매해 달라\"고 안내한 사례가 보도됐어요.\n· 무신사 — 메타 뮤즈·오픈AI 닷츠 등과 제휴한 반면, 피클의 로그인과 대리 후기 작성은 제한한 것으로 전해졌어요.\n· 통신 3사(SK텔레콤·KT·LG유플러스)와 국민건강보험공단·고용노동부 고객센터 — 외부 AI가 건 전화 상담을 제한하거나 안내 후 종료하는 지침을 두고 있어요.\n· 그 밖에 일부 예매·금융·공공 사이트는 보안 가상 키보드나 본인 인증 단계에서 사람이 직접 개입해야 해요.\n· 이 제약은 '피클 앱'이 아니라 플랫폼 쪽에서 정한 정책이라, '피클 ai pc' 버전으로 넓은 화면에서 써도 그대로예요. 피클 이용약관 제4조에도 \"특정 서비스에서 피클을 쓰는 것이 허용되는지 확인할 책임은 이용자에게 있다\"고 적혀 있어요.\n\n그래서 어떻게 대처할까 — 6가지\n\n1. 안 되는 일은 '전화 대신'으로 방향 바꾸기 — 웹 로그인이 막힌 예약·문의는 전화로 물어보는 방식이 열려 있어요. 다만 상담원이 AI 통화는 어렵다고 안내하는 곳도 있어요.\n2. 직접 로그인하기 — 피클이 요청하는 로그인·결제 화면에서 내가 직접 비밀번호를 넣으면 이어서 처리되는 일이 있어요. 비밀번호는 채팅창이 아니라 로그인 화면에만 입력하세요.\n3. '웹에서만' '전화하지 말고'처럼 방법을 지정하기 — 원치 않는 통화를 줄이고, 실패 원인을 빨리 알 수 있어요.\n4. 가능한 일부터 맡기기 — 메일·캘린더 정리, 일정·마감 정리, 파일 요약, 전화 가능 여부 문의, 미니앱 만들기처럼 막힘 없는 영역부터 쓰면 체감 만족이 높아요.\n5. 결과는 원본 사이트에서 한 번 더 확인하기 — 좌석·잔여석·요금처럼 변하는 정보는 피클이 보여 준 결과와 원본이 조금 다를 수 있다는 사용 후기도 있으니 원본에서 확인하세요.\n6. 공식 안내·공지 확인하기 — 접근 제한은 계속 바뀌어요. 피클과 플랫폼이 공식 연동을 넓히면 다시 가능해질 수 있어요. 박채근 피클 대표도 공식 연동이 이용자와 플랫폼 모두에게 가장 안전한 방식이라는 뜻을 밝혔어요.\n\n기대와 현실 — 이렇게 받아들이면 편해요\n\n· 피클은 만능 자동화가 아니라 \"되는 곳은 빠르게, 막힌 곳은 다른 길로\" 돌아가는 비서예요.\n· 막혔다고 실패로 끝내지 말고 \"그럼 전화로 물어봐 줘\", \"그럼 웹에서만 찾아 줘\"처럼 대안을 붙여 주세요. 피클은 대안 경로를 찾아 결과를 가져오는 데 강해요.\n· '피클 ai 사용법'의 핵심 중 하나도 여기 있어요. 모든 사이트를 자동으로 뚫는 게 아니라, 가능한 경로를 골라 부탁하는 거예요.\n\n주의: 플랫폼 접근을 우회하는 프로그램·매크로·대리 로그인 서비스는 이용약관 위반이나 계정 정지로 이어질 수 있어요. 꼭 정식 경로(직접 로그인·공식 앱)를 쓰세요.\n\n피클로 일을 맡기려다 막혀 본 경험이 있으신가요? 어떤 사이트에서 어떤 대안으로 해결했는지 댓글로 공유해 주세요!"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveImage(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'image.png';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        // fetch가 막히면 download 속성이 붙은 링크의 기본 다운로드로 폴백
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 미리보기를 눌러 원본을 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveImage(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
