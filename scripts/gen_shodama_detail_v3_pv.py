@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """쇼다마 상세페이지 v3(17장) 모바일 확인·저장 페이지 생성 → dashboards/kong-office/pv/shodama-detail-v3.html"""
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -11,6 +12,21 @@ REPO = ROOT / "dashboards" / "kong-office"
 PV = REPO / "pv"
 ASSET_REL = "assets/2026-12-20/shodama-detail-v3"
 ASSET_DIR = PV / ASSET_REL
+
+
+def cache_bust(p: Path) -> str:
+    """파일 내용 해시(md5 앞 8자) 기반 캐시버스터 — 파일이 바뀔 때만 URL이 달라진다."""
+    return hashlib.md5(p.read_bytes()).hexdigest()[:8]
+
+
+def asset_url(rel: str, p: Path) -> str:
+    return f"{rel}?v={cache_bust(p)}"
+
+
+PREVIEW_NAME = "00-전체-미리보기.jpg"
+PREVIEW_URL = asset_url(f"{ASSET_REL}/{PREVIEW_NAME}", ASSET_DIR / PREVIEW_NAME)
+TEXT_NAME = "카페-복붙용-텍스트.txt"
+TEXT_URL = asset_url(f"{ASSET_REL}/{TEXT_NAME}", ASSET_DIR / TEXT_NAME)
 
 PAGES = [
     ("01-히어로.png", "히어로", "2027 NEW · AI 자동화 1기 모집 · 얼리버드 12월 25일(금) 마감 · 1월 4개 반 일정"),
@@ -43,7 +59,7 @@ cards = []
 for i, (fname, label, desc) in enumerate(PAGES, 1):
     p = ASSET_DIR / fname
     w, h = Image.open(p).size
-    rel = f"{ASSET_REL}/{fname}"
+    url = asset_url(f"{ASSET_REL}/{fname}", p)
     alt = html.escape(f"{i:02d} {label}")
     cards.append(f"""
   <section class="shotcard" id="p{i:02d}">
@@ -52,12 +68,12 @@ for i, (fname, label, desc) in enumerate(PAGES, 1):
       <div class="cardttl"><h2>{html.escape(label)}</h2><p>{html.escape(desc)}</p></div>
       <span class="dim">{w}×{h}</span>
     </div>
-    <a class="pic" href="{rel}" target="_blank" rel="noopener" aria-label="{alt} 원본 보기">
-      <img src="{rel}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{alt}">
+    <a class="pic" href="{url}" target="_blank" rel="noopener" aria-label="{alt} 원본 보기">
+      <img src="{url}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{alt}">
     </a>
     <div class="cardbtns">
-      <a class="btn btn-save" href="{rel}" download="{html.escape(fname)}" data-save-img data-order="{i}">💾 이 이미지 저장</a>
-      <a class="btn" href="{rel}" target="_blank" rel="noopener">🔍 원본 보기</a>
+      <a class="btn btn-save" href="{url}" download="{html.escape(fname)}" data-save-img data-order="{i}">💾 이 이미지 저장</a>
+      <a class="btn" href="{url}" target="_blank" rel="noopener">🔍 원본 보기</a>
     </div>
   </section>""")
 
@@ -172,7 +188,7 @@ page = f"""<!doctype html>
       </div>
       <div class="herobtns">
         <button class="btn btn-primary" type="button" id="batchAll">⬇️ 17장 전체 순서대로 저장</button>
-        <a class="btn" href="{ASSET_REL}/00-전체-미리보기.jpg" download="00-전체-미리보기.jpg" data-save-img>🖼️ 전체 미리보기 저장</a>
+        <a class="btn" href="{PREVIEW_URL}" download="{PREVIEW_NAME}" data-save-img>🖼️ 전체 미리보기 저장</a>
       </div>
       <p class="hint">전체 저장은 한 장씩 차례로 내려받아요. 브라우저가 ‘여러 파일 다운로드 허용’을 물으면 <b>허용</b>을 눌러 주세요.</p>
     </header>
@@ -188,7 +204,7 @@ page = f"""<!doctype html>
       <div class="cardbtns">
         <button class="btn btn-primary" type="button" data-copy="title">📋 제목(안) 복사</button>
         <button class="btn btn-primary" type="button" data-copy="body">✨ 본문 복사</button>
-        <a class="btn" href="{ASSET_REL}/카페-복붙용-텍스트.txt" target="_blank" rel="noopener">📄 텍스트 파일 열기</a>
+        <a class="btn" href="{TEXT_URL}" target="_blank" rel="noopener">📄 텍스트 파일 열기</a>
       </div>
       <details>
         <summary>제목(안)·본문 미리보기 펼치기</summary>
