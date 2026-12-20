@@ -9,12 +9,16 @@
 
 원본 md의 [소제목]/[강조]/[핵심] 표시를 문단별 서식으로 옮긴다.
   H -> <span style="font-size:24px;color:#0078cb;"><b>…</b></span>
-  P -> <span style="color:#0078cb;"><b>…</b></span>
-  R -> <span style="color:#e53935;"><b>…</b></span>
-  B -> 일반 문단 (줄 안에 [강조]/[핵심] 마커가 있으면 그 뒤 문장에 인라인 서식)
-  FH-> 쇼다마 필수 하단 템플릿 제목: 24px 굵게 빨강 #d90429 (근이님 2026-12-19 캡처 확정)
-  FL-> 쇼다마 필수 하단 템플릿 링크 블록(보라 vo.la)
+  P -> <span style="font-size:19px;color:#0078cb;"><b>…</b></span>
+  R -> <span style="font-size:19px;color:#e53935;"><b>…</b></span>
+  B -> 일반 문단 <span style="font-size:19px;">…</span>
+       (줄 안에 [강조]/[핵심] 마커가 있으면 그 뒤 문장도 19px + 색 + 굵게 인라인 서식)
+  FH-> 쇼다마 필수 하단 템플릿 제목: 24px 굵게 빨강 #e53935
+  FL-> 쇼다마 필수 하단 템플릿 링크 블록(보라 vo.la, 20px)
 문단 사이(그리고 마지막 문단 뒤)에는 <p><br></p> 빈 줄 1줄.
+
+글자 크기(2026-12-20 근이님 확정 — 40·50대 모바일 가독성): 본문·목록·인라인 강조/핵심 19px,
+소제목 24px. 기존 소제목과 같은 인라인 span font-size 방식(네이버 카페 에디터 붙여넣기 호환).
 """
 import html
 import json
@@ -31,6 +35,9 @@ PICKLE_MD = ROOT / "memory/clones/1894b4c8-4hokongi3/pickle/2026-12-16-1447/rece
 
 TAG_RE = re.compile(r"^\[(소제목|강조|핵심): [^\]]+\]\s?")
 INLINE_RE = re.compile(r"\[(강조|핵심): [^\]]+\]\s?")
+
+BODY_PX = 19   # 일반 본문·목록·인라인 강조/핵심
+HEAD_PX = 24   # 소제목(파랑) · 쇼다마 하단 템플릿 제목(빨강)
 
 # 쇼다마 필수 하단 템플릿 (2026-12-19 확정 — 공개·수강생 게시판 구분 없이 모든 쇼다마 글 맨 아래)
 FOOTER_BLOCKS = [
@@ -68,17 +75,20 @@ def apply_edits(text: str, edits: list[tuple[str, str]], label: str) -> str:
 
 
 def inline_b_line(line: str) -> str:
-    """일반 문단의 한 줄 — [강조]/[핵심] 인라인 마커 뒤 문장에 서식."""
+    """일반 문단의 한 줄 — 줄 전체를 19px span으로 감싸고,
+    [강조]/[핵심] 인라인 마커 뒤 문장은 19px + 색 + 굵게."""
     m = INLINE_RE.search(line)
     if not m:
         assert "[" + "강조:" not in line and "[" + "핵심:" not in line, f"남은 태그: {line[:80]}"
-        return html.escape(line, quote=False)
+        return f'<span style="font-size:{BODY_PX}px;">{html.escape(line, quote=False)}</span>'
     before = line[:m.start()]
     after = line[m.end():]
     color = "#0078cb" if m.group(1) == "강조" else "#e53935"
     assert not INLINE_RE.search(after), f"인라인 마커가 한 줄에 2개: {line[:80]}"
-    return (html.escape(before, quote=False)
-            + f'<span style="color:{color};"><b>{html.escape(after, quote=False)}</b></span>')
+    before_html = (f'<span style="font-size:{BODY_PX}px;">{html.escape(before, quote=False)}</span>'
+                   if before else "")
+    return (before_html
+            + f'<span style="font-size:{BODY_PX}px;color:{color};"><b>{html.escape(after, quote=False)}</b></span>')
 
 
 def group_blocks(body_lines: list[str]) -> list[list[str]]:
@@ -133,11 +143,11 @@ def build_blocks(body: list[str], edits: list[tuple[str, str]], label: str) -> l
 def inline_html(style: str, line: str, is_block: bool) -> str:
     e = html.escape(line, quote=False)
     if style == "H":
-        return f'<span style="font-size:24px;color:#0078cb;"><b>{e}</b></span>'
+        return f'<span style="font-size:{HEAD_PX}px;color:#0078cb;"><b>{e}</b></span>'
     if style == "P":
-        return f'<span style="color:#0078cb;"><b>{e}</b></span>'
+        return f'<span style="font-size:{BODY_PX}px;color:#0078cb;"><b>{e}</b></span>'
     if style == "R":
-        return f'<span style="color:#e53935;"><b>{e}</b></span>'
+        return f'<span style="font-size:{BODY_PX}px;color:#e53935;"><b>{e}</b></span>'
     return inline_b_line(line)
 
 
@@ -145,7 +155,7 @@ def block_html(b: dict) -> str:
     t = b["t"]
     if t == "FH":
         e = html.escape(b["text"], quote=False)
-        return f'<p><span style="font-size:24px;color:#d90429;"><b>{e}</b></span></p>'
+        return f'<p><span style="font-size:{HEAD_PX}px;color:#e53935;"><b>{e}</b></span></p>'
     if t == "FL":
         u = html.escape(b["url"], quote=True)
         return (f'<p><a href="{u}" target="_blank" rel="noopener" '
@@ -155,7 +165,7 @@ def block_html(b: dict) -> str:
     if t in ("P", "R"):
         color = "#0078cb" if t == "P" else "#e53935"
         joined = "<br>".join(html.escape(line, quote=False) for line in b["lines"])
-        inner = f'<span style="color:{color};"><b>{joined}</b></span>'
+        inner = f'<span style="font-size:{BODY_PX}px;color:{color};"><b>{joined}</b></span>'
     elif t == "H":
         inner = inline_html("H", b["lines"][0], True)
     else:
@@ -318,8 +328,19 @@ def main() -> int:
         assert "[소제목" not in h and "[강조" not in h and "[핵심" not in h, f"{art['id']} 태그 잔존"
         assert "&lt;" not in art["plain"] and "&gt;" not in art["plain"]
         assert "[소제목" not in art["plain"] and "[강조" not in art["plain"] and "[핵심" not in art["plain"]
+        # 모든 본문 문단(빈 줄 제외)에 글자 크기가 명시됐는지 검사 — 빠진 문단 0개
+        ps = re.findall(r"<p>(.*?)</p>", h, re.S)
+        blanks = [p for p in ps if p.strip() == "<br>"]
+        nonempty = [p for p in ps if p.strip() and p.strip() != "<br>"]
+        assert len(nonempty) == len(art["blocks"]), f"{art['id']} 문단 수 불일치"
+        missing = [p for p in nonempty if "font-size:" not in p]
+        assert not missing, f"{art['id']} 글자 크기 누락 문단: {missing[:1]}"
+        assert all(("font-size:19px" in p) or ("font-size:24px" in p) or ("font-size:20px" in p)
+                   for p in nonempty), f"{art['id']} 허용 밖 글자 크기"
+        if not art["footer"]:
+            assert "font-size:20px" not in h, f"{art['id']} 링크 블록 외 20px"
 
-    footer_hint = (' · 맨 아래 <strong style="color:#d90429">모집 제목 24px 빨강(#d90429)</strong>'
+    footer_hint = (' · 맨 아래 <strong style="color:#e53935">모집 제목 24px 빨강(#e53935)</strong>'
                    ' + <strong style="color:#1d4ed8">보라 링크 블록 2개</strong>')
     cards = []
     for art in articles:
@@ -359,7 +380,7 @@ def main() -> int:
         <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
       </div>
     </div>
-    <p class="hint">본문 버튼을 누르면 <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄{hint_extra}이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">강조 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄{hint_extra}이 그대로 담겨요. 카페 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하세요.</p>
 
     <div class="tags-row">
       <span class="tags-label">🔎 참고 키워드</span>
@@ -390,10 +411,11 @@ def main() -> int:
     for art in articles:
         h = art["html"]
         print(f"[{art['id']}] blocks={len(art['blocks'])} "
-              f"H={h.count('font-size:24px;color:#0078cb;')} "
-              f"P={h.count('color:#0078cb;') - h.count('font-size:24px;color:#0078cb;') - h.count('color:#1d4ed8;')} "
-              f"R={h.count('color:#e53935;')} "
-              f"FH={h.count('font-size:24px;color:#d90429;')} FL={h.count('color:#1d4ed8;')}")
+              f"H24={h.count('font-size:24px;color:#0078cb;')} "
+              f"BODY19_spans={h.count('font-size:19px;')} "
+              f"강조파랑={h.count('font-size:19px;color:#0078cb;')} "
+              f"핵심빨강={h.count('font-size:19px;color:#e53935;')} "
+              f"FH24={h.count('font-size:24px;color:#e53935;')} FL={h.count('color:#1d4ed8;')}")
         print(f"   title={art['title']}")
         print(f"   paragraphs(p)={h.count('<p>')} blanks={h.count('<p><br></p>')}")
     print("wrote", OUT, OUT.stat().st_size, "bytes")
