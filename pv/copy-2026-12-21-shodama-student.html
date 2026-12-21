@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 21일(월) 19:30 쇼다마 AI 수강생 게시판 글 [수강생 노트 ④] 마케팅·콘텐츠 편 — 제목·본문 서식째·대표 이미지·기초 실전 자료 PDF를 PC에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 21일 (월) 19:30 쇼다마 수강생 게시판 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+
+  .file-badge {
+    flex: 0 0 auto; width: 132px; max-width: 100%; aspect-ratio: 1 / 1.18;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 12px; background: #fff1f1; border: 1px solid #fecaca; color: #b91c1c;
+  }
+  .file-badge b { font-size: 34px; font-weight: 900; letter-spacing: 0.02em; line-height: 1; }
+  .file-badge span { font-size: 11.5px; font-weight: 700; color: #9f1239; }
+  .btn-pdf { background: #fef2f2; border-color: #fecaca; color: #b91c1c; box-shadow: 0 6px 16px -12px rgba(185, 28, 28, .75); }
+  .btn-pdf:hover { border-color: #b91c1c; color: #b91c1c; }
+  .btn-pdf.done, .btn-pdf.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 21일 (월) 19:30</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 21일 (월) 19:30 · 쇼다마 수강생 게시판 · PC용</span></h1>
+      <p class="sub">오늘 19:30 회차에 올릴 쇼다마 AI 수강생 게시판 글 1편이에요. 버튼 한 번으로 제목·본문(서식 그대로 · 본문 19px, 소제목 24px)을 복사하고, 대표 이미지와 기초 실전 자료 PDF도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 <b>AI 자동화 실전 노트🅰️</b>로 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px 파랑, 지시문 파랑·강조, 주의 빨강, 빈 줄까지 그대로. 맨 아래 모집 링크 블록까지 함께)</li>
+          <li><b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li><b>📁 첨부파일(PDF) 다운로드</b> → 기초 실전 자료 PDF(2쪽)를 받아서 카페 글쓰기에서 <b>파일 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없으니 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+  <section class="art" id="art-shodama-student-1221" aria-labelledby="ttl-shodama-student-1221">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 자동화 실전 노트🅰️</strong> · <span class="vis">수강생 전용 · 멤버공개 · 19:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student-1221">[수강생 노트 ④] 쇼핑몰자동화 마케팅·콘텐츠 편 — 쇼다마 이맛쇼가 AI비서 피클로 시즌 캘린더·숏폼 대본·블로그 글 쓰는 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student-1221">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student-1221">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-21-shodama-student/cover.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-21-shodama-student/cover.png" alt="대표 카드 이미지 — 수강생 노트 ④ 마케팅·콘텐츠: 시즌 캘린더·숏폼 대본·블로그 글, 그대로 복사하는 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">cover.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-21-shodama-student/cover.png" download="쇼다마-수강생노트-마케팅콘텐츠-대표-2026-12-21.png" data-save-img="shodama-student-1221">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <div class="cover-row attach-row">
+      <div class="file-badge" aria-hidden="true"><b>PDF</b><span>2쪽 · A4</span></div>
+      <div class="cover-info">
+        <p class="cover-label">📁 기초 실전 자료 · PDF · 2쪽</p>
+        <p class="cover-name">마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf</p>
+        <a class="btn btn-pdf btn-big" href="assets/2026-12-21-shodama-student/%EB%A7%88%EC%BC%80%ED%8C%85-%EC%BD%98%ED%85%90%EC%B8%A0-AI-%EC%A7%80%EC%8B%9C%EB%AC%B8-%EC%8B%A4%EC%A0%84-%EC%9B%8C%ED%81%AC%EC%8B%9C%ED%8A%B8.pdf" download="마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf" data-save-file="shodama-student-1221">📁 첨부파일(PDF) 다운로드</a>
+        <p class="cover-note">버튼을 누르면 PDF 파일이 바로 저장돼요. 카페 글쓰기에서 파일 첨부로 올려 주세요. · 지시문 7개 한눈에 보기 + 내 상품 정보·콘텐츠 캘린더 워크시트 + 그대로 복사하는 지시문 3개</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">지시문 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#d90429">모집 제목 24px 빨강(#d90429)</strong> + <strong style="color:#1d4ed8">링크 2개</strong>까지 서식째 복사돼요. 태그 입력 칸이 없으니 검색 키워드는 제목·첫 문단·소제목에 녹였어요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 이맛쇼, 쇼핑몰자동화, AI비서, 피클, 온라인셀러, AI지시문, 콘텐츠캘린더, 숏폼대본, 블로그글쓰기, 시즌캘린더, 스레드콘텐츠, 쇼핑몰마케팅</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style="font-size:19px;">상품이 좋아도 보여 주지 않으면 팔리지 않아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">그런데 콘텐츠는 '매번 새로 써야 하는 일'이라서 시간이 훅 갑니다.</span><br><span style="font-size:19px;">2027 NEW AI 1기 수강생 노트도 이번이 네 번째네요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 시즌 캘린더부터 숏폼 대본, 블로그 글, 기획전 문구까지</span><br><span style="font-size:19px;">이맛쇼가 AI비서 피클과 함께 바로 복사해서 쓰는 것들입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 상품과 정보로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 없는 정보는 지어내지 않게 한다 — '확인되지 않은 수치·후기·인증은 [확인 필요]로 표시'를 꼭 넣습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 과장 표현은 금지한다 — 최고, 유일, 100%, 완벽 같은 말은 쓰지 말라고 명시합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 올리기 전 내가 검수한다 — 사실·날짜·가격·정책은 최종 확인 후 발행합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 2027 시즌 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 연초나 분기 시작에 1년 판매 일정을 잡을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 온라인 셀러 운영 기획자야. 2027년 국내 온라인 쇼핑몰이 챙겨야 할 시즌 이벤트를 월별로 정리해 줘.<br>· 컬럼: 시즌명 / 날짜(확인 필요 표시) / 소비가 몰리는 카테고리 / 준비 시작 시점 / 판매 시작 시점<br>· 내 카테고리: [예: 주방용품·캠핑용품]<br>· 내 카테고리와 관련도가 낮은 시즌은 표시하고 이유를 한 줄로 적어 줘<br>· 명절·행사 날짜는 해마다 달라질 수 있으니 '해마다 다름, 확인 필요'로 표시해 줘"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 30일 콘텐츠 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 달 콘텐츠 계획이 비어 있을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품으로 한 달 동안 올릴 콘텐츠 주제 12개를 만들어 줘.<br>· 유형: 고객 고민 / 사용법·꿀팁 / 비교·후기·사용 장면 / 계절·시즌<br>· 각 주제마다 제목 후보 1개, 첫 문장 후킹 예시 1개, 추천 채널(릴스·블로그·스레드·카페)을 적어 줘<br>· 확인되지 않은 수치·후기는 쓰지 말 것<br>· 상품: [상품명·카테고리·핵심 장점·가격]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 15초 숏폼 대본 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 촬영 전날</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 숏폼 콘텐츠 작가야. 아래 상품으로 15초 숏폼 대본을 3가지 버전으로 써 줘.<br>· 구성: 0~3초 후킹 멘트 / 3~10초 장면 설명(무엇을 어떻게 찍을지) / 10~15초 마무리 멘트<br>· 자막은 한 줄 12자 이내, 3~4컷<br>· 과장 표현(최고·유일·100%·완벽) 금지, 확인되지 않은 수치·후기 금지<br>· 상품: [상품명·핵심 장점·가격·옵션] / 타깃: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 썸네일·배너 문구 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 썸네일과 상단 배너 문구를 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 콘텐츠 주제로 썸네일 문구 5안과 상단 배너 문구 3안을 써 줘.<br>· 썸네일 문구는 12자 이내, 배너 문구는 20자 이내<br>· 각 안마다 겨냥한 고객 고민을 한 줄로 설명<br>· 과장 표현과 근거 없는 성과 숫자는 쓰지 말 것<br>· 주제: [○○] / 핵심 소구점: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 블로그·스레드 상품 소개 글 지시문 — AI비서 피클과 쓰는 검색 유입 글</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 검색 유입과 소통용 글을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 셀러 블로그 작가야. 아래 상품 정보로 블로그 글 1편과 스레드용 짧은 글 3편을 써 줘.<br>· 블로그: 제목 후보 3개 + 소제목 4개 구조, 첫 문단에 검색 키워드를 자연스럽게 배치, 1문단 2~3문장<br>· 스레드: 각 3문장 이내, 질문으로 끝내 댓글을 부르는 톤<br>· 구매 링크·연락처는 넣지 말고, 없는 정보·후기·수치는 쓰지 말 것<br>· 상품: [상품 정보] / 핵심 키워드: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 기획전·이벤트 문구 세트 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 시즌 기획전을 열기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 기획전 조건으로 고객 안내 문구 세트를 만들어 줘.<br>· 구성: 기획전 제목 3안 / 상세페이지 상단 배너 문구 / 앱 푸시 또는 문자 안내 초안 / 상품 카드 한 줄 설명 / FAQ 3개<br>· 조건: 기간 [○월 ○일~○일] / 할인율 [○○%] / 대상 상품 [○○]<br>· '선착순·조기 품절'처럼 근거 없는 표현은 쓰지 말고, 최종 혜택은 내가 확인할 수 있게 [확인 필요]로 표시<br>· 기획전 내용: [내용]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 콘텐츠 반응 회고 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 달에 한 번, 다음 달 주제를 정하기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 지난달 콘텐츠 반응 기록(조회수·저장·댓글·문의)을 보고 회고표를 만들어 줘.<br>· 컬럼: 주제 / 유형 / 반응 수준(높음·중간·낮음) / 잘 통한 이유 추정 / 다음 달에 다시 쓸 변형 주제<br>· 원인은 단정하지 말고 '추정'으로 표시<br>· 반응이 낮았던 주제는 '접을 주제' 목록으로 따로 모아 줘<br>· 기록: [조회수·반응 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 반복으로 굳히는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 시즌 캘린더는 분기 첫 주에 다시 돌리세요. 바뀐 날짜와 트렌드만 고치면 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 숏폼 대본과 블로그 글은 같은 상품 정보로 한 번에 뽑고, 쓰는 것만 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 콘텐츠 주제표는 매달 25일에 다음 달 분을 미리 받아 두면 월초에 고민할 일이 없습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 발행한 글의 반응 기록을 한 파일에 쌓아 두세요. 다음 달 ⑦번 지시문의 입력이 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>과장·허위 표현과 확인되지 않은 수치·후기는 광고 심의와 고객 신뢰 모두에 치명적입니다. AI 초안을 그대로 올리지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>다른 판매자의 사진·영상·문구를 그대로 쓰지 마세요. 저작권·초상권 문제가 될 수 있습니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>가격·할인율·기간은 마지막에 내가 확인하세요. 기획전 문구 하나가 틀리면 고객 분쟁으로 이어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 달 가장 만들어 보고 싶은 콘텐츠는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 시즌 캘린더</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 숏폼 대본</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 블로그·스레드 글</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 기획전 문구</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 요즘 팔고 있는 대표 상품 한 가지만 적어 주세요.</span><br><span style="font-size:19px;">다음 노트에서 그 상품을 예시로 대본을 통째로 풀어 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student-1221" aria-hidden="true"><p><span style="font-size:19px;">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style="font-size:19px;">상품이 좋아도 보여 주지 않으면 팔리지 않아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">그런데 콘텐츠는 '매번 새로 써야 하는 일'이라서 시간이 훅 갑니다.</span><br><span style="font-size:19px;">2027 NEW AI 1기 수강생 노트도 이번이 네 번째네요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 시즌 캘린더부터 숏폼 대본, 블로그 글, 기획전 문구까지</span><br><span style="font-size:19px;">이맛쇼가 AI비서 피클과 함께 바로 복사해서 쓰는 것들입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 상품과 정보로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 없는 정보는 지어내지 않게 한다 — '확인되지 않은 수치·후기·인증은 [확인 필요]로 표시'를 꼭 넣습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 과장 표현은 금지한다 — 최고, 유일, 100%, 완벽 같은 말은 쓰지 말라고 명시합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 올리기 전 내가 검수한다 — 사실·날짜·가격·정책은 최종 확인 후 발행합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 2027 시즌 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 연초나 분기 시작에 1년 판매 일정을 잡을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 온라인 셀러 운영 기획자야. 2027년 국내 온라인 쇼핑몰이 챙겨야 할 시즌 이벤트를 월별로 정리해 줘.<br>· 컬럼: 시즌명 / 날짜(확인 필요 표시) / 소비가 몰리는 카테고리 / 준비 시작 시점 / 판매 시작 시점<br>· 내 카테고리: [예: 주방용품·캠핑용품]<br>· 내 카테고리와 관련도가 낮은 시즌은 표시하고 이유를 한 줄로 적어 줘<br>· 명절·행사 날짜는 해마다 달라질 수 있으니 '해마다 다름, 확인 필요'로 표시해 줘"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 30일 콘텐츠 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 달 콘텐츠 계획이 비어 있을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품으로 한 달 동안 올릴 콘텐츠 주제 12개를 만들어 줘.<br>· 유형: 고객 고민 / 사용법·꿀팁 / 비교·후기·사용 장면 / 계절·시즌<br>· 각 주제마다 제목 후보 1개, 첫 문장 후킹 예시 1개, 추천 채널(릴스·블로그·스레드·카페)을 적어 줘<br>· 확인되지 않은 수치·후기는 쓰지 말 것<br>· 상품: [상품명·카테고리·핵심 장점·가격]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 15초 숏폼 대본 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 촬영 전날</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 숏폼 콘텐츠 작가야. 아래 상품으로 15초 숏폼 대본을 3가지 버전으로 써 줘.<br>· 구성: 0~3초 후킹 멘트 / 3~10초 장면 설명(무엇을 어떻게 찍을지) / 10~15초 마무리 멘트<br>· 자막은 한 줄 12자 이내, 3~4컷<br>· 과장 표현(최고·유일·100%·완벽) 금지, 확인되지 않은 수치·후기 금지<br>· 상품: [상품명·핵심 장점·가격·옵션] / 타깃: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 썸네일·배너 문구 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 썸네일과 상단 배너 문구를 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 콘텐츠 주제로 썸네일 문구 5안과 상단 배너 문구 3안을 써 줘.<br>· 썸네일 문구는 12자 이내, 배너 문구는 20자 이내<br>· 각 안마다 겨냥한 고객 고민을 한 줄로 설명<br>· 과장 표현과 근거 없는 성과 숫자는 쓰지 말 것<br>· 주제: [○○] / 핵심 소구점: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 블로그·스레드 상품 소개 글 지시문 — AI비서 피클과 쓰는 검색 유입 글</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 검색 유입과 소통용 글을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 셀러 블로그 작가야. 아래 상품 정보로 블로그 글 1편과 스레드용 짧은 글 3편을 써 줘.<br>· 블로그: 제목 후보 3개 + 소제목 4개 구조, 첫 문단에 검색 키워드를 자연스럽게 배치, 1문단 2~3문장<br>· 스레드: 각 3문장 이내, 질문으로 끝내 댓글을 부르는 톤<br>· 구매 링크·연락처는 넣지 말고, 없는 정보·후기·수치는 쓰지 말 것<br>· 상품: [상품 정보] / 핵심 키워드: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 기획전·이벤트 문구 세트 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 시즌 기획전을 열기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 기획전 조건으로 고객 안내 문구 세트를 만들어 줘.<br>· 구성: 기획전 제목 3안 / 상세페이지 상단 배너 문구 / 앱 푸시 또는 문자 안내 초안 / 상품 카드 한 줄 설명 / FAQ 3개<br>· 조건: 기간 [○월 ○일~○일] / 할인율 [○○%] / 대상 상품 [○○]<br>· '선착순·조기 품절'처럼 근거 없는 표현은 쓰지 말고, 최종 혜택은 내가 확인할 수 있게 [확인 필요]로 표시<br>· 기획전 내용: [내용]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 콘텐츠 반응 회고 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 달에 한 번, 다음 달 주제를 정하기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 지난달 콘텐츠 반응 기록(조회수·저장·댓글·문의)을 보고 회고표를 만들어 줘.<br>· 컬럼: 주제 / 유형 / 반응 수준(높음·중간·낮음) / 잘 통한 이유 추정 / 다음 달에 다시 쓸 변형 주제<br>· 원인은 단정하지 말고 '추정'으로 표시<br>· 반응이 낮았던 주제는 '접을 주제' 목록으로 따로 모아 줘<br>· 기록: [조회수·반응 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 반복으로 굳히는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 시즌 캘린더는 분기 첫 주에 다시 돌리세요. 바뀐 날짜와 트렌드만 고치면 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 숏폼 대본과 블로그 글은 같은 상품 정보로 한 번에 뽑고, 쓰는 것만 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 콘텐츠 주제표는 매달 25일에 다음 달 분을 미리 받아 두면 월초에 고민할 일이 없습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 발행한 글의 반응 기록을 한 파일에 쌓아 두세요. 다음 달 ⑦번 지시문의 입력이 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>과장·허위 표현과 확인되지 않은 수치·후기는 광고 심의와 고객 신뢰 모두에 치명적입니다. AI 초안을 그대로 올리지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>다른 판매자의 사진·영상·문구를 그대로 쓰지 마세요. 저작권·초상권 문제가 될 수 있습니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>가격·할인율·기간은 마지막에 내가 확인하세요. 기획전 문구 하나가 틀리면 고객 분쟁으로 이어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 달 가장 만들어 보고 싶은 콘텐츠는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 시즌 캘린더</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 숏폼 대본</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 블로그·스레드 글</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 기획전 문구</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 요즘 팔고 있는 대표 상품 한 가지만 적어 주세요.</span><br><span style="font-size:19px;">다음 노트에서 그 상품을 예시로 대본을 통째로 풀어 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#d90429;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+
+  <footer>
+    2026-12-21 (월) 19:30 회차 · 쇼다마 AI 수강생 게시판(<code>menus/90</code>) · 원고 <code>3-student_01.txt</code> · 콩이 비서실
+  </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-21", "slot": "19:30", "articles": [{"id": "shodama-student-1221", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "AI 자동화 실전 노트🅰️", "visibility": "수강생 전용 · 멤버공개 · 19:30 회차", "title": "[수강생 노트 ④] 쇼핑몰자동화 마케팅·콘텐츠 편 — 쇼다마 이맛쇼가 AI비서 피클로 시즌 캘린더·숏폼 대본·블로그 글 쓰는 지시문 7개", "tags": "쇼다마, 이맛쇼, 쇼핑몰자동화, AI비서, 피클, 온라인셀러, AI지시문, 콘텐츠캘린더, 숏폼대본, 블로그글쓰기, 시즌캘린더, 스레드콘텐츠, 쇼핑몰마케팅", "img": "assets/2026-12-21-shodama-student/cover.png", "imgName": "쇼다마-수강생노트-마케팅콘텐츠-대표-2026-12-21.png", "imgAlt": "대표 카드 이미지 — 수강생 노트 ④ 마케팅·콘텐츠: 시즌 캘린더·숏폼 대본·블로그 글, 그대로 복사하는 지시문 7개", "pdf": "assets/2026-12-21-shodama-student/마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf", "pdfName": "마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf", "html": "<p><span style=\"font-size:19px;\">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style=\"font-size:19px;\">상품이 좋아도 보여 주지 않으면 팔리지 않아요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">그런데 콘텐츠는 '매번 새로 써야 하는 일'이라서 시간이 훅 갑니다.</span><br><span style=\"font-size:19px;\">2027 NEW AI 1기 수강생 노트도 이번이 네 번째네요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">아래 지시문 7개는 시즌 캘린더부터 숏폼 대본, 블로그 글, 기획전 문구까지</span><br><span style=\"font-size:19px;\">이맛쇼가 AI비서 피클과 함께 바로 복사해서 쓰는 것들입니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">[ ] 안만 우리 상품과 정보로 바꿔 쓰세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">① 없는 정보는 지어내지 않게 한다 — '확인되지 않은 수치·후기·인증은 [확인 필요]로 표시'를 꼭 넣습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">② 과장 표현은 금지한다 — 최고, 유일, 100%, 완벽 같은 말은 쓰지 말라고 명시합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">③ 올리기 전 내가 검수한다 — 사실·날짜·가격·정책은 최종 확인 후 발행합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 2027 시즌 캘린더 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 연초나 분기 시작에 1년 판매 일정을 잡을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 온라인 셀러 운영 기획자야. 2027년 국내 온라인 쇼핑몰이 챙겨야 할 시즌 이벤트를 월별로 정리해 줘.<br>· 컬럼: 시즌명 / 날짜(확인 필요 표시) / 소비가 몰리는 카테고리 / 준비 시작 시점 / 판매 시작 시점<br>· 내 카테고리: [예: 주방용품·캠핑용품]<br>· 내 카테고리와 관련도가 낮은 시즌은 표시하고 이유를 한 줄로 적어 줘<br>· 명절·행사 날짜는 해마다 달라질 수 있으니 '해마다 다름, 확인 필요'로 표시해 줘\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 30일 콘텐츠 캘린더 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 한 달 콘텐츠 계획이 비어 있을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 상품으로 한 달 동안 올릴 콘텐츠 주제 12개를 만들어 줘.<br>· 유형: 고객 고민 / 사용법·꿀팁 / 비교·후기·사용 장면 / 계절·시즌<br>· 각 주제마다 제목 후보 1개, 첫 문장 후킹 예시 1개, 추천 채널(릴스·블로그·스레드·카페)을 적어 줘<br>· 확인되지 않은 수치·후기는 쓰지 말 것<br>· 상품: [상품명·카테고리·핵심 장점·가격]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 15초 숏폼 대본 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 촬영 전날</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 숏폼 콘텐츠 작가야. 아래 상품으로 15초 숏폼 대본을 3가지 버전으로 써 줘.<br>· 구성: 0~3초 후킹 멘트 / 3~10초 장면 설명(무엇을 어떻게 찍을지) / 10~15초 마무리 멘트<br>· 자막은 한 줄 12자 이내, 3~4컷<br>· 과장 표현(최고·유일·100%·완벽) 금지, 확인되지 않은 수치·후기 금지<br>· 상품: [상품명·핵심 장점·가격·옵션] / 타깃: [○○]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 썸네일·배너 문구 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 썸네일과 상단 배너 문구를 고를 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 콘텐츠 주제로 썸네일 문구 5안과 상단 배너 문구 3안을 써 줘.<br>· 썸네일 문구는 12자 이내, 배너 문구는 20자 이내<br>· 각 안마다 겨냥한 고객 고민을 한 줄로 설명<br>· 과장 표현과 근거 없는 성과 숫자는 쓰지 말 것<br>· 주제: [○○] / 핵심 소구점: [○○]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 블로그·스레드 상품 소개 글 지시문 — AI비서 피클과 쓰는 검색 유입 글</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 검색 유입과 소통용 글을 쓸 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 셀러 블로그 작가야. 아래 상품 정보로 블로그 글 1편과 스레드용 짧은 글 3편을 써 줘.<br>· 블로그: 제목 후보 3개 + 소제목 4개 구조, 첫 문단에 검색 키워드를 자연스럽게 배치, 1문단 2~3문장<br>· 스레드: 각 3문장 이내, 질문으로 끝내 댓글을 부르는 톤<br>· 구매 링크·연락처는 넣지 말고, 없는 정보·후기·수치는 쓰지 말 것<br>· 상품: [상품 정보] / 핵심 키워드: [○○]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 기획전·이벤트 문구 세트 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 시즌 기획전을 열기 전</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 기획전 조건으로 고객 안내 문구 세트를 만들어 줘.<br>· 구성: 기획전 제목 3안 / 상세페이지 상단 배너 문구 / 앱 푸시 또는 문자 안내 초안 / 상품 카드 한 줄 설명 / FAQ 3개<br>· 조건: 기간 [○월 ○일~○일] / 할인율 [○○%] / 대상 상품 [○○]<br>· '선착순·조기 품절'처럼 근거 없는 표현은 쓰지 말고, 최종 혜택은 내가 확인할 수 있게 [확인 필요]로 표시<br>· 기획전 내용: [내용]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 콘텐츠 반응 회고 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 한 달에 한 번, 다음 달 주제를 정하기 전</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 지난달 콘텐츠 반응 기록(조회수·저장·댓글·문의)을 보고 회고표를 만들어 줘.<br>· 컬럼: 주제 / 유형 / 반응 수준(높음·중간·낮음) / 잘 통한 이유 추정 / 다음 달에 다시 쓸 변형 주제<br>· 원인은 단정하지 말고 '추정'으로 표시<br>· 반응이 낮았던 주제는 '접을 주제' 목록으로 따로 모아 줘<br>· 기록: [조회수·반응 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 반복으로 굳히는 방법</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1. 시즌 캘린더는 분기 첫 주에 다시 돌리세요. 바뀐 날짜와 트렌드만 고치면 됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2. 숏폼 대본과 블로그 글은 같은 상품 정보로 한 번에 뽑고, 쓰는 것만 쓰세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">3. 콘텐츠 주제표는 매달 25일에 다음 달 분을 미리 받아 두면 월초에 고민할 일이 없습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">4. 발행한 글의 반응 기록을 한 파일에 쌓아 두세요. 다음 달 ⑦번 지시문의 입력이 됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>과장·허위 표현과 확인되지 않은 수치·후기는 광고 심의와 고객 신뢰 모두에 치명적입니다. AI 초안을 그대로 올리지 마세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>다른 판매자의 사진·영상·문구를 그대로 쓰지 마세요. 저작권·초상권 문제가 될 수 있습니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>가격·할인율·기간은 마지막에 내가 확인하세요. 기획전 문구 하나가 틀리면 고객 분쟁으로 이어집니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">이번 달 가장 만들어 보고 싶은 콘텐츠는 무엇인가요?</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 시즌 캘린더</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 숏폼 대본</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 블로그·스레드 글</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 기획전 문구</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">번호 하나와 함께, 요즘 팔고 있는 대표 상품 한 가지만 적어 주세요.</span><br><span style=\"font-size:19px;\">다음 노트에서 그 상품을 예시로 대본을 통째로 풀어 볼게요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq</b></span></a></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#d90429;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ</b></span></a></p>\n<p><br></p>", "plain": "쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.\n상품이 좋아도 보여 주지 않으면 팔리지 않아요.\n\n그런데 콘텐츠는 '매번 새로 써야 하는 일'이라서 시간이 훅 갑니다.\n2027 NEW AI 1기 수강생 노트도 이번이 네 번째네요.\n\n아래 지시문 7개는 시즌 캘린더부터 숏폼 대본, 블로그 글, 기획전 문구까지\n이맛쇼가 AI비서 피클과 함께 바로 복사해서 쓰는 것들입니다.\n\n[ ] 안만 우리 상품과 정보로 바꿔 쓰세요.\n\n쇼핑몰자동화 원칙 — 먼저 지킬 3가지\n\n① 없는 정보는 지어내지 않게 한다 — '확인되지 않은 수치·후기·인증은 [확인 필요]로 표시'를 꼭 넣습니다.\n\n② 과장 표현은 금지한다 — 최고, 유일, 100%, 완벽 같은 말은 쓰지 말라고 명시합니다.\n\n③ 올리기 전 내가 검수한다 — 사실·날짜·가격·정책은 최종 확인 후 발행합니다.\n\n① 2027 시즌 캘린더 지시문\n\n언제: 연초나 분기 시작에 1년 판매 일정을 잡을 때\n\n\"너는 온라인 셀러 운영 기획자야. 2027년 국내 온라인 쇼핑몰이 챙겨야 할 시즌 이벤트를 월별로 정리해 줘.\n· 컬럼: 시즌명 / 날짜(확인 필요 표시) / 소비가 몰리는 카테고리 / 준비 시작 시점 / 판매 시작 시점\n· 내 카테고리: [예: 주방용품·캠핑용품]\n· 내 카테고리와 관련도가 낮은 시즌은 표시하고 이유를 한 줄로 적어 줘\n· 명절·행사 날짜는 해마다 달라질 수 있으니 '해마다 다름, 확인 필요'로 표시해 줘\"\n\n② 30일 콘텐츠 캘린더 지시문\n\n언제: 한 달 콘텐츠 계획이 비어 있을 때\n\n\"아래 상품으로 한 달 동안 올릴 콘텐츠 주제 12개를 만들어 줘.\n· 유형: 고객 고민 / 사용법·꿀팁 / 비교·후기·사용 장면 / 계절·시즌\n· 각 주제마다 제목 후보 1개, 첫 문장 후킹 예시 1개, 추천 채널(릴스·블로그·스레드·카페)을 적어 줘\n· 확인되지 않은 수치·후기는 쓰지 말 것\n· 상품: [상품명·카테고리·핵심 장점·가격]\"\n\n③ 15초 숏폼 대본 지시문\n\n언제: 촬영 전날\n\n\"너는 숏폼 콘텐츠 작가야. 아래 상품으로 15초 숏폼 대본을 3가지 버전으로 써 줘.\n· 구성: 0~3초 후킹 멘트 / 3~10초 장면 설명(무엇을 어떻게 찍을지) / 10~15초 마무리 멘트\n· 자막은 한 줄 12자 이내, 3~4컷\n· 과장 표현(최고·유일·100%·완벽) 금지, 확인되지 않은 수치·후기 금지\n· 상품: [상품명·핵심 장점·가격·옵션] / 타깃: [○○]\"\n\n④ 썸네일·배너 문구 지시문\n\n언제: 썸네일과 상단 배너 문구를 고를 때\n\n\"아래 콘텐츠 주제로 썸네일 문구 5안과 상단 배너 문구 3안을 써 줘.\n· 썸네일 문구는 12자 이내, 배너 문구는 20자 이내\n· 각 안마다 겨냥한 고객 고민을 한 줄로 설명\n· 과장 표현과 근거 없는 성과 숫자는 쓰지 말 것\n· 주제: [○○] / 핵심 소구점: [○○]\"\n\n⑤ 블로그·스레드 상품 소개 글 지시문 — AI비서 피클과 쓰는 검색 유입 글\n\n언제: 검색 유입과 소통용 글을 쓸 때\n\n\"너는 셀러 블로그 작가야. 아래 상품 정보로 블로그 글 1편과 스레드용 짧은 글 3편을 써 줘.\n· 블로그: 제목 후보 3개 + 소제목 4개 구조, 첫 문단에 검색 키워드를 자연스럽게 배치, 1문단 2~3문장\n· 스레드: 각 3문장 이내, 질문으로 끝내 댓글을 부르는 톤\n· 구매 링크·연락처는 넣지 말고, 없는 정보·후기·수치는 쓰지 말 것\n· 상품: [상품 정보] / 핵심 키워드: [○○]\"\n\n⑥ 기획전·이벤트 문구 세트 지시문\n\n언제: 시즌 기획전을 열기 전\n\n\"아래 기획전 조건으로 고객 안내 문구 세트를 만들어 줘.\n· 구성: 기획전 제목 3안 / 상세페이지 상단 배너 문구 / 앱 푸시 또는 문자 안내 초안 / 상품 카드 한 줄 설명 / FAQ 3개\n· 조건: 기간 [○월 ○일~○일] / 할인율 [○○%] / 대상 상품 [○○]\n· '선착순·조기 품절'처럼 근거 없는 표현은 쓰지 말고, 최종 혜택은 내가 확인할 수 있게 [확인 필요]로 표시\n· 기획전 내용: [내용]\"\n\n⑦ 콘텐츠 반응 회고 지시문\n\n언제: 한 달에 한 번, 다음 달 주제를 정하기 전\n\n\"아래 지난달 콘텐츠 반응 기록(조회수·저장·댓글·문의)을 보고 회고표를 만들어 줘.\n· 컬럼: 주제 / 유형 / 반응 수준(높음·중간·낮음) / 잘 통한 이유 추정 / 다음 달에 다시 쓸 변형 주제\n· 원인은 단정하지 말고 '추정'으로 표시\n· 반응이 낮았던 주제는 '접을 주제' 목록으로 따로 모아 줘\n· 기록: [조회수·반응 붙여넣기]\"\n\n쇼다마 셀러 쇼핑몰자동화 팁 — 반복으로 굳히는 방법\n\n1. 시즌 캘린더는 분기 첫 주에 다시 돌리세요. 바뀐 날짜와 트렌드만 고치면 됩니다.\n\n2. 숏폼 대본과 블로그 글은 같은 상품 정보로 한 번에 뽑고, 쓰는 것만 쓰세요.\n\n3. 콘텐츠 주제표는 매달 25일에 다음 달 분을 미리 받아 두면 월초에 고민할 일이 없습니다.\n\n4. 발행한 글의 반응 기록을 한 파일에 쌓아 두세요. 다음 달 ⑦번 지시문의 입력이 됩니다.\n\n과장·허위 표현과 확인되지 않은 수치·후기는 광고 심의와 고객 신뢰 모두에 치명적입니다. AI 초안을 그대로 올리지 마세요.\n\n다른 판매자의 사진·영상·문구를 그대로 쓰지 마세요. 저작권·초상권 문제가 될 수 있습니다.\n\n가격·할인율·기간은 마지막에 내가 확인하세요. 기획전 문구 하나가 틀리면 고객 분쟁으로 이어집니다.\n\n💬 댓글로 한 줄\n\n이번 달 가장 만들어 보고 싶은 콘텐츠는 무엇인가요?\n\n· ① 시즌 캘린더\n\n· ② 숏폼 대본\n\n· ③ 블로그·스레드 글\n\n· ④ 기획전 문구\n\n번호 하나와 함께, 요즘 팔고 있는 대표 상품 한 가지만 적어 주세요.\n다음 노트에서 그 상품을 예시로 대본을 통째로 풀어 볼게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}]}</script>
+
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var fileLink = e.target.closest('a[data-save-file]');
+      if (fileLink) {
+        e.preventDefault();
+        saveFile(fileLink, fileLink, '📁', '✅ 다운로드 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
