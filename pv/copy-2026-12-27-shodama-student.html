@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 27일 (일) 16:30 쇼다마 AI 수강생 게시판 글 [수강생 노트 10] 숏폼·카드뉴스 리퍼포징 편 — 제목·본문 서식째·대표 이미지를 PC에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 27일 (일) 16:30 쇼다마 수강생 게시판 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+
+  .file-badge {
+    flex: 0 0 auto; width: 132px; max-width: 100%; aspect-ratio: 1 / 1.18;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 12px; background: #fff1f1; border: 1px solid #fecaca; color: #b91c1c;
+  }
+  .file-badge b { font-size: 34px; font-weight: 900; letter-spacing: 0.02em; line-height: 1; }
+  .file-badge span { font-size: 11.5px; font-weight: 700; color: #9f1239; }
+  .btn-pdf { background: #fef2f2; border-color: #fecaca; color: #b91c1c; box-shadow: 0 6px 16px -12px rgba(185, 28, 28, .75); }
+  .btn-pdf:hover { border-color: #b91c1c; color: #b91c1c; }
+  .btn-pdf.done, .btn-pdf.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 27일 (일) 16:30</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 27일 (일) 16:30 · 쇼다마 수강생 게시판 · PC용</span></h1>
+      <p class="sub">오늘 16:30 회차에 올릴 쇼다마 AI 수강생 게시판 글 1편이에요. 버튼 한 번으로 제목·본문(서식 그대로 · 본문 19px, 소제목 24px)을 복사하고, 대표 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 <b>🔐 [수강생] AI 자동화 실전 노트</b>(으)로 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px 파랑, 지시문 파랑·강조, 주의 빨강, 빈 줄까지 그대로. 맨 아래 모집 링크 블록까지 함께)</li>
+          <li><b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없으니 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+  <section class="art" id="art-shodama-student-1227" aria-labelledby="ttl-shodama-student-1227">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">🔐 [수강생] AI 자동화 실전 노트</strong> · <span class="vis">수강생 전용 · 멤버공개 · 16:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student-1227">[수강생 노트 ⑩] 숏폼·카드뉴스 리퍼포징 — 소재 1개, 5각도 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student-1227">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student-1227">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-27-shodama-student/cover.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-27-shodama-student/cover.png" alt="대표 카드 이미지 — 수강생 노트 ⑩ 숏폼·카드뉴스 리퍼포징: 소재 1개, 5각도 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">cover.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-27-shodama-student/cover.png" download="쇼다마-수강생노트-리퍼포징-대표-2026-12-27.png" data-save-img="shodama-student-1227">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">지시문 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#e53935">모집 제목 24px 빨강(#e53935)</strong> + <strong style="color:#1d4ed8">링크 2개</strong>까지 서식째 복사돼요. 태그 입력 칸이 없으니 검색 키워드는 제목·첫 문단·소제목에 녹였어요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 리퍼포징, 숏폼대본, 카드뉴스, 블로그글쓰기, 5각도, 콘텐츠기획, 온라인셀러, AI지시문, 짧은글, 표지문구</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;">잘 터진 글 하나가 있는데 다음 게 고민된다면,</span><br><span style="font-size:19px;">새 소재를 찾지 말고 같은 소재를 5각도로 쪼개 보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">각도만 바꿔도 전혀 다른 콘텐츠가 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 문제 제기: "이런 상황, 다들 겪죠?"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 비교·반전: "A로 하면 이렇고, B로 하면 이렇다"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 실패·고백: "나도 이거 몰라서 한 번 데였어요"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 방법·체크리스트: "3단계면 됩니다"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ⑤ 비하인드·과정: "이거 만드는 데 일곱 번을 바꿨어요"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 워크시트와 지시문 7개로 소재 1개를 숏폼·카드뉴스·블로그·짧은 글로 한 번에 뽑아 보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 각도는 문장을 바꾸는 게 아니라 관점을 바꾸는 것 — 같은 문장을 순서만 바꿔 5개로 만들면 안 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 없는 수치·후기는 지어내지 않는다 — 확인되지 않은 것은 [확인 필요]로 표시하게 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 내 사진·영상만 쓴다 — 남의 콘텐츠, 이미지, 음악은 가져다 쓰지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>리퍼포징 소재 카드</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">소재 하나를 고르고 아래 칸을 먼저 채우세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 소재 1문장: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 타깃: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 꼭 전하고 싶은 점 3개: ① [    ] ② [    ] ③ [    ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 내가 가진 사진·영상 소스: [예: 작업 전 사진 1, 완성 컷 2, 15초 영상]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 실제 숫자·경험: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 연결할 상품·서비스: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 이번 주 발행 채널: [숏폼 / 카드뉴스 / 블로그 / 짧은 글]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 5각도 분해 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 이번 주 소재를 정했을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 콘텐츠 기획자야. 아래 소재 하나를 5가지 각도로 쪼개 줘.<br>· 각도: 문제 제기 / 비교·반전 / 실패·고백 / 방법·체크리스트 / 비하인드·과정<br>· 각 각도마다: 타깃 / 한 줄 메시지 / 첫 문장 후킹(20자 이내) / 이 각도에서 꼭 말할 점 1개<br>· 5개는 서로 다른 관점이어야 하고 같은 문장을 반복하면 안 됨<br>· 소재에 없는 숫자·후기는 만들지 말고 [확인 필요]로 표시<br>· 소재 카드: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 15초 숏폼 대본 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 촬영 전날</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 5각도 중 [번호]를 골라 15초 숏폼 대본을 써 줘.<br>· 구성: 0~3초 후킹 / 3~10초 장면(무엇을 어떻게 찍을지 2~3컷) / 10~15초 마무리<br>· 자막은 한 줄 12자 이내, 말은 40자 이내<br>· 내 소스로 실제로 찍을 수 있는 장면만 쓸 것, 재촬영이 어려운 장면은 대체안을 함께<br>· 과장 표현(최고·유일·100%·완벽) 금지, 없는 수치·후기 금지<br>· 5각도와 내 소스: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 카드뉴스 6장 구성 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 피드·캐러셀용 카드뉴스를 만들 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 각도로 카드뉴스 6장을 만들어 줘.<br>· 1장 표지(제목 15자 이내) / 2장 문제 공감 / 3~5장 핵심 3가지(한 장에 한 메시지) / 6장 마무리(행동 1개 + 질문)<br>· 각 장마다: 제목 / 본문 2줄 이내 / 들어갈 이미지 설명 / 강조할 단어 1개<br>· 한 장 글자 수는 40자 이내로 짧게<br>· 마지막 장에는 링크·연락처를 넣지 말 것<br>· 각도 내용: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 표지·썸네일 문구 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 카드뉴스 표지나 숏폼 썸네일 문구를 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 카드뉴스·숏폼에 쓸 표지 문구를 5안 써 줘.<br>· 각 안 12자 이내, 한눈에 무슨 내용인지 보이게<br>· 유형: 질문형 2안 / 숫자형 2안 / 반전형 1안<br>· 각 안 아래에 겨냥한 고객 고민을 한 줄로<br>· 과장과 근거 없는 약속은 금지<br>· 주제: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 블로그 글로 확장 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 같은 소재로 검색 유입을 노릴 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 소재로 검색 유입을 노리는 블로그 글 1편을 써 줘.<br>· 제목 후보 3개(검색 키워드 포함) / 소제목 4개 / 첫 문단에 핵심 키워드 자연스럽게<br>· 1문단 2~3문장, 전체 800~1200자<br>· 내 경험과 내 사진 위치를 [사진 1]처럼 표시<br>· 없는 수치·후기 금지, 구매 링크·연락처 넣지 말 것<br>· 소재 카드와 핵심 키워드: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 짧은 글(스레드·피드) 3편 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 가볍게 반응을 확인하고 싶을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 소재로 짧은 글 3편을 서로 다른 각도에서 써 줘.<br>· 각 편 3문장 이내, 마지막 문장은 댓글을 부르는 질문<br>· 각 편마다 어떤 각도인지 한 줄로 표시<br>· 이모지와 말줄임표는 최소로, 과장 표현 금지<br>· 구매 링크는 넣지 말 것<br>· 소재: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 재활용 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 5각도를 5일 일정으로 배치할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 5각도 콘텐츠를 5일 동안 어떤 순서로 어디에 올릴지 캘린더로 짜 줘.<br>· 표 컬럼: 요일 / 채널 / 각도 / 제목·문구 / 준비물(사진·영상) / 발행 전 확인할 것<br>· 하루 1편, 같은 각도가 연속으로 오지 않게<br>· 첫날은 문제 제기, 마지막 날은 비하인드·과정으로 배치<br>· 발행 시각은 같은 시간에 매일 올리지 말고 10~15분 안에서 흔들어 보라고 적어 줘<br>· 5각도: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — 한 소재로 한 주 버티기</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 원본 사진·영상 1세트를 고정하고 그 안에서만 컷을 골라 쓰세요. 새로 찍는 시간보다 고르는 시간이 짧습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 주 1개 소재를 정해 5각도로 뽑으면 숏폼 1~2편, 카드뉴스 1편, 블로그 1편, 짧은 글 3편이 한 번에 나옵니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 첫 문장 후킹은 각각 5안을 뽑아 두고 내가 1개만 고르세요. 나머지는 다음 주에 다시 씁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 발행 후 3일 뒤 조회·저장·댓글 수를 적어 두세요. 다음 주 5각도를 다시 돌릴 때 무엇이 통했는지 알려 줍니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>남의 사진·영상·문구·음악을 그대로 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>확인되지 않은 효능·수치·후기는 쓰지 마세요. 광고 심의와 고객 신뢰에 치명적입니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>인물이 나오는 사진·영상은 본인 또는 초상권 동의를 받은 것만 쓰세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 주 하나의 소재로 만들어 보고 싶은 각도는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 문제 제기</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 비교·반전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 실패·고백</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 방법·체크리스트</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ⑤ 비하인드·과정</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 최근에 반응이 좋았던 콘텐츠 한 줄만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 콘텐츠를 5각도로 직접 쪼개 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student-1227" aria-hidden="true"><p><span style="font-size:19px;">잘 터진 글 하나가 있는데 다음 게 고민된다면,</span><br><span style="font-size:19px;">새 소재를 찾지 말고 같은 소재를 5각도로 쪼개 보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">각도만 바꿔도 전혀 다른 콘텐츠가 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 문제 제기: "이런 상황, 다들 겪죠?"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 비교·반전: "A로 하면 이렇고, B로 하면 이렇다"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 실패·고백: "나도 이거 몰라서 한 번 데였어요"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 방법·체크리스트: "3단계면 됩니다"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ⑤ 비하인드·과정: "이거 만드는 데 일곱 번을 바꿨어요"</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 워크시트와 지시문 7개로 소재 1개를 숏폼·카드뉴스·블로그·짧은 글로 한 번에 뽑아 보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 각도는 문장을 바꾸는 게 아니라 관점을 바꾸는 것 — 같은 문장을 순서만 바꿔 5개로 만들면 안 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 없는 수치·후기는 지어내지 않는다 — 확인되지 않은 것은 [확인 필요]로 표시하게 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 내 사진·영상만 쓴다 — 남의 콘텐츠, 이미지, 음악은 가져다 쓰지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>리퍼포징 소재 카드</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">소재 하나를 고르고 아래 칸을 먼저 채우세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 소재 1문장: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 타깃: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 꼭 전하고 싶은 점 3개: ① [    ] ② [    ] ③ [    ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 내가 가진 사진·영상 소스: [예: 작업 전 사진 1, 완성 컷 2, 15초 영상]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 실제 숫자·경험: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 연결할 상품·서비스: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 이번 주 발행 채널: [숏폼 / 카드뉴스 / 블로그 / 짧은 글]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 5각도 분해 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 이번 주 소재를 정했을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 콘텐츠 기획자야. 아래 소재 하나를 5가지 각도로 쪼개 줘.<br>· 각도: 문제 제기 / 비교·반전 / 실패·고백 / 방법·체크리스트 / 비하인드·과정<br>· 각 각도마다: 타깃 / 한 줄 메시지 / 첫 문장 후킹(20자 이내) / 이 각도에서 꼭 말할 점 1개<br>· 5개는 서로 다른 관점이어야 하고 같은 문장을 반복하면 안 됨<br>· 소재에 없는 숫자·후기는 만들지 말고 [확인 필요]로 표시<br>· 소재 카드: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 15초 숏폼 대본 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 촬영 전날</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 5각도 중 [번호]를 골라 15초 숏폼 대본을 써 줘.<br>· 구성: 0~3초 후킹 / 3~10초 장면(무엇을 어떻게 찍을지 2~3컷) / 10~15초 마무리<br>· 자막은 한 줄 12자 이내, 말은 40자 이내<br>· 내 소스로 실제로 찍을 수 있는 장면만 쓸 것, 재촬영이 어려운 장면은 대체안을 함께<br>· 과장 표현(최고·유일·100%·완벽) 금지, 없는 수치·후기 금지<br>· 5각도와 내 소스: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 카드뉴스 6장 구성 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 피드·캐러셀용 카드뉴스를 만들 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 각도로 카드뉴스 6장을 만들어 줘.<br>· 1장 표지(제목 15자 이내) / 2장 문제 공감 / 3~5장 핵심 3가지(한 장에 한 메시지) / 6장 마무리(행동 1개 + 질문)<br>· 각 장마다: 제목 / 본문 2줄 이내 / 들어갈 이미지 설명 / 강조할 단어 1개<br>· 한 장 글자 수는 40자 이내로 짧게<br>· 마지막 장에는 링크·연락처를 넣지 말 것<br>· 각도 내용: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 표지·썸네일 문구 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 카드뉴스 표지나 숏폼 썸네일 문구를 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 카드뉴스·숏폼에 쓸 표지 문구를 5안 써 줘.<br>· 각 안 12자 이내, 한눈에 무슨 내용인지 보이게<br>· 유형: 질문형 2안 / 숫자형 2안 / 반전형 1안<br>· 각 안 아래에 겨냥한 고객 고민을 한 줄로<br>· 과장과 근거 없는 약속은 금지<br>· 주제: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 블로그 글로 확장 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 같은 소재로 검색 유입을 노릴 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 소재로 검색 유입을 노리는 블로그 글 1편을 써 줘.<br>· 제목 후보 3개(검색 키워드 포함) / 소제목 4개 / 첫 문단에 핵심 키워드 자연스럽게<br>· 1문단 2~3문장, 전체 800~1200자<br>· 내 경험과 내 사진 위치를 [사진 1]처럼 표시<br>· 없는 수치·후기 금지, 구매 링크·연락처 넣지 말 것<br>· 소재 카드와 핵심 키워드: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 짧은 글(스레드·피드) 3편 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 가볍게 반응을 확인하고 싶을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"같은 소재로 짧은 글 3편을 서로 다른 각도에서 써 줘.<br>· 각 편 3문장 이내, 마지막 문장은 댓글을 부르는 질문<br>· 각 편마다 어떤 각도인지 한 줄로 표시<br>· 이모지와 말줄임표는 최소로, 과장 표현 금지<br>· 구매 링크는 넣지 말 것<br>· 소재: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 재활용 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 5각도를 5일 일정으로 배치할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 5각도 콘텐츠를 5일 동안 어떤 순서로 어디에 올릴지 캘린더로 짜 줘.<br>· 표 컬럼: 요일 / 채널 / 각도 / 제목·문구 / 준비물(사진·영상) / 발행 전 확인할 것<br>· 하루 1편, 같은 각도가 연속으로 오지 않게<br>· 첫날은 문제 제기, 마지막 날은 비하인드·과정으로 배치<br>· 발행 시각은 같은 시간에 매일 올리지 말고 10~15분 안에서 흔들어 보라고 적어 줘<br>· 5각도: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — 한 소재로 한 주 버티기</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 원본 사진·영상 1세트를 고정하고 그 안에서만 컷을 골라 쓰세요. 새로 찍는 시간보다 고르는 시간이 짧습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 주 1개 소재를 정해 5각도로 뽑으면 숏폼 1~2편, 카드뉴스 1편, 블로그 1편, 짧은 글 3편이 한 번에 나옵니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 첫 문장 후킹은 각각 5안을 뽑아 두고 내가 1개만 고르세요. 나머지는 다음 주에 다시 씁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 발행 후 3일 뒤 조회·저장·댓글 수를 적어 두세요. 다음 주 5각도를 다시 돌릴 때 무엇이 통했는지 알려 줍니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>남의 사진·영상·문구·음악을 그대로 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>확인되지 않은 효능·수치·후기는 쓰지 마세요. 광고 심의와 고객 신뢰에 치명적입니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>인물이 나오는 사진·영상은 본인 또는 초상권 동의를 받은 것만 쓰세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 주 하나의 소재로 만들어 보고 싶은 각도는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 문제 제기</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 비교·반전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 실패·고백</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 방법·체크리스트</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ⑤ 비하인드·과정</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 최근에 반응이 좋았던 콘텐츠 한 줄만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 콘텐츠를 5각도로 직접 쪼개 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+
+  <footer>
+    2026-12-27 (일) 16:30 회차 · 쇼다마 AI 수강생 게시판(<code>menus/90</code>) · 원고 <code>04_repurposing_5angles.md</code> · 콩이 비서실
+  </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-27", "slot": "16:30", "articles": [{"id": "shodama-student-1227", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "[수강생] AI 자동화 실전 노트", "visibility": "수강생 전용 · 멤버공개 · 16:30 회차", "title": "[수강생 노트 ⑩] 숏폼·카드뉴스 리퍼포징 — 소재 1개, 5각도 지시문 7개", "tags": "쇼다마, 리퍼포징, 숏폼대본, 카드뉴스, 블로그글쓰기, 5각도, 콘텐츠기획, 온라인셀러, AI지시문, 짧은글, 표지문구", "img": "assets/2026-12-27-shodama-student/cover.png", "imgName": "쇼다마-수강생노트-리퍼포징-대표-2026-12-27.png", "imgAlt": "대표 카드 이미지 — 수강생 노트 ⑩ 숏폼·카드뉴스 리퍼포징: 소재 1개, 5각도 지시문 7개", "html": "<p><span style=\"font-size:19px;\">잘 터진 글 하나가 있는데 다음 게 고민된다면,</span><br><span style=\"font-size:19px;\">새 소재를 찾지 말고 같은 소재를 5각도로 쪼개 보세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">각도만 바꿔도 전혀 다른 콘텐츠가 됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 문제 제기: \"이런 상황, 다들 겪죠?\"</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 비교·반전: \"A로 하면 이렇고, B로 하면 이렇다\"</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 실패·고백: \"나도 이거 몰라서 한 번 데였어요\"</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 방법·체크리스트: \"3단계면 됩니다\"</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ⑤ 비하인드·과정: \"이거 만드는 데 일곱 번을 바꿨어요\"</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">아래 워크시트와 지시문 7개로 소재 1개를 숏폼·카드뉴스·블로그·짧은 글로 한 번에 뽑아 보세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>먼저 지킬 원칙 3가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">① 각도는 문장을 바꾸는 게 아니라 관점을 바꾸는 것 — 같은 문장을 순서만 바꿔 5개로 만들면 안 됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">② 없는 수치·후기는 지어내지 않는다 — 확인되지 않은 것은 [확인 필요]로 표시하게 합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">③ 내 사진·영상만 쓴다 — 남의 콘텐츠, 이미지, 음악은 가져다 쓰지 않습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>리퍼포징 소재 카드</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">소재 하나를 고르고 아래 칸을 먼저 채우세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 소재 1문장: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 타깃: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 꼭 전하고 싶은 점 3개: ① [    ] ② [    ] ③ [    ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 내가 가진 사진·영상 소스: [예: 작업 전 사진 1, 완성 컷 2, 15초 영상]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 실제 숫자·경험: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 연결할 상품·서비스: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 이번 주 발행 채널: [숏폼 / 카드뉴스 / 블로그 / 짧은 글]</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 5각도 분해 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 이번 주 소재를 정했을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 콘텐츠 기획자야. 아래 소재 하나를 5가지 각도로 쪼개 줘.<br>· 각도: 문제 제기 / 비교·반전 / 실패·고백 / 방법·체크리스트 / 비하인드·과정<br>· 각 각도마다: 타깃 / 한 줄 메시지 / 첫 문장 후킹(20자 이내) / 이 각도에서 꼭 말할 점 1개<br>· 5개는 서로 다른 관점이어야 하고 같은 문장을 반복하면 안 됨<br>· 소재에 없는 숫자·후기는 만들지 말고 [확인 필요]로 표시<br>· 소재 카드: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 15초 숏폼 대본 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 촬영 전날</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 5각도 중 [번호]를 골라 15초 숏폼 대본을 써 줘.<br>· 구성: 0~3초 후킹 / 3~10초 장면(무엇을 어떻게 찍을지 2~3컷) / 10~15초 마무리<br>· 자막은 한 줄 12자 이내, 말은 40자 이내<br>· 내 소스로 실제로 찍을 수 있는 장면만 쓸 것, 재촬영이 어려운 장면은 대체안을 함께<br>· 과장 표현(최고·유일·100%·완벽) 금지, 없는 수치·후기 금지<br>· 5각도와 내 소스: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 카드뉴스 6장 구성 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 피드·캐러셀용 카드뉴스를 만들 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"같은 각도로 카드뉴스 6장을 만들어 줘.<br>· 1장 표지(제목 15자 이내) / 2장 문제 공감 / 3~5장 핵심 3가지(한 장에 한 메시지) / 6장 마무리(행동 1개 + 질문)<br>· 각 장마다: 제목 / 본문 2줄 이내 / 들어갈 이미지 설명 / 강조할 단어 1개<br>· 한 장 글자 수는 40자 이내로 짧게<br>· 마지막 장에는 링크·연락처를 넣지 말 것<br>· 각도 내용: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 표지·썸네일 문구 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 카드뉴스 표지나 숏폼 썸네일 문구를 고를 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 카드뉴스·숏폼에 쓸 표지 문구를 5안 써 줘.<br>· 각 안 12자 이내, 한눈에 무슨 내용인지 보이게<br>· 유형: 질문형 2안 / 숫자형 2안 / 반전형 1안<br>· 각 안 아래에 겨냥한 고객 고민을 한 줄로<br>· 과장과 근거 없는 약속은 금지<br>· 주제: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 블로그 글로 확장 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 같은 소재로 검색 유입을 노릴 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"같은 소재로 검색 유입을 노리는 블로그 글 1편을 써 줘.<br>· 제목 후보 3개(검색 키워드 포함) / 소제목 4개 / 첫 문단에 핵심 키워드 자연스럽게<br>· 1문단 2~3문장, 전체 800~1200자<br>· 내 경험과 내 사진 위치를 [사진 1]처럼 표시<br>· 없는 수치·후기 금지, 구매 링크·연락처 넣지 말 것<br>· 소재 카드와 핵심 키워드: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 짧은 글(스레드·피드) 3편 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 가볍게 반응을 확인하고 싶을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"같은 소재로 짧은 글 3편을 서로 다른 각도에서 써 줘.<br>· 각 편 3문장 이내, 마지막 문장은 댓글을 부르는 질문<br>· 각 편마다 어떤 각도인지 한 줄로 표시<br>· 이모지와 말줄임표는 최소로, 과장 표현 금지<br>· 구매 링크는 넣지 말 것<br>· 소재: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 주간 재활용 캘린더 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 5각도를 5일 일정으로 배치할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 5각도 콘텐츠를 5일 동안 어떤 순서로 어디에 올릴지 캘린더로 짜 줘.<br>· 표 컬럼: 요일 / 채널 / 각도 / 제목·문구 / 준비물(사진·영상) / 발행 전 확인할 것<br>· 하루 1편, 같은 각도가 연속으로 오지 않게<br>· 첫날은 문제 제기, 마지막 날은 비하인드·과정으로 배치<br>· 발행 시각은 같은 시간에 매일 올리지 말고 10~15분 안에서 흔들어 보라고 적어 줘<br>· 5각도: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>자동화 팁 — 한 소재로 한 주 버티기</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1. 원본 사진·영상 1세트를 고정하고 그 안에서만 컷을 골라 쓰세요. 새로 찍는 시간보다 고르는 시간이 짧습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2. 주 1개 소재를 정해 5각도로 뽑으면 숏폼 1~2편, 카드뉴스 1편, 블로그 1편, 짧은 글 3편이 한 번에 나옵니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">3. 첫 문장 후킹은 각각 5안을 뽑아 두고 내가 1개만 고르세요. 나머지는 다음 주에 다시 씁니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">4. 발행 후 3일 뒤 조회·저장·댓글 수를 적어 두세요. 다음 주 5각도를 다시 돌릴 때 무엇이 통했는지 알려 줍니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>남의 사진·영상·문구·음악을 그대로 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>확인되지 않은 효능·수치·후기는 쓰지 마세요. 광고 심의와 고객 신뢰에 치명적입니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>인물이 나오는 사진·영상은 본인 또는 초상권 동의를 받은 것만 쓰세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">이번 주 하나의 소재로 만들어 보고 싶은 각도는 무엇인가요?</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 문제 제기</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 비교·반전</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 실패·고백</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 방법·체크리스트</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ⑤ 비하인드·과정</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">번호 하나와 함께, 최근에 반응이 좋았던 콘텐츠 한 줄만 적어 주세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">다음 노트에서 그 콘텐츠를 5각도로 직접 쪼개 볼게요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq</b></span></a></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ</b></span></a></p>\n<p><br></p>", "plain": "잘 터진 글 하나가 있는데 다음 게 고민된다면,\n새 소재를 찾지 말고 같은 소재를 5각도로 쪼개 보세요.\n\n각도만 바꿔도 전혀 다른 콘텐츠가 됩니다.\n\n· ① 문제 제기: \"이런 상황, 다들 겪죠?\"\n\n· ② 비교·반전: \"A로 하면 이렇고, B로 하면 이렇다\"\n\n· ③ 실패·고백: \"나도 이거 몰라서 한 번 데였어요\"\n\n· ④ 방법·체크리스트: \"3단계면 됩니다\"\n\n· ⑤ 비하인드·과정: \"이거 만드는 데 일곱 번을 바꿨어요\"\n\n아래 워크시트와 지시문 7개로 소재 1개를 숏폼·카드뉴스·블로그·짧은 글로 한 번에 뽑아 보세요.\n\n먼저 지킬 원칙 3가지\n\n① 각도는 문장을 바꾸는 게 아니라 관점을 바꾸는 것 — 같은 문장을 순서만 바꿔 5개로 만들면 안 됩니다.\n\n② 없는 수치·후기는 지어내지 않는다 — 확인되지 않은 것은 [확인 필요]로 표시하게 합니다.\n\n③ 내 사진·영상만 쓴다 — 남의 콘텐츠, 이미지, 음악은 가져다 쓰지 않습니다.\n\n리퍼포징 소재 카드\n\n소재 하나를 고르고 아래 칸을 먼저 채우세요.\n\n· 소재 1문장: [            ]\n\n· 타깃: [            ]\n\n· 꼭 전하고 싶은 점 3개: ① [    ] ② [    ] ③ [    ]\n\n· 내가 가진 사진·영상 소스: [예: 작업 전 사진 1, 완성 컷 2, 15초 영상]\n\n· 실제 숫자·경험: [            ]\n\n· 연결할 상품·서비스: [            ]\n\n· 이번 주 발행 채널: [숏폼 / 카드뉴스 / 블로그 / 짧은 글]\n\n① 5각도 분해 지시문\n\n언제: 이번 주 소재를 정했을 때\n\n\"너는 콘텐츠 기획자야. 아래 소재 하나를 5가지 각도로 쪼개 줘.\n· 각도: 문제 제기 / 비교·반전 / 실패·고백 / 방법·체크리스트 / 비하인드·과정\n· 각 각도마다: 타깃 / 한 줄 메시지 / 첫 문장 후킹(20자 이내) / 이 각도에서 꼭 말할 점 1개\n· 5개는 서로 다른 관점이어야 하고 같은 문장을 반복하면 안 됨\n· 소재에 없는 숫자·후기는 만들지 말고 [확인 필요]로 표시\n· 소재 카드: [붙여넣기]\"\n\n② 15초 숏폼 대본 지시문\n\n언제: 촬영 전날\n\n\"아래 5각도 중 [번호]를 골라 15초 숏폼 대본을 써 줘.\n· 구성: 0~3초 후킹 / 3~10초 장면(무엇을 어떻게 찍을지 2~3컷) / 10~15초 마무리\n· 자막은 한 줄 12자 이내, 말은 40자 이내\n· 내 소스로 실제로 찍을 수 있는 장면만 쓸 것, 재촬영이 어려운 장면은 대체안을 함께\n· 과장 표현(최고·유일·100%·완벽) 금지, 없는 수치·후기 금지\n· 5각도와 내 소스: [붙여넣기]\"\n\n③ 카드뉴스 6장 구성 지시문\n\n언제: 피드·캐러셀용 카드뉴스를 만들 때\n\n\"같은 각도로 카드뉴스 6장을 만들어 줘.\n· 1장 표지(제목 15자 이내) / 2장 문제 공감 / 3~5장 핵심 3가지(한 장에 한 메시지) / 6장 마무리(행동 1개 + 질문)\n· 각 장마다: 제목 / 본문 2줄 이내 / 들어갈 이미지 설명 / 강조할 단어 1개\n· 한 장 글자 수는 40자 이내로 짧게\n· 마지막 장에는 링크·연락처를 넣지 말 것\n· 각도 내용: [붙여넣기]\"\n\n④ 표지·썸네일 문구 지시문\n\n언제: 카드뉴스 표지나 숏폼 썸네일 문구를 고를 때\n\n\"아래 카드뉴스·숏폼에 쓸 표지 문구를 5안 써 줘.\n· 각 안 12자 이내, 한눈에 무슨 내용인지 보이게\n· 유형: 질문형 2안 / 숫자형 2안 / 반전형 1안\n· 각 안 아래에 겨냥한 고객 고민을 한 줄로\n· 과장과 근거 없는 약속은 금지\n· 주제: [붙여넣기]\"\n\n⑤ 블로그 글로 확장 지시문\n\n언제: 같은 소재로 검색 유입을 노릴 때\n\n\"같은 소재로 검색 유입을 노리는 블로그 글 1편을 써 줘.\n· 제목 후보 3개(검색 키워드 포함) / 소제목 4개 / 첫 문단에 핵심 키워드 자연스럽게\n· 1문단 2~3문장, 전체 800~1200자\n· 내 경험과 내 사진 위치를 [사진 1]처럼 표시\n· 없는 수치·후기 금지, 구매 링크·연락처 넣지 말 것\n· 소재 카드와 핵심 키워드: [붙여넣기]\"\n\n⑥ 짧은 글(스레드·피드) 3편 지시문\n\n언제: 가볍게 반응을 확인하고 싶을 때\n\n\"같은 소재로 짧은 글 3편을 서로 다른 각도에서 써 줘.\n· 각 편 3문장 이내, 마지막 문장은 댓글을 부르는 질문\n· 각 편마다 어떤 각도인지 한 줄로 표시\n· 이모지와 말줄임표는 최소로, 과장 표현 금지\n· 구매 링크는 넣지 말 것\n· 소재: [붙여넣기]\"\n\n⑦ 주간 재활용 캘린더 지시문\n\n언제: 5각도를 5일 일정으로 배치할 때\n\n\"아래 5각도 콘텐츠를 5일 동안 어떤 순서로 어디에 올릴지 캘린더로 짜 줘.\n· 표 컬럼: 요일 / 채널 / 각도 / 제목·문구 / 준비물(사진·영상) / 발행 전 확인할 것\n· 하루 1편, 같은 각도가 연속으로 오지 않게\n· 첫날은 문제 제기, 마지막 날은 비하인드·과정으로 배치\n· 발행 시각은 같은 시간에 매일 올리지 말고 10~15분 안에서 흔들어 보라고 적어 줘\n· 5각도: [붙여넣기]\"\n\n자동화 팁 — 한 소재로 한 주 버티기\n\n1. 원본 사진·영상 1세트를 고정하고 그 안에서만 컷을 골라 쓰세요. 새로 찍는 시간보다 고르는 시간이 짧습니다.\n\n2. 주 1개 소재를 정해 5각도로 뽑으면 숏폼 1~2편, 카드뉴스 1편, 블로그 1편, 짧은 글 3편이 한 번에 나옵니다.\n\n3. 첫 문장 후킹은 각각 5안을 뽑아 두고 내가 1개만 고르세요. 나머지는 다음 주에 다시 씁니다.\n\n4. 발행 후 3일 뒤 조회·저장·댓글 수를 적어 두세요. 다음 주 5각도를 다시 돌릴 때 무엇이 통했는지 알려 줍니다.\n\n남의 사진·영상·문구·음악을 그대로 쓰지 마세요. 저작권과 초상권 문제가 됩니다.\n\n확인되지 않은 효능·수치·후기는 쓰지 마세요. 광고 심의와 고객 신뢰에 치명적입니다.\n\n인물이 나오는 사진·영상은 본인 또는 초상권 동의를 받은 것만 쓰세요.\n\n💬 댓글로 한 줄\n\n이번 주 하나의 소재로 만들어 보고 싶은 각도는 무엇인가요?\n\n· ① 문제 제기\n\n· ② 비교·반전\n\n· ③ 실패·고백\n\n· ④ 방법·체크리스트\n\n· ⑤ 비하인드·과정\n\n번호 하나와 함께, 최근에 반응이 좋았던 콘텐츠 한 줄만 적어 주세요.\n\n다음 노트에서 그 콘텐츠를 5각도로 직접 쪼개 볼게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}]}</script>
+
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>

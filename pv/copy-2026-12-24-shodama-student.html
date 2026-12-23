@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 24일 (목) 19:30 쇼다마 AI 수강생 게시판 글 [수강생 노트 07] 상세페이지 설득 카피 편 — 제목·본문 서식째·대표 이미지를 PC에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 24일 (목) 19:30 쇼다마 수강생 게시판 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+
+  .file-badge {
+    flex: 0 0 auto; width: 132px; max-width: 100%; aspect-ratio: 1 / 1.18;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 12px; background: #fff1f1; border: 1px solid #fecaca; color: #b91c1c;
+  }
+  .file-badge b { font-size: 34px; font-weight: 900; letter-spacing: 0.02em; line-height: 1; }
+  .file-badge span { font-size: 11.5px; font-weight: 700; color: #9f1239; }
+  .btn-pdf { background: #fef2f2; border-color: #fecaca; color: #b91c1c; box-shadow: 0 6px 16px -12px rgba(185, 28, 28, .75); }
+  .btn-pdf:hover { border-color: #b91c1c; color: #b91c1c; }
+  .btn-pdf.done, .btn-pdf.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 24일 (목) 19:30</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 24일 (목) 19:30 · 쇼다마 수강생 게시판 · PC용</span></h1>
+      <p class="sub">오늘 19:30 회차에 올릴 쇼다마 AI 수강생 게시판 글 1편이에요. 버튼 한 번으로 제목·본문(서식 그대로 · 본문 19px, 소제목 24px)을 복사하고, 대표 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 <b>🔐 [수강생] AI 자동화 실전 노트</b>(으)로 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px 파랑, 지시문 파랑·강조, 주의 빨강, 빈 줄까지 그대로. 맨 아래 모집 링크 블록까지 함께)</li>
+          <li><b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없으니 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+  <section class="art" id="art-shodama-student-1224" aria-labelledby="ttl-shodama-student-1224">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">🔐 [수강생] AI 자동화 실전 노트</strong> · <span class="vis">수강생 전용 · 멤버공개 · 19:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student-1224">[수강생 노트 ⑦] 상세페이지 설득 카피 — 후킹·공감·클로징 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student-1224">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student-1224">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-24-shodama-student/cover.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-24-shodama-student/cover.png" alt="대표 카드 이미지 — 수강생 노트 ⑦ 상세페이지 설득 카피: 후킹·공감·클로징, 순서대로 채우는 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">cover.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-24-shodama-student/cover.png" download="쇼다마-수강생노트-상세카피-대표-2026-12-24.png" data-save-img="shodama-student-1224">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">지시문 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#e53935">모집 제목 24px 빨강(#e53935)</strong> + <strong style="color:#1d4ed8">링크 2개</strong>까지 서식째 복사돼요. 태그 입력 칸이 없으니 검색 키워드는 제목·첫 문단·소제목에 녹였어요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 상세페이지, 설득카피, 카피라이팅, 후킹, 8블록, A/B테스트, 온라인셀러, AI지시문, 스마트스토어, 상품페이지, 셀러노하우</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;">상세페이지는 예쁜 문장을 채우는 일이 아니라,</span><br><span style="font-size:19px;">고객이 첫 화면에서 멈추지 않고 끝까지 내려가게 만드는 '순서'를 만드는 일이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">순서는 늘 같습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">후킹 → 공감 → 해결 → 증거 → 불안 처리 → 클로징.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 이 순서를 한 칸씩 채우는 것들이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 상품과 고객 정보로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 없는 사실은 지어내지 않는다 — 확인되지 않은 수치·인증·후기는 [확인 필요]로 표시하게 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 과장·최상급 표현은 금지한다 — 최고, 유일, 100%, 완벽, 부작용 없는 같은 말은 쓰지 말라고 명시합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 가격·사양·배송·환불은 내가 최종 확인한다 — AI 초안은 문장이고, 약속은 내가 하는 겁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>시작 전에 채우는 준비 시트</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">종이 한 장에 아래 빈칸만 먼저 채워 두세요. 이 시트가 7개 지시문의 공통 입력값이 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 상품명·카테고리: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 한 줄 핵심 혜택: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 타깃 고객: [예: 신혼 2년 차, 30대 직장인]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 고객이 겪는 불편 3개: ① [    ] ② [    ] ③ [    ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 실제 증거(후기·사진·시험 수치): [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 가격·구성·옵션: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 경쟁·대체 상품과 다른 점: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 쓰면 안 되는 표현: [예: 최고, 100%, 완벽]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 고객 언어 뽑기 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 첫 문장을 쓰기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 이커머스 카피라이터야. 아래 고객 후기·문의 글에서 고객이 실제로 쓰는 표현과 반복되는 불편을 뽑아 줘.<br>· 표 컬럼: 반복 불편 / 고객이 쓴 표현 그대로 / 빈도(높음·중간·낮음) / 상세페이지에서 강조할 포인트<br>· 내가 쓴 표현 말고 고객이 쓴 말만 뽑아 줘<br>· 후기·문의에 없는 내용은 추측하지 말고 '(자료 없음)'으로 표시<br>· 후기·문의 원문: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 3초 후킹 첫 문장 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 첫 화면의 제목·첫 문장을 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품 정보로 고객이 첫 3초 안에 멈추는 첫 문장 10안을 써 줘.<br>· 유형을 3가지로 나눠 줘: 질문형 3안 / 숫자·사실형 3안 / 반전·공감형 4안<br>· 각 안은 20자 이내, 과장 표현과 근거 없는 숫자는 금지<br>· 각 안마다 어떤 고객을 겨냥한 문장인지 한 줄 설명을 붙여 줘<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 상세페이지 8블록 설계 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 구성이 산만할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품의 상세페이지를 설득 순서로 8블록 설계해 줘.<br>· 블록 순서: 후킹 / 문제 공감 / 해결 제시 / 사용 장면 / 증거 / 옵션·구성 / 불안 처리 / 클로징<br>· 각 블록마다: 소제목 / 본문 카피 3~4줄 / 화면에 넣을 사진·이미지 설명 / 고객이 이 블록을 본 뒤 가져야 할 생각<br>· 한 블록에 메시지는 하나만, 문장은 한 줄 20자 안팎으로 끊어 줘<br>· 확인되지 않은 수치·인증은 [확인 필요]로 표시<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 실제 증거 정리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 신뢰 문단을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 증거 자료를 고객이 믿을 수 있는 형태로 정리해 줘.<br>· 표 컬럼: 증거 종류(후기·사진·시험 결과·인증·누적 판매) / 원문·내용 / 강조할 포인트 / 넣을 위치(블록 번호) / 확인 필요 여부<br>· 원본에 없는 수치·인증은 절대 만들지 말고, 비어 있으면 '(증거 없음)'으로 표시<br>· 고객 이름·연락처·주문번호는 [가림]으로 바꿔 줄 것<br>· 증거 자료: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 불안·반대 의견 처리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: '이 가격에 살 만한가'를 설득해야 할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품을 사지 않을 이유 6개를 먼저 뽑아 줘. 그리고 각 이유마다 상세페이지에서 풀어 줄 답을 써 줘.<br>· 컬럼: 구매를 망설이는 이유 / 고객 속마음 한 줄 / 상세페이지 답변 초안(2~3문장) / 필요한 증거·사진 / 내가 확인할 사실<br>· 환불·배송·AS 같은 조건은 임의로 약속하지 말고 [우리 규정 확인]으로 표시<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 옵션·구성 카피 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 옵션이 많아 고객이 헷갈릴 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 옵션을 처음 보는 고객이 3초 안에 고를 수 있게 정리해 줘.<br>· 각 옵션마다: 추천 이름(10자 이내) / 누구를 위한 선택인지 한 줄 / 들어 있는 구성 / 선택을 돕는 한마디<br>· 옵션을 고르는 기준을 '첫 구매 / 선물 / 대용량'처럼 상황별로 나눠 제안해 줘<br>· 추천 옵션 표시는 근거가 있을 때만 하고, 없는 경우 표시하지 말 것<br>· 옵션 정보: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ A/B 테스트 카피 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 첫 문장·소제목을 바꿔 가며 반응을 비교할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 현재 상세페이지 문구를 개선안 2개로 고쳐 줘.<br>· 구성: 현재 문구 / 개선안 A(후킹 강화) / 개선안 B(공감 강화) / 각 안이 겨냥하는 고객 / 바꾼 이유 한 줄<br>· 두 안은 서로 다른 관점이어야 하고, 같은 문장을 바꿔 쓴 것만으로는 안 됨<br>· 수정 결과를 기록할 표(날짜 / 바꾼 블록 / A·B / 조회수 / 체류시간 / 문의 수)도 만들어 줘<br>· 현재 문구: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — 반복해서 쓰는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 준비 시트를 한 번 만들어 두고 상품마다 복사해 쓰세요. 7개 지시문 모두에 같은 시트를 붙이면 어투가 흔들리지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. ②번 후킹 문장은 10안을 뽑아 두고 내가 3개만 고릅니다. 나머지는 다음 상품이나 카드뉴스 첫 문장으로 재활용하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. ③번 8블록 설계는 상세페이지 한 장의 뼈대입니다. 사진·영상 순서도 블록 번호대로 맞추면 제작이 빨라집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 한 달에 한 번 ⑦번으로 상위 상품 1개만 A/B 테스트하세요. 한 번에 한 블록만 바꿔야 무엇 때문인지 알 수 있습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>과장·허위 표현과 확인되지 않은 인증·수치는 표시광고법 위반과 고객 불만으로 이어집니다. AI 초안을 그대로 올리지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>경쟁 상품의 사진·문구를 그대로 가져다 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>가격·사양·배송·환불 조건은 마지막에 내가 확인하세요. 상세페이지 문구 하나가 틀리면 분쟁으로 이어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">지금 상세페이지에서 가장 먼저 손볼 곳은 어디인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 첫 문장(후킹)</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 문제 공감</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 증거·후기</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 옵션 안내</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 요즘 상세페이지를 쓰고 있는 대표 상품 한 가지만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 상품으로 8블록을 통째로 풀어 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student-1224" aria-hidden="true"><p><span style="font-size:19px;">상세페이지는 예쁜 문장을 채우는 일이 아니라,</span><br><span style="font-size:19px;">고객이 첫 화면에서 멈추지 않고 끝까지 내려가게 만드는 '순서'를 만드는 일이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">순서는 늘 같습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">후킹 → 공감 → 해결 → 증거 → 불안 처리 → 클로징.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 이 순서를 한 칸씩 채우는 것들이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 상품과 고객 정보로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 없는 사실은 지어내지 않는다 — 확인되지 않은 수치·인증·후기는 [확인 필요]로 표시하게 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 과장·최상급 표현은 금지한다 — 최고, 유일, 100%, 완벽, 부작용 없는 같은 말은 쓰지 말라고 명시합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 가격·사양·배송·환불은 내가 최종 확인한다 — AI 초안은 문장이고, 약속은 내가 하는 겁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>시작 전에 채우는 준비 시트</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">종이 한 장에 아래 빈칸만 먼저 채워 두세요. 이 시트가 7개 지시문의 공통 입력값이 됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 상품명·카테고리: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 한 줄 핵심 혜택: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 타깃 고객: [예: 신혼 2년 차, 30대 직장인]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 고객이 겪는 불편 3개: ① [    ] ② [    ] ③ [    ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 실제 증거(후기·사진·시험 수치): [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 가격·구성·옵션: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 경쟁·대체 상품과 다른 점: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 쓰면 안 되는 표현: [예: 최고, 100%, 완벽]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 고객 언어 뽑기 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 첫 문장을 쓰기 전</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 이커머스 카피라이터야. 아래 고객 후기·문의 글에서 고객이 실제로 쓰는 표현과 반복되는 불편을 뽑아 줘.<br>· 표 컬럼: 반복 불편 / 고객이 쓴 표현 그대로 / 빈도(높음·중간·낮음) / 상세페이지에서 강조할 포인트<br>· 내가 쓴 표현 말고 고객이 쓴 말만 뽑아 줘<br>· 후기·문의에 없는 내용은 추측하지 말고 '(자료 없음)'으로 표시<br>· 후기·문의 원문: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 3초 후킹 첫 문장 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 첫 화면의 제목·첫 문장을 고를 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품 정보로 고객이 첫 3초 안에 멈추는 첫 문장 10안을 써 줘.<br>· 유형을 3가지로 나눠 줘: 질문형 3안 / 숫자·사실형 3안 / 반전·공감형 4안<br>· 각 안은 20자 이내, 과장 표현과 근거 없는 숫자는 금지<br>· 각 안마다 어떤 고객을 겨냥한 문장인지 한 줄 설명을 붙여 줘<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 상세페이지 8블록 설계 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 상세페이지 구성이 산만할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품의 상세페이지를 설득 순서로 8블록 설계해 줘.<br>· 블록 순서: 후킹 / 문제 공감 / 해결 제시 / 사용 장면 / 증거 / 옵션·구성 / 불안 처리 / 클로징<br>· 각 블록마다: 소제목 / 본문 카피 3~4줄 / 화면에 넣을 사진·이미지 설명 / 고객이 이 블록을 본 뒤 가져야 할 생각<br>· 한 블록에 메시지는 하나만, 문장은 한 줄 20자 안팎으로 끊어 줘<br>· 확인되지 않은 수치·인증은 [확인 필요]로 표시<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 실제 증거 정리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 신뢰 문단을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 증거 자료를 고객이 믿을 수 있는 형태로 정리해 줘.<br>· 표 컬럼: 증거 종류(후기·사진·시험 결과·인증·누적 판매) / 원문·내용 / 강조할 포인트 / 넣을 위치(블록 번호) / 확인 필요 여부<br>· 원본에 없는 수치·인증은 절대 만들지 말고, 비어 있으면 '(증거 없음)'으로 표시<br>· 고객 이름·연락처·주문번호는 [가림]으로 바꿔 줄 것<br>· 증거 자료: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 불안·반대 의견 처리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: '이 가격에 살 만한가'를 설득해야 할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 상품을 사지 않을 이유 6개를 먼저 뽑아 줘. 그리고 각 이유마다 상세페이지에서 풀어 줄 답을 써 줘.<br>· 컬럼: 구매를 망설이는 이유 / 고객 속마음 한 줄 / 상세페이지 답변 초안(2~3문장) / 필요한 증거·사진 / 내가 확인할 사실<br>· 환불·배송·AS 같은 조건은 임의로 약속하지 말고 [우리 규정 확인]으로 표시<br>· 상품 정보: [준비 시트 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 옵션·구성 카피 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 옵션이 많아 고객이 헷갈릴 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 옵션을 처음 보는 고객이 3초 안에 고를 수 있게 정리해 줘.<br>· 각 옵션마다: 추천 이름(10자 이내) / 누구를 위한 선택인지 한 줄 / 들어 있는 구성 / 선택을 돕는 한마디<br>· 옵션을 고르는 기준을 '첫 구매 / 선물 / 대용량'처럼 상황별로 나눠 제안해 줘<br>· 추천 옵션 표시는 근거가 있을 때만 하고, 없는 경우 표시하지 말 것<br>· 옵션 정보: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ A/B 테스트 카피 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 첫 문장·소제목을 바꿔 가며 반응을 비교할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 현재 상세페이지 문구를 개선안 2개로 고쳐 줘.<br>· 구성: 현재 문구 / 개선안 A(후킹 강화) / 개선안 B(공감 강화) / 각 안이 겨냥하는 고객 / 바꾼 이유 한 줄<br>· 두 안은 서로 다른 관점이어야 하고, 같은 문장을 바꿔 쓴 것만으로는 안 됨<br>· 수정 결과를 기록할 표(날짜 / 바꾼 블록 / A·B / 조회수 / 체류시간 / 문의 수)도 만들어 줘<br>· 현재 문구: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — 반복해서 쓰는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 준비 시트를 한 번 만들어 두고 상품마다 복사해 쓰세요. 7개 지시문 모두에 같은 시트를 붙이면 어투가 흔들리지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. ②번 후킹 문장은 10안을 뽑아 두고 내가 3개만 고릅니다. 나머지는 다음 상품이나 카드뉴스 첫 문장으로 재활용하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. ③번 8블록 설계는 상세페이지 한 장의 뼈대입니다. 사진·영상 순서도 블록 번호대로 맞추면 제작이 빨라집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 한 달에 한 번 ⑦번으로 상위 상품 1개만 A/B 테스트하세요. 한 번에 한 블록만 바꿔야 무엇 때문인지 알 수 있습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>과장·허위 표현과 확인되지 않은 인증·수치는 표시광고법 위반과 고객 불만으로 이어집니다. AI 초안을 그대로 올리지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>경쟁 상품의 사진·문구를 그대로 가져다 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>가격·사양·배송·환불 조건은 마지막에 내가 확인하세요. 상세페이지 문구 하나가 틀리면 분쟁으로 이어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">지금 상세페이지에서 가장 먼저 손볼 곳은 어디인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 첫 문장(후킹)</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 문제 공감</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 증거·후기</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 옵션 안내</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 요즘 상세페이지를 쓰고 있는 대표 상품 한 가지만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 상품으로 8블록을 통째로 풀어 볼게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+
+  <footer>
+    2026-12-24 (목) 19:30 회차 · 쇼다마 AI 수강생 게시판(<code>menus/90</code>) · 원고 <code>01_detailpage_copy.md</code> · 콩이 비서실
+  </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-24", "slot": "19:30", "articles": [{"id": "shodama-student-1224", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "[수강생] AI 자동화 실전 노트", "visibility": "수강생 전용 · 멤버공개 · 19:30 회차", "title": "[수강생 노트 ⑦] 상세페이지 설득 카피 — 후킹·공감·클로징 지시문 7개", "tags": "쇼다마, 상세페이지, 설득카피, 카피라이팅, 후킹, 8블록, A/B테스트, 온라인셀러, AI지시문, 스마트스토어, 상품페이지, 셀러노하우", "img": "assets/2026-12-24-shodama-student/cover.png", "imgName": "쇼다마-수강생노트-상세카피-대표-2026-12-24.png", "imgAlt": "대표 카드 이미지 — 수강생 노트 ⑦ 상세페이지 설득 카피: 후킹·공감·클로징, 순서대로 채우는 지시문 7개", "html": "<p><span style=\"font-size:19px;\">상세페이지는 예쁜 문장을 채우는 일이 아니라,</span><br><span style=\"font-size:19px;\">고객이 첫 화면에서 멈추지 않고 끝까지 내려가게 만드는 '순서'를 만드는 일이에요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">순서는 늘 같습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">후킹 → 공감 → 해결 → 증거 → 불안 처리 → 클로징.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">아래 지시문 7개는 이 순서를 한 칸씩 채우는 것들이에요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">[ ] 안만 우리 상품과 고객 정보로 바꿔 쓰세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>먼저 지킬 원칙 3가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">① 없는 사실은 지어내지 않는다 — 확인되지 않은 수치·인증·후기는 [확인 필요]로 표시하게 합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">② 과장·최상급 표현은 금지한다 — 최고, 유일, 100%, 완벽, 부작용 없는 같은 말은 쓰지 말라고 명시합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">③ 가격·사양·배송·환불은 내가 최종 확인한다 — AI 초안은 문장이고, 약속은 내가 하는 겁니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>시작 전에 채우는 준비 시트</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">종이 한 장에 아래 빈칸만 먼저 채워 두세요. 이 시트가 7개 지시문의 공통 입력값이 됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 상품명·카테고리: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 한 줄 핵심 혜택: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 타깃 고객: [예: 신혼 2년 차, 30대 직장인]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 고객이 겪는 불편 3개: ① [    ] ② [    ] ③ [    ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 실제 증거(후기·사진·시험 수치): [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 가격·구성·옵션: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 경쟁·대체 상품과 다른 점: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 쓰면 안 되는 표현: [예: 최고, 100%, 완벽]</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 고객 언어 뽑기 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 상세페이지 첫 문장을 쓰기 전</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 이커머스 카피라이터야. 아래 고객 후기·문의 글에서 고객이 실제로 쓰는 표현과 반복되는 불편을 뽑아 줘.<br>· 표 컬럼: 반복 불편 / 고객이 쓴 표현 그대로 / 빈도(높음·중간·낮음) / 상세페이지에서 강조할 포인트<br>· 내가 쓴 표현 말고 고객이 쓴 말만 뽑아 줘<br>· 후기·문의에 없는 내용은 추측하지 말고 '(자료 없음)'으로 표시<br>· 후기·문의 원문: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 3초 후킹 첫 문장 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 상세페이지 첫 화면의 제목·첫 문장을 고를 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 상품 정보로 고객이 첫 3초 안에 멈추는 첫 문장 10안을 써 줘.<br>· 유형을 3가지로 나눠 줘: 질문형 3안 / 숫자·사실형 3안 / 반전·공감형 4안<br>· 각 안은 20자 이내, 과장 표현과 근거 없는 숫자는 금지<br>· 각 안마다 어떤 고객을 겨냥한 문장인지 한 줄 설명을 붙여 줘<br>· 상품 정보: [준비 시트 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 상세페이지 8블록 설계 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 상세페이지 구성이 산만할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 상품의 상세페이지를 설득 순서로 8블록 설계해 줘.<br>· 블록 순서: 후킹 / 문제 공감 / 해결 제시 / 사용 장면 / 증거 / 옵션·구성 / 불안 처리 / 클로징<br>· 각 블록마다: 소제목 / 본문 카피 3~4줄 / 화면에 넣을 사진·이미지 설명 / 고객이 이 블록을 본 뒤 가져야 할 생각<br>· 한 블록에 메시지는 하나만, 문장은 한 줄 20자 안팎으로 끊어 줘<br>· 확인되지 않은 수치·인증은 [확인 필요]로 표시<br>· 상품 정보: [준비 시트 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 실제 증거 정리 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 신뢰 문단을 쓸 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 증거 자료를 고객이 믿을 수 있는 형태로 정리해 줘.<br>· 표 컬럼: 증거 종류(후기·사진·시험 결과·인증·누적 판매) / 원문·내용 / 강조할 포인트 / 넣을 위치(블록 번호) / 확인 필요 여부<br>· 원본에 없는 수치·인증은 절대 만들지 말고, 비어 있으면 '(증거 없음)'으로 표시<br>· 고객 이름·연락처·주문번호는 [가림]으로 바꿔 줄 것<br>· 증거 자료: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 불안·반대 의견 처리 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: '이 가격에 살 만한가'를 설득해야 할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 상품을 사지 않을 이유 6개를 먼저 뽑아 줘. 그리고 각 이유마다 상세페이지에서 풀어 줄 답을 써 줘.<br>· 컬럼: 구매를 망설이는 이유 / 고객 속마음 한 줄 / 상세페이지 답변 초안(2~3문장) / 필요한 증거·사진 / 내가 확인할 사실<br>· 환불·배송·AS 같은 조건은 임의로 약속하지 말고 [우리 규정 확인]으로 표시<br>· 상품 정보: [준비 시트 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 옵션·구성 카피 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 옵션이 많아 고객이 헷갈릴 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 옵션을 처음 보는 고객이 3초 안에 고를 수 있게 정리해 줘.<br>· 각 옵션마다: 추천 이름(10자 이내) / 누구를 위한 선택인지 한 줄 / 들어 있는 구성 / 선택을 돕는 한마디<br>· 옵션을 고르는 기준을 '첫 구매 / 선물 / 대용량'처럼 상황별로 나눠 제안해 줘<br>· 추천 옵션 표시는 근거가 있을 때만 하고, 없는 경우 표시하지 말 것<br>· 옵션 정보: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ A/B 테스트 카피 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 첫 문장·소제목을 바꿔 가며 반응을 비교할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 현재 상세페이지 문구를 개선안 2개로 고쳐 줘.<br>· 구성: 현재 문구 / 개선안 A(후킹 강화) / 개선안 B(공감 강화) / 각 안이 겨냥하는 고객 / 바꾼 이유 한 줄<br>· 두 안은 서로 다른 관점이어야 하고, 같은 문장을 바꿔 쓴 것만으로는 안 됨<br>· 수정 결과를 기록할 표(날짜 / 바꾼 블록 / A·B / 조회수 / 체류시간 / 문의 수)도 만들어 줘<br>· 현재 문구: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>자동화 팁 — 반복해서 쓰는 방법</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1. 준비 시트를 한 번 만들어 두고 상품마다 복사해 쓰세요. 7개 지시문 모두에 같은 시트를 붙이면 어투가 흔들리지 않습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2. ②번 후킹 문장은 10안을 뽑아 두고 내가 3개만 고릅니다. 나머지는 다음 상품이나 카드뉴스 첫 문장으로 재활용하세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">3. ③번 8블록 설계는 상세페이지 한 장의 뼈대입니다. 사진·영상 순서도 블록 번호대로 맞추면 제작이 빨라집니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">4. 한 달에 한 번 ⑦번으로 상위 상품 1개만 A/B 테스트하세요. 한 번에 한 블록만 바꿔야 무엇 때문인지 알 수 있습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>과장·허위 표현과 확인되지 않은 인증·수치는 표시광고법 위반과 고객 불만으로 이어집니다. AI 초안을 그대로 올리지 마세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>경쟁 상품의 사진·문구를 그대로 가져다 쓰지 마세요. 저작권과 초상권 문제가 됩니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>가격·사양·배송·환불 조건은 마지막에 내가 확인하세요. 상세페이지 문구 하나가 틀리면 분쟁으로 이어집니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">지금 상세페이지에서 가장 먼저 손볼 곳은 어디인가요?</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 첫 문장(후킹)</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 문제 공감</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 증거·후기</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 옵션 안내</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">번호 하나와 함께, 요즘 상세페이지를 쓰고 있는 대표 상품 한 가지만 적어 주세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">다음 노트에서 그 상품으로 8블록을 통째로 풀어 볼게요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq</b></span></a></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ</b></span></a></p>\n<p><br></p>", "plain": "상세페이지는 예쁜 문장을 채우는 일이 아니라,\n고객이 첫 화면에서 멈추지 않고 끝까지 내려가게 만드는 '순서'를 만드는 일이에요.\n\n순서는 늘 같습니다.\n\n후킹 → 공감 → 해결 → 증거 → 불안 처리 → 클로징.\n\n아래 지시문 7개는 이 순서를 한 칸씩 채우는 것들이에요.\n\n[ ] 안만 우리 상품과 고객 정보로 바꿔 쓰세요.\n\n먼저 지킬 원칙 3가지\n\n① 없는 사실은 지어내지 않는다 — 확인되지 않은 수치·인증·후기는 [확인 필요]로 표시하게 합니다.\n\n② 과장·최상급 표현은 금지한다 — 최고, 유일, 100%, 완벽, 부작용 없는 같은 말은 쓰지 말라고 명시합니다.\n\n③ 가격·사양·배송·환불은 내가 최종 확인한다 — AI 초안은 문장이고, 약속은 내가 하는 겁니다.\n\n시작 전에 채우는 준비 시트\n\n종이 한 장에 아래 빈칸만 먼저 채워 두세요. 이 시트가 7개 지시문의 공통 입력값이 됩니다.\n\n· 상품명·카테고리: [            ]\n\n· 한 줄 핵심 혜택: [            ]\n\n· 타깃 고객: [예: 신혼 2년 차, 30대 직장인]\n\n· 고객이 겪는 불편 3개: ① [    ] ② [    ] ③ [    ]\n\n· 실제 증거(후기·사진·시험 수치): [            ]\n\n· 가격·구성·옵션: [            ]\n\n· 경쟁·대체 상품과 다른 점: [            ]\n\n· 쓰면 안 되는 표현: [예: 최고, 100%, 완벽]\n\n① 고객 언어 뽑기 지시문\n\n언제: 상세페이지 첫 문장을 쓰기 전\n\n\"너는 이커머스 카피라이터야. 아래 고객 후기·문의 글에서 고객이 실제로 쓰는 표현과 반복되는 불편을 뽑아 줘.\n· 표 컬럼: 반복 불편 / 고객이 쓴 표현 그대로 / 빈도(높음·중간·낮음) / 상세페이지에서 강조할 포인트\n· 내가 쓴 표현 말고 고객이 쓴 말만 뽑아 줘\n· 후기·문의에 없는 내용은 추측하지 말고 '(자료 없음)'으로 표시\n· 후기·문의 원문: [붙여넣기]\"\n\n② 3초 후킹 첫 문장 지시문\n\n언제: 상세페이지 첫 화면의 제목·첫 문장을 고를 때\n\n\"아래 상품 정보로 고객이 첫 3초 안에 멈추는 첫 문장 10안을 써 줘.\n· 유형을 3가지로 나눠 줘: 질문형 3안 / 숫자·사실형 3안 / 반전·공감형 4안\n· 각 안은 20자 이내, 과장 표현과 근거 없는 숫자는 금지\n· 각 안마다 어떤 고객을 겨냥한 문장인지 한 줄 설명을 붙여 줘\n· 상품 정보: [준비 시트 붙여넣기]\"\n\n③ 상세페이지 8블록 설계 지시문\n\n언제: 상세페이지 구성이 산만할 때\n\n\"아래 상품의 상세페이지를 설득 순서로 8블록 설계해 줘.\n· 블록 순서: 후킹 / 문제 공감 / 해결 제시 / 사용 장면 / 증거 / 옵션·구성 / 불안 처리 / 클로징\n· 각 블록마다: 소제목 / 본문 카피 3~4줄 / 화면에 넣을 사진·이미지 설명 / 고객이 이 블록을 본 뒤 가져야 할 생각\n· 한 블록에 메시지는 하나만, 문장은 한 줄 20자 안팎으로 끊어 줘\n· 확인되지 않은 수치·인증은 [확인 필요]로 표시\n· 상품 정보: [준비 시트 붙여넣기]\"\n\n④ 실제 증거 정리 지시문\n\n언제: 신뢰 문단을 쓸 때\n\n\"아래 증거 자료를 고객이 믿을 수 있는 형태로 정리해 줘.\n· 표 컬럼: 증거 종류(후기·사진·시험 결과·인증·누적 판매) / 원문·내용 / 강조할 포인트 / 넣을 위치(블록 번호) / 확인 필요 여부\n· 원본에 없는 수치·인증은 절대 만들지 말고, 비어 있으면 '(증거 없음)'으로 표시\n· 고객 이름·연락처·주문번호는 [가림]으로 바꿔 줄 것\n· 증거 자료: [붙여넣기]\"\n\n⑤ 불안·반대 의견 처리 지시문\n\n언제: '이 가격에 살 만한가'를 설득해야 할 때\n\n\"아래 상품을 사지 않을 이유 6개를 먼저 뽑아 줘. 그리고 각 이유마다 상세페이지에서 풀어 줄 답을 써 줘.\n· 컬럼: 구매를 망설이는 이유 / 고객 속마음 한 줄 / 상세페이지 답변 초안(2~3문장) / 필요한 증거·사진 / 내가 확인할 사실\n· 환불·배송·AS 같은 조건은 임의로 약속하지 말고 [우리 규정 확인]으로 표시\n· 상품 정보: [준비 시트 붙여넣기]\"\n\n⑥ 옵션·구성 카피 지시문\n\n언제: 옵션이 많아 고객이 헷갈릴 때\n\n\"아래 옵션을 처음 보는 고객이 3초 안에 고를 수 있게 정리해 줘.\n· 각 옵션마다: 추천 이름(10자 이내) / 누구를 위한 선택인지 한 줄 / 들어 있는 구성 / 선택을 돕는 한마디\n· 옵션을 고르는 기준을 '첫 구매 / 선물 / 대용량'처럼 상황별로 나눠 제안해 줘\n· 추천 옵션 표시는 근거가 있을 때만 하고, 없는 경우 표시하지 말 것\n· 옵션 정보: [붙여넣기]\"\n\n⑦ A/B 테스트 카피 지시문\n\n언제: 첫 문장·소제목을 바꿔 가며 반응을 비교할 때\n\n\"아래 현재 상세페이지 문구를 개선안 2개로 고쳐 줘.\n· 구성: 현재 문구 / 개선안 A(후킹 강화) / 개선안 B(공감 강화) / 각 안이 겨냥하는 고객 / 바꾼 이유 한 줄\n· 두 안은 서로 다른 관점이어야 하고, 같은 문장을 바꿔 쓴 것만으로는 안 됨\n· 수정 결과를 기록할 표(날짜 / 바꾼 블록 / A·B / 조회수 / 체류시간 / 문의 수)도 만들어 줘\n· 현재 문구: [붙여넣기]\"\n\n자동화 팁 — 반복해서 쓰는 방법\n\n1. 준비 시트를 한 번 만들어 두고 상품마다 복사해 쓰세요. 7개 지시문 모두에 같은 시트를 붙이면 어투가 흔들리지 않습니다.\n\n2. ②번 후킹 문장은 10안을 뽑아 두고 내가 3개만 고릅니다. 나머지는 다음 상품이나 카드뉴스 첫 문장으로 재활용하세요.\n\n3. ③번 8블록 설계는 상세페이지 한 장의 뼈대입니다. 사진·영상 순서도 블록 번호대로 맞추면 제작이 빨라집니다.\n\n4. 한 달에 한 번 ⑦번으로 상위 상품 1개만 A/B 테스트하세요. 한 번에 한 블록만 바꿔야 무엇 때문인지 알 수 있습니다.\n\n과장·허위 표현과 확인되지 않은 인증·수치는 표시광고법 위반과 고객 불만으로 이어집니다. AI 초안을 그대로 올리지 마세요.\n\n경쟁 상품의 사진·문구를 그대로 가져다 쓰지 마세요. 저작권과 초상권 문제가 됩니다.\n\n가격·사양·배송·환불 조건은 마지막에 내가 확인하세요. 상세페이지 문구 하나가 틀리면 분쟁으로 이어집니다.\n\n💬 댓글로 한 줄\n\n지금 상세페이지에서 가장 먼저 손볼 곳은 어디인가요?\n\n· ① 첫 문장(후킹)\n\n· ② 문제 공감\n\n· ③ 증거·후기\n\n· ④ 옵션 안내\n\n번호 하나와 함께, 요즘 상세페이지를 쓰고 있는 대표 상품 한 가지만 적어 주세요.\n\n다음 노트에서 그 상품으로 8블록을 통째로 풀어 볼게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}]}</script>
+
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>

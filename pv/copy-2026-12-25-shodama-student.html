@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 25일 (금) 19:30 쇼다마 AI 수강생 게시판 글 [수강생 노트 08] CS·반품·리뷰 악플 응대 편 — 제목·본문 서식째·대표 이미지를 PC에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 25일 (금) 19:30 쇼다마 수강생 게시판 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+
+  .file-badge {
+    flex: 0 0 auto; width: 132px; max-width: 100%; aspect-ratio: 1 / 1.18;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 12px; background: #fff1f1; border: 1px solid #fecaca; color: #b91c1c;
+  }
+  .file-badge b { font-size: 34px; font-weight: 900; letter-spacing: 0.02em; line-height: 1; }
+  .file-badge span { font-size: 11.5px; font-weight: 700; color: #9f1239; }
+  .btn-pdf { background: #fef2f2; border-color: #fecaca; color: #b91c1c; box-shadow: 0 6px 16px -12px rgba(185, 28, 28, .75); }
+  .btn-pdf:hover { border-color: #b91c1c; color: #b91c1c; }
+  .btn-pdf.done, .btn-pdf.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 25일 (금) 19:30</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 25일 (금) 19:30 · 쇼다마 수강생 게시판 · PC용</span></h1>
+      <p class="sub">오늘 19:30 회차에 올릴 쇼다마 AI 수강생 게시판 글 1편이에요. 버튼 한 번으로 제목·본문(서식 그대로 · 본문 19px, 소제목 24px)을 복사하고, 대표 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 <b>🔐 [수강생] AI 자동화 실전 노트</b>(으)로 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px 파랑, 지시문 파랑·강조, 주의 빨강, 빈 줄까지 그대로. 맨 아래 모집 링크 블록까지 함께)</li>
+          <li><b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없으니 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+  <section class="art" id="art-shodama-student-1225" aria-labelledby="ttl-shodama-student-1225">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">🔐 [수강생] AI 자동화 실전 노트</strong> · <span class="vis">수강생 전용 · 멤버공개 · 19:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student-1225">[수강생 노트 ⑧] CS·반품·리뷰 악플 응대 — 3단계 자동화 템플릿 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student-1225">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student-1225">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-25-shodama-student/cover.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-25-shodama-student/cover.png" alt="대표 카드 이미지 — 수강생 노트 ⑧ CS·반품·리뷰 악플 응대: 3단계 자동화 템플릿 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">cover.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-25-shodama-student/cover.png" download="쇼다마-수강생노트-CS응대-대표-2026-12-25.png" data-save-img="shodama-student-1225">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">지시문 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#e53935">모집 제목 24px 빨강(#e53935)</strong> + <strong style="color:#1d4ed8">링크 2개</strong>까지 서식째 복사돼요. 태그 입력 칸이 없으니 검색 키워드는 제목·첫 문단·소제목에 녹였어요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, CS응대, 반품, 교환, 리뷰응대, 악플, 자동화템플릿, 온라인셀러, AI지시문, 고객응대, FAQ, 스마트스토어</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;">CS는 감정 싸움이 아니라 '사실 확인과 기록'의 일이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">그래서 응대도 세 단계로 나눠 두면 흔들리지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1단계 사실 확인·분류 → 2단계 응대 초안 → 3단계 기록·재발 방지.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 배송 지연, 교환·반품, 악플·저별점 리뷰까지</span><br><span style="font-size:19px;">같은 3단계 틀 안에서 처리하는 템플릿입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 가게 규정과 문의 내용으로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 고객 개인정보는 가리고 넣는다 — 이름·연락처·주소·주문번호·결제 정보는 [가림] 처리 후 붙여넣습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 보상·환불·배송 약속은 내가 최종 결정한다 — AI는 대안을 제안하고, 문구 확정은 대표가 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 규정에 없는 말은 만들지 않는다 — 감정적 사과를 반복하기보다 사실과 절차를 차분히 안내합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>시작 전에 채우는 CS 처리 시트</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">문의 하나를 처리하기 전에 아래 칸을 먼저 채우세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 문의가 들어온 채널: [예: 판매 채널 문의창]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 문의 유형: [배송 지연 / 파손 / 오배송 / 단순 변심 / 품질 / 환불 / 기타]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 주문 상태: [배송 전 / 배송 중 / 수령 후]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 고객 요구: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 확인한 사실(기록으로 확인된 것만): [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 내가 제시할 수 있는 범위: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 회신 기한: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 담당·결정권자: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 문의 분류·우선순위 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 쌓인 문의를 오전에 한 번에 정리할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 쇼핑몰 CS 담당자야. 아래 문의 목록을 분류하고 처리 순서를 정해 줘.<br>· 표 컬럼: 문의 번호 / 유형 / 긴급도(높음·중간·낮음) / 고객이 원하는 것 / 오늘 처리할 순서 / 쓸 템플릿 번호<br>· 긴급도 '높음' 기준: 배송 지연 3일 이상, 파손·오배송, 결제 오류, 환불 지연, 화난 표현이 반복되는 문의<br>· 고객 이름·연락처·주소·주문번호·계좌번호는 [가림]으로 바꿔 줘<br>· 문의 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 3단계 응대 초안 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 문의 하나에 답장을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 문의 하나에 대해 3단계 응대 초안을 만들어 줘.<br>· 1단계 사실 확인: 내가 고객에게 더 물어야 할 질문 2개 이내<br>· 2단계 응대 초안: 공감 한 줄 → 확인한 사실 → 해결 방법 → 다음 안내 (5문장 이내)<br>· 3단계 기록 메모: 같은 일이 반복되지 않게 고칠 점 한 줄<br>· 확정되지 않은 보상·환불 약속은 '(대표 확인 후 안내)'로 남겨 줘<br>· 문의 내용: [가림 처리 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 배송 지연·누락 응대 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 송장이 멈춰 있거나 물건이 보이지 않을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 주문의 배송 지연 상황을 고객에게 설명할 문구를 단계별로 써 줘.<br>· 1차 안내: 사과 한 줄 + 현재 확인된 상태 + 다음 확인 시점<br>· 2차 안내: 예상 일정 + 고객이 선택할 수 있는 대안<br>· 3차 안내: 지연에 대한 우리 규정 안내(규정에 없으면 '(규정 확인 후 안내)')<br>· 태도: 사과를 세 번 반복하지 말고 사실과 시점 중심, 택배사·내 탓을 단정하지 말 것<br>· 주문 상태·송장 정보: [가림 후 붙여넣기] / 내 규정: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 교환·반품 안내 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 교환이나 반품 요청이 들어왔을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"고객이 교환·반품을 원할 때 안내 초안을 케이스별로 만들어 줘.<br>· 케이스: 단순 변심 / 상품 불량 / 오배송 / 포장 파손<br>· 각 케이스마다: 고객에게 먼저 확인할 것 / 안내 문구 / 고객이 준비할 것 / 우리가 처리할 절차와 순서<br>· 회수 비용·기한·불가 조건은 '[반품 규정 확인]'으로 표시하고 임의로 만들지 말 것<br>· 문장은 정중하게, 고객 탓으로 들리는 표현은 빼 줄 것<br>· 내 반품 규정: [붙여넣기] / 문의 내용: [가림 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 악플·저별점 리뷰 3단계 대응 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 별점 1~2점 리뷰나 악성 댓글이 달렸을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 리뷰를 3단계로 대응할 초안을 만들어 줘.<br>· 1단계 사실 확인: 주문 기록·상품 상태와 맞는지 확인할 항목 3개<br>· 2단계 공개 답변 초안: 감사·사과 한 줄 → 확인한 사실 → 해결 제안 → 다시 연락할 방법 (5문장 이내)<br>· 3단계 내부 메모: 반복될 유형인지, 상세페이지·포장·안내문에서 고칠 점 1개<br>· 공개 답변에는 감정·변명·고객 탓·다른 고객과 비교하는 표현을 절대 넣지 말 것<br>· 욕설·허위 사실이 심한 리뷰는 삭제 요청 근거를 정리해 주되, 실제 요청 여부는 내가 판단<br>· 리뷰 원문: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 환불·보상 협의 시뮬레이션 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 고객이 규정 밖 보상을 요구할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"고객이 요구한 보상·환불에 대해 내가 제시할 수 있는 대안 3개를 만들어 줘.<br>· 각 대안마다: 내용 / 예상 비용 / 고객이 받아들일 가능성(높음·중간·낮음) / 리스크<br>· 내 규정 범위를 넘는 대안은 '승인 필요'로 표시<br>· 고객의 화를 가라앉히는 첫 문장(변명 없는 공감 한 줄)도 함께 써 줘<br>· 감정적 표현이나 법적 위협 표현은 쓰지 말 것<br>· 내 규정·예산: [붙여넣기] / 고객 요구: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 CS 리포트·FAQ 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 주가 끝나고 반복 문의를 줄일 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"이번 주 문의 기록을 정리해서 주간 CS 리포트를 만들어 줘.<br>· 구성: ① 유형별 건수와 비중 ② 반복되는 질문 TOP 5 ③ 상세페이지·안내문에 추가할 문구 3개 ④ 이번 주 개선한 점과 다음 주 할 일 1개<br>· 고객 이름·연락처는 모두 빼고 유형별 숫자만 세 줘<br>· 다음 주 할 일은 '상세페이지 문구 수정'처럼 바로 실행 가능한 것으로<br>· 주간 문의 기록: [가림 처리 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — CS 시간을 줄이는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. CS 시간을 하루 두 번(오전 11시, 오후 5시)으로 몰아서 처리하세요. 수시로 보면 하루가 다 갑니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 답장 템플릿은 '유형_상황_v1'처럼 이름을 통일해 두고, ②번 초안을 템플릿에 반영해 갱신하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 응대가 끝나면 3단계 기록 메모를 꼭 남기세요. 같은 문의가 세 번 반복되면 FAQ와 상세페이지를 고칠 때입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 주 1회 ⑦번 리포트를 돌려 나온 문구 3개 중 하나만 상세페이지에 반영하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>고객 이름·연락처·주소·주문번호·결제 정보는 AI에 붙여넣기 전에 반드시 가리세요. 개인정보 유출은 한 번으로 끝이 아닙니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>사과·보상·환불·법적 표현은 내가 최종 확인하세요. AI가 쓴 문장을 그대로 보내면 약속이 되어 돌아옵니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>악플에 감정적으로 답하지 마세요. 명예훼손·법적 대응이 필요한 경우는 변호사 등 전문가와 상의하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 주 CS에서 가장 시간이 많이 든 유형은 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 배송 지연</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 교환·반품</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 불량·파손</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 리뷰 응대</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 자주 반복되는 질문 한 가지만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 질문을 FAQ 문안으로 완성해 올게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student-1225" aria-hidden="true"><p><span style="font-size:19px;">CS는 감정 싸움이 아니라 '사실 확인과 기록'의 일이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">그래서 응대도 세 단계로 나눠 두면 흔들리지 않습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1단계 사실 확인·분류 → 2단계 응대 초안 → 3단계 기록·재발 방지.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 배송 지연, 교환·반품, 악플·저별점 리뷰까지</span><br><span style="font-size:19px;">같은 3단계 틀 안에서 처리하는 템플릿입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">[ ] 안만 우리 가게 규정과 문의 내용으로 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>먼저 지킬 원칙 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 고객 개인정보는 가리고 넣는다 — 이름·연락처·주소·주문번호·결제 정보는 [가림] 처리 후 붙여넣습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② 보상·환불·배송 약속은 내가 최종 결정한다 — AI는 대안을 제안하고, 문구 확정은 대표가 합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 규정에 없는 말은 만들지 않는다 — 감정적 사과를 반복하기보다 사실과 절차를 차분히 안내합니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>시작 전에 채우는 CS 처리 시트</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">문의 하나를 처리하기 전에 아래 칸을 먼저 채우세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 문의가 들어온 채널: [예: 판매 채널 문의창]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 문의 유형: [배송 지연 / 파손 / 오배송 / 단순 변심 / 품질 / 환불 / 기타]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 주문 상태: [배송 전 / 배송 중 / 수령 후]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 고객 요구: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 확인한 사실(기록으로 확인된 것만): [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 내가 제시할 수 있는 범위: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 회신 기한: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· 담당·결정권자: [            ]</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 문의 분류·우선순위 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 쌓인 문의를 오전에 한 번에 정리할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 쇼핑몰 CS 담당자야. 아래 문의 목록을 분류하고 처리 순서를 정해 줘.<br>· 표 컬럼: 문의 번호 / 유형 / 긴급도(높음·중간·낮음) / 고객이 원하는 것 / 오늘 처리할 순서 / 쓸 템플릿 번호<br>· 긴급도 '높음' 기준: 배송 지연 3일 이상, 파손·오배송, 결제 오류, 환불 지연, 화난 표현이 반복되는 문의<br>· 고객 이름·연락처·주소·주문번호·계좌번호는 [가림]으로 바꿔 줘<br>· 문의 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 3단계 응대 초안 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 문의 하나에 답장을 쓸 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 문의 하나에 대해 3단계 응대 초안을 만들어 줘.<br>· 1단계 사실 확인: 내가 고객에게 더 물어야 할 질문 2개 이내<br>· 2단계 응대 초안: 공감 한 줄 → 확인한 사실 → 해결 방법 → 다음 안내 (5문장 이내)<br>· 3단계 기록 메모: 같은 일이 반복되지 않게 고칠 점 한 줄<br>· 확정되지 않은 보상·환불 약속은 '(대표 확인 후 안내)'로 남겨 줘<br>· 문의 내용: [가림 처리 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 배송 지연·누락 응대 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 송장이 멈춰 있거나 물건이 보이지 않을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 주문의 배송 지연 상황을 고객에게 설명할 문구를 단계별로 써 줘.<br>· 1차 안내: 사과 한 줄 + 현재 확인된 상태 + 다음 확인 시점<br>· 2차 안내: 예상 일정 + 고객이 선택할 수 있는 대안<br>· 3차 안내: 지연에 대한 우리 규정 안내(규정에 없으면 '(규정 확인 후 안내)')<br>· 태도: 사과를 세 번 반복하지 말고 사실과 시점 중심, 택배사·내 탓을 단정하지 말 것<br>· 주문 상태·송장 정보: [가림 후 붙여넣기] / 내 규정: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 교환·반품 안내 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 교환이나 반품 요청이 들어왔을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"고객이 교환·반품을 원할 때 안내 초안을 케이스별로 만들어 줘.<br>· 케이스: 단순 변심 / 상품 불량 / 오배송 / 포장 파손<br>· 각 케이스마다: 고객에게 먼저 확인할 것 / 안내 문구 / 고객이 준비할 것 / 우리가 처리할 절차와 순서<br>· 회수 비용·기한·불가 조건은 '[반품 규정 확인]'으로 표시하고 임의로 만들지 말 것<br>· 문장은 정중하게, 고객 탓으로 들리는 표현은 빼 줄 것<br>· 내 반품 규정: [붙여넣기] / 문의 내용: [가림 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ 악플·저별점 리뷰 3단계 대응 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 별점 1~2점 리뷰나 악성 댓글이 달렸을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 리뷰를 3단계로 대응할 초안을 만들어 줘.<br>· 1단계 사실 확인: 주문 기록·상품 상태와 맞는지 확인할 항목 3개<br>· 2단계 공개 답변 초안: 감사·사과 한 줄 → 확인한 사실 → 해결 제안 → 다시 연락할 방법 (5문장 이내)<br>· 3단계 내부 메모: 반복될 유형인지, 상세페이지·포장·안내문에서 고칠 점 1개<br>· 공개 답변에는 감정·변명·고객 탓·다른 고객과 비교하는 표현을 절대 넣지 말 것<br>· 욕설·허위 사실이 심한 리뷰는 삭제 요청 근거를 정리해 주되, 실제 요청 여부는 내가 판단<br>· 리뷰 원문: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 환불·보상 협의 시뮬레이션 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 고객이 규정 밖 보상을 요구할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"고객이 요구한 보상·환불에 대해 내가 제시할 수 있는 대안 3개를 만들어 줘.<br>· 각 대안마다: 내용 / 예상 비용 / 고객이 받아들일 가능성(높음·중간·낮음) / 리스크<br>· 내 규정 범위를 넘는 대안은 '승인 필요'로 표시<br>· 고객의 화를 가라앉히는 첫 문장(변명 없는 공감 한 줄)도 함께 써 줘<br>· 감정적 표현이나 법적 위협 표현은 쓰지 말 것<br>· 내 규정·예산: [붙여넣기] / 고객 요구: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 주간 CS 리포트·FAQ 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 한 주가 끝나고 반복 문의를 줄일 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"이번 주 문의 기록을 정리해서 주간 CS 리포트를 만들어 줘.<br>· 구성: ① 유형별 건수와 비중 ② 반복되는 질문 TOP 5 ③ 상세페이지·안내문에 추가할 문구 3개 ④ 이번 주 개선한 점과 다음 주 할 일 1개<br>· 고객 이름·연락처는 모두 빼고 유형별 숫자만 세 줘<br>· 다음 주 할 일은 '상세페이지 문구 수정'처럼 바로 실행 가능한 것으로<br>· 주간 문의 기록: [가림 처리 후 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>자동화 팁 — CS 시간을 줄이는 방법</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. CS 시간을 하루 두 번(오전 11시, 오후 5시)으로 몰아서 처리하세요. 수시로 보면 하루가 다 갑니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 답장 템플릿은 '유형_상황_v1'처럼 이름을 통일해 두고, ②번 초안을 템플릿에 반영해 갱신하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 응대가 끝나면 3단계 기록 메모를 꼭 남기세요. 같은 문의가 세 번 반복되면 FAQ와 상세페이지를 고칠 때입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 주 1회 ⑦번 리포트를 돌려 나온 문구 3개 중 하나만 상세페이지에 반영하세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>고객 이름·연락처·주소·주문번호·결제 정보는 AI에 붙여넣기 전에 반드시 가리세요. 개인정보 유출은 한 번으로 끝이 아닙니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>사과·보상·환불·법적 표현은 내가 최종 확인하세요. AI가 쓴 문장을 그대로 보내면 약속이 되어 돌아옵니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>악플에 감정적으로 답하지 마세요. 명예훼손·법적 대응이 필요한 경우는 변호사 등 전문가와 상의하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">이번 주 CS에서 가장 시간이 많이 든 유형은 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 배송 지연</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 교환·반품</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 불량·파손</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 리뷰 응대</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 자주 반복되는 질문 한 가지만 적어 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">다음 노트에서 그 질문을 FAQ 문안으로 완성해 올게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+
+  <footer>
+    2026-12-25 (금) 19:30 회차 · 쇼다마 AI 수강생 게시판(<code>menus/90</code>) · 원고 <code>02_cs_return_review.md</code> · 콩이 비서실
+  </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-25", "slot": "19:30", "articles": [{"id": "shodama-student-1225", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "[수강생] AI 자동화 실전 노트", "visibility": "수강생 전용 · 멤버공개 · 19:30 회차", "title": "[수강생 노트 ⑧] CS·반품·리뷰 악플 응대 — 3단계 자동화 템플릿 7개", "tags": "쇼다마, CS응대, 반품, 교환, 리뷰응대, 악플, 자동화템플릿, 온라인셀러, AI지시문, 고객응대, FAQ, 스마트스토어", "img": "assets/2026-12-25-shodama-student/cover.png", "imgName": "쇼다마-수강생노트-CS응대-대표-2026-12-25.png", "imgAlt": "대표 카드 이미지 — 수강생 노트 ⑧ CS·반품·리뷰 악플 응대: 3단계 자동화 템플릿 7개", "html": "<p><span style=\"font-size:19px;\">CS는 감정 싸움이 아니라 '사실 확인과 기록'의 일이에요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">그래서 응대도 세 단계로 나눠 두면 흔들리지 않습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1단계 사실 확인·분류 → 2단계 응대 초안 → 3단계 기록·재발 방지.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">아래 지시문 7개는 배송 지연, 교환·반품, 악플·저별점 리뷰까지</span><br><span style=\"font-size:19px;\">같은 3단계 틀 안에서 처리하는 템플릿입니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">[ ] 안만 우리 가게 규정과 문의 내용으로 바꿔 쓰세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>먼저 지킬 원칙 3가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">① 고객 개인정보는 가리고 넣는다 — 이름·연락처·주소·주문번호·결제 정보는 [가림] 처리 후 붙여넣습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">② 보상·환불·배송 약속은 내가 최종 결정한다 — AI는 대안을 제안하고, 문구 확정은 대표가 합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">③ 규정에 없는 말은 만들지 않는다 — 감정적 사과를 반복하기보다 사실과 절차를 차분히 안내합니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>시작 전에 채우는 CS 처리 시트</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">문의 하나를 처리하기 전에 아래 칸을 먼저 채우세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 문의가 들어온 채널: [예: 판매 채널 문의창]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 문의 유형: [배송 지연 / 파손 / 오배송 / 단순 변심 / 품질 / 환불 / 기타]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 주문 상태: [배송 전 / 배송 중 / 수령 후]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 고객 요구: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 확인한 사실(기록으로 확인된 것만): [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 내가 제시할 수 있는 범위: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 회신 기한: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· 담당·결정권자: [            ]</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 문의 분류·우선순위 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 쌓인 문의를 오전에 한 번에 정리할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 쇼핑몰 CS 담당자야. 아래 문의 목록을 분류하고 처리 순서를 정해 줘.<br>· 표 컬럼: 문의 번호 / 유형 / 긴급도(높음·중간·낮음) / 고객이 원하는 것 / 오늘 처리할 순서 / 쓸 템플릿 번호<br>· 긴급도 '높음' 기준: 배송 지연 3일 이상, 파손·오배송, 결제 오류, 환불 지연, 화난 표현이 반복되는 문의<br>· 고객 이름·연락처·주소·주문번호·계좌번호는 [가림]으로 바꿔 줘<br>· 문의 목록: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 3단계 응대 초안 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 문의 하나에 답장을 쓸 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 문의 하나에 대해 3단계 응대 초안을 만들어 줘.<br>· 1단계 사실 확인: 내가 고객에게 더 물어야 할 질문 2개 이내<br>· 2단계 응대 초안: 공감 한 줄 → 확인한 사실 → 해결 방법 → 다음 안내 (5문장 이내)<br>· 3단계 기록 메모: 같은 일이 반복되지 않게 고칠 점 한 줄<br>· 확정되지 않은 보상·환불 약속은 '(대표 확인 후 안내)'로 남겨 줘<br>· 문의 내용: [가림 처리 후 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 배송 지연·누락 응대 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 송장이 멈춰 있거나 물건이 보이지 않을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 주문의 배송 지연 상황을 고객에게 설명할 문구를 단계별로 써 줘.<br>· 1차 안내: 사과 한 줄 + 현재 확인된 상태 + 다음 확인 시점<br>· 2차 안내: 예상 일정 + 고객이 선택할 수 있는 대안<br>· 3차 안내: 지연에 대한 우리 규정 안내(규정에 없으면 '(규정 확인 후 안내)')<br>· 태도: 사과를 세 번 반복하지 말고 사실과 시점 중심, 택배사·내 탓을 단정하지 말 것<br>· 주문 상태·송장 정보: [가림 후 붙여넣기] / 내 규정: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 교환·반품 안내 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 교환이나 반품 요청이 들어왔을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"고객이 교환·반품을 원할 때 안내 초안을 케이스별로 만들어 줘.<br>· 케이스: 단순 변심 / 상품 불량 / 오배송 / 포장 파손<br>· 각 케이스마다: 고객에게 먼저 확인할 것 / 안내 문구 / 고객이 준비할 것 / 우리가 처리할 절차와 순서<br>· 회수 비용·기한·불가 조건은 '[반품 규정 확인]'으로 표시하고 임의로 만들지 말 것<br>· 문장은 정중하게, 고객 탓으로 들리는 표현은 빼 줄 것<br>· 내 반품 규정: [붙여넣기] / 문의 내용: [가림 후 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ 악플·저별점 리뷰 3단계 대응 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 별점 1~2점 리뷰나 악성 댓글이 달렸을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 리뷰를 3단계로 대응할 초안을 만들어 줘.<br>· 1단계 사실 확인: 주문 기록·상품 상태와 맞는지 확인할 항목 3개<br>· 2단계 공개 답변 초안: 감사·사과 한 줄 → 확인한 사실 → 해결 제안 → 다시 연락할 방법 (5문장 이내)<br>· 3단계 내부 메모: 반복될 유형인지, 상세페이지·포장·안내문에서 고칠 점 1개<br>· 공개 답변에는 감정·변명·고객 탓·다른 고객과 비교하는 표현을 절대 넣지 말 것<br>· 욕설·허위 사실이 심한 리뷰는 삭제 요청 근거를 정리해 주되, 실제 요청 여부는 내가 판단<br>· 리뷰 원문: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 환불·보상 협의 시뮬레이션 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 고객이 규정 밖 보상을 요구할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"고객이 요구한 보상·환불에 대해 내가 제시할 수 있는 대안 3개를 만들어 줘.<br>· 각 대안마다: 내용 / 예상 비용 / 고객이 받아들일 가능성(높음·중간·낮음) / 리스크<br>· 내 규정 범위를 넘는 대안은 '승인 필요'로 표시<br>· 고객의 화를 가라앉히는 첫 문장(변명 없는 공감 한 줄)도 함께 써 줘<br>· 감정적 표현이나 법적 위협 표현은 쓰지 말 것<br>· 내 규정·예산: [붙여넣기] / 고객 요구: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 주간 CS 리포트·FAQ 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 한 주가 끝나고 반복 문의를 줄일 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"이번 주 문의 기록을 정리해서 주간 CS 리포트를 만들어 줘.<br>· 구성: ① 유형별 건수와 비중 ② 반복되는 질문 TOP 5 ③ 상세페이지·안내문에 추가할 문구 3개 ④ 이번 주 개선한 점과 다음 주 할 일 1개<br>· 고객 이름·연락처는 모두 빼고 유형별 숫자만 세 줘<br>· 다음 주 할 일은 '상세페이지 문구 수정'처럼 바로 실행 가능한 것으로<br>· 주간 문의 기록: [가림 처리 후 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>자동화 팁 — CS 시간을 줄이는 방법</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1. CS 시간을 하루 두 번(오전 11시, 오후 5시)으로 몰아서 처리하세요. 수시로 보면 하루가 다 갑니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2. 답장 템플릿은 '유형_상황_v1'처럼 이름을 통일해 두고, ②번 초안을 템플릿에 반영해 갱신하세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">3. 응대가 끝나면 3단계 기록 메모를 꼭 남기세요. 같은 문의가 세 번 반복되면 FAQ와 상세페이지를 고칠 때입니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">4. 주 1회 ⑦번 리포트를 돌려 나온 문구 3개 중 하나만 상세페이지에 반영하세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>고객 이름·연락처·주소·주문번호·결제 정보는 AI에 붙여넣기 전에 반드시 가리세요. 개인정보 유출은 한 번으로 끝이 아닙니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>사과·보상·환불·법적 표현은 내가 최종 확인하세요. AI가 쓴 문장을 그대로 보내면 약속이 되어 돌아옵니다.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>악플에 감정적으로 답하지 마세요. 명예훼손·법적 대응이 필요한 경우는 변호사 등 전문가와 상의하세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">이번 주 CS에서 가장 시간이 많이 든 유형은 무엇인가요?</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 배송 지연</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 교환·반품</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 불량·파손</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 리뷰 응대</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">번호 하나와 함께, 자주 반복되는 질문 한 가지만 적어 주세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">다음 노트에서 그 질문을 FAQ 문안으로 완성해 올게요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq</b></span></a></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ</b></span></a></p>\n<p><br></p>", "plain": "CS는 감정 싸움이 아니라 '사실 확인과 기록'의 일이에요.\n\n그래서 응대도 세 단계로 나눠 두면 흔들리지 않습니다.\n\n1단계 사실 확인·분류 → 2단계 응대 초안 → 3단계 기록·재발 방지.\n\n아래 지시문 7개는 배송 지연, 교환·반품, 악플·저별점 리뷰까지\n같은 3단계 틀 안에서 처리하는 템플릿입니다.\n\n[ ] 안만 우리 가게 규정과 문의 내용으로 바꿔 쓰세요.\n\n먼저 지킬 원칙 3가지\n\n① 고객 개인정보는 가리고 넣는다 — 이름·연락처·주소·주문번호·결제 정보는 [가림] 처리 후 붙여넣습니다.\n\n② 보상·환불·배송 약속은 내가 최종 결정한다 — AI는 대안을 제안하고, 문구 확정은 대표가 합니다.\n\n③ 규정에 없는 말은 만들지 않는다 — 감정적 사과를 반복하기보다 사실과 절차를 차분히 안내합니다.\n\n시작 전에 채우는 CS 처리 시트\n\n문의 하나를 처리하기 전에 아래 칸을 먼저 채우세요.\n\n· 문의가 들어온 채널: [예: 판매 채널 문의창]\n\n· 문의 유형: [배송 지연 / 파손 / 오배송 / 단순 변심 / 품질 / 환불 / 기타]\n\n· 주문 상태: [배송 전 / 배송 중 / 수령 후]\n\n· 고객 요구: [            ]\n\n· 확인한 사실(기록으로 확인된 것만): [            ]\n\n· 내가 제시할 수 있는 범위: [            ]\n\n· 회신 기한: [            ]\n\n· 담당·결정권자: [            ]\n\n① 문의 분류·우선순위 지시문\n\n언제: 쌓인 문의를 오전에 한 번에 정리할 때\n\n\"너는 쇼핑몰 CS 담당자야. 아래 문의 목록을 분류하고 처리 순서를 정해 줘.\n· 표 컬럼: 문의 번호 / 유형 / 긴급도(높음·중간·낮음) / 고객이 원하는 것 / 오늘 처리할 순서 / 쓸 템플릿 번호\n· 긴급도 '높음' 기준: 배송 지연 3일 이상, 파손·오배송, 결제 오류, 환불 지연, 화난 표현이 반복되는 문의\n· 고객 이름·연락처·주소·주문번호·계좌번호는 [가림]으로 바꿔 줘\n· 문의 목록: [붙여넣기]\"\n\n② 3단계 응대 초안 지시문\n\n언제: 문의 하나에 답장을 쓸 때\n\n\"아래 문의 하나에 대해 3단계 응대 초안을 만들어 줘.\n· 1단계 사실 확인: 내가 고객에게 더 물어야 할 질문 2개 이내\n· 2단계 응대 초안: 공감 한 줄 → 확인한 사실 → 해결 방법 → 다음 안내 (5문장 이내)\n· 3단계 기록 메모: 같은 일이 반복되지 않게 고칠 점 한 줄\n· 확정되지 않은 보상·환불 약속은 '(대표 확인 후 안내)'로 남겨 줘\n· 문의 내용: [가림 처리 후 붙여넣기]\"\n\n③ 배송 지연·누락 응대 지시문\n\n언제: 송장이 멈춰 있거나 물건이 보이지 않을 때\n\n\"아래 주문의 배송 지연 상황을 고객에게 설명할 문구를 단계별로 써 줘.\n· 1차 안내: 사과 한 줄 + 현재 확인된 상태 + 다음 확인 시점\n· 2차 안내: 예상 일정 + 고객이 선택할 수 있는 대안\n· 3차 안내: 지연에 대한 우리 규정 안내(규정에 없으면 '(규정 확인 후 안내)')\n· 태도: 사과를 세 번 반복하지 말고 사실과 시점 중심, 택배사·내 탓을 단정하지 말 것\n· 주문 상태·송장 정보: [가림 후 붙여넣기] / 내 규정: [붙여넣기]\"\n\n④ 교환·반품 안내 지시문\n\n언제: 교환이나 반품 요청이 들어왔을 때\n\n\"고객이 교환·반품을 원할 때 안내 초안을 케이스별로 만들어 줘.\n· 케이스: 단순 변심 / 상품 불량 / 오배송 / 포장 파손\n· 각 케이스마다: 고객에게 먼저 확인할 것 / 안내 문구 / 고객이 준비할 것 / 우리가 처리할 절차와 순서\n· 회수 비용·기한·불가 조건은 '[반품 규정 확인]'으로 표시하고 임의로 만들지 말 것\n· 문장은 정중하게, 고객 탓으로 들리는 표현은 빼 줄 것\n· 내 반품 규정: [붙여넣기] / 문의 내용: [가림 후 붙여넣기]\"\n\n⑤ 악플·저별점 리뷰 3단계 대응 지시문\n\n언제: 별점 1~2점 리뷰나 악성 댓글이 달렸을 때\n\n\"아래 리뷰를 3단계로 대응할 초안을 만들어 줘.\n· 1단계 사실 확인: 주문 기록·상품 상태와 맞는지 확인할 항목 3개\n· 2단계 공개 답변 초안: 감사·사과 한 줄 → 확인한 사실 → 해결 제안 → 다시 연락할 방법 (5문장 이내)\n· 3단계 내부 메모: 반복될 유형인지, 상세페이지·포장·안내문에서 고칠 점 1개\n· 공개 답변에는 감정·변명·고객 탓·다른 고객과 비교하는 표현을 절대 넣지 말 것\n· 욕설·허위 사실이 심한 리뷰는 삭제 요청 근거를 정리해 주되, 실제 요청 여부는 내가 판단\n· 리뷰 원문: [붙여넣기]\"\n\n⑥ 환불·보상 협의 시뮬레이션 지시문\n\n언제: 고객이 규정 밖 보상을 요구할 때\n\n\"고객이 요구한 보상·환불에 대해 내가 제시할 수 있는 대안 3개를 만들어 줘.\n· 각 대안마다: 내용 / 예상 비용 / 고객이 받아들일 가능성(높음·중간·낮음) / 리스크\n· 내 규정 범위를 넘는 대안은 '승인 필요'로 표시\n· 고객의 화를 가라앉히는 첫 문장(변명 없는 공감 한 줄)도 함께 써 줘\n· 감정적 표현이나 법적 위협 표현은 쓰지 말 것\n· 내 규정·예산: [붙여넣기] / 고객 요구: [붙여넣기]\"\n\n⑦ 주간 CS 리포트·FAQ 지시문\n\n언제: 한 주가 끝나고 반복 문의를 줄일 때\n\n\"이번 주 문의 기록을 정리해서 주간 CS 리포트를 만들어 줘.\n· 구성: ① 유형별 건수와 비중 ② 반복되는 질문 TOP 5 ③ 상세페이지·안내문에 추가할 문구 3개 ④ 이번 주 개선한 점과 다음 주 할 일 1개\n· 고객 이름·연락처는 모두 빼고 유형별 숫자만 세 줘\n· 다음 주 할 일은 '상세페이지 문구 수정'처럼 바로 실행 가능한 것으로\n· 주간 문의 기록: [가림 처리 후 붙여넣기]\"\n\n자동화 팁 — CS 시간을 줄이는 방법\n\n1. CS 시간을 하루 두 번(오전 11시, 오후 5시)으로 몰아서 처리하세요. 수시로 보면 하루가 다 갑니다.\n\n2. 답장 템플릿은 '유형_상황_v1'처럼 이름을 통일해 두고, ②번 초안을 템플릿에 반영해 갱신하세요.\n\n3. 응대가 끝나면 3단계 기록 메모를 꼭 남기세요. 같은 문의가 세 번 반복되면 FAQ와 상세페이지를 고칠 때입니다.\n\n4. 주 1회 ⑦번 리포트를 돌려 나온 문구 3개 중 하나만 상세페이지에 반영하세요.\n\n고객 이름·연락처·주소·주문번호·결제 정보는 AI에 붙여넣기 전에 반드시 가리세요. 개인정보 유출은 한 번으로 끝이 아닙니다.\n\n사과·보상·환불·법적 표현은 내가 최종 확인하세요. AI가 쓴 문장을 그대로 보내면 약속이 되어 돌아옵니다.\n\n악플에 감정적으로 답하지 마세요. 명예훼손·법적 대응이 필요한 경우는 변호사 등 전문가와 상의하세요.\n\n💬 댓글로 한 줄\n\n이번 주 CS에서 가장 시간이 많이 든 유형은 무엇인가요?\n\n· ① 배송 지연\n\n· ② 교환·반품\n\n· ③ 불량·파손\n\n· ④ 리뷰 응대\n\n번호 하나와 함께, 자주 반복되는 질문 한 가지만 적어 주세요.\n\n다음 노트에서 그 질문을 FAQ 문안으로 완성해 올게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}]}</script>
+
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
