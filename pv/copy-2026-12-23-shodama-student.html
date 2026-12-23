@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 23일(수) 19:30 쇼다마 AI 수강생 게시판 글 [수강생 노트 ⑥] 운영 자동화 편 — 제목·본문 서식째·대표 이미지·기초 실전 자료 PDF를 PC에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 23일 (수) 19:30 쇼다마 수강생 게시판 · 콩이 비서실</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+
+  .file-badge {
+    flex: 0 0 auto; width: 132px; max-width: 100%; aspect-ratio: 1 / 1.18;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 12px; background: #fff1f1; border: 1px solid #fecaca; color: #b91c1c;
+  }
+  .file-badge b { font-size: 34px; font-weight: 900; letter-spacing: 0.02em; line-height: 1; }
+  .file-badge span { font-size: 11.5px; font-weight: 700; color: #9f1239; }
+  .btn-pdf { background: #fef2f2; border-color: #fecaca; color: #b91c1c; box-shadow: 0 6px 16px -12px rgba(185, 28, 28, .75); }
+  .btn-pdf:hover { border-color: #b91c1c; color: #b91c1c; }
+  .btn-pdf.done, .btn-pdf.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 콩이 비서실</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 23일 (수) 19:30</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 23일 (수) 19:30 · 쇼다마 수강생 게시판 · PC용</span></h1>
+      <p class="sub">오늘 19:30 회차에 올릴 쇼다마 AI 수강생 게시판 글 1편이에요. 버튼 한 번으로 제목·본문(서식 그대로 · 본문 19px, 소제목 24px)을 복사하고, 대표 이미지와 기초 실전 자료 PDF도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 위에서 <b>게시판</b>을 <b>AI 자동화 실전 노트🅰️</b>로 고릅니다.</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd></li>
+          <li><b>📋 본문 서식 그대로 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px 파랑, 지시문 파랑·강조, 주의 빨강, 빈 줄까지 그대로. 맨 아래 모집 링크 블록까지 함께)</li>
+          <li><b>🖼️ 이미지 바로 저장</b> → 새 탭 없이 PNG로 받아져요. 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li><b>📁 첨부파일(PDF) 다운로드</b> → 기초 실전 자료 PDF(2쪽)를 받아서 카페 글쓰기에서 <b>파일 첨부</b>로 올리세요.</li>
+          <li>카페 태그 입력 칸이 없으니 검색 키워드는 <b>제목·본문 첫 문단·소제목</b>에 미리 녹여 두었어요. 카드 아래 <b>🔎 참고 키워드</b>는 참고용입니다.</li>
+        </ol>
+      </div>
+    </div>
+
+  <section class="art" id="art-shodama-student-1223" aria-labelledby="ttl-shodama-student-1223">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">쇼다마 카페</span>
+      <span class="host">cafe.naver.com/emshow</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">게시판</span>
+      <strong class="board-name">AI 자동화 실전 노트🅰️</strong> · <span class="vis">수강생 전용 · 멤버공개 · 19:30 회차</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-shodama-student-1223">[수강생 노트 ⑥] 쇼핑몰자동화 운영 자동화 편 — 쇼다마 이맛쇼가 AI비서 피클로 업무 매뉴얼·주간 루틴·90일 플랜 만드는 지시문 7개</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="shodama-student-1223">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="shodama-student-1223">📋 본문 서식 그대로 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-23-shodama-student/cover.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-23-shodama-student/cover.png" alt="대표 카드 이미지 — 수강생 노트 ⑥ 운영 자동화: 업무 매뉴얼·주간 루틴·90일 플랜, 그대로 복사하는 지시문 7개" width="1080" height="720" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">cover.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-23-shodama-student/cover.png" download="쇼다마-수강생노트-운영자동화-대표-2026-12-23.png" data-save-img="shodama-student-1223">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요. 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <div class="cover-row attach-row">
+      <div class="file-badge" aria-hidden="true"><b>PDF</b><span>2쪽 · A4</span></div>
+      <div class="cover-info">
+        <p class="cover-label">📁 기초 실전 자료 · PDF · 2쪽</p>
+        <p class="cover-name">운영-자동화-AI-지시문-실전-워크시트.pdf</p>
+        <a class="btn btn-pdf btn-big" href="assets/2026-12-23-shodama-student/%EC%9A%B4%EC%98%81-%EC%9E%90%EB%8F%99%ED%99%94-AI-%EC%A7%80%EC%8B%9C%EB%AC%B8-%EC%8B%A4%EC%A0%84-%EC%9B%8C%ED%81%AC%EC%8B%9C%ED%8A%B8.pdf" download="운영-자동화-AI-지시문-실전-워크시트.pdf" data-save-file="shodama-student-1223">📁 첨부파일(PDF) 다운로드</a>
+        <p class="cover-note">버튼을 누르면 PDF 파일이 바로 저장돼요. 카페 글쓰기에서 파일 첨부로 올려 주세요. · 지시문 7개 한눈에 보기 + 내 쇼핑몰 기본 정보·업무 매뉴얼 워크시트 + 그대로 복사하는 지시문 3개</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px</strong> · <strong>소제목 24px 굵게 파랑(#0078cb)</strong> · <strong style="color:#0078cb">지시문 파랑 굵게</strong> · <strong style="color:#e53935">주의 빨강(#e53935) 굵게</strong> · 문단 사이 빈 줄 1줄 · 맨 아래 <strong style="color:#d90429">모집 제목 24px 빨강(#d90429)</strong> + <strong style="color:#1d4ed8">링크 2개</strong>까지 서식째 복사돼요. 태그 입력 칸이 없으니 검색 키워드는 제목·첫 문단·소제목에 녹였어요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">쇼다마, 이맛쇼, 쇼핑몰자동화, AI비서, 피클, 온라인셀러, AI지시문, 업무매뉴얼, 운영자동화, 주간루틴, 90일플랜, 업무분해, 셀러업무, 스마트스토어</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style="font-size:19px;">자동화는 프로그램을 붙이는 일보다,</span><br><span style="font-size:19px;">내 업무를 말로 설명할 수 있게 정리하는 데서 시작해요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">어떤 일을 매일·매주·매월 해야 하는지,</span><br><span style="font-size:19px;">어디까지 AI에게 맡기고 어디는 내가 결정할지 정리해 두면 그다음부터 훨씬 쉬워집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 업무 분해부터 매뉴얼, 반복 예약 목록, 90일 실행 캘린더까지</span><br><span style="font-size:19px;">운영의 뼈대를 만드는 것들입니다.</span><br><span style="font-size:19px;">이맛쇼가 AI비서 피클과 함께 실제로 쓰는 지시문이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2027 NEW AI 1기 수강생 각자의 계정과 상품에 맞춰 [ ] 안만 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 내 업무를 먼저 다 꺼낸다 — 빠진 업무는 자동화할 수도 없습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② AI에게 맡길 일과 내가 결정할 일을 나눈다 — 발주 확정·결제·고객 발송은 사람의 최종 확인을 거칩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 매뉴얼은 내가 실제로 하는 순서와 맞춘다 — AI가 만든 초안은 내가 고쳐 씁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 내 업무 꺼내기 질문 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 매뉴얼·자동화를 시작하기 전 첫 단계</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 쇼핑몰 운영 컨설턴트야. 1인 셀러가 자기 업무를 빠짐없이 꺼낼 수 있도록 인터뷰 질문 목록을 만들어 줘.<br>· 하루(아침·낮·저녁) / 일주일(월~일) / 한 달(초·중·말) / 시즌마다로 나눠서<br>· 각 질문은 '예·아니오'가 아니라 짧은 글로 답할 수 있게<br>· 내가 답한 내용을 매뉴얼 초안으로 바꾸는 다음 단계도 안내해 줘<br>· 내 쇼핑몰: [카테고리·채널·취급 상품 수]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 업무 분류·역할 나누기 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 업무 목록이 만들어졌을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 내 업무 목록을 정리해 표로 만들어 줘.<br>· 컬럼: 업무명 / 빈도(매일·매주·매월·시즌) / 걸리는 시간(분) / 반복 정도 / AI에게 맡길 수 있는 부분 / 내가 결정할 부분 / 절감 예상 시간<br>· '매우 반복적이고 판단이 적은 일'을 자동화 후보 1순위로 표시해 줘<br>· 사람만 할 수 있는 일(최종 발송, 결제, 발주 확정, 민감 정보 처리)은 '사람 필수'로 표시하고 이유를 한 줄로 적어 줘<br>· 업무 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 업무 매뉴얼(SOP) 초안 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 직원·가족에게 맡기거나 내가 잠시 쉬어야 할 때를 대비할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"위 업무 표를 처음 보는 사람도 따라 할 수 있는 업무 매뉴얼로 정리해 줘.<br>· 각 업무마다: 목적 / 시작 조건 / 단계별 순서(번호) / 확인해야 할 것 / 자주 나는 실수 / 막혔을 때 확인할 사람<br>· 주문번호·계좌번호·고객 이름은 [직접 입력]으로 비워 줘<br>· 같은 내용을 반복해서 쓰지 말고, 다른 업무는 제목으로 연결해 줘<br>· 업무 표: [표 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 반복 예약·루틴 목록 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 매일·매주 반복으로 걸어 둘 일을 정할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"위 업무 표에서 '반복 예약'에 걸기 좋은 일을 골라 목록으로 만들어 줘.<br>· 컬럼: 예약 이름 / 주기(매일·매주·매월) / 실행 시각 / 준비해서 넣을 자료 / 받을 결과 형식(표·체크리스트·요약) / 결과를 보고 내가 할 일<br>· 하루에 너무 몰리지 않게 아침·점심·저녁 시간대별로 나눠 줘<br>· 업무 표: [표 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ AI에게 맡길 일·내가 할 일 구분표 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 어디까지 맡겨도 되는지 기준이 필요할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 업무 목록을 'AI 위임 가능 / 초안만 받고 내가 결정 / 사람이 직접' 3단계로 나눠 표로 정리해 줘.<br>· 컬럼: 업무 / 단계 / 이유 / 맡길 때 꼭 넣어야 할 안전장치(확인 질문, 승인 단계, 가림 처리 등)<br>· 결제·계약·발주 확정·고객 개인정보·계좌 정보가 걸린 일은 '사람이 직접' 또는 '내 승인 후'로 표시해 줘<br>· 업무 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 업무 일지·회의 기록 정리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 하루 또는 한 주가 끝났을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 내 업무 일지(또는 통화·회의 기록)를 읽고 정리해 줘.<br>· 구성: ① 오늘 한 일 ② 내일·이번 주 할 일(마감일 포함) ③ 결정이 필요한 일 ④ 거래처에 회신할 일과 회신 초안<br>· 기록에 없는 내용은 추측하지 말고 '(기록 없음)'으로 표시<br>· 일지: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 90일 실행 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 분기 시작, 또는 수업이 끝난 직후</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 목표와 현재 상태를 바탕으로 앞으로 90일 실행 캘린더를 만들어 줘.<br>· 구성: 3개월 목표 → 월별 목표 → 주별 액션(1주차~12주차)<br>· 각 주차마다 '이번 주에 자동화할 업무 1개'와 '끝났는지 확인할 방법'을 붙여 줘<br>· 무리한 목표는 현실적인 범위로 나누고, 꼭 필요한 것부터 앞에 배치<br>· 내 목표: [○○] / 현재 상황: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 루틴을 굳히는 4가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 예약은 정해진 시간에 겹치지 않게 거세요. 아침 점검·주간 리포트·월간 마감이 겹치면 하나는 반드시 빠집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 매뉴얼은 '상품명_매뉴얼_날짜'처럼 이름을 통일하고, 분기마다 한 번 실제와 다른 부분을 고치세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 일지 정리는 하루 마감 때 5분만 쓰세요. 기록이 있어야 다음 날 할 일이 자동으로 정리됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 90일 캘린더는 4주마다 다시 보며, 안 된 일은 다음 4주로 옮기세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>매뉴얼·분류표·자동화 설정은 내 가게의 실제 운영과 다를 수 있어요. 초안을 그대로 쓰지 말고, 내가 실제로 하는 순서로 고쳐서 확정하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>비밀번호·계좌번호·주민등록번호·고객 개인정보는 매뉴얼과 AI 입력에 넣지 마세요. 문서도 '내부용'과 '공유용'을 나눠 보관하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>결제·발주 확정·고객 응대 발송처럼 되돌리기 어려운 일은 AI가 진행 전에 확인을 묻도록 해 두고, 최종 버튼은 내가 누르세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">오늘 바로 매뉴얼로 만들어 두고 싶은 업무는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 아침 점검 루틴</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 발주·입출고</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 시즌 준비 루틴</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 정산·마감 체크</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 지금 내 머릿속에만 있는 업무 하나만 적어 주세요.</span><br><span style="font-size:19px;">다음 노트에서 매뉴얼 예시로 완성해 올게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-shodama-student-1223" aria-hidden="true"><p><span style="font-size:19px;">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style="font-size:19px;">자동화는 프로그램을 붙이는 일보다,</span><br><span style="font-size:19px;">내 업무를 말로 설명할 수 있게 정리하는 데서 시작해요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">어떤 일을 매일·매주·매월 해야 하는지,</span><br><span style="font-size:19px;">어디까지 AI에게 맡기고 어디는 내가 결정할지 정리해 두면 그다음부터 훨씬 쉬워집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">아래 지시문 7개는 업무 분해부터 매뉴얼, 반복 예약 목록, 90일 실행 캘린더까지</span><br><span style="font-size:19px;">운영의 뼈대를 만드는 것들입니다.</span><br><span style="font-size:19px;">이맛쇼가 AI비서 피클과 함께 실제로 쓰는 지시문이에요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2027 NEW AI 1기 수강생 각자의 계정과 상품에 맞춰 [ ] 안만 바꿔 쓰세요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">① 내 업무를 먼저 다 꺼낸다 — 빠진 업무는 자동화할 수도 없습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">② AI에게 맡길 일과 내가 결정할 일을 나눈다 — 발주 확정·결제·고객 발송은 사람의 최종 확인을 거칩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">③ 매뉴얼은 내가 실제로 하는 순서와 맞춘다 — AI가 만든 초안은 내가 고쳐 씁니다.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>① 내 업무 꺼내기 질문 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 매뉴얼·자동화를 시작하기 전 첫 단계</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"너는 쇼핑몰 운영 컨설턴트야. 1인 셀러가 자기 업무를 빠짐없이 꺼낼 수 있도록 인터뷰 질문 목록을 만들어 줘.<br>· 하루(아침·낮·저녁) / 일주일(월~일) / 한 달(초·중·말) / 시즌마다로 나눠서<br>· 각 질문은 '예·아니오'가 아니라 짧은 글로 답할 수 있게<br>· 내가 답한 내용을 매뉴얼 초안으로 바꾸는 다음 단계도 안내해 줘<br>· 내 쇼핑몰: [카테고리·채널·취급 상품 수]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>② 업무 분류·역할 나누기 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 업무 목록이 만들어졌을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 내 업무 목록을 정리해 표로 만들어 줘.<br>· 컬럼: 업무명 / 빈도(매일·매주·매월·시즌) / 걸리는 시간(분) / 반복 정도 / AI에게 맡길 수 있는 부분 / 내가 결정할 부분 / 절감 예상 시간<br>· '매우 반복적이고 판단이 적은 일'을 자동화 후보 1순위로 표시해 줘<br>· 사람만 할 수 있는 일(최종 발송, 결제, 발주 확정, 민감 정보 처리)은 '사람 필수'로 표시하고 이유를 한 줄로 적어 줘<br>· 업무 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>③ 업무 매뉴얼(SOP) 초안 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 직원·가족에게 맡기거나 내가 잠시 쉬어야 할 때를 대비할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"위 업무 표를 처음 보는 사람도 따라 할 수 있는 업무 매뉴얼로 정리해 줘.<br>· 각 업무마다: 목적 / 시작 조건 / 단계별 순서(번호) / 확인해야 할 것 / 자주 나는 실수 / 막혔을 때 확인할 사람<br>· 주문번호·계좌번호·고객 이름은 [직접 입력]으로 비워 줘<br>· 같은 내용을 반복해서 쓰지 말고, 다른 업무는 제목으로 연결해 줘<br>· 업무 표: [표 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>④ 반복 예약·루틴 목록 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 매일·매주 반복으로 걸어 둘 일을 정할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"위 업무 표에서 '반복 예약'에 걸기 좋은 일을 골라 목록으로 만들어 줘.<br>· 컬럼: 예약 이름 / 주기(매일·매주·매월) / 실행 시각 / 준비해서 넣을 자료 / 받을 결과 형식(표·체크리스트·요약) / 결과를 보고 내가 할 일<br>· 하루에 너무 몰리지 않게 아침·점심·저녁 시간대별로 나눠 줘<br>· 업무 표: [표 붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑤ AI에게 맡길 일·내가 할 일 구분표 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 어디까지 맡겨도 되는지 기준이 필요할 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 업무 목록을 'AI 위임 가능 / 초안만 받고 내가 결정 / 사람이 직접' 3단계로 나눠 표로 정리해 줘.<br>· 컬럼: 업무 / 단계 / 이유 / 맡길 때 꼭 넣어야 할 안전장치(확인 질문, 승인 단계, 가림 처리 등)<br>· 결제·계약·발주 확정·고객 개인정보·계좌 정보가 걸린 일은 '사람이 직접' 또는 '내 승인 후'로 표시해 줘<br>· 업무 목록: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑥ 업무 일지·회의 기록 정리 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 하루 또는 한 주가 끝났을 때</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 내 업무 일지(또는 통화·회의 기록)를 읽고 정리해 줘.<br>· 구성: ① 오늘 한 일 ② 내일·이번 주 할 일(마감일 포함) ③ 결정이 필요한 일 ④ 거래처에 회신할 일과 회신 초안<br>· 기록에 없는 내용은 추측하지 말고 '(기록 없음)'으로 표시<br>· 일지: [붙여넣기]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>⑦ 90일 실행 캘린더 지시문</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">언제: 분기 시작, 또는 수업이 끝난 직후</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#0078cb;"><b>"아래 목표와 현재 상태를 바탕으로 앞으로 90일 실행 캘린더를 만들어 줘.<br>· 구성: 3개월 목표 → 월별 목표 → 주별 액션(1주차~12주차)<br>· 각 주차마다 '이번 주에 자동화할 업무 1개'와 '끝났는지 확인할 방법'을 붙여 줘<br>· 무리한 목표는 현실적인 범위로 나누고, 꼭 필요한 것부터 앞에 배치<br>· 내 목표: [○○] / 현재 상황: [○○]"</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 루틴을 굳히는 4가지</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">1. 예약은 정해진 시간에 겹치지 않게 거세요. 아침 점검·주간 리포트·월간 마감이 겹치면 하나는 반드시 빠집니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">2. 매뉴얼은 '상품명_매뉴얼_날짜'처럼 이름을 통일하고, 분기마다 한 번 실제와 다른 부분을 고치세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">3. 일지 정리는 하루 마감 때 5분만 쓰세요. 기록이 있어야 다음 날 할 일이 자동으로 정리됩니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">4. 90일 캘린더는 4주마다 다시 보며, 안 된 일은 다음 4주로 옮기세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>매뉴얼·분류표·자동화 설정은 내 가게의 실제 운영과 다를 수 있어요. 초안을 그대로 쓰지 말고, 내가 실제로 하는 순서로 고쳐서 확정하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>비밀번호·계좌번호·주민등록번호·고객 개인정보는 매뉴얼과 AI 입력에 넣지 마세요. 문서도 '내부용'과 '공유용'을 나눠 보관하세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e53935;"><b>결제·발주 확정·고객 응대 발송처럼 되돌리기 어려운 일은 AI가 진행 전에 확인을 묻도록 해 두고, 최종 버튼은 내가 누르세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;">오늘 바로 매뉴얼로 만들어 두고 싶은 업무는 무엇인가요?</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ① 아침 점검 루틴</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ② 발주·입출고</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ③ 시즌 준비 루틴</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">· ④ 정산·마감 체크</span></p>
+<p><br></p>
+<p><span style="font-size:19px;">번호 하나와 함께, 지금 내 머릿속에만 있는 업무 하나만 적어 주세요.</span><br><span style="font-size:19px;">다음 노트에서 매뉴얼 예시로 완성해 올게요.</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/6uSLMq" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></a></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>
+<p><br></p>
+<p><a href="https://vo.la/RM3KWQ" target="_blank" rel="noopener" style="display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;"><span style="font-size:20px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></a></p>
+<p><br></p></div>
+  </section>
+
+  <footer>
+    2026-12-23 (수) 19:30 회차 · 쇼다마 AI 수강생 게시판(<code>menus/90</code>) · 원고 <code>5-student_03.txt</code> · 콩이 비서실
+  </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-23", "slot": "19:30", "articles": [{"id": "shodama-student-1223", "n": "1", "cafe": "쇼다마 카페", "cafeHost": "cafe.naver.com/emshow", "cafeUrl": "https://cafe.naver.com/emshow", "board": "AI 자동화 실전 노트🅰️", "visibility": "수강생 전용 · 멤버공개 · 19:30 회차", "title": "[수강생 노트 ⑥] 쇼핑몰자동화 운영 자동화 편 — 쇼다마 이맛쇼가 AI비서 피클로 업무 매뉴얼·주간 루틴·90일 플랜 만드는 지시문 7개", "tags": "쇼다마, 이맛쇼, 쇼핑몰자동화, AI비서, 피클, 온라인셀러, AI지시문, 업무매뉴얼, 운영자동화, 주간루틴, 90일플랜, 업무분해, 셀러업무, 스마트스토어", "img": "assets/2026-12-23-shodama-student/cover.png", "imgName": "쇼다마-수강생노트-운영자동화-대표-2026-12-23.png", "imgAlt": "대표 카드 이미지 — 수강생 노트 ⑥ 운영 자동화: 업무 매뉴얼·주간 루틴·90일 플랜, 그대로 복사하는 지시문 7개", "pdf": "assets/2026-12-23-shodama-student/운영-자동화-AI-지시문-실전-워크시트.pdf", "pdfName": "운영-자동화-AI-지시문-실전-워크시트.pdf", "html": "<p><span style=\"font-size:19px;\">쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.</span><br><span style=\"font-size:19px;\">자동화는 프로그램을 붙이는 일보다,</span><br><span style=\"font-size:19px;\">내 업무를 말로 설명할 수 있게 정리하는 데서 시작해요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">어떤 일을 매일·매주·매월 해야 하는지,</span><br><span style=\"font-size:19px;\">어디까지 AI에게 맡기고 어디는 내가 결정할지 정리해 두면 그다음부터 훨씬 쉬워집니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">아래 지시문 7개는 업무 분해부터 매뉴얼, 반복 예약 목록, 90일 실행 캘린더까지</span><br><span style=\"font-size:19px;\">운영의 뼈대를 만드는 것들입니다.</span><br><span style=\"font-size:19px;\">이맛쇼가 AI비서 피클과 함께 실제로 쓰는 지시문이에요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2027 NEW AI 1기 수강생 각자의 계정과 상품에 맞춰 [ ] 안만 바꿔 쓰세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼핑몰자동화 원칙 — 먼저 지킬 3가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">① 내 업무를 먼저 다 꺼낸다 — 빠진 업무는 자동화할 수도 없습니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">② AI에게 맡길 일과 내가 결정할 일을 나눈다 — 발주 확정·결제·고객 발송은 사람의 최종 확인을 거칩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">③ 매뉴얼은 내가 실제로 하는 순서와 맞춘다 — AI가 만든 초안은 내가 고쳐 씁니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>① 내 업무 꺼내기 질문 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 매뉴얼·자동화를 시작하기 전 첫 단계</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"너는 쇼핑몰 운영 컨설턴트야. 1인 셀러가 자기 업무를 빠짐없이 꺼낼 수 있도록 인터뷰 질문 목록을 만들어 줘.<br>· 하루(아침·낮·저녁) / 일주일(월~일) / 한 달(초·중·말) / 시즌마다로 나눠서<br>· 각 질문은 '예·아니오'가 아니라 짧은 글로 답할 수 있게<br>· 내가 답한 내용을 매뉴얼 초안으로 바꾸는 다음 단계도 안내해 줘<br>· 내 쇼핑몰: [카테고리·채널·취급 상품 수]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>② 업무 분류·역할 나누기 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 업무 목록이 만들어졌을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 내 업무 목록을 정리해 표로 만들어 줘.<br>· 컬럼: 업무명 / 빈도(매일·매주·매월·시즌) / 걸리는 시간(분) / 반복 정도 / AI에게 맡길 수 있는 부분 / 내가 결정할 부분 / 절감 예상 시간<br>· '매우 반복적이고 판단이 적은 일'을 자동화 후보 1순위로 표시해 줘<br>· 사람만 할 수 있는 일(최종 발송, 결제, 발주 확정, 민감 정보 처리)은 '사람 필수'로 표시하고 이유를 한 줄로 적어 줘<br>· 업무 목록: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>③ 업무 매뉴얼(SOP) 초안 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 직원·가족에게 맡기거나 내가 잠시 쉬어야 할 때를 대비할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"위 업무 표를 처음 보는 사람도 따라 할 수 있는 업무 매뉴얼로 정리해 줘.<br>· 각 업무마다: 목적 / 시작 조건 / 단계별 순서(번호) / 확인해야 할 것 / 자주 나는 실수 / 막혔을 때 확인할 사람<br>· 주문번호·계좌번호·고객 이름은 [직접 입력]으로 비워 줘<br>· 같은 내용을 반복해서 쓰지 말고, 다른 업무는 제목으로 연결해 줘<br>· 업무 표: [표 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>④ 반복 예약·루틴 목록 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 매일·매주 반복으로 걸어 둘 일을 정할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"위 업무 표에서 '반복 예약'에 걸기 좋은 일을 골라 목록으로 만들어 줘.<br>· 컬럼: 예약 이름 / 주기(매일·매주·매월) / 실행 시각 / 준비해서 넣을 자료 / 받을 결과 형식(표·체크리스트·요약) / 결과를 보고 내가 할 일<br>· 하루에 너무 몰리지 않게 아침·점심·저녁 시간대별로 나눠 줘<br>· 업무 표: [표 붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑤ AI에게 맡길 일·내가 할 일 구분표 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 어디까지 맡겨도 되는지 기준이 필요할 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 업무 목록을 'AI 위임 가능 / 초안만 받고 내가 결정 / 사람이 직접' 3단계로 나눠 표로 정리해 줘.<br>· 컬럼: 업무 / 단계 / 이유 / 맡길 때 꼭 넣어야 할 안전장치(확인 질문, 승인 단계, 가림 처리 등)<br>· 결제·계약·발주 확정·고객 개인정보·계좌 정보가 걸린 일은 '사람이 직접' 또는 '내 승인 후'로 표시해 줘<br>· 업무 목록: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑥ 업무 일지·회의 기록 정리 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 하루 또는 한 주가 끝났을 때</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 내 업무 일지(또는 통화·회의 기록)를 읽고 정리해 줘.<br>· 구성: ① 오늘 한 일 ② 내일·이번 주 할 일(마감일 포함) ③ 결정이 필요한 일 ④ 거래처에 회신할 일과 회신 초안<br>· 기록에 없는 내용은 추측하지 말고 '(기록 없음)'으로 표시<br>· 일지: [붙여넣기]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>⑦ 90일 실행 캘린더 지시문</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">언제: 분기 시작, 또는 수업이 끝난 직후</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#0078cb;\"><b>\"아래 목표와 현재 상태를 바탕으로 앞으로 90일 실행 캘린더를 만들어 줘.<br>· 구성: 3개월 목표 → 월별 목표 → 주별 액션(1주차~12주차)<br>· 각 주차마다 '이번 주에 자동화할 업무 1개'와 '끝났는지 확인할 방법'을 붙여 줘<br>· 무리한 목표는 현실적인 범위로 나누고, 꼭 필요한 것부터 앞에 배치<br>· 내 목표: [○○] / 현재 상황: [○○]\"</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>쇼다마 셀러 쇼핑몰자동화 팁 — 루틴을 굳히는 4가지</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">1. 예약은 정해진 시간에 겹치지 않게 거세요. 아침 점검·주간 리포트·월간 마감이 겹치면 하나는 반드시 빠집니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">2. 매뉴얼은 '상품명_매뉴얼_날짜'처럼 이름을 통일하고, 분기마다 한 번 실제와 다른 부분을 고치세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">3. 일지 정리는 하루 마감 때 5분만 쓰세요. 기록이 있어야 다음 날 할 일이 자동으로 정리됩니다.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">4. 90일 캘린더는 4주마다 다시 보며, 안 된 일은 다음 4주로 옮기세요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>매뉴얼·분류표·자동화 설정은 내 가게의 실제 운영과 다를 수 있어요. 초안을 그대로 쓰지 말고, 내가 실제로 하는 순서로 고쳐서 확정하세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>비밀번호·계좌번호·주민등록번호·고객 개인정보는 매뉴얼과 AI 입력에 넣지 마세요. 문서도 '내부용'과 '공유용'을 나눠 보관하세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;color:#e53935;\"><b>결제·발주 확정·고객 응대 발송처럼 되돌리기 어려운 일은 AI가 진행 전에 확인을 묻도록 해 두고, 최종 버튼은 내가 누르세요.</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#0078cb;\"><b>💬 댓글로 한 줄</b></span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">오늘 바로 매뉴얼로 만들어 두고 싶은 업무는 무엇인가요?</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ① 아침 점검 루틴</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ② 발주·입출고</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ③ 시즌 준비 루틴</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">· ④ 정산·마감 체크</span></p>\n<p><br></p>\n<p><span style=\"font-size:19px;\">번호 하나와 함께, 지금 내 머릿속에만 있는 업무 하나만 적어 주세요.</span><br><span style=\"font-size:19px;\">다음 노트에서 매뉴얼 예시로 완성해 올게요.</span></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/6uSLMq\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/6uSLMq</b></span></a></p>\n<p><br></p>\n<p><span style=\"font-size:24px;color:#e53935;\"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p>\n<p><br></p>\n<p><a href=\"https://vo.la/RM3KWQ\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:14px 22px;border:2px solid #1d4ed8;border-radius:14px;background:#eff6ff;text-decoration:none;\"><span style=\"font-size:20px;color:#1d4ed8;\"><b>https://vo.la/RM3KWQ</b></span></a></p>\n<p><br></p>", "plain": "쇼핑몰자동화를 고민하는 쇼다마 온라인셀러라면 공감할 이야기예요.\n자동화는 프로그램을 붙이는 일보다,\n내 업무를 말로 설명할 수 있게 정리하는 데서 시작해요.\n\n어떤 일을 매일·매주·매월 해야 하는지,\n어디까지 AI에게 맡기고 어디는 내가 결정할지 정리해 두면 그다음부터 훨씬 쉬워집니다.\n\n아래 지시문 7개는 업무 분해부터 매뉴얼, 반복 예약 목록, 90일 실행 캘린더까지\n운영의 뼈대를 만드는 것들입니다.\n이맛쇼가 AI비서 피클과 함께 실제로 쓰는 지시문이에요.\n\n2027 NEW AI 1기 수강생 각자의 계정과 상품에 맞춰 [ ] 안만 바꿔 쓰세요.\n\n쇼핑몰자동화 원칙 — 먼저 지킬 3가지\n\n① 내 업무를 먼저 다 꺼낸다 — 빠진 업무는 자동화할 수도 없습니다.\n\n② AI에게 맡길 일과 내가 결정할 일을 나눈다 — 발주 확정·결제·고객 발송은 사람의 최종 확인을 거칩니다.\n\n③ 매뉴얼은 내가 실제로 하는 순서와 맞춘다 — AI가 만든 초안은 내가 고쳐 씁니다.\n\n① 내 업무 꺼내기 질문 지시문\n\n언제: 매뉴얼·자동화를 시작하기 전 첫 단계\n\n\"너는 쇼핑몰 운영 컨설턴트야. 1인 셀러가 자기 업무를 빠짐없이 꺼낼 수 있도록 인터뷰 질문 목록을 만들어 줘.\n· 하루(아침·낮·저녁) / 일주일(월~일) / 한 달(초·중·말) / 시즌마다로 나눠서\n· 각 질문은 '예·아니오'가 아니라 짧은 글로 답할 수 있게\n· 내가 답한 내용을 매뉴얼 초안으로 바꾸는 다음 단계도 안내해 줘\n· 내 쇼핑몰: [카테고리·채널·취급 상품 수]\"\n\n② 업무 분류·역할 나누기 지시문\n\n언제: 업무 목록이 만들어졌을 때\n\n\"아래 내 업무 목록을 정리해 표로 만들어 줘.\n· 컬럼: 업무명 / 빈도(매일·매주·매월·시즌) / 걸리는 시간(분) / 반복 정도 / AI에게 맡길 수 있는 부분 / 내가 결정할 부분 / 절감 예상 시간\n· '매우 반복적이고 판단이 적은 일'을 자동화 후보 1순위로 표시해 줘\n· 사람만 할 수 있는 일(최종 발송, 결제, 발주 확정, 민감 정보 처리)은 '사람 필수'로 표시하고 이유를 한 줄로 적어 줘\n· 업무 목록: [붙여넣기]\"\n\n③ 업무 매뉴얼(SOP) 초안 지시문\n\n언제: 직원·가족에게 맡기거나 내가 잠시 쉬어야 할 때를 대비할 때\n\n\"위 업무 표를 처음 보는 사람도 따라 할 수 있는 업무 매뉴얼로 정리해 줘.\n· 각 업무마다: 목적 / 시작 조건 / 단계별 순서(번호) / 확인해야 할 것 / 자주 나는 실수 / 막혔을 때 확인할 사람\n· 주문번호·계좌번호·고객 이름은 [직접 입력]으로 비워 줘\n· 같은 내용을 반복해서 쓰지 말고, 다른 업무는 제목으로 연결해 줘\n· 업무 표: [표 붙여넣기]\"\n\n④ 반복 예약·루틴 목록 지시문\n\n언제: 매일·매주 반복으로 걸어 둘 일을 정할 때\n\n\"위 업무 표에서 '반복 예약'에 걸기 좋은 일을 골라 목록으로 만들어 줘.\n· 컬럼: 예약 이름 / 주기(매일·매주·매월) / 실행 시각 / 준비해서 넣을 자료 / 받을 결과 형식(표·체크리스트·요약) / 결과를 보고 내가 할 일\n· 하루에 너무 몰리지 않게 아침·점심·저녁 시간대별로 나눠 줘\n· 업무 표: [표 붙여넣기]\"\n\n⑤ AI에게 맡길 일·내가 할 일 구분표 지시문\n\n언제: 어디까지 맡겨도 되는지 기준이 필요할 때\n\n\"아래 업무 목록을 'AI 위임 가능 / 초안만 받고 내가 결정 / 사람이 직접' 3단계로 나눠 표로 정리해 줘.\n· 컬럼: 업무 / 단계 / 이유 / 맡길 때 꼭 넣어야 할 안전장치(확인 질문, 승인 단계, 가림 처리 등)\n· 결제·계약·발주 확정·고객 개인정보·계좌 정보가 걸린 일은 '사람이 직접' 또는 '내 승인 후'로 표시해 줘\n· 업무 목록: [붙여넣기]\"\n\n⑥ 업무 일지·회의 기록 정리 지시문\n\n언제: 하루 또는 한 주가 끝났을 때\n\n\"아래 내 업무 일지(또는 통화·회의 기록)를 읽고 정리해 줘.\n· 구성: ① 오늘 한 일 ② 내일·이번 주 할 일(마감일 포함) ③ 결정이 필요한 일 ④ 거래처에 회신할 일과 회신 초안\n· 기록에 없는 내용은 추측하지 말고 '(기록 없음)'으로 표시\n· 일지: [붙여넣기]\"\n\n⑦ 90일 실행 캘린더 지시문\n\n언제: 분기 시작, 또는 수업이 끝난 직후\n\n\"아래 목표와 현재 상태를 바탕으로 앞으로 90일 실행 캘린더를 만들어 줘.\n· 구성: 3개월 목표 → 월별 목표 → 주별 액션(1주차~12주차)\n· 각 주차마다 '이번 주에 자동화할 업무 1개'와 '끝났는지 확인할 방법'을 붙여 줘\n· 무리한 목표는 현실적인 범위로 나누고, 꼭 필요한 것부터 앞에 배치\n· 내 목표: [○○] / 현재 상황: [○○]\"\n\n쇼다마 셀러 쇼핑몰자동화 팁 — 루틴을 굳히는 4가지\n\n1. 예약은 정해진 시간에 겹치지 않게 거세요. 아침 점검·주간 리포트·월간 마감이 겹치면 하나는 반드시 빠집니다.\n\n2. 매뉴얼은 '상품명_매뉴얼_날짜'처럼 이름을 통일하고, 분기마다 한 번 실제와 다른 부분을 고치세요.\n\n3. 일지 정리는 하루 마감 때 5분만 쓰세요. 기록이 있어야 다음 날 할 일이 자동으로 정리됩니다.\n\n4. 90일 캘린더는 4주마다 다시 보며, 안 된 일은 다음 4주로 옮기세요.\n\n매뉴얼·분류표·자동화 설정은 내 가게의 실제 운영과 다를 수 있어요. 초안을 그대로 쓰지 말고, 내가 실제로 하는 순서로 고쳐서 확정하세요.\n\n비밀번호·계좌번호·주민등록번호·고객 개인정보는 매뉴얼과 AI 입력에 넣지 마세요. 문서도 '내부용'과 '공유용'을 나눠 보관하세요.\n\n결제·발주 확정·고객 응대 발송처럼 되돌리기 어려운 일은 AI가 진행 전에 확인을 묻도록 해 두고, 최종 버튼은 내가 누르세요.\n\n💬 댓글로 한 줄\n\n오늘 바로 매뉴얼로 만들어 두고 싶은 업무는 무엇인가요?\n\n· ① 아침 점검 루틴\n\n· ② 발주·입출고\n\n· ③ 시즌 준비 루틴\n\n· ④ 정산·마감 체크\n\n번호 하나와 함께, 지금 내 머릿속에만 있는 업무 하나만 적어 주세요.\n다음 노트에서 매뉴얼 예시로 완성해 올게요.\n\n2027년 NEW 쇼다마+AI 1기 모집 🔥\n\nhttps://vo.la/6uSLMq\n\n2027년 NEW 쇼다마+AI 카카오톡 상담 🔥\n\nhttps://vo.la/RM3KWQ"}]}</script>
+
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var fileLink = e.target.closest('a[data-save-file]');
+      if (fileLink) {
+        e.preventDefault();
+        saveFile(fileLink, fileLink, '📁', '✅ 다운로드 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료 — 태그 칸에 Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
