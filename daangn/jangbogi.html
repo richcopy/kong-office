@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="장보기 최저가·배달쿠폰·냉털 정보통 신규 당근 카페 첫 글 11편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 장보기 최저가·배달쿠폰·냉털 정보통 원클릭 복붙함 · 2026-12-26</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #b45309;
+    --accent-dark: #92400e;
+    --accent-soft: #fffbeb;
+    --accent-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+  details.setup { margin-top: 12px; background: var(--card); border: 1px solid var(--accent-line); border-radius: 16px; box-shadow: var(--shadow); }
+  details.setup > summary { cursor: pointer; padding: 14px 14px; font-size: 14px; font-weight: 800; color: var(--accent-dark); list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.setup > summary::-webkit-details-marker { display: none; }
+  details.setup > summary::before { content: "▸"; color: var(--sub); }
+  details.setup[open] > summary::before { content: "▾"; }
+  .setup-body { padding: 0 14px 14px; }
+  .setup-body h3 { margin: 14px 0 0; font-size: 13.5px; font-weight: 800; color: #374151; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .setup-body h3 span { font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .setup-body .actions { margin-top: 8px; }
+  .setup-body pre.bodytext { max-height: 42vh; }
+  .profile-box { margin-top: 12px; padding: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .profile-box .imgrow { margin-top: 0; }
+  .profile-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 800; color: var(--accent-dark); }
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 장보기 최저가·배달쿠폰·냉털 정보통 복붙함</span>
+      <span class="topcount" id="topcount">0 / 11</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 신규 개설 · 원클릭 복붙함</p>
+      <h1>장보기 최저가·배달쿠폰·냉털 정보통</h1>
+      <p class="meta">2026-12-26(토) 개설 예정 · 1번 계정 · 전국 공통 정보 카페 · 공지 1편 + 글 10편 = 11편 · 카드 10장 + 프로필 1장</p>
+      <ol class="howto">
+        <li><b>카페 세팅</b>은 맨 위 <b>🏗️ 카페 세팅</b> 블록을 펼쳐 소개글·가입인사 질문·게시판 순서를 복사해 넣어요.</li>
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>) · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <details class="setup" id="cafe-setup">
+      <summary>🏗️ 카페 세팅 — 소개글·게시판 순서<span class="pv-meta">눌러서 펼치기</span></summary>
+      <div class="setup-body">
+        <h3>① 카페 소개글<span>500자 이내 · 323자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="intro">📋 소개글 복사</button></div>
+        <pre class="bodytext">장보기 최저가·배달쿠폰·냉털 정보통에 오신 걸 환영해요.
+
+매주 장바구니 물가와 12월 제철 식재료, 마트 마감세일 시간대,
+배달비 아끼는 법, 냉장고 털이 레시피까지 모아 드려요.
+
+────────────
+
+■ 이런 이야기를 나눠요
+
+· 이번 주 장바구니 물가와 제철 식재료
+· 냉털 레시피와 식재료 보관법
+· 마트 마감세일·장보기 절약 팁
+· 배달비·쿠폰 아끼는 방법
+· 냉장고 정리와 유통기한 체크
+
+────────────
+
+싼 품목은 먼저 알려 드리고,
+비싼 품목은 대신할 재료를 같이 찾아요.
+
+오늘 장바구니에서 제일 비싸게 느낀 품목은 뭐였나요?
+댓글로 남겨 주세요!</pre>
+        <h3>② 가입인사 질문<span>1줄 · 18자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="greeting">📋 가입인사 질문 복사</button></div>
+        <pre class="bodytext">이번 주 장보기 1순위는 뭔가요?</pre>
+        <h3>③ 게시판 순서<span>4단계 고정 · 10개 게시판</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="boards">📋 게시판 순서 복사</button></div>
+        <pre class="bodytext">📋 게시판 구성 (4단계 순서 고정)
+
+1. 📢 공지사항 — 카페 안내·이용 규칙·고정 공지
+
+2. 👋 가입인사 — 첫 인사, 가입인사 질문(&quot;이번 주 장보기 1순위는 뭔가요?&quot;)에 답글
+
+3. 핵심 주제 게시판
+
+   · 장보기 최저가 — 주간 장바구니 물가, 싼 품목·비싼 품목, 제철 식재료 가격
+   · 배달쿠폰 — 배달비·쿠폰·구독 손익분기·공공배달앱·포장·최소주문
+   · 냉털 — 냉장고 털이 레시피, 남은 재료 활용, 소분·냉동 팁
+4. 보조·교차·자유·마감 모음
+
+   · ⏰ 마감 임박 D-7 모음 — 7일 안에 끝나는 마감세일·행사·제도 일정을 모아 요약
+   · 📌 전국 공통·제도 변화 — 소비기한 표시제 등 전국 공통 제도·정책 변화
+   · 보관·유통기한 — 소비기한·유통기한 차이, 냉장고 칸별 보관법
+   · 오늘 뭐 사요? — 질문·투표·후기 (자유)
+   · 저장용 자료 모음 — 체크리스트·정리글 모아 보기 (보관 자료)
+
+※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요.
+※ 이 카페는 전국 공통 정보 카페라 &#x27;인근 지역 교차 게시판&#x27;은 두지 않습니다.</pre>
+      </div>
+    </details>
+
+    <section class="profile-box" aria-label="카페 프로필 이미지">
+      <p class="profile-title">👤 카페 프로필 이미지 — 카페 개설 화면에서 올려요</p>
+      <div class="imgrow">
+        <a class="thumb" href="assets/jangbogi/profile.png" target="_blank" rel="noopener" title="프로필 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/profile.png" width="1080" height="1080" loading="lazy" decoding="async" alt="장보기 최저가·배달쿠폰·냉털 정보통 카페 프로필 이미지"></a>
+        <div class="imginfo">
+          <p class="imglabel">🖼️ 카페 프로필 · 1080×1080 PNG</p>
+          <a class="btn btn-img" href="assets/jangbogi/profile.png" download="장보기정보통-프로필.png" data-save-img="1">⬇️ 프로필 저장</a>
+          <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 11편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 장보기 최저가·배달쿠폰·냉털 정보통에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">36줄 · 508자</span></summary>
+            <pre class="bodytext">안녕하세요. 매주 장바구니 물가와 장보기·배달·냉털 정보를
+숫자로 정리해 드리는 공간이에요.
+
+이 카페는 제철 식재료와 마트 할인, 배달비 절약 팁,
+냉장고 털이 레시피와 보관법을 누구나 편하게
+물어보고 나눌 수 있는 동네 장보기 정보방이에요.
+
+────────────
+
+■ 이렇게 운영해요
+
+· 가격은 농산물유통정보(KAMIS)와 식품의약품안전처, 해양수산부 등 공개 자료를 기준으로 정리해요.
+
+· 가격과 할인 시간은 매장·지역마다 달라질 수 있으니 구매 전 꼭 확인해 주세요.
+
+· 영리 목적 글과 외부 링크는 올리지 않아요.
+
+· 댓글로 품목과 동네를 남기면 다음 글에서 함께 살펴볼게요.
+
+────────────
+
+■ 이런 글을 환영해요
+
+· 이번 주 장바구니 물가 제보
+
+· 마감세일에서 잘 산 물건 후기
+
+· 냉장고 털이 레시피와 보관 팁
+
+· 배달비 아끼는 나만의 방법
+
+────────────
+
+처음 오신 분은 가입인사로 오늘 산 품목 하나만 남겨 주세요.
+
+이번 주 장보기 1순위는 뭔가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">장보기 최저가</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 12월 23일 장바구니 물가 — 배추 3,114원, 감귤 3,332원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 12월 23일 장바구니 물가 — 배추 3,114원, 감귤 3,332원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_01.png" download="장보기정보통-01-12월23일-장바구니물가.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">82줄 · 1313자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+12월 23일 농산물유통정보(KAMIS) 소매가격 기준으로
+이번 주 장바구니 물가를 정리했어요.
+
+전체 88개 품목 가운데 평년보다 싼 품목이 44개,
+비싼 품목이 40개로 엇갈렸어요.
+
+────────────
+
+■ 지금 평년보다 싼 것
+
+· 배추(가을) 1포기 3,114원 · 평년보다 7.7% 낮아요
+
+· 월동배추 1포기 3,433원 · 평년보다 28.1% 싸요
+
+· 무(월동) 1개 1,935원 · 평년보다 18.5% 싸요
+
+· 알배기배추 1포기 2,404원 · 한 달 전보다 13.1% 내렸어요
+
+· 양배추(중품) 1포기 2,509원 · 평년보다 23.3% 싸요
+
+· 감귤(노지 중과) 10개 3,332원 · 1년 전보다 9.0% 내렸어요
+
+· 딸기(설향) 500g 11,290원 · 한 달 전보다 30.4% 내렸어요
+
+· 굴(국산 냉장) 1kg 20,645원 · 평년보다 19.4% 싸요
+
+· 사과(후지) 10개 19,502원 · 1년 전보다 29.5% 내렸어요
+
+· 브로콜리 1개 2,061원 · 평년보다 22.0% 싸요
+
+· 바지락 1kg 9,092원 · 1년 전보다 17.4% 내렸어요
+
+────────────
+
+■ 이번 주 부담스러운 것
+
+· 애호박 1개 2,941원 · 한 달 전보다 94.1% 올랐어요
+
+· 오이(다다기) 10개 20,333원 · 한 달 전보다 99.0% 올랐어요
+
+· 시금치 100g 1,130원 · 평년보다 33.4% 비싸요
+
+· 대파 1kg 3,375원 · 한 달 전보다 35.7% 올랐어요
+
+· 양파 1kg 2,502원 · 한 달 전보다 42.5% 올랐어요
+
+· 쪽파 1kg 7,521원 · 한 달 전보다 83.3% 올랐어요
+
+────────────
+
+■ 고기·달걀·쌀
+
+· 삼겹살 100g 2,700원 · 평년과 비슷해요
+
+· 앞다리 100g 1,607원 · 평년보다 11.1% 비싸요
+
+· 계란 XL 10구 4,007원 · 30구는 7,013원이에요
+
+· 닭고기 1kg 5,044원 · 1년 전보다 11.1% 내렸어요
+
+· 흰우유 1L 2,947원 · 평년보다 0.5% 낮아요
+
+· 쌀 20kg 63,580원 · 평년보다 13.5% 비싸요
+
+────────────
+
+■ 이번 주 장보기 한 줄
+
+배추·무·알배기배추·감귤·딸기·굴은 평년보다 싸고,
+애호박·오이·시금치·대파는 비싸요.
+
+이번 주는 제철 채소와 과일 위주로 담는 게 낫겠어요.
+
+가격은 전국 평균 소매가라 동네 마트와 다를 수 있어요.
+
+────────────
+
+이번 주 장바구니에서 제일 비싸게 느껴진 품목은 뭐였나요?
+
+댓글로 한 줄 남겨 주시면 다음 주 물가 정리 때 함께 볼게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">장보기 최저가</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[제철] 12월 제철 식재료 8가지 — 굴·감귤·배추·딸기 지금이 제철</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [제철] 12월 제철 식재료 8가지 — 굴·감귤·배추·딸기 지금이 제철"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_02.png" download="장보기정보통-02-12월-제철식재료-8가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">60줄 · 894자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+12월 식탁에 제철을 올리면 맛도 가격도 유리해요.
+
+해양수산부가 고른 2026년 12월 이달의 수산물은
+굴과 숭어예요.
+
+그 가운데 장바구니에 담기 좋은 8가지를 골랐어요.
+
+────────────
+
+■ 12월 제철 8가지
+
+· 굴 · 11~3월 제철이에요. 겨울에 글리코겐이 늘어 단맛이 진해져요
+
+· 숭어 · 11~2월 제철이에요. 회나 구이로 담백하게 먹어요
+
+· 꼬막 · 11~3월 제철이에요. 겨울에 살이 올라와요
+
+· 배추 · 10~12월 제철이에요. 속이 꽉 찬 것을 고르세요
+
+· 무 · 11~3월 제철이에요. 겨울 무는 단맛이 강해요
+
+· 시금치 · 12~3월 제철이에요. 잎이 짙고 시들지 않은 것이 좋아요
+
+· 감귤 · 11~2월 제철이에요. 껍질이 얇고 탱탱한 것이 좋아요
+
+· 딸기 · 12~4월 제철이에요. 올해는 출하가 빨라 한 달 전보다 30.4% 내렸어요
+
+────────────
+
+■ 그 밖의 12월 제철
+
+· 수산물 · 방어, 대구, 과메기, 가리비
+
+· 채소 · 대파, 브로콜리, 연근, 양배추
+
+· 과일 · 사과, 유자, 한라봉
+
+이번 주 가격을 보면 브로콜리는 1개 2,061원으로
+평년보다 22.0% 싸고, 사과 후지는 10개 19,502원이에요.
+
+반대로 시금치 100g은 1,130원, 대파 1kg은 3,375원으로
+비싼 편이니 가격을 보고 고르세요.
+
+────────────
+
+■ 굴 안전하게 먹는 법
+
+포장에 가열조리용이나 익혀 먹는이라고 적혀 있으면
+생으로 먹지 말고 속까지 익혀 드세요.
+
+식품의약품안전처 기준으로 굴은 중심온도 85℃에서
+1분 이상 가열하는 것이 안전해요.
+
+────────────
+
+12월 제철 가운데 이번 주 장바구니에 담은 식재료는 뭔가요?
+
+댓글로 하나만 알려 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">냉털</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[냉털] 냉장고 털이 반찬 5가지 — 10분이면 김치볶음밥부터</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [냉털] 냉장고 털이 반찬 5가지 — 10분이면 김치볶음밥부터"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_03.png" download="장보기정보통-03-냉장고털이-반찬5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">67줄 · 868자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+냉장고 구석에 남은 김치, 양배추, 어묵, 감자.
+
+버리기 전에 꺼내서 한 끼로 바꿔 보세요.
+
+────────────
+
+■ 1. 김치볶음밥 (약 10분)
+
+· 재료 : 신김치, 햄, 양파, 밥, 참기름
+
+잘 익은 김치와 햄, 양파를 볶은 뒤 밥을 넣고
+간장으로 간을 맞춰요.
+
+마지막에 참기름 한 스푼이면 끝이에요.
+
+■ 2. 양배추어묵볶음 (약 10분)
+
+· 재료 : 양배추, 어묵, 당근, 간장, 설탕, 물엿
+
+어묵은 끓는 물에 한 번 데쳐요.
+
+양배추·당근을 볶다가 어묵을 넣고
+간장 2 : 설탕 1 : 물 2 비율로 넣고 볶아요.
+
+■ 3. 감자어묵볶음 (약 10분)
+
+· 재료 : 감자 1개, 어묵 1장, 간장 1.5스푼, 올리고당 1스푼
+
+감자는 얇게 채 썰어요.
+
+감자를 먼저 볶다가 어묵을 넣고 간장과 올리고당을 더해
+볶은 뒤 깨를 뿌려요.
+
+■ 4. 두부김치 (약 15분)
+
+· 재료 : 두부 1모, 묵은지, 양파, 대파, 참기름
+
+김치와 양파를 8분쯤 볶아요.
+
+끓는 물에 두부를 2분 데쳐 나란히 담고
+통깨를 뿌리면 돼요.
+
+■ 5. 된장 채소국 (약 10분)
+
+· 재료 : 양배추, 대파, 버섯, 된장, 다진 마늘
+
+물에 된장을 풀고 자투리 채소를 넣어 끓여요.
+
+라면이 당길 때 국물 대신 한 그릇이면 좋아요.
+
+────────────
+
+■ 냉털 팁 3가지
+
+· 채소는 흙을 털고 물기를 없앤 뒤 밀폐용기에 담아요
+
+· 밥은 한 공기씩 나눠 랩에 싸서 냉동하면 볶음밥 재료가 돼요
+
+· 시어진 김치는 김치찌개·김치전·김치볶음밥에 쓰면 맛있어요
+
+────────────
+
+오늘 냉장고에 남아 있는 재료는 뭔가요?
+
+한두 가지만 댓글로 남겨 주시면 내일 메뉴를 같이 골라 볼게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">보관·유통기한</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 소비기한·유통기한 차이와 냉장고 보관 온도</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 소비기한·유통기한 차이와 냉장고 보관 온도"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_04.png" download="장보기정보통-04-소비기한유통기한-보관온도.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">72줄 · 901자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+마트에서 본 날짜, 유통기한인지 소비기한인지
+헷갈릴 때 있으시죠.
+
+한 줄로 정리했어요.
+
+────────────
+
+■ 두 날짜의 차이
+
+· 유통기한 · 판매할 수 있는 기한이에요. 파는 쪽 기준이에요
+
+· 소비기한 · 표시된 보관 방법을 지키면 먹어도 안전한 기한이에요
+
+식품의약품안전처는 품질이 유지되는 기간의 60~70%를
+유통기한으로, 80~90%를 소비기한으로 잡는다고 해요.
+
+■ 소비기한 표시제
+
+2023년 1월 1일부터 소비기한 표시제가 시행됐어요.
+
+냉장 우유류는 2031년 1월 1일부터 적용돼요.
+
+그래서 지금은 두 날짜가 함께 보일 수 있어요.
+
+────────────
+
+■ 보관 방법 표시별 기준 온도
+
+· 냉장 · 0~10℃
+
+· 냉동 · 영하 18℃ 이하
+
+· 실온 · 1~35℃
+
+집 냉장고는 5℃ 안팎, 가능하면 4℃ 이하로 맞추고
+용량의 70% 이하로 채우는 게 좋아요.
+
+────────────
+
+■ 냉장고 넣는 순서
+
+1. 냉동식품을 가장 먼저 냉동실에 넣어요
+
+2. 금방 먹을 고기·생선은 아래 칸에 밀폐해 넣어요
+
+3. 유제품·두부는 가운데 칸에 넣어요
+
+4. 채소·과일은 물기를 없앤 뒤 서랍에 넣어요
+
+5. 달걀은 생채소와 떨어뜨려 안쪽 선반에 둬요
+
+· 날것은 아래, 익힌 것은 위에 두세요
+
+· 오래 둘 식품은 안쪽, 문 쪽은 금방 먹을 것만
+
+· 새로 산 것은 뒤로, 먼저 산 것은 앞으로
+
+■ 꼭 기억할 세 가지
+
+· 개봉한 식품은 날짜와 상관없이 빨리 먹어요
+
+· 조리한 음식은 2시간 안에 먹고, 남기면 빨리 식혀 넣어요
+
+· 남은 음식은 70℃에서 3분 이상 데워요
+
+────────────
+
+우리 집 냉장고 온도는 몇 도인지 확인해 본 적 있으세요?
+
+냉장고 온도계가 있다면 댓글로 숫자를 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">배달쿠폰</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 배달비 아끼는 5가지 — 포장·구독 손익분기부터</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 배달비 아끼는 5가지 — 포장·구독 손익분기부터"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_05.png" download="장보기정보통-05-배달비-아끼는5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">64줄 · 940자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+배달 한 번에 3,000~4,000원 배달비가 붙는 요즘이에요.
+
+같은 메뉴라도 어떻게 시키느냐에 따라 체감 가격이 달라져요.
+
+────────────
+
+■ 1. 포장 주문부터 보세요
+
+가까운 가게라면 포장 주문이 가장 확실해요.
+
+배달비가 0원이고, 포장 전용 할인을 주는 곳도 있어요.
+
+덮밥·볶음·찜처럼 시간이 지나도 괜찮은 메뉴가 잘 맞아요.
+
+■ 2. 구독은 하나만, 손익분기를 계산해요
+
+구독료를 건당 아끼는 배달비로 나누면 최소 주문 횟수가 나와요.
+
+예를 들어 건당 2,500원을 아낀다면 월 2,900원 구독은
+월 2건, 월 3,990원 구독도 월 2건부터 본전이에요.
+
+두 개 이상 구독하면 건수가 나뉘어 손해가 나기 쉬워요.
+
+구독 전 3주와 구독 후 3주의 총액을 비교해 보세요.
+
+■ 3. 쿠폰은 종류가 다르면 겹쳐요
+
+배달비 할인 쿠폰과 메뉴 할인 쿠폰은 함께 쓸 수 있어요.
+
+같은 종류끼리는 겹치지 않으니 조건을 확인하세요.
+
+카드사 제휴 할인과 간편결제 할인도 따로 챙겨요.
+
+■ 4. 최소주문금액을 채우려고 담지 마세요
+
+모자란 금액을 채우려고 담은 메뉴는 할인이 아니라 추가 지출이에요.
+
+먹지 못하고 버리면 배달비보다 큰 손실이에요.
+
+최소주문금액이 낮은 가게를 두어 곳 찾아 두면 좋아요.
+
+■ 5. 지역화폐·공공배달앱도 확인해요
+
+지역마다 지역화폐 결제 할인을 주는 공공배달앱이 있어요.
+
+다만 혜택과 예산은 지역마다 달라서 주문 전에 확인하세요.
+
+────────────
+
+■ 주문 전 10초 체크
+
+· 매장 가격과 배달 가격이 같은지 확인해요
+
+· 배달비 쿠폰과 메뉴 쿠폰을 둘 다 받았는지 봐요
+
+· 급하지 않으면 묶음배달, 빨리 받고 싶으면 한집배달을 골라요
+
+────────────
+
+이번 달 배달비로 나간 돈은 얼마인가요?
+
+나만의 배달비 아끼는 법이 있다면 댓글로 알려 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">장보기 최저가</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 마트 마감세일 시간대 — 폐점 3시간 전부터 최대 40%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 마트 마감세일 시간대 — 폐점 3시간 전부터 최대 40%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_06.png" download="장보기정보통-06-마트-마감세일-시간대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 857자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+퇴근길에 들러 마감 스티커를 노리는 사람이 늘었어요.
+
+언제 가야 좋은 물량을 잡는지 시간대로 정리했어요.
+
+────────────
+
+■ 대형마트 시간대
+
+· 이마트 · 폐점 3시간 전에 시작해요. 22시 폐점이면 19시, 23시 폐점이면 20시예요
+
+· 이마트 · 신선·델리 식품 최대 40% 할인, 오후 8~9시에 몰려요
+
+· 롯데마트·롯데슈퍼 · 보통 18시에 시작해요. 이르면 17시, 최대 40%예요
+
+· 편의점 · 소비기한 3시간 이하 도시락·김밥을 공식 앱에서 최대 45% 할인해요
+
+· 백화점 식품관 · 오후 6~7시부터 20~50% 할인하는 곳이 있어요
+
+■ 할인 폭이 커지는 순서
+
+· 폐점 3시간 전 · 20% 안팎으로 첫 스티커가 붙어요
+
+· 폐점 1시간 30분 전 · 30% 안팎으로 올라가요
+
+· 폐점 1시간 전 · 40% 안팎, 남은 물량만 잡히는 시간이에요
+
+인기 있는 회·초밥·치킨은 20~30% 단계에서도 빨리 빠져요.
+
+반값만 기다리다 원하는 품목을 놓치기 쉬워요.
+
+────────────
+
+■ 마감세일에서 좋은 품목
+
+· 조리 델리 · 치킨, 떡갈비, 닭강정, 볶음 요리
+
+· 신선 · 회, 초밥, 손질 채소, 양념육, 베이커리
+
+· 바로 먹지 않을 양념육은 사 온 날 냉동하면 좋아요
+
+■ 가기 전 체크
+
+· 우리 동네 매장 폐점 시각을 먼저 확인해요
+
+· 의무휴업 전날 토요일은 할인이 조금 빨리 붙을 수 있어요
+
+· 조리 시각과 소비기한 라벨을 꼭 봐요
+
+· 할인 상품을 위해 평소 안 사던 것까지 담지 않아요
+
+────────────
+
+마감세일에서 제일 잘 산 물건은 뭐였나요?
+
+동네 마트만의 할인 시간이 있다면 댓글로 공유해 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">저장용 자료 모음</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 연말 장보기 전 7가지 — 냉장고부터 비워요</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 연말 장보기 전 7가지 — 냉장고부터 비워요"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_07.png" download="장보기정보통-07-연말장보기-체크리스트7.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">60줄 · 780자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+2026년도 이제 며칠 남지 않았어요.
+
+연말 모임과 새해 장보기를 앞두고 냉장고를 한 번 비우면
+식비가 줄어요.
+
+────────────
+
+■ 장보기 전 7가지
+
+1. 냉장고를 먼저 열어 남은 재료를 확인해요
+
+2. 이번 주 먹을 메뉴 5가지를 적어요
+
+3. 필요한 재료만 목록으로 만들어요
+
+4. 같은 품목은 단위 가격을 비교해요
+
+5. 제철 채소·과일을 먼저 담아요
+
+6. 냉장·냉동식품은 장바구니에 마지막에 넣어요
+
+7. 집에 오면 냉동식품부터 냉장고에 넣어요
+
+────────────
+
+■ 이번 주 가격 기억하기
+
+· 싼 것 · 배추 3,114원, 무 1,935원, 감귤 3,332원, 딸기 11,290원
+
+· 굴 · 1kg 20,645원으로 평년보다 19.4% 싸요
+
+· 비싼 것 · 애호박 2,941원, 오이 20,333원, 시금치 1,130원
+
+■ 연말·새해 일정 미리 보기
+
+· 2026년 12월 25일은 금요일이에요
+
+· 2027년 1월 1~3일은 새해 연휴예요
+
+· 2027년 설날은 2월 7일 일요일, 연휴는 2월 6~9일이에요
+
+· 설 장보기는 가격 변동이 커서 그때그때 가격을 확인해요
+
+────────────
+
+■ 새해 장보기 팁
+
+· 제철 채소를 중심으로 담으면 냉털 요리도 쉬워요
+
+· 냉동실은 1회분씩 소분하고 날짜를 적어요
+
+· 장 보러 가기 전에 목록을 다시 한번 보고 예산을 정해요
+
+────────────
+
+연말에 꼭 사야 하는 장바구니 품목이 있나요?
+
+우리 집 연말 장보기 목록을 댓글로 알려 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">보관·유통기한</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 채소·과일·달걀 보관법 — 냉장고 칸별 정리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 채소·과일·달걀 보관법 — 냉장고 칸별 정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_08.png" download="장보기정보통-08-채소과일달걀-보관법.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">72줄 · 986자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+산 그대로 넣으면 며칠 만에 무르는 채소,
+칸만 바꿔도 오래 가요.
+
+냉장고 자리별로 정리했어요.
+
+────────────
+
+■ 냉장고 위치별 쓰임
+
+· 위 칸 · 익힌 반찬, 남은 음식, 바로 먹을 가공식품
+
+· 가운데 칸 · 유제품, 두부, 개봉한 식품을 옮긴 밀폐용기
+
+· 아래 칸·신선실 · 금방 먹을 날고기·생선
+
+· 채소 서랍 · 흙을 털고 물기를 없앤 채소·과일
+
+· 문 쪽 · 소스, 음료, 금방 먹을 달걀
+
+· 냉동실 안쪽 · 오래 둘 육류·어패류, 1회분씩 밀봉
+
+손이 닿기 쉬운 위 칸에 익힌 음식, 아래에 날것을 두세요.
+
+■ 채소 보관법
+
+· 배추 · 겉잎을 떼고 신문지나 키친타월로 감싸 세워서
+
+· 대파 · 송송 썰어 지퍼백에 넣어 냉동하면 국에 한 줌씩
+
+· 양배추 · 랩이나 비닐에 싸서 채소 서랍에
+
+· 버섯 · 종이봉투나 키친타월을 깐 용기에
+
+· 시금치 · 데쳐서 물기를 짠 뒤 소분 냉동
+
+■ 과일 보관법
+
+· 감귤 · 3~4℃에서 2주를 넘기지 말고 곰팡이 핀 것은 바로 골라내요
+
+· 겹치지 않게 담아 통풍되도록 두면 오래 가요
+
+· 사과·배 · 종이에 감싸 냉장, 사과는 다른 과일과 따로 둬요
+
+· 딸기 · 씻지 말고 물기 없는 상태로 서랍에, 먹기 전에 씻어요
+
+■ 달걀·두부·밥
+
+· 달걀 · 껍데기의 산란일을 보고 오래된 것부터 써요
+
+· 냉장한 달걀은 산란일로부터 30일이 지나도 신선도가 유지돼요
+
+· 달걀은 생채소와 닿지 않게 보관해요
+
+· 두부 · 남은 것은 물을 채운 밀폐용기에, 물은 날마다 갈아요
+
+· 밥 · 한 공기씩 랩에 싸서 냉동하면 데울 때 덜 말라요
+
+────────────
+
+■ 하나만 기억해요
+
+· 해동한 고기는 다시 얼리지 않아요
+
+· 용기에 만든 날짜와 재료 이름을 적어 두면 버리는 양이 줄어요
+
+────────────
+
+우리 집 냉장고에서 자리를 못 찾고 있는 식재료는 뭔가요?
+
+댓글로 남겨 주시면 보관법을 같이 찾아 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">오늘 뭐 사요?</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 우리 집 주간 식비 줄이는 방법은? 1~5번 댓글</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 우리 집 주간 식비 줄이는 방법은? 1~5번 댓글"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_09.png" download="장보기정보통-09-주간식비-줄이는방법-투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 679자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+물가가 아직 만만치 않아요.
+
+이번 주 식비를 줄이려면 어디부터 손대야 할까요?
+
+우리 집 방식에 투표해 주세요.
+
+────────────
+
+■ 1번 · 주 1회 몰아서 장보기
+
+한 번에 사고 일주일 식단을 짜요.
+
+장을 덜 가니 충동구매가 줄어요.
+
+■ 2번 · 마감세일 시간에 맞춰 가기
+
+폐점 3시간 전부터 대형마트·슈퍼의 할인 스티커를 노려요.
+
+■ 3번 · 배달 대신 포장·집밥
+
+배달비를 아끼고, 집에 있는 재료로 먼저 한 끼를 만들어요.
+
+■ 4번 · 냉장고부터 비우는 냉털
+
+김치볶음밥, 양배추어묵볶음처럼 남은 재료를 먼저 써요.
+
+■ 5번 · 제철·평년 저렴 품목만 담기
+
+12월 23일 기준 배추·무·감귤·딸기·굴이 평년보다 싸요.
+
+────────────
+
+■ 댓글 투표 · 1번 / 2번 / 3번 / 4번 / 5번
+
+1번 · 주 1회 몰아서 장보기
+
+2번 · 마감세일 시간에 맞춰 가기
+
+3번 · 배달 대신 포장·집밥
+
+4번 · 냉장고부터 비우는 냉털
+
+5번 · 제철·평년 저렴 품목만 담기
+
+────────────
+
+주간 식비 줄이는 우리 집 1등 방법은 몇 번인가요?
+
+가장 많이 나온 번호는 다음 주 글에서 소개할게요.
+
+1번과 5번을 함께 골라도 좋아요.
+
+번호와 함께 이번 주 식비도 적어 주시면 좋아요.
+
+댓글로 번호 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">오늘 뭐 사요?</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 이번 주 장보기 1순위는? 1~5번 댓글</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jangbogi/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jangbogi/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 이번 주 장보기 1순위는? 1~5번 댓글"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jangbogi/card_10.png" download="장보기정보통-10-장보기-1순위-투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">66줄 · 811자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+이번 주 장바구니, 먼저 담고 싶은 품목은 뭔가요?
+
+가격과 제철을 보고 다섯 가지로 골라 봤어요.
+
+────────────
+
+■ 1번 · 배추·무·알배기배추
+
+배추 1포기 3,114원, 무 1개 1,935원으로 평년보다 싸요.
+
+김치·국·전으로 이번 주 반찬이 든든해요.
+
+■ 2번 · 굴·꼬막·바지락
+
+굴은 12월 이달의 수산물이에요.
+
+1kg 20,645원으로 평년보다 19.4% 싸고,
+꼬막 8,349원, 바지락 9,092원이에요.
+
+■ 3번 · 감귤·딸기·사과
+
+감귤 10개 3,332원, 딸기 500g 11,290원, 사과 10개 19,502원이에요.
+
+겨울 간식으로 한 주가 넉넉해요.
+
+■ 4번 · 고기·달걀·두부
+
+삼겹살 100g 2,700원, 계란 10구 4,007원, 닭고기 1kg 5,044원이에요.
+
+단백질은 이 가격에 챙겨요.
+
+■ 5번 · 냉털 재료부터
+
+집에 있는 김치·양배추·어묵·감자로 먼저 한 끼를 해결해요.
+
+────────────
+
+■ 한 번 더 확인해요
+
+· 애호박 2,941원, 오이 20,333원, 시금치 1,130원은 이번 주 비싼 편이에요
+
+· 가격은 12월 23일 전국 평균 소매가 기준이에요
+
+────────────
+
+■ 댓글 투표 · 1번 / 2번 / 3번 / 4번 / 5번
+
+1번 · 배추·무·알배기배추
+
+2번 · 굴·꼬막·바지락
+
+3번 · 감귤·딸기·사과
+
+4번 · 고기·달걀·두부
+
+5번 · 냉털 재료부터
+
+────────────
+
+이번 주 장보기 1순위는 몇 번인가요?
+
+살 품목을 함께 적어 주시면 더 좋아요.
+
+댓글로 번호 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🗂️ 발행 순서 · 게시판 배지 메모 (올리기 전 확인)</summary>
+      <p><b>게시판 순서(4단계 고정)</b> : 1 📢 공지사항 → 2 👋 가입인사 → 3 핵심 주제(장보기 최저가 · 배달쿠폰 · 냉털) → 4 보조·교차·자유·마감 모음(⏰ 마감 임박 D-7 모음 · 📌 전국 공통·제도 변화 · 보관·유통기한 · 오늘 뭐 사요? · 저장용 자료 모음). 소개글과 게시판 순서는 맨 위 <b>🏗️ 카페 세팅</b> 블록에서 복사해요.</p>
+      <p><b>첫 10편 발행 순서</b> : 이번 주 물가·제철부터 <b>2번</b>(12/23 물가) → <b>3번</b>(12월 제철 8가지) → <b>8번</b>(연말 장보기 체크리스트) → 저장용 꿀팁 <b>5번</b>(소비기한·유통기한) → <b>6번</b>(배달비 5가지) → <b>7번</b>(마감세일 시간대) → <b>9번</b>(보관법) → 냉털 <b>4번</b>(냉장고 털이 반찬 5가지) → 참여 글 <b>10번</b>(주간 식비 투표) → <b>11번</b>(장보기 1순위 투표). 발행 시각은 정각에 붙이지 말고 ±10~15분씩 흔들어 올려 주세요.</p>
+      <p><b>투표 글 2편(10·11번)</b>은 당근 기본 투표 기능 없이 일반 글로 올리고, 본문 아래 1~5번 선택지에 댓글로 번호를 받아요. 카드 이미지는 같은 번호 글의 대표 이미지로 붙여요.</p>
+      <p><b>고정글 추천 3개</b> : ① 1번 공지 ② 2번 12월 23일 물가 ③ 10번 주간 식비 투표.</p>
+    </details>
+    <footer>
+      2026-12-26(토) · 장보기 최저가·배달쿠폰·냉털 정보통 · 공지 1편 + 첫 글 10편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "jangbogi", "cafe": "장보기 최저가·배달쿠폰·냉털 정보통", "date": "2026-12-26", "storageKey": "daangn-jangbogi-init10", "setup": {"intro": "장보기 최저가·배달쿠폰·냉털 정보통에 오신 걸 환영해요.\n\n매주 장바구니 물가와 12월 제철 식재료, 마트 마감세일 시간대,\n배달비 아끼는 법, 냉장고 털이 레시피까지 모아 드려요.\n\n────────────\n\n■ 이런 이야기를 나눠요\n\n· 이번 주 장바구니 물가와 제철 식재료\n· 냉털 레시피와 식재료 보관법\n· 마트 마감세일·장보기 절약 팁\n· 배달비·쿠폰 아끼는 방법\n· 냉장고 정리와 유통기한 체크\n\n────────────\n\n싼 품목은 먼저 알려 드리고,\n비싼 품목은 대신할 재료를 같이 찾아요.\n\n오늘 장바구니에서 제일 비싸게 느낀 품목은 뭐였나요?\n댓글로 남겨 주세요!", "greeting": "이번 주 장보기 1순위는 뭔가요?", "boards": "📋 게시판 구성 (4단계 순서 고정)\n\n1. 📢 공지사항 — 카페 안내·이용 규칙·고정 공지\n\n2. 👋 가입인사 — 첫 인사, 가입인사 질문(\"이번 주 장보기 1순위는 뭔가요?\")에 답글\n\n3. 핵심 주제 게시판\n\n   · 장보기 최저가 — 주간 장바구니 물가, 싼 품목·비싼 품목, 제철 식재료 가격\n   · 배달쿠폰 — 배달비·쿠폰·구독 손익분기·공공배달앱·포장·최소주문\n   · 냉털 — 냉장고 털이 레시피, 남은 재료 활용, 소분·냉동 팁\n4. 보조·교차·자유·마감 모음\n\n   · ⏰ 마감 임박 D-7 모음 — 7일 안에 끝나는 마감세일·행사·제도 일정을 모아 요약\n   · 📌 전국 공통·제도 변화 — 소비기한 표시제 등 전국 공통 제도·정책 변화\n   · 보관·유통기한 — 소비기한·유통기한 차이, 냉장고 칸별 보관법\n   · 오늘 뭐 사요? — 질문·투표·후기 (자유)\n   · 저장용 자료 모음 — 체크리스트·정리글 모아 보기 (보관 자료)\n\n※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요.\n※ 이 카페는 전국 공통 정보 카페라 '인근 지역 교차 게시판'은 두지 않습니다."}, "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 장보기 최저가·배달쿠폰·냉털 정보통에 오신 것을 환영합니다", "body": "안녕하세요. 매주 장바구니 물가와 장보기·배달·냉털 정보를\n숫자로 정리해 드리는 공간이에요.\n\n이 카페는 제철 식재료와 마트 할인, 배달비 절약 팁,\n냉장고 털이 레시피와 보관법을 누구나 편하게\n물어보고 나눌 수 있는 동네 장보기 정보방이에요.\n\n────────────\n\n■ 이렇게 운영해요\n\n· 가격은 농산물유통정보(KAMIS)와 식품의약품안전처, 해양수산부 등 공개 자료를 기준으로 정리해요.\n\n· 가격과 할인 시간은 매장·지역마다 달라질 수 있으니 구매 전 꼭 확인해 주세요.\n\n· 영리 목적 글과 외부 링크는 올리지 않아요.\n\n· 댓글로 품목과 동네를 남기면 다음 글에서 함께 살펴볼게요.\n\n────────────\n\n■ 이런 글을 환영해요\n\n· 이번 주 장바구니 물가 제보\n\n· 마감세일에서 잘 산 물건 후기\n\n· 냉장고 털이 레시피와 보관 팁\n\n· 배달비 아끼는 나만의 방법\n\n────────────\n\n처음 오신 분은 가입인사로 오늘 산 품목 하나만 남겨 주세요.\n\n이번 주 장보기 1순위는 뭔가요?", "img": null, "imgName": null}, {"n": 2, "board": "장보기 최저가", "title": "[저장용] 12월 23일 장바구니 물가 — 배추 3,114원, 감귤 3,332원", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n12월 23일 농산물유통정보(KAMIS) 소매가격 기준으로\n이번 주 장바구니 물가를 정리했어요.\n\n전체 88개 품목 가운데 평년보다 싼 품목이 44개,\n비싼 품목이 40개로 엇갈렸어요.\n\n────────────\n\n■ 지금 평년보다 싼 것\n\n· 배추(가을) 1포기 3,114원 · 평년보다 7.7% 낮아요\n\n· 월동배추 1포기 3,433원 · 평년보다 28.1% 싸요\n\n· 무(월동) 1개 1,935원 · 평년보다 18.5% 싸요\n\n· 알배기배추 1포기 2,404원 · 한 달 전보다 13.1% 내렸어요\n\n· 양배추(중품) 1포기 2,509원 · 평년보다 23.3% 싸요\n\n· 감귤(노지 중과) 10개 3,332원 · 1년 전보다 9.0% 내렸어요\n\n· 딸기(설향) 500g 11,290원 · 한 달 전보다 30.4% 내렸어요\n\n· 굴(국산 냉장) 1kg 20,645원 · 평년보다 19.4% 싸요\n\n· 사과(후지) 10개 19,502원 · 1년 전보다 29.5% 내렸어요\n\n· 브로콜리 1개 2,061원 · 평년보다 22.0% 싸요\n\n· 바지락 1kg 9,092원 · 1년 전보다 17.4% 내렸어요\n\n────────────\n\n■ 이번 주 부담스러운 것\n\n· 애호박 1개 2,941원 · 한 달 전보다 94.1% 올랐어요\n\n· 오이(다다기) 10개 20,333원 · 한 달 전보다 99.0% 올랐어요\n\n· 시금치 100g 1,130원 · 평년보다 33.4% 비싸요\n\n· 대파 1kg 3,375원 · 한 달 전보다 35.7% 올랐어요\n\n· 양파 1kg 2,502원 · 한 달 전보다 42.5% 올랐어요\n\n· 쪽파 1kg 7,521원 · 한 달 전보다 83.3% 올랐어요\n\n────────────\n\n■ 고기·달걀·쌀\n\n· 삼겹살 100g 2,700원 · 평년과 비슷해요\n\n· 앞다리 100g 1,607원 · 평년보다 11.1% 비싸요\n\n· 계란 XL 10구 4,007원 · 30구는 7,013원이에요\n\n· 닭고기 1kg 5,044원 · 1년 전보다 11.1% 내렸어요\n\n· 흰우유 1L 2,947원 · 평년보다 0.5% 낮아요\n\n· 쌀 20kg 63,580원 · 평년보다 13.5% 비싸요\n\n────────────\n\n■ 이번 주 장보기 한 줄\n\n배추·무·알배기배추·감귤·딸기·굴은 평년보다 싸고,\n애호박·오이·시금치·대파는 비싸요.\n\n이번 주는 제철 채소와 과일 위주로 담는 게 낫겠어요.\n\n가격은 전국 평균 소매가라 동네 마트와 다를 수 있어요.\n\n────────────\n\n이번 주 장바구니에서 제일 비싸게 느껴진 품목은 뭐였나요?\n\n댓글로 한 줄 남겨 주시면 다음 주 물가 정리 때 함께 볼게요.", "img": "assets/jangbogi/card_01.png", "imgName": "장보기정보통-01-12월23일-장바구니물가.png"}, {"n": 3, "board": "장보기 최저가", "title": "[제철] 12월 제철 식재료 8가지 — 굴·감귤·배추·딸기 지금이 제철", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n12월 식탁에 제철을 올리면 맛도 가격도 유리해요.\n\n해양수산부가 고른 2026년 12월 이달의 수산물은\n굴과 숭어예요.\n\n그 가운데 장바구니에 담기 좋은 8가지를 골랐어요.\n\n────────────\n\n■ 12월 제철 8가지\n\n· 굴 · 11~3월 제철이에요. 겨울에 글리코겐이 늘어 단맛이 진해져요\n\n· 숭어 · 11~2월 제철이에요. 회나 구이로 담백하게 먹어요\n\n· 꼬막 · 11~3월 제철이에요. 겨울에 살이 올라와요\n\n· 배추 · 10~12월 제철이에요. 속이 꽉 찬 것을 고르세요\n\n· 무 · 11~3월 제철이에요. 겨울 무는 단맛이 강해요\n\n· 시금치 · 12~3월 제철이에요. 잎이 짙고 시들지 않은 것이 좋아요\n\n· 감귤 · 11~2월 제철이에요. 껍질이 얇고 탱탱한 것이 좋아요\n\n· 딸기 · 12~4월 제철이에요. 올해는 출하가 빨라 한 달 전보다 30.4% 내렸어요\n\n────────────\n\n■ 그 밖의 12월 제철\n\n· 수산물 · 방어, 대구, 과메기, 가리비\n\n· 채소 · 대파, 브로콜리, 연근, 양배추\n\n· 과일 · 사과, 유자, 한라봉\n\n이번 주 가격을 보면 브로콜리는 1개 2,061원으로\n평년보다 22.0% 싸고, 사과 후지는 10개 19,502원이에요.\n\n반대로 시금치 100g은 1,130원, 대파 1kg은 3,375원으로\n비싼 편이니 가격을 보고 고르세요.\n\n────────────\n\n■ 굴 안전하게 먹는 법\n\n포장에 가열조리용이나 익혀 먹는이라고 적혀 있으면\n생으로 먹지 말고 속까지 익혀 드세요.\n\n식품의약품안전처 기준으로 굴은 중심온도 85℃에서\n1분 이상 가열하는 것이 안전해요.\n\n────────────\n\n12월 제철 가운데 이번 주 장바구니에 담은 식재료는 뭔가요?\n\n댓글로 하나만 알려 주세요.", "img": "assets/jangbogi/card_02.png", "imgName": "장보기정보통-02-12월-제철식재료-8가지.png"}, {"n": 4, "board": "냉털", "title": "[냉털] 냉장고 털이 반찬 5가지 — 10분이면 김치볶음밥부터", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n냉장고 구석에 남은 김치, 양배추, 어묵, 감자.\n\n버리기 전에 꺼내서 한 끼로 바꿔 보세요.\n\n────────────\n\n■ 1. 김치볶음밥 (약 10분)\n\n· 재료 : 신김치, 햄, 양파, 밥, 참기름\n\n잘 익은 김치와 햄, 양파를 볶은 뒤 밥을 넣고\n간장으로 간을 맞춰요.\n\n마지막에 참기름 한 스푼이면 끝이에요.\n\n■ 2. 양배추어묵볶음 (약 10분)\n\n· 재료 : 양배추, 어묵, 당근, 간장, 설탕, 물엿\n\n어묵은 끓는 물에 한 번 데쳐요.\n\n양배추·당근을 볶다가 어묵을 넣고\n간장 2 : 설탕 1 : 물 2 비율로 넣고 볶아요.\n\n■ 3. 감자어묵볶음 (약 10분)\n\n· 재료 : 감자 1개, 어묵 1장, 간장 1.5스푼, 올리고당 1스푼\n\n감자는 얇게 채 썰어요.\n\n감자를 먼저 볶다가 어묵을 넣고 간장과 올리고당을 더해\n볶은 뒤 깨를 뿌려요.\n\n■ 4. 두부김치 (약 15분)\n\n· 재료 : 두부 1모, 묵은지, 양파, 대파, 참기름\n\n김치와 양파를 8분쯤 볶아요.\n\n끓는 물에 두부를 2분 데쳐 나란히 담고\n통깨를 뿌리면 돼요.\n\n■ 5. 된장 채소국 (약 10분)\n\n· 재료 : 양배추, 대파, 버섯, 된장, 다진 마늘\n\n물에 된장을 풀고 자투리 채소를 넣어 끓여요.\n\n라면이 당길 때 국물 대신 한 그릇이면 좋아요.\n\n────────────\n\n■ 냉털 팁 3가지\n\n· 채소는 흙을 털고 물기를 없앤 뒤 밀폐용기에 담아요\n\n· 밥은 한 공기씩 나눠 랩에 싸서 냉동하면 볶음밥 재료가 돼요\n\n· 시어진 김치는 김치찌개·김치전·김치볶음밥에 쓰면 맛있어요\n\n────────────\n\n오늘 냉장고에 남아 있는 재료는 뭔가요?\n\n한두 가지만 댓글로 남겨 주시면 내일 메뉴를 같이 골라 볼게요.", "img": "assets/jangbogi/card_03.png", "imgName": "장보기정보통-03-냉장고털이-반찬5가지.png"}, {"n": 5, "board": "보관·유통기한", "title": "[체크리스트] 소비기한·유통기한 차이와 냉장고 보관 온도", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n마트에서 본 날짜, 유통기한인지 소비기한인지\n헷갈릴 때 있으시죠.\n\n한 줄로 정리했어요.\n\n────────────\n\n■ 두 날짜의 차이\n\n· 유통기한 · 판매할 수 있는 기한이에요. 파는 쪽 기준이에요\n\n· 소비기한 · 표시된 보관 방법을 지키면 먹어도 안전한 기한이에요\n\n식품의약품안전처는 품질이 유지되는 기간의 60~70%를\n유통기한으로, 80~90%를 소비기한으로 잡는다고 해요.\n\n■ 소비기한 표시제\n\n2023년 1월 1일부터 소비기한 표시제가 시행됐어요.\n\n냉장 우유류는 2031년 1월 1일부터 적용돼요.\n\n그래서 지금은 두 날짜가 함께 보일 수 있어요.\n\n────────────\n\n■ 보관 방법 표시별 기준 온도\n\n· 냉장 · 0~10℃\n\n· 냉동 · 영하 18℃ 이하\n\n· 실온 · 1~35℃\n\n집 냉장고는 5℃ 안팎, 가능하면 4℃ 이하로 맞추고\n용량의 70% 이하로 채우는 게 좋아요.\n\n────────────\n\n■ 냉장고 넣는 순서\n\n1. 냉동식품을 가장 먼저 냉동실에 넣어요\n\n2. 금방 먹을 고기·생선은 아래 칸에 밀폐해 넣어요\n\n3. 유제품·두부는 가운데 칸에 넣어요\n\n4. 채소·과일은 물기를 없앤 뒤 서랍에 넣어요\n\n5. 달걀은 생채소와 떨어뜨려 안쪽 선반에 둬요\n\n· 날것은 아래, 익힌 것은 위에 두세요\n\n· 오래 둘 식품은 안쪽, 문 쪽은 금방 먹을 것만\n\n· 새로 산 것은 뒤로, 먼저 산 것은 앞으로\n\n■ 꼭 기억할 세 가지\n\n· 개봉한 식품은 날짜와 상관없이 빨리 먹어요\n\n· 조리한 음식은 2시간 안에 먹고, 남기면 빨리 식혀 넣어요\n\n· 남은 음식은 70℃에서 3분 이상 데워요\n\n────────────\n\n우리 집 냉장고 온도는 몇 도인지 확인해 본 적 있으세요?\n\n냉장고 온도계가 있다면 댓글로 숫자를 남겨 주세요.", "img": "assets/jangbogi/card_04.png", "imgName": "장보기정보통-04-소비기한유통기한-보관온도.png"}, {"n": 6, "board": "배달쿠폰", "title": "[저장용] 배달비 아끼는 5가지 — 포장·구독 손익분기부터", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n배달 한 번에 3,000~4,000원 배달비가 붙는 요즘이에요.\n\n같은 메뉴라도 어떻게 시키느냐에 따라 체감 가격이 달라져요.\n\n────────────\n\n■ 1. 포장 주문부터 보세요\n\n가까운 가게라면 포장 주문이 가장 확실해요.\n\n배달비가 0원이고, 포장 전용 할인을 주는 곳도 있어요.\n\n덮밥·볶음·찜처럼 시간이 지나도 괜찮은 메뉴가 잘 맞아요.\n\n■ 2. 구독은 하나만, 손익분기를 계산해요\n\n구독료를 건당 아끼는 배달비로 나누면 최소 주문 횟수가 나와요.\n\n예를 들어 건당 2,500원을 아낀다면 월 2,900원 구독은\n월 2건, 월 3,990원 구독도 월 2건부터 본전이에요.\n\n두 개 이상 구독하면 건수가 나뉘어 손해가 나기 쉬워요.\n\n구독 전 3주와 구독 후 3주의 총액을 비교해 보세요.\n\n■ 3. 쿠폰은 종류가 다르면 겹쳐요\n\n배달비 할인 쿠폰과 메뉴 할인 쿠폰은 함께 쓸 수 있어요.\n\n같은 종류끼리는 겹치지 않으니 조건을 확인하세요.\n\n카드사 제휴 할인과 간편결제 할인도 따로 챙겨요.\n\n■ 4. 최소주문금액을 채우려고 담지 마세요\n\n모자란 금액을 채우려고 담은 메뉴는 할인이 아니라 추가 지출이에요.\n\n먹지 못하고 버리면 배달비보다 큰 손실이에요.\n\n최소주문금액이 낮은 가게를 두어 곳 찾아 두면 좋아요.\n\n■ 5. 지역화폐·공공배달앱도 확인해요\n\n지역마다 지역화폐 결제 할인을 주는 공공배달앱이 있어요.\n\n다만 혜택과 예산은 지역마다 달라서 주문 전에 확인하세요.\n\n────────────\n\n■ 주문 전 10초 체크\n\n· 매장 가격과 배달 가격이 같은지 확인해요\n\n· 배달비 쿠폰과 메뉴 쿠폰을 둘 다 받았는지 봐요\n\n· 급하지 않으면 묶음배달, 빨리 받고 싶으면 한집배달을 골라요\n\n────────────\n\n이번 달 배달비로 나간 돈은 얼마인가요?\n\n나만의 배달비 아끼는 법이 있다면 댓글로 알려 주세요.", "img": "assets/jangbogi/card_05.png", "imgName": "장보기정보통-05-배달비-아끼는5가지.png"}, {"n": 7, "board": "장보기 최저가", "title": "[저장용] 마트 마감세일 시간대 — 폐점 3시간 전부터 최대 40%", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n퇴근길에 들러 마감 스티커를 노리는 사람이 늘었어요.\n\n언제 가야 좋은 물량을 잡는지 시간대로 정리했어요.\n\n────────────\n\n■ 대형마트 시간대\n\n· 이마트 · 폐점 3시간 전에 시작해요. 22시 폐점이면 19시, 23시 폐점이면 20시예요\n\n· 이마트 · 신선·델리 식품 최대 40% 할인, 오후 8~9시에 몰려요\n\n· 롯데마트·롯데슈퍼 · 보통 18시에 시작해요. 이르면 17시, 최대 40%예요\n\n· 편의점 · 소비기한 3시간 이하 도시락·김밥을 공식 앱에서 최대 45% 할인해요\n\n· 백화점 식품관 · 오후 6~7시부터 20~50% 할인하는 곳이 있어요\n\n■ 할인 폭이 커지는 순서\n\n· 폐점 3시간 전 · 20% 안팎으로 첫 스티커가 붙어요\n\n· 폐점 1시간 30분 전 · 30% 안팎으로 올라가요\n\n· 폐점 1시간 전 · 40% 안팎, 남은 물량만 잡히는 시간이에요\n\n인기 있는 회·초밥·치킨은 20~30% 단계에서도 빨리 빠져요.\n\n반값만 기다리다 원하는 품목을 놓치기 쉬워요.\n\n────────────\n\n■ 마감세일에서 좋은 품목\n\n· 조리 델리 · 치킨, 떡갈비, 닭강정, 볶음 요리\n\n· 신선 · 회, 초밥, 손질 채소, 양념육, 베이커리\n\n· 바로 먹지 않을 양념육은 사 온 날 냉동하면 좋아요\n\n■ 가기 전 체크\n\n· 우리 동네 매장 폐점 시각을 먼저 확인해요\n\n· 의무휴업 전날 토요일은 할인이 조금 빨리 붙을 수 있어요\n\n· 조리 시각과 소비기한 라벨을 꼭 봐요\n\n· 할인 상품을 위해 평소 안 사던 것까지 담지 않아요\n\n────────────\n\n마감세일에서 제일 잘 산 물건은 뭐였나요?\n\n동네 마트만의 할인 시간이 있다면 댓글로 공유해 주세요.", "img": "assets/jangbogi/card_06.png", "imgName": "장보기정보통-06-마트-마감세일-시간대.png"}, {"n": 8, "board": "저장용 자료 모음", "title": "[체크리스트] 연말 장보기 전 7가지 — 냉장고부터 비워요", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n2026년도 이제 며칠 남지 않았어요.\n\n연말 모임과 새해 장보기를 앞두고 냉장고를 한 번 비우면\n식비가 줄어요.\n\n────────────\n\n■ 장보기 전 7가지\n\n1. 냉장고를 먼저 열어 남은 재료를 확인해요\n\n2. 이번 주 먹을 메뉴 5가지를 적어요\n\n3. 필요한 재료만 목록으로 만들어요\n\n4. 같은 품목은 단위 가격을 비교해요\n\n5. 제철 채소·과일을 먼저 담아요\n\n6. 냉장·냉동식품은 장바구니에 마지막에 넣어요\n\n7. 집에 오면 냉동식품부터 냉장고에 넣어요\n\n────────────\n\n■ 이번 주 가격 기억하기\n\n· 싼 것 · 배추 3,114원, 무 1,935원, 감귤 3,332원, 딸기 11,290원\n\n· 굴 · 1kg 20,645원으로 평년보다 19.4% 싸요\n\n· 비싼 것 · 애호박 2,941원, 오이 20,333원, 시금치 1,130원\n\n■ 연말·새해 일정 미리 보기\n\n· 2026년 12월 25일은 금요일이에요\n\n· 2027년 1월 1~3일은 새해 연휴예요\n\n· 2027년 설날은 2월 7일 일요일, 연휴는 2월 6~9일이에요\n\n· 설 장보기는 가격 변동이 커서 그때그때 가격을 확인해요\n\n────────────\n\n■ 새해 장보기 팁\n\n· 제철 채소를 중심으로 담으면 냉털 요리도 쉬워요\n\n· 냉동실은 1회분씩 소분하고 날짜를 적어요\n\n· 장 보러 가기 전에 목록을 다시 한번 보고 예산을 정해요\n\n────────────\n\n연말에 꼭 사야 하는 장바구니 품목이 있나요?\n\n우리 집 연말 장보기 목록을 댓글로 알려 주세요.", "img": "assets/jangbogi/card_07.png", "imgName": "장보기정보통-07-연말장보기-체크리스트7.png"}, {"n": 9, "board": "보관·유통기한", "title": "[저장용] 채소·과일·달걀 보관법 — 냉장고 칸별 정리", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n산 그대로 넣으면 며칠 만에 무르는 채소,\n칸만 바꿔도 오래 가요.\n\n냉장고 자리별로 정리했어요.\n\n────────────\n\n■ 냉장고 위치별 쓰임\n\n· 위 칸 · 익힌 반찬, 남은 음식, 바로 먹을 가공식품\n\n· 가운데 칸 · 유제품, 두부, 개봉한 식품을 옮긴 밀폐용기\n\n· 아래 칸·신선실 · 금방 먹을 날고기·생선\n\n· 채소 서랍 · 흙을 털고 물기를 없앤 채소·과일\n\n· 문 쪽 · 소스, 음료, 금방 먹을 달걀\n\n· 냉동실 안쪽 · 오래 둘 육류·어패류, 1회분씩 밀봉\n\n손이 닿기 쉬운 위 칸에 익힌 음식, 아래에 날것을 두세요.\n\n■ 채소 보관법\n\n· 배추 · 겉잎을 떼고 신문지나 키친타월로 감싸 세워서\n\n· 대파 · 송송 썰어 지퍼백에 넣어 냉동하면 국에 한 줌씩\n\n· 양배추 · 랩이나 비닐에 싸서 채소 서랍에\n\n· 버섯 · 종이봉투나 키친타월을 깐 용기에\n\n· 시금치 · 데쳐서 물기를 짠 뒤 소분 냉동\n\n■ 과일 보관법\n\n· 감귤 · 3~4℃에서 2주를 넘기지 말고 곰팡이 핀 것은 바로 골라내요\n\n· 겹치지 않게 담아 통풍되도록 두면 오래 가요\n\n· 사과·배 · 종이에 감싸 냉장, 사과는 다른 과일과 따로 둬요\n\n· 딸기 · 씻지 말고 물기 없는 상태로 서랍에, 먹기 전에 씻어요\n\n■ 달걀·두부·밥\n\n· 달걀 · 껍데기의 산란일을 보고 오래된 것부터 써요\n\n· 냉장한 달걀은 산란일로부터 30일이 지나도 신선도가 유지돼요\n\n· 달걀은 생채소와 닿지 않게 보관해요\n\n· 두부 · 남은 것은 물을 채운 밀폐용기에, 물은 날마다 갈아요\n\n· 밥 · 한 공기씩 랩에 싸서 냉동하면 데울 때 덜 말라요\n\n────────────\n\n■ 하나만 기억해요\n\n· 해동한 고기는 다시 얼리지 않아요\n\n· 용기에 만든 날짜와 재료 이름을 적어 두면 버리는 양이 줄어요\n\n────────────\n\n우리 집 냉장고에서 자리를 못 찾고 있는 식재료는 뭔가요?\n\n댓글로 남겨 주시면 보관법을 같이 찾아 드릴게요.", "img": "assets/jangbogi/card_08.png", "imgName": "장보기정보통-08-채소과일달걀-보관법.png"}, {"n": 10, "board": "오늘 뭐 사요?", "title": "[투표] 우리 집 주간 식비 줄이는 방법은? 1~5번 댓글", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n물가가 아직 만만치 않아요.\n\n이번 주 식비를 줄이려면 어디부터 손대야 할까요?\n\n우리 집 방식에 투표해 주세요.\n\n────────────\n\n■ 1번 · 주 1회 몰아서 장보기\n\n한 번에 사고 일주일 식단을 짜요.\n\n장을 덜 가니 충동구매가 줄어요.\n\n■ 2번 · 마감세일 시간에 맞춰 가기\n\n폐점 3시간 전부터 대형마트·슈퍼의 할인 스티커를 노려요.\n\n■ 3번 · 배달 대신 포장·집밥\n\n배달비를 아끼고, 집에 있는 재료로 먼저 한 끼를 만들어요.\n\n■ 4번 · 냉장고부터 비우는 냉털\n\n김치볶음밥, 양배추어묵볶음처럼 남은 재료를 먼저 써요.\n\n■ 5번 · 제철·평년 저렴 품목만 담기\n\n12월 23일 기준 배추·무·감귤·딸기·굴이 평년보다 싸요.\n\n────────────\n\n■ 댓글 투표 · 1번 / 2번 / 3번 / 4번 / 5번\n\n1번 · 주 1회 몰아서 장보기\n\n2번 · 마감세일 시간에 맞춰 가기\n\n3번 · 배달 대신 포장·집밥\n\n4번 · 냉장고부터 비우는 냉털\n\n5번 · 제철·평년 저렴 품목만 담기\n\n────────────\n\n주간 식비 줄이는 우리 집 1등 방법은 몇 번인가요?\n\n가장 많이 나온 번호는 다음 주 글에서 소개할게요.\n\n1번과 5번을 함께 골라도 좋아요.\n\n번호와 함께 이번 주 식비도 적어 주시면 좋아요.\n\n댓글로 번호 남겨 주세요!", "img": "assets/jangbogi/card_09.png", "imgName": "장보기정보통-09-주간식비-줄이는방법-투표.png"}, {"n": 11, "board": "오늘 뭐 사요?", "title": "[투표] 이번 주 장보기 1순위는? 1~5번 댓글", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n이번 주 장바구니, 먼저 담고 싶은 품목은 뭔가요?\n\n가격과 제철을 보고 다섯 가지로 골라 봤어요.\n\n────────────\n\n■ 1번 · 배추·무·알배기배추\n\n배추 1포기 3,114원, 무 1개 1,935원으로 평년보다 싸요.\n\n김치·국·전으로 이번 주 반찬이 든든해요.\n\n■ 2번 · 굴·꼬막·바지락\n\n굴은 12월 이달의 수산물이에요.\n\n1kg 20,645원으로 평년보다 19.4% 싸고,\n꼬막 8,349원, 바지락 9,092원이에요.\n\n■ 3번 · 감귤·딸기·사과\n\n감귤 10개 3,332원, 딸기 500g 11,290원, 사과 10개 19,502원이에요.\n\n겨울 간식으로 한 주가 넉넉해요.\n\n■ 4번 · 고기·달걀·두부\n\n삼겹살 100g 2,700원, 계란 10구 4,007원, 닭고기 1kg 5,044원이에요.\n\n단백질은 이 가격에 챙겨요.\n\n■ 5번 · 냉털 재료부터\n\n집에 있는 김치·양배추·어묵·감자로 먼저 한 끼를 해결해요.\n\n────────────\n\n■ 한 번 더 확인해요\n\n· 애호박 2,941원, 오이 20,333원, 시금치 1,130원은 이번 주 비싼 편이에요\n\n· 가격은 12월 23일 전국 평균 소매가 기준이에요\n\n────────────\n\n■ 댓글 투표 · 1번 / 2번 / 3번 / 4번 / 5번\n\n1번 · 배추·무·알배기배추\n\n2번 · 굴·꼬막·바지락\n\n3번 · 감귤·딸기·사과\n\n4번 · 고기·달걀·두부\n\n5번 · 냉털 재료부터\n\n────────────\n\n이번 주 장보기 1순위는 몇 번인가요?\n\n살 품목을 함께 적어 주시면 더 좋아요.\n\n댓글로 번호 남겨 주세요!", "img": "assets/jangbogi/card_10.png", "imgName": "장보기정보통-10-장보기-1순위-투표.png"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var sbtn = e.target.closest('button[data-copy-setup]');
+      if (sbtn) {
+        var sk = sbtn.getAttribute('data-copy-setup');
+        var stext = (DATA.setup && DATA.setup[sk]) || '';
+        copyText(keepBlank(stext)).then(function () {
+          flash(sbtn, '복사됨! ✅');
+          toast('📋 복사 완료 — 카페 설정 칸에 길게 눌러 붙여넣기');
+        }).catch(function () {
+          toast('복사가 막혔어요. 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+        });
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
