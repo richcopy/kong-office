@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="당근 카페 2번 계정 5곳 5편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 당근 카페 2번 계정 원클릭 복붙함 · 5편 · 2026-12-25</title>
+<style>
+
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #6d28d9;
+    --accent-dark: #5b21b6;
+    --accent-soft: #f5f3ff;
+    --accent-line: #ddd6fe;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chiplabel { margin: 10px 0 0; font-size: 11.5px; font-weight: 800; color: var(--sub); }
+  .cafe-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .cchip { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .cchip .cnum { font-size: 11px; font-weight: 800; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 6px; }
+  .cchip.core { border-color: #f0cf8a; background: #fffbeb; }
+  .cchip.done { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+  .cchip.done .cnum { color: var(--ok); background: #d1fae5; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .grp { margin-top: 18px; }
+  .grp-head { display: flex; align-items: baseline; gap: 8px; padding: 0 4px; }
+  .grp-title { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+  .grp-sub { margin-left: auto; font-size: 11.5px; font-weight: 800; color: var(--sub); }
+  .grp-core .grp-title { color: #b45309; }
+
+  .cafe-sec { margin-top: 10px; scroll-margin-top: 58px; }
+  .sec-head { padding: 12px 14px 11px; background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 14px; box-shadow: var(--shadow); }
+  .cafe-sec.core .sec-head { background: linear-gradient(135deg, #fff8e7, #fffdf8); border-color: #f1d28c; border-left-color: #d97706; }
+  .cafe-sec.flash .sec-head { outline: 3px solid var(--accent-line); outline-offset: 2px; }
+  .cafe-sec.core.flash .sec-head { outline-color: #f3d58b; }
+  .sec-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .core-pill { flex: 0 0 auto; font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a; border-radius: 999px; padding: 2px 8px; line-height: 1.5; }
+  .sec-title { margin: 0; flex: 1 1 auto; min-width: 0; font-size: 15.5px; font-weight: 800; line-height: 1.4; letter-spacing: -.01em; word-break: keep-all; }
+  .sec-count { flex: 0 0 auto; margin-left: auto; font-size: 12px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .cafe-sec.core .sec-count { color: #b45309; }
+  .sec-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .sec-chips .chip { width: 30px; height: 28px; font-size: 12px; }
+  .sec-note { margin-left: auto; font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 2번 계정 복붙함 · 5곳 5편</span>
+      <span class="topcount" id="topcount">0 / 5</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 5곳 · 5편 · 원클릭 복붙함</p>
+      <h1>당근 카페 2번 계정 복붙함</h1>
+      <p class="meta">2026-12-25(금) · 2번 계정 · 5곳 5편 (⭐ 핵심 4곳 4편 + 나머지 1곳 1편) · 카드 이미지 5장</p>
+      <ol class="howto">
+        <li>위의 <b>카페별 바로가기</b>로 올릴 카페를 찾고, <b>카페 글쓰기</b>에서 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>)</li>
+        <li><b>📋 본문 복사</b> → 본문 칸에 <b>길게 눌러 붙여넣기</b> (줄바꿈·빈 줄 그대로 들어가요)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 5편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <p class="chiplabel">👇 카페별 바로가기 (⭐ 핵심 4곳이 맨 위)</p>
+      <div class="cafe-chips" id="cafeChips"><button type="button" class="cchip core" data-jump-cafe="igmyeongtokeu-a" aria-label="양산·창원·밀양 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">⭐ 양산·창원·밀양 LH</span><span class="cnum">0/1</span></button><button type="button" class="cchip core" data-jump-cafe="busanjingu-cheo" aria-label="부산시 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">⭐ 부산시 LH</span><span class="cnum">0/1</span></button><button type="button" class="cchip core" data-jump-cafe="sasang-gu-cheon" aria-label="김해·사상·북구 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">⭐ 김해·사상·북구 LH</span><span class="cnum">0/1</span></button><button type="button" class="cchip core" data-jump-cafe="busan-jiwongeum" aria-label="부산 지원금·생활비 정보통 섹션으로 이동"><span class="cname">⭐ 부산 지원금</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="donglaeyeonjege" aria-label="동래·연제·금정·부산진 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">동래·연제·금정·부산진 LH</span><span class="cnum">0/1</span></button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+    <div class="grp grp-core" id="grp-core">
+      <div class="grp-head">
+        <h2 class="grp-title">⭐ 핵심 집중 4곳</h2>
+        <span class="grp-sub">4편 · 맨 위에 모았어요</span>
+      </div>
+    <section class="cafe-sec core" id="sec-igmyeongtokeu-a">
+      <div class="sec-head">
+        <div class="sec-top">
+          <span class="core-pill">⭐ 핵심</span><h3 class="sec-title">🏠 양산·창원·밀양 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="igmyeongtokeu-a">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><span class="sec-note">추천 게시판 · 💰 지원금·주거혜택</span></div>
+      </div>
+      <article class="card" id="card-1" data-n="1" data-cafe="igmyeongtokeu-a">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">💰 지원금·주거혜택</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[밀양] 청년 기준 18~45세로 — 12/24부터 주거지원 넓어져요</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account2/card_01.jpg" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account2/card_01.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [밀양] 청년 기준 18~45세로 — 12/24부터 주거지원 넓어져요"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 JPG</p>
+              <a class="btn btn-img" href="assets/account2/card_01.jpg" download="양산창원밀양-01-밀양-청년기준-45세.jpg" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">13줄 · 495자</span></summary>
+            <pre class="bodytext">■ 밀양 청년 기준, 18~45세로
+지난 12/24부터 「밀양시 청년 기본 조례」가 바뀌어 청년 기준이 18~39세에서 18~45세로 넓어져요. 약 6,000명이 새로 청년 기준에 들어와요.
+　
+■ 내년 주거지원 대상도 넓어져요
+밀양시는 2027년 청년정책을 다시 짜면서 시 자체 사업 중 주거·일자리·창업 분야부터 지원 대상을 넓힐 방침이에요. 우선 청년 월세 지원 등 주거 지원 사업이 꼽혀요.
+　
+■ 밀양시 청년 월세 지원
+2026년에는 밀양시 거주 18~39세 무주택 세대주에게 월 임차료를 최대 20만원씩 12개월, 생애 1회 지원했어요. 모집은 2/2~2/27 100명이었고, 2027년 공고는 아직 없어요.
+　
+■ 여기서 확인하세요
+경남 청년월세 같은 도비 사업은 39세 이하 기준이 그대로일 수 있고, LH 행복주택·매입임대 청년 자격도 공고문 나이 기준을 따로 봐야 해요.
+　
+45세 이하라면 밀양에서 챙길 주거지원이 더 생겼어요. 궁금한 사업은 댓글로 물어봐 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+
+    <section class="cafe-sec core" id="sec-busanjingu-cheo">
+      <div class="sec-head">
+        <div class="sec-top">
+          <span class="core-pill">⭐ 핵심</span><h3 class="sec-title">🏠 부산시 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="busanjingu-cheo">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><span class="sec-note">추천 게시판 · 💡 임대조건·자격 팁</span></div>
+      </div>
+      <article class="card" id="card-2" data-n="2" data-cafe="busanjingu-cheo">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">💡 임대조건·자격 팁</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 전세사기 피해, 내년부터 주거비 3년·월 40만원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account2/card_02.jpg" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account2/card_02.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 전세사기 피해, 내년부터 주거비 3년·월 40만원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 JPG</p>
+              <a class="btn btn-img" href="assets/account2/card_02.jpg" download="부산시LH-02-전세사기피해-주거비.jpg" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">25줄 · 488자</span></summary>
+            <pre class="bodytext">전세사기 피해로 고생하신 부산 이웃님께
+내년부터 달라지는 부산시 주거 지원 정리했어요.
+　
+■ 주거비, 3년으로
+전세자금 대출 이자·민간주택 월세 월 최대 40만원씩,
+최장 2년에서 3년으로 늘어나요.
+이미 2년 받아 끝난 세대도 추가 신청하면 1년 더 받아요.
+　
+■ 시설개선은 상시
+수리 지원이 연 2회에서 연중 상시 접수로 바뀌고,
+공용 공간뿐 아니라 세대 안쪽(전유부) 수리도 포함돼요.
+　
+■ 위원회 신설
+전세 피해 지원·예방 위원회가 내년 1월 조례 개정 뒤
+상반기 열리고 실제 피해자도 위원으로 참여해요.
+　
+■ 신청 조건
+특별법상 전세사기피해자(등) 결정자, 결정일부터 3년 안,
+부산 거주 무주택자, 부산 민간주택에 월세 계약·전입한 분이에요.
+공공임대 입주자, 다른 월세 지원 수령자는 빠져요.
+　
+예산은 줄었지만 부족하면 추경으로 채운대요.
+올해 주거안정지원금 155만원은 12월 31일까지예요.
+　
+전세 피해 겪으신 분 계신가요? 댓글로 알려 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+
+    <section class="cafe-sec core" id="sec-sasang-gu-cheon">
+      <div class="sec-head">
+        <div class="sec-top">
+          <span class="core-pill">⭐ 핵심</span><h3 class="sec-title">🏠 김해·사상·북구 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="sasang-gu-cheon">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><span class="sec-note">추천 게시판 · 💡 임대조건·자격 팁</span></div>
+      </div>
+      <article class="card" id="card-3" data-n="3" data-cafe="sasang-gu-cheon">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">💡 임대조건·자격 팁</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 청년미래보금자리론 1월 말 출시 — 4억 이하 빌라, LTV 최대 80%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account2/card_03.jpg" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account2/card_03.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 청년미래보금자리론 1월 말 출시 — 4억 이하 빌라, LTV 최대 80%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 JPG</p>
+              <a class="btn btn-img" href="assets/account2/card_03.jpg" download="김해사상북구-03-청년미래보금자리론.jpg" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">25줄 · 499자</span></summary>
+            <pre class="bodytext">확인일 2026.12.24 · 금융위원회·주택금융공사 기준
+　
+[어떤 대출인가요]
+　
+주택금융공사가 1월 말 내놓는 고정금리 정책대출이에요.
+만 39세 이하 생애최초 청년이 4억원 이하 비아파트(85㎡ 이하) 구입에 써요.
+아파트 제외, 오피스텔은 법 개정 전이라 빠질 수 있어요.
+　
+[얼마까지 빌리나요]
+　
+LTV는 부산·김해 최대 80%(수도권·규제지역 70%), 4억원 집이면 3억 2,000만원이에요.
+소득은 연 7,000만원 이하, 신혼부부는 1인 기준이에요.
+써도 생애최초 LTV 우대는 남아요.
+　
+[금리는요]
+　
+보금자리론보다 약 2%p 낮고, 지방·저소득·신생아 우대해요.
+준비 단계 최저 연 3.1~3.2%면 2억원 30년 월 85만원이에요.
+　
+[신청 전에 확인하세요]
+　
+출시 목표는 2027년 1월 말, 금리·한도·신청일은 공고 전이에요.
+연 3조원씩 2년 한시, 공고를 보고 준비하세요.
+　
+월세 대신 내 집 마련 생각해 보신 이웃님 계신가요? 댓글로 알려 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+
+    <section class="cafe-sec core" id="sec-busan-jiwongeum">
+      <div class="sec-head">
+        <div class="sec-top">
+          <span class="core-pill">⭐ 핵심</span><h3 class="sec-title">🎁 부산 지원금·생활비 정보통</h3>
+          <span class="sec-count" data-cafe-count="busan-jiwongeum">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><span class="sec-note">추천 게시판 · 💡 생활비 절약</span></div>
+      </div>
+      <article class="card" id="card-4" data-n="4" data-cafe="busan-jiwongeum">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">💡 생활비 절약</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[이벤트] 커피 2건 — 코레일 서비스 투표·국립국악원 초성 퀴즈, 12/27·31까지</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account2/card_04.jpg" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account2/card_04.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [이벤트] 커피 2건 — 코레일 서비스 투표·국립국악원 초성 퀴즈, 12/27·31까지"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 JPG</p>
+              <a class="btn btn-img" href="assets/account2/card_04.jpg" download="부산지원금-04-커피-설문퀴즈-2건.jpg" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">19줄 · 485자</span></summary>
+            <pre class="bodytext">확인일 2026년 12월 24일 · 기관 공지 기준
+　
+[한국철도공사]
+「2026년도 한국철도 베스트 서비스 국민투표」예요.
+12월 31일(목) 오후 2시까지, 아메리카노 기프티콘 500명이에요.
+올해 서비스 10개 중 베스트 3개를 고르고 이름·휴대전화를 적으면 돼요. 누구나 참여해요.
+로그인 없이 1~2분이면 끝나요. 당첨자는 2027년 1월 8일(금)에 알려줘요.
+　
+[국립국악원]
+국악사전 인물편 공개 기념 초성 퀴즈예요.
+12월 27일(일)까지, 커피 기프티콘 50명이에요.
+내 이름이나 별명의 초성과 같은 국악인을 국악사전 인물편에서 찾아 표제어명과 링크를 응모폼에 적으면 돼요.
+별명으로 참여하면 이름도 함께 적고, 로그인 없이 2~3분이면 돼요.
+당첨자는 12월 28일(월)에 알려줘요.
+　
+[어디서 찾나요]
+네이버에서 &#x27;코레일 베스트 서비스 국민투표&#x27;, &#x27;국악사전 인물편 이벤트&#x27;를 검색해 확인하세요.
+　
+커피 기프티콘 2건, 둘 다 도전해 볼래요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+
+    </div>
+    <div class="grp" id="grp-rest">
+      <div class="grp-head">
+        <h2 class="grp-title">📚 나머지 1곳</h2>
+        <span class="grp-sub">1편</span>
+      </div>
+    <section class="cafe-sec" id="sec-donglaeyeonjege">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 동래·연제·금정·부산진 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="donglaeyeonjege">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><span class="sec-note">추천 게시판 · 💡 임대조건·자격 팁</span></div>
+      </div>
+      <article class="card" id="card-5" data-n="5" data-cafe="donglaeyeonjege">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">💡 임대조건·자격 팁</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[2027] 동래·연제·금정·부산진 통합공공임대 소득 기준 — 1인 465만 원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account2/card_05.jpg" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account2/card_05.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [2027] 동래·연제·금정·부산진 통합공공임대 소득 기준 — 1인 465만 원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 JPG</p>
+              <a class="btn btn-img" href="assets/account2/card_05.jpg" download="동래연제금정-05-통합공공임대-소득기준.jpg" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">15줄 · 493자</span></summary>
+            <pre class="bodytext">2027년 1월 1일부터 기준 중위소득이 6.70% 올라요. 통합공공임대 문턱도 같이 올라가요.
+　
+■ 통합공공임대 일반공급
+중위소득의 150% 이하인데 1인은 170%, 2인은 160%를 적용해요. 2027년 기준 1인 465만 1,271원, 2인 716만 9,032원, 3인 857만 7,137원, 4인 1,039만 4,828원 이하예요.
+　
+■ 우선공급은 100% 이하
+1인은 120%, 2인은 110%를 적용해 1인 328만 3,250원, 2인 492만 8,710원, 3인 571만 8,091원, 4인 692만 9,885원 이하예요.
+　
+■ 올해와 비교하면
+1인은 435만 9,205원에서 465만 1,271원으로, 4인은 974만 2,107원에서 1,039만 4,828원으로 올라요.
+　
+■ 헷갈리지 마세요
+행복주택·국민임대·매입임대는 도시근로자 월평균소득 기준이에요. 2027년 기준은 아직 안 나왔어요.
+　
+🙋 댓글로 알려 주세요. 통합공공임대 신청해 보신 적 있나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+
+    </div>
+    <details class="excluded">
+      <summary>ℹ️ 이 페이지 사용 안내 (게시판 · 추가 예정)</summary>
+      <p><b>게시판 배지</b>는 그 카페에 실제로 있는 게시판 이름이에요. 카드 맨 위 배지와 같은 게시판을 골라 주세요.</p>
+      <p>오늘은 준비된 <b>5편 · 카드 5장</b>만 실려 있어요. 나머지 카페 원고가 준비되는 대로 이 페이지에 더해질 예정이에요.</p>
+      <p><b>⭐ 핵심 4곳</b>(양산·창원·밀양 LH · 부산시 LH · 김해·사상·북구 LH · 부산 지원금)을 맨 위에, <b>나머지 1곳</b>(동래·연제·금정·부산진 LH)을 아래에 모았어요.</p>
+      <p>본문의 <b>전각 공백(　) 줄</b>은 원고에 있는 문단 띄우기예요. 복사하면 그대로 들어가요.</p>
+    </details>
+    <footer>
+      2026-12-25(금) · 당근 카페 2번 계정 5곳 · 5편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "account2", "title": "당근 카페 2번 계정 원클릭 복붙함", "date": "2026-12-25", "cafes": [{"key": "igmyeongtokeu-a", "name": "양산·창원·밀양 LH·청약·임대 쏙쏙", "short": "⭐ 양산·창원·밀양 LH", "core": true, "total": 1, "first": 1, "last": 1}, {"key": "busanjingu-cheo", "name": "부산시 LH·청약·임대 쏙쏙", "short": "⭐ 부산시 LH", "core": true, "total": 1, "first": 2, "last": 2}, {"key": "sasang-gu-cheon", "name": "김해·사상·북구 LH·청약·임대 쏙쏙", "short": "⭐ 김해·사상·북구 LH", "core": true, "total": 1, "first": 3, "last": 3}, {"key": "busan-jiwongeum", "name": "부산 지원금·생활비 정보통", "short": "⭐ 부산 지원금", "core": true, "total": 1, "first": 4, "last": 4}, {"key": "donglaeyeonjege", "name": "동래·연제·금정·부산진 LH·청약·임대 쏙쏙", "short": "동래·연제·금정·부산진 LH", "core": false, "total": 1, "first": 5, "last": 5}], "items": [{"n": 1, "cafeKey": "igmyeongtokeu-a", "cafe": "양산·창원·밀양 LH·청약·임대 쏙쏙", "board": "💰 지원금·주거혜택", "title": "[밀양] 청년 기준 18~45세로 — 12/24부터 주거지원 넓어져요", "body": "■ 밀양 청년 기준, 18~45세로\n지난 12/24부터 「밀양시 청년 기본 조례」가 바뀌어 청년 기준이 18~39세에서 18~45세로 넓어져요. 약 6,000명이 새로 청년 기준에 들어와요.\n　\n■ 내년 주거지원 대상도 넓어져요\n밀양시는 2027년 청년정책을 다시 짜면서 시 자체 사업 중 주거·일자리·창업 분야부터 지원 대상을 넓힐 방침이에요. 우선 청년 월세 지원 등 주거 지원 사업이 꼽혀요.\n　\n■ 밀양시 청년 월세 지원\n2026년에는 밀양시 거주 18~39세 무주택 세대주에게 월 임차료를 최대 20만원씩 12개월, 생애 1회 지원했어요. 모집은 2/2~2/27 100명이었고, 2027년 공고는 아직 없어요.\n　\n■ 여기서 확인하세요\n경남 청년월세 같은 도비 사업은 39세 이하 기준이 그대로일 수 있고, LH 행복주택·매입임대 청년 자격도 공고문 나이 기준을 따로 봐야 해요.\n　\n45세 이하라면 밀양에서 챙길 주거지원이 더 생겼어요. 궁금한 사업은 댓글로 물어봐 주세요!", "img": "assets/account2/card_01.jpg", "imgName": "양산창원밀양-01-밀양-청년기준-45세.jpg", "src": "01-yangsan-changwon-miryang-lh/post.txt"}, {"n": 2, "cafeKey": "busanjingu-cheo", "cafe": "부산시 LH·청약·임대 쏙쏙", "board": "💡 임대조건·자격 팁", "title": "[저장용] 부산 전세사기 피해, 내년부터 주거비 3년·월 40만원", "body": "전세사기 피해로 고생하신 부산 이웃님께\n내년부터 달라지는 부산시 주거 지원 정리했어요.\n　\n■ 주거비, 3년으로\n전세자금 대출 이자·민간주택 월세 월 최대 40만원씩,\n최장 2년에서 3년으로 늘어나요.\n이미 2년 받아 끝난 세대도 추가 신청하면 1년 더 받아요.\n　\n■ 시설개선은 상시\n수리 지원이 연 2회에서 연중 상시 접수로 바뀌고,\n공용 공간뿐 아니라 세대 안쪽(전유부) 수리도 포함돼요.\n　\n■ 위원회 신설\n전세 피해 지원·예방 위원회가 내년 1월 조례 개정 뒤\n상반기 열리고 실제 피해자도 위원으로 참여해요.\n　\n■ 신청 조건\n특별법상 전세사기피해자(등) 결정자, 결정일부터 3년 안,\n부산 거주 무주택자, 부산 민간주택에 월세 계약·전입한 분이에요.\n공공임대 입주자, 다른 월세 지원 수령자는 빠져요.\n　\n예산은 줄었지만 부족하면 추경으로 채운대요.\n올해 주거안정지원금 155만원은 12월 31일까지예요.\n　\n전세 피해 겪으신 분 계신가요? 댓글로 알려 주세요.", "img": "assets/account2/card_02.jpg", "imgName": "부산시LH-02-전세사기피해-주거비.jpg", "src": "02-busan-lh/post.txt"}, {"n": 3, "cafeKey": "sasang-gu-cheon", "cafe": "김해·사상·북구 LH·청약·임대 쏙쏙", "board": "💡 임대조건·자격 팁", "title": "[저장용] 청년미래보금자리론 1월 말 출시 — 4억 이하 빌라, LTV 최대 80%", "body": "확인일 2026.12.24 · 금융위원회·주택금융공사 기준\n　\n[어떤 대출인가요]\n　\n주택금융공사가 1월 말 내놓는 고정금리 정책대출이에요.\n만 39세 이하 생애최초 청년이 4억원 이하 비아파트(85㎡ 이하) 구입에 써요.\n아파트 제외, 오피스텔은 법 개정 전이라 빠질 수 있어요.\n　\n[얼마까지 빌리나요]\n　\nLTV는 부산·김해 최대 80%(수도권·규제지역 70%), 4억원 집이면 3억 2,000만원이에요.\n소득은 연 7,000만원 이하, 신혼부부는 1인 기준이에요.\n써도 생애최초 LTV 우대는 남아요.\n　\n[금리는요]\n　\n보금자리론보다 약 2%p 낮고, 지방·저소득·신생아 우대해요.\n준비 단계 최저 연 3.1~3.2%면 2억원 30년 월 85만원이에요.\n　\n[신청 전에 확인하세요]\n　\n출시 목표는 2027년 1월 말, 금리·한도·신청일은 공고 전이에요.\n연 3조원씩 2년 한시, 공고를 보고 준비하세요.\n　\n월세 대신 내 집 마련 생각해 보신 이웃님 계신가요? 댓글로 알려 주세요.", "img": "assets/account2/card_03.jpg", "imgName": "김해사상북구-03-청년미래보금자리론.jpg", "src": "03-gimhae-sasang-bukgu-lh/post.txt"}, {"n": 4, "cafeKey": "busan-jiwongeum", "cafe": "부산 지원금·생활비 정보통", "board": "💡 생활비 절약", "title": "[이벤트] 커피 2건 — 코레일 서비스 투표·국립국악원 초성 퀴즈, 12/27·31까지", "body": "확인일 2026년 12월 24일 · 기관 공지 기준\n　\n[한국철도공사]\n「2026년도 한국철도 베스트 서비스 국민투표」예요.\n12월 31일(목) 오후 2시까지, 아메리카노 기프티콘 500명이에요.\n올해 서비스 10개 중 베스트 3개를 고르고 이름·휴대전화를 적으면 돼요. 누구나 참여해요.\n로그인 없이 1~2분이면 끝나요. 당첨자는 2027년 1월 8일(금)에 알려줘요.\n　\n[국립국악원]\n국악사전 인물편 공개 기념 초성 퀴즈예요.\n12월 27일(일)까지, 커피 기프티콘 50명이에요.\n내 이름이나 별명의 초성과 같은 국악인을 국악사전 인물편에서 찾아 표제어명과 링크를 응모폼에 적으면 돼요.\n별명으로 참여하면 이름도 함께 적고, 로그인 없이 2~3분이면 돼요.\n당첨자는 12월 28일(월)에 알려줘요.\n　\n[어디서 찾나요]\n네이버에서 '코레일 베스트 서비스 국민투표', '국악사전 인물편 이벤트'를 검색해 확인하세요.\n　\n커피 기프티콘 2건, 둘 다 도전해 볼래요?", "img": "assets/account2/card_04.jpg", "imgName": "부산지원금-04-커피-설문퀴즈-2건.jpg", "src": "05-busan-jiwongeum-surveyquiz/post.txt"}, {"n": 5, "cafeKey": "donglaeyeonjege", "cafe": "동래·연제·금정·부산진 LH·청약·임대 쏙쏙", "board": "💡 임대조건·자격 팁", "title": "[2027] 동래·연제·금정·부산진 통합공공임대 소득 기준 — 1인 465만 원", "body": "2027년 1월 1일부터 기준 중위소득이 6.70% 올라요. 통합공공임대 문턱도 같이 올라가요.\n　\n■ 통합공공임대 일반공급\n중위소득의 150% 이하인데 1인은 170%, 2인은 160%를 적용해요. 2027년 기준 1인 465만 1,271원, 2인 716만 9,032원, 3인 857만 7,137원, 4인 1,039만 4,828원 이하예요.\n　\n■ 우선공급은 100% 이하\n1인은 120%, 2인은 110%를 적용해 1인 328만 3,250원, 2인 492만 8,710원, 3인 571만 8,091원, 4인 692만 9,885원 이하예요.\n　\n■ 올해와 비교하면\n1인은 435만 9,205원에서 465만 1,271원으로, 4인은 974만 2,107원에서 1,039만 4,828원으로 올라요.\n　\n■ 헷갈리지 마세요\n행복주택·국민임대·매입임대는 도시근로자 월평균소득 기준이에요. 2027년 기준은 아직 안 나왔어요.\n　\n🙋 댓글로 알려 주세요. 통합공공임대 신청해 보신 적 있나요?", "img": "assets/account2/card_05.jpg", "imgName": "동래연제금정-05-통합공공임대-소득기준.jpg", "src": "04-dongnae-yeonje-geumjeong-busanjin-lh/post.txt"}]}</script>
+<script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var CAFES = DATA.cafes || [];
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = 'daangn-copy-' + DATA.slug + '-v1';
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      var byCafe = {};
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) { cnt++; byCafe[a.cafeKey] = (byCafe[a.cafeKey] || 0) + 1; }
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      CAFES.forEach(function (c) {
+        var d = byCafe[c.key] || 0;
+        var full = d === c.total && c.total > 0;
+        var cchip = document.querySelector('button[data-jump-cafe="' + c.key + '"]');
+        if (cchip) {
+          cchip.classList.toggle('done', full);
+          var num = cchip.querySelector('.cnum');
+          if (num) num.textContent = (full ? '✓ ' : '') + d + '/' + c.total;
+        }
+        var cc = document.querySelector('[data-cafe-count="' + c.key + '"]');
+        if (cc) cc.textContent = (full ? '✅ ' : '') + d + ' / ' + c.total + '편';
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var cchip = e.target.closest('button[data-jump-cafe]');
+      if (cchip) {
+        var sec = document.getElementById('sec-' + cchip.getAttribute('data-jump-cafe'));
+        if (sec) {
+          sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          sec.classList.add('flash');
+          setTimeout(function () { sec.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : a.body;
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
