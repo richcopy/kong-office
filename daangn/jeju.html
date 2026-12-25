@@ -1,0 +1,1312 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="제주·서귀포 LH·청약·임대 쏙쏙 신규 당근 카페 첫 글 11편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 제주·서귀포 LH·청약·임대 쏙쏙 원클릭 복붙함 · 2026-12-25</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #0369a1;
+    --accent-dark: #075985;
+    --accent-soft: #f0f9ff;
+    --accent-line: #bae6fd;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 제주·서귀포 LH·청약·임대 쏙쏙 복붙함</span>
+      <span class="topcount" id="topcount">0 / 11</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 첫 글 · 원클릭 복붙함</p>
+      <h1>제주·서귀포 LH·청약·임대 쏙쏙</h1>
+      <p class="meta">2026-12-26(토) 개설 예정 · 3번 계정 · 제주시 · 서귀포시 · 공지 1편 + 글 10편 = 11편</p>
+      <ol class="howto">
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>)</li>
+        <li><b>📋 본문 복사</b> → 본문 칸에 <b>길게 눌러 붙여넣기</b> (줄바꿈·빈 줄 그대로 들어가요)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 11편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 제주·서귀포 LH·청약·임대 쏙쏙에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">35줄 · 554자</span></summary>
+            <pre class="bodytext">안녕하세요. 제주시·서귀포시의 LH·청약·임대 소식과 주거비 지원을
+숫자와 날짜로 정리해 드리는 공간이에요.
+
+이 카페는 공공임대 공고, 당첨 발표, 주거급여, 청년·신혼부부 주거 지원을
+누구나 편하게 물어보고 나누는 정보방이에요.
+
+────────────
+
+■ 이렇게 운영해요
+
+· 공고 일정과 금액은 LH청약플러스, 제주특별자치도, 제주개발공사, 주민센터 등 공개 자료를 기준으로 정리해요.
+
+· 제도와 일정은 바뀔 수 있으니 신청 전 담당 기관의 최신 공고를 꼭 확인해 주세요.
+
+· 영리 목적 글과 외부 주소는 올리지 않아요.
+
+· 댓글로 동네와 궁금한 공고를 남기면 다음 글에서 함께 살펴볼게요.
+
+────────────
+
+■ 이런 글을 환영해요
+
+· 제주·서귀포 행복주택·국민임대·매입임대 공고 제보
+
+· 청약 일정과 당첨 발표 확인 후기
+
+· 주거급여·월세·전세 지원 신청 후기
+
+· 에너지바우처·탐나는전·고향사랑기부 혜택 팁
+
+────────────
+
+처음 오신 분은 첫 인사로 사는 동과 궁금한 공고 하나만 남겨 주세요.
+
+우리 동네에서 가장 먼저 확인할 공고는 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🎁 제주 생활 혜택</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급] 12월 31일 마감 5가지 — 에너지바우처 29만5200원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 12월 31일 마감 5가지 — 에너지바우처 29만5200원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_01.png" download="제주서귀포-01-12월31일마감-5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">79줄 · 1297자</span></summary>
+            <pre class="bodytext">2026년이 이제 일주일 남았어요.
+
+12월 31일(목)에 끝나는 제주·서귀포 혜택 다섯 가지를
+숫자와 금액으로 먼저 정리해 드려요.
+
+지금 신청하지 않으면 내년으로 넘어가니
+해당되는 게 있는지 하나씩 확인해 보세요.
+
+────────────
+
+■ 1. 에너지바우처 — 12월 31일 마감
+
+생계·의료·주거·교육급여 수급 세대 가운데
+노인·영유아·장애인·임산부·한부모·다자녀 세대가 대상이에요.
+
+2026년 기준 1인 295,200원, 4인 이상 701,300원이에요.
+
+등유나 LPG로 난방하는 집은 147,000원이 더해져
+1인 442,200원, 4인 이상 848,300원까지 받아요.
+
+주민센터에 방문하거나 복지로에서 신청하면 되고
+사용기한은 2027년 5월 31일까지예요.
+
+────────────
+
+■ 2. 아동건강체험활동비 — 12월 31일 마감
+
+9세 이상 12세 이하 초등학생 가운데
+기준 중위소득 120% 이하 가구 아동에게 월 5만원을 줘요.
+
+탐나는전으로 매월 15일 충전되고,
+신청한 달부터 지급돼 소급 지급은 없어요.
+
+정부24나 주민센터에서 신청하면 돼요.
+
+────────────
+
+■ 3. 제주 주택 중개수수료 지원 — 12월 31일 마감
+
+19~39세 청년, 혼인 7년 이내 신혼부부, 수급자·차상위·한부모 가구가
+3억원 이하 주택을 매매·전월세 계약하면 받을 수 있어요.
+
+중개보수 30만원(부가세 포함) 이내에서 지원하고,
+계약 체결일부터 1년 이내에 신청해야 해요.
+
+2년에 1회, 최대 3회까지 받을 수 있어요.
+
+────────────
+
+■ 4. LH 전세임대 수시모집 — 12월 31일 마감
+
+청년 1순위, 신혼·신생아Ⅰ·Ⅱ, 다자녀 유형을
+LH청약플러스에서 수시로 받고 있어요.
+
+2027년에는 유형별 지원한도가 1,000만원씩 올라요.
+수도권 기준 청년 1억 3,000만원, 다자녀 최대 1억 6,500만원이에요.
+
+────────────
+
+■ 5. 제주 고향사랑기부 연말 행사 — 12월 31일 마감
+
+제주도민은 제주도에 기부할 수 없고 다른 시·도에 기부하면 돼요.
+10만원까지 전액 세액공제에 답례품 30% 이내도 받아요.
+
+웰로에서 제주에 10만원 이상 기부하면
+매일 선착순 700명에게 웰포인트 1만원을 줘요.
+
+20만원 이상은 선착순 1,000명에게 춘식이 뽑기 기회가 있고,
+10만원 이상이면 탐나는 제주패스도 발급돼요.
+
+────────────
+
+■ 오늘 바로 확인하세요
+
+기관마다 예산이 먼저 떨어지면 조기 마감될 수 있어요.
+금액과 자격은 각 기관 공고에서 꼭 확인해 주세요.
+
+12월 31일 전에 꼭 챙겨야 할 혜택,
+몇 번인가요? 댓글로 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">💰 주거급여·주거비</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 2027 주거급여 — 제주·서귀포 1인 23만4000원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027 주거급여 — 제주·서귀포 1인 23만4000원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_02.png" download="제주서귀포-02-2027-주거급여.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">70줄 · 999자</span></summary>
+            <pre class="bodytext">2027년 1월 1일부터 주거급여 기준임대료가 올라요.
+
+국토교통부 고시 제2026-455호에 따르면
+2026년보다 월 1만 2,000원에서 5만원까지 인상돼요.
+
+────────────
+
+■ 제주시·서귀포시는 모두 4급지
+
+주거급여 급지는 서울 1급지, 경기·인천 2급지,
+광역시·세종시·수도권 외 특례시 3급지, 그 외 지역 4급지예요.
+
+제주시와 서귀포시는 모두 4급지에 해당해요.
+
+────────────
+
+■ 2027년 4급지 기준임대료 (월)
+
+1인 234,000원 · 2인 265,000원
+
+3인 318,000원 · 4인 369,000원
+
+5인 382,000원 · 6인 452,000원
+
+────────────
+
+■ 2026년과 비교해 보면
+
+1인 가구는 212,000원에서 234,000원으로
+월 22,000원이 올라요.
+
+4인 가구는 329,000원에서 369,000원으로 월 40,000원,
+6인 가구는 402,000원에서 452,000원으로 월 50,000원이 올라요.
+
+────────────
+
+■ 선정기준도 함께 오릅니다
+
+2027년 주거급여 선정기준은 기준 중위소득의 48% 이하예요.
+
+1인 1,313,300원 · 2인 2,150,710원
+3인 2,744,684원 · 4인 3,326,345원
+
+소득인정액이 이 금액 이하이면 신청할 수 있어요.
+
+────────────
+
+■ 꼭 알아 둘 두 가지
+
+기준임대료는 받을 수 있는 상한이에요.
+실제 지급액은 실제 임차료와 소득인정액에 따라 달라져요.
+
+보증금은 연 4%를 월로 나눠 월세에 더해 계산해요.
+보증금 1,000만 원이면 월 3만 3,333원이 더해져요.
+
+────────────
+
+■ 신청은 지금 하는 게 좋습니다
+
+주민센터에 방문하거나 복지로에서 신청하면 돼요.
+
+급여는 신청한 달부터 시작되니
+1월을 기다리지 말고 지금 신청해 두는 게 좋아요.
+
+이 기준은 2027년 1월 1일부터 적용돼요.
+
+────────────
+
+제주·서귀포 주거급여, 지금 받고 계신가요?
+궁금한 점을 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">🏢 LH·제주개발공사 공고</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[행복주택] 삼도·일도 행복주택 57명 — 12월 28일 당첨 발표</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [행복주택] 삼도·일도 행복주택 57명 — 12월 28일 당첨 발표"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_03.png" download="제주서귀포-03-삼도일도-행복주택-57명.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">58줄 · 939자</span></summary>
+            <pre class="bodytext">제주시 삼도이동과 일도이동 행복주택 예비입주자 57명의
+당첨자가 12월 28일(월) 오후 4시 이후 발표돼요.
+
+LH청약플러스와 ARS에서 확인할 수 있어요.
+
+────────────
+
+■ 3개 단지, 예비입주자 57명
+
+· 일도이동 행복주택(삼성로 134) : 28명
+  16A 대학생·청년 15명 · 21A 청년 3명 · 44A 신혼·한부모 10명
+
+· 삼도이동 H-1BL(탑동로13길 27) : 19명
+  26A 청년 8명 · 26A 주거급여수급자 2명 · 26B 고령자 2명 · 36A 신혼·한부모 7명
+
+· 삼도이동 H-2BL(탑동로13길 40) : 10명
+  26A 청년 10명
+
+────────────
+
+■ 임대조건
+
+· 일도이동 : 보증금 2,886만 6,000원~7,592만원
+  월 13만 2,300원~34만 7,960원
+
+· 삼도이동 H-1BL : 보증금 2,877만원~5,152만원
+  월 13만 1,860원~23만 6,130원
+
+· 삼도이동 H-2BL : 보증금 3,260만 6,000원~3,452만 4,000원
+  월 14만 9,440원~15만 8,230원
+
+────────────
+
+■ 일정과 확인 방법
+
+공고일은 2026년 9월 18일, 접수는 10월 1일~2일,
+서류제출은 10월 8일~14일에 끝났어요.
+
+당첨자 발표는 12월 28일(월) 16시 이후예요.
+LH청약플러스 홈페이지와 ARS에서 확인하면 돼요.
+
+계약은 예비입주자 순번에 따라 공가가 생기면
+개별 안내를 받아 순차로 진행돼요.
+
+────────────
+
+■ 예비입주자는 바로 입주가 아니에요
+
+예비입주자는 기존 입주자가 나가 빈집이 생기면
+순번에 따라 계약하는 방식이에요.
+
+삼도이동 H-2BL 26A형은 공가 1호가 있어
+당첨 발표 후 우선 계약이 진행될 수 있어요.
+
+────────────
+
+이번 일도·삼도 행복주택에 신청하셨나요?
+결과를 기다리는 마음, 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">🏢 LH·제주개발공사 공고</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[지역] 제주개발공사 행복주택 138세대 — 마음에온 6개 단지</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [지역] 제주개발공사 행복주택 138세대 — 마음에온 6개 단지"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_04.png" download="제주서귀포-04-마음에온-행복주택-138세대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">58줄 · 806자</span></summary>
+            <pre class="bodytext">제주개발공사가 공급하는 마음에온 행복주택 6개 단지에서
+예비입주자 138세대를 모집했어요.
+
+공고는 11월 30일, 접수는 12월 9일~10일 이틀이었고
+이미 마감된 상태예요.
+
+────────────
+
+■ 6개 단지
+
+· 마음에온 아라 · 함덕 · 삼도1차
+
+· 마음에온 한림 · 삼도2차 · 건입
+
+제주시 동 지역과 함덕·한림 등 읍 지역에 걸쳐 있어요.
+
+────────────
+
+■ 누가 신청할 수 있나요
+
+대학생, 청년, 신혼부부·한부모가족, 고령자,
+주거급여수급자를 계층별로 나눠 모집해요.
+
+임대보증금과 임대료는 공급계층에 따라
+주변 시세의 60~80% 수준이에요.
+
+신청 자격은 모집공고일인 11월 30일 기준으로 심사해요.
+
+────────────
+
+■ 접수 방법과 다음 일정
+
+접수는 제주개발공사 방문 또는 이메일로 받았어요.
+단지별 모집 계층과 인원은 공고문에 따로 적혀 있어요.
+
+예비입주자는 기존 입주자가 나가 빈집이 생기면
+순번에 따라 계약 안내를 받아요.
+
+다음 모집 일정은 아직 공고 전이에요.
+제주개발공사 공지사항을 지켜봐 주세요.
+
+────────────
+
+■ 함께 본 법환 통합공공임대
+
+서귀포시 신중로 46 법환 통합공공임대(일자리연계형) 2차 재모집은
+17세대를 뽑았고 12월 9일 당첨자가 발표됐어요.
+
+30㎡형 보증금 1,359만 7,000원 · 월 121,210원이에요.
+
+최대 거주기간은 10년(자녀가 있으면 14년)이고 분양전환은 안 돼요.
+
+────────────
+
+■ 마음에온 다음 모집, 기다려 볼까요?
+
+제주개발공사 행복주택에 관심 있으신가요?
+어느 단지가 궁금한지 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">💰 주거급여·주거비</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[청년] 버팀목·월세 대출 만 39세까지 — 보증금 4억원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [청년] 버팀목·월세 대출 만 39세까지 — 보증금 4억원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_05.png" download="제주서귀포-05-청년-버팀목월세대출.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">61줄 · 935자</span></summary>
+            <pre class="bodytext">12월 22일 제54회 국무회의에서 확정된
+2027년 주거 대책 가운데 청년 대출 소식이에요.
+
+────────────
+
+■ 지원 연령이 만 39세까지로
+
+청년 버팀목 전세자금대출과 청년 보증부 월세대출의
+지원 연령이 만 19~34세에서 만 19~39세로 넓어져요.
+
+────────────
+
+■ 대상 주택 보증금 기준
+
+· 청년 버팀목 : 전세보증금 3억원 이하에서 4억원 이하로
+
+· 청년 보증부 월세 : 보증금 6,500만원에서 1억원 이하로
+  월세 기준 70만원은 그대로예요.
+
+· 일반 버팀목 : 수도권 3억원→4억원, 지방 2억원→3억원
+
+수도권 밖은 지방 기준이 적용되니 제주는 일반 버팀목도 3억원으로 올라요.
+
+────────────
+
+■ 대출 한도는 그대로
+
+대출 한도는 현행 수준을 유지해요.
+
+예를 들어 연소득 3,500만원 직장인이 수도권에서 2억원 전세를 구하면
+청년 버팀목은 1억 5,000만원, 일반 버팀목은 1억 2,000만원이에요.
+
+────────────
+
+■ 전세임대 한도도 1,000만원씩 올라요
+
+· 수도권 기준 청년 : 1억 2,000만원 → 1억 3,000만원
+
+· 신혼·신생아Ⅰ : 1억 4,500만원 → 1억 5,500만원
+
+· 다자녀 : 1억 5,500만원 → 최대 1억 6,500만원
+
+2026년 제주(그 밖의 지역) 청년 1인 기준 한도는 8,500만원이었어요.
+제주 한도도 같은 폭으로 오르는지는 공고에서 확인해 주세요.
+
+────────────
+
+■ 시행일은 아직 공고 전
+
+이 내용은 국무회의에서 확정된 방향이에요.
+시행일과 세부 조건은 아직 공고 전이니 확정되면 따로 정리할게요.
+
+3개월 이상 비어 있는 LH 공적임대는
+소득·자산 기준을 한시적으로 적용하지 않는 방안도 함께 나왔어요.
+
+────────────
+
+만 39세 이하 청년 버팀목 대출,
+내년에 이용해 볼 계획이 있으신가요?
+
+댓글로 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">💰 주거급여·주거비</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[청년] 제주 청년 주거비 5종 — 월세 20만·보증료 40만원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [청년] 제주 청년 주거비 5종 — 월세 20만·보증료 40만원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_06.png" download="제주서귀포-06-제주-청년주거비-5종.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">67줄 · 1023자</span></summary>
+            <pre class="bodytext">제주에서 청년이 받을 수 있는 주거비 지원 다섯 가지를
+한 번에 정리해 드려요.
+
+────────────
+
+■ 1. 청년월세 지원 (19~34세)
+
+부모와 따로 사는 무주택 청년이 대상이에요.
+청년가구 기준 중위소득 60% 이하, 원가구 100% 이하예요.
+
+월 최대 20만원씩 최대 24개월을 받아요.
+2026년 접수는 3월 30일~5월 29일로 마감됐어요.
+
+────────────
+
+■ 2. 제주 청년 희망충전 월세 (35~39세)
+
+35~39세 무주택 청년 세대주를 위한 제주도 사업이에요.
+
+기준 중위소득 60% 이하, 재산 1억 2,200만원 이하가 조건이고
+월 최대 20만원씩 최대 12개월을 받아요.
+
+연중 상시 신청하고 예산이 떨어지면 조기 마감돼요.
+
+────────────
+
+■ 3. 청년 이사비 지원
+
+2026년 1월 1일 이후 제주에 전입하거나 도내에서 이사한
+19~39세 무주택 청년에게 실제 이사비를 최대 40만원 지원해요.
+
+2026년 접수는 10월 2일~11월 20일로 마감됐어요.
+
+────────────
+
+■ 4. 주택 중개수수료 지원
+
+19~39세 청년, 혼인 7년 이내 신혼부부, 수급자·차상위·한부모가
+3억원 이하 주택을 계약하면 중개보수 30만원 이내를 지원해요.
+
+계약일부터 1년 이내 신청이고 2026년 12월 31일까지 받아요.
+
+────────────
+
+■ 5. 전세보증금반환보증 보증료 지원
+
+임차보증금 3억원 이하, 연소득 청년 5,000만원 이하
+(신혼부부 7,500만원, 그 외 6,000만원) 무주택 임차인이 대상이에요.
+
+청년·신혼부부는 납부한 보증료 전액, 청년 외는 90%를
+최대 40만원까지 지원해요.
+
+2026년 접수는 12월 15일로 마감됐어요.
+
+────────────
+
+■ 2027년 일정은 공고 전
+
+2027년 접수 일정은 아직 공고 전이에요.
+
+지금 바로 신청할 수 있는 건 중개수수료 지원이고,
+나머지는 다음 공고가 나오면 알려 드릴게요.
+
+────────────
+
+청년 주거비 5종 가운데 해당되는 게 있으신가요?
+궁금한 지원을 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">💰 주거급여·주거비</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[신혼·출산] 전세이자 최대 190만원·월세 3만원 총정리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [신혼·출산] 전세이자 최대 190만원·월세 3만원 총정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_07.png" download="제주서귀포-07-신혼출산-주거지원.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">68줄 · 945자</span></summary>
+            <pre class="bodytext">신혼부부와 자녀출산 가구가 제주에서 받을 수 있는
+주거 지원을 정리해 드려요.
+
+────────────
+
+■ 1. 전세자금 대출이자 지원
+
+혼인신고 또는 자녀 출산 후 7년 이내 무주택 가구가 대상이에요.
+
+대출잔액의 1.5%, 최대 150만원을 지원하고
+2자녀 이상·장애인·다문화 가구는 2%, 최대 190만원이에요.
+
+2026년 3차 접수는 9월 7일~30일로 마감됐어요.
+
+────────────
+
+■ 2. 3만원 주택
+
+공공임대주택(분양전환형 제외)에 사는 신혼·출산 가구가 대상이에요.
+
+월 임대료 가운데 3만원만 내면
+나머지는 제주도가 지원해요.
+
+2026년 3차 접수는 9월 16일~10월 9일로 마감됐어요.
+
+────────────
+
+■ 3. 하영드림 주택마련 지원
+
+주택 구입자금 대출을 받은 7년 이내 신혼부부·자녀출산 가구에게
+대출이자 최대 1.5%를 3억원 이내에서 지원해요.
+
+전용 85㎡ 이하·6억원 이하 주택이 대상이고,
+2026년 접수는 5월 4일~6월 22일로 마감됐어요.
+
+────────────
+
+■ 4. 둘째자녀 출산가구 주거임차비
+
+2021년 1월 1일 이후 둘째 이상 자녀를 출산한 무주택 가구에
+연 280만원, 최대 5년간 1,400만원을 지원해요.
+
+────────────
+
+■ 5. 공공임대주택 임대차보증금 지원
+
+2016년 이후 신규 공급된 국민임대·행복주택·매입임대 입주자는
+임대차보증금의 평균 50% 내외를 지원받아요.
+
+보증금은 공공임대 사업자를 통해 간접 지원되고
+퇴거할 때 회수돼요.
+
+────────────
+
+■ 신청 전에 확인하세요
+
+전세이자 지원과 3만원 주택은 다른 주거비 지원과
+중복해서 받을 수 없는 경우가 있어요.
+
+2027년 일정은 아직 공고 전이니
+신청 전 제주도 공고문을 꼭 확인해 주세요.
+
+────────────
+
+신혼부부·출산가구 주거 지원 가운데
+가장 먼저 챙기고 싶은 건 무엇인가요?
+
+댓글로 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🏢 LH·제주개발공사 공고</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[결산] 12월 제주 공공임대 — 영구임대 100호·통합 17세대</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [결산] 12월 제주 공공임대 — 영구임대 100호·통합 17세대"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_08.png" download="제주서귀포-08-12월-제주공공임대-결산.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">56줄 · 868자</span></summary>
+            <pre class="bodytext">12월 한 달 동안 제주에서 진행된
+LH와 제주개발공사 공공임대 모집을 정리했어요.
+
+12월 24일 기준 제주지역 LH 접수 중인 공고는 없고,
+다음 공고는 LH청약플러스에 올라오면 확인할 수 있어요.
+
+────────────
+
+■ 1. 서귀포동홍3 영구임대 — 100호
+
+서귀포시 태평로512번길 9, 1993년 입주를 시작한 400호 단지예요.
+
+11월 30일~12월 2일 읍·면·동 행정복지센터에서 현장 접수했고
+당첨자 발표는 2027년 3월 24일 오후 2시 이후예요.
+
+보증금 246만 9,000원~285만 7,000원,
+월 임대료 4만 9,120원~5만 6,840원(가군 기준)이에요.
+
+────────────
+
+■ 2. 법환 통합공공임대 — 17세대
+
+서귀포시 신중로 46, 제주개발공사가 공급하는 70세대 단지예요.
+
+2차 재모집 17세대는 11월 3일~4일 접수했고
+12월 9일 당첨자가 발표됐어요.
+
+30㎡형 보증금 1,359만 7,000원 · 월 121,210원이에요.
+
+────────────
+
+■ 3. 든든전세주택 — 제주시·서귀포시
+
+서귀포시 비분양전환형은 12월 1일,
+제주시 분양전환형은 12월 11일 당첨자가 발표됐어요.
+
+────────────
+
+■ 4. 매입임대 — 다자녀·청년
+
+다자녀 매입임대(서귀포시)는 12월 4일,
+청년 매입임대(제주시)는 12월 14일 당첨자가 발표됐어요.
+
+────────────
+
+■ 이제 남은 건 12월 28일 행복주택
+
+제주 일도·삼도 행복주택 예비입주자 57명의
+당첨자 발표가 12월 28일 오후 4시 이후에 있어요.
+
+자세한 단지별 인원은 앞 글의 행복주택 소식을 봐 주세요.
+
+────────────
+
+12월 제주 공공임대 공고 가운데
+놓친 게 있으신가요? 댓글로 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🎁 제주 생활 혜택</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[난방비] 에너지바우처 12월 31일 마감 — 등유·LPG 14만7000원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [난방비] 에너지바우처 12월 31일 마감 — 등유·LPG 14만7000원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_09.png" download="제주서귀포-09-에너지바우처.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">65줄 · 945자</span></summary>
+            <pre class="bodytext">2026년 에너지바우처 신청이 12월 31일(목)에 끝나요.
+
+아직 신청하지 않은 대상 가구는
+마감 전에 주민센터나 복지로에서 신청해야 해요.
+
+────────────
+
+■ 얼마나 받나요
+
+· 1인 : 295,200원
+
+· 2인 : 407,500원
+
+· 3인 : 532,700원
+
+· 4인 이상 : 701,300원
+
+────────────
+
+■ 등유·LPG로 난방하면 14만 7,000원 더
+
+등유나 LPG를 주 난방으로 쓰는 바우처 가구는
+가구원 수와 관계없이 147,000원을 더 받아요.
+
+· 1인 442,200원 · 2인 554,500원
+
+· 3인 679,700원 · 4인 이상 848,300원
+
+1차 대상자는 12월 9일부터 기존 국민행복카드로 쓸 수 있고,
+결제 이력으로 확인되지 않으면 12월 14일부터 주민센터에서 신청할 수 있어요.
+
+연탄전환 바우처도 576,000원에서 723,000원으로 올라요.
+
+────────────
+
+■ 누가 받을 수 있나요
+
+생계·의료·주거·교육급여 가운데 하나를 받으면서
+노인·영유아·장애인·임산부·중증질환자·한부모·소년소녀가정·다자녀 세대가 대상이에요.
+
+세대원 모두가 보장시설 수급자이면 제외돼요.
+
+────────────
+
+■ 사용기한과 신청 방법
+
+동절기 바우처는 2027년 5월 31일까지 사용할 수 있어요.
+전기·도시가스 요금 차감이나 국민행복카드 결제로 써요.
+
+지난해 수급자 가운데 변동이 없으면 자동으로 신청되고,
+새로 대상이 됐다면 주민센터나 복지로에서 신청하면 돼요.
+
+────────────
+
+■ 기름보일러·LPG 집은 꼭 확인하세요
+
+등유·LPG 추가 지원은 기존 바우처 사용 내역으로 자동 선정되고,
+확인이 안 되면 주민센터에서 확인받을 수 있어요.
+
+12월 31일이 지나면 올해 지원은 받을 수 없어요.
+
+────────────
+
+에너지바우처, 벌써 신청하셨나요?
+아직이라면 서두르세요! 댓글로 상황을 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">💬 후기·자유수다</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 2027년 가장 기다리는 제주 주거 지원은? 1~5번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/jeju/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/jeju/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 2027년 가장 기다리는 제주 주거 지원은? 1~5번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/jeju/card_10.png" download="제주서귀포-10-투표-제주주거지원.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">60줄 · 808자</span></summary>
+            <pre class="bodytext">2027년 1월 1일이 일주일 앞으로 다가왔어요.
+
+내년에 새로 생기거나 오르는 제주 주거 소식 다섯 가지 중
+가장 기다리는 것을 골라 주세요.
+
+────────────
+
+■ 1번 주거급여 인상
+
+2027년 1월 1일부터 기준임대료가 오르고
+선정기준도 1인 131만 3,300원까지 넓어져요.
+
+제주·서귀포 1인 가구는 월 23만 4,000원이에요.
+
+────────────
+
+■ 2번 청년 버팀목·월세 대출 39세 확대
+
+국무회의에서 확정된 방향으로,
+만 39세까지 청년 버팀목과 보증부 월세 대출을 받을 수 있어요.
+
+청년 버팀목 대상 보증금도 3억원에서 4억원으로 올라요.
+시행일은 아직 공고 전이에요.
+
+────────────
+
+■ 3번 삼도·일도 행복주택 당첨 발표
+
+일도이동과 삼도이동 행복주택 예비입주자 57명의
+당첨자가 12월 28일 오후 4시 이후 발표돼요.
+
+────────────
+
+■ 4번 제주개발공사 행복주택 다음 모집
+
+마음에온 6개 단지 138세대 모집은 12월 10일 마감됐어요.
+다음 모집 공고가 언제 나올지 기다리고 있어요.
+
+────────────
+
+■ 5번 신혼부부·출산가구 지원 다음 접수
+
+전세자금 대출이자 최대 190만원과 3만원 주택은
+2026년 접수가 마무리됐어요.
+
+2027년 다음 접수 일정이 기다려져요.
+
+────────────
+
+■ 참여 방법
+
+1번부터 5번 중 고르고 싶은 번호를
+한 줄 이유와 함께 댓글로 남겨 주세요.
+
+가장 많이 나온 번호는 다음 글에서 자세히 다뤄 드려요.
+
+────────────
+
+2027년 제주에서 가장 기다리는 주거 소식은 몇 번인가요?
+두 번 골라도 좋아요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>ℹ️ 추천 게시판이 카페에 없을 때</summary>
+      <p>이 페이지의 게시판 배지는 패키지의 <b>게시판 구성 제안(LH·제주개발공사 공고·청약·당첨 일정·주거급여·주거비·제주 생활 혜택·질문·후기)</b>을 따랐어요. 카페 게시판 이름이 다르면 가장 비슷한 게시판에 올려 주세요. 투표 글은 기본 <b>자유 게시판</b>에 올리면 돼요.</p>
+    </details>
+    <footer>
+      2026-12-25(금) · 제주·서귀포 LH·청약·임대 쏙쏙 · 첫 글 11편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "jeju", "cafe": "제주·서귀포 LH·청약·임대 쏙쏙", "date": "2026-12-25", "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 제주·서귀포 LH·청약·임대 쏙쏙에 오신 것을 환영합니다", "body": "안녕하세요. 제주시·서귀포시의 LH·청약·임대 소식과 주거비 지원을\n숫자와 날짜로 정리해 드리는 공간이에요.\n\n이 카페는 공공임대 공고, 당첨 발표, 주거급여, 청년·신혼부부 주거 지원을\n누구나 편하게 물어보고 나누는 정보방이에요.\n\n────────────\n\n■ 이렇게 운영해요\n\n· 공고 일정과 금액은 LH청약플러스, 제주특별자치도, 제주개발공사, 주민센터 등 공개 자료를 기준으로 정리해요.\n\n· 제도와 일정은 바뀔 수 있으니 신청 전 담당 기관의 최신 공고를 꼭 확인해 주세요.\n\n· 영리 목적 글과 외부 주소는 올리지 않아요.\n\n· 댓글로 동네와 궁금한 공고를 남기면 다음 글에서 함께 살펴볼게요.\n\n────────────\n\n■ 이런 글을 환영해요\n\n· 제주·서귀포 행복주택·국민임대·매입임대 공고 제보\n\n· 청약 일정과 당첨 발표 확인 후기\n\n· 주거급여·월세·전세 지원 신청 후기\n\n· 에너지바우처·탐나는전·고향사랑기부 혜택 팁\n\n────────────\n\n처음 오신 분은 첫 인사로 사는 동과 궁금한 공고 하나만 남겨 주세요.\n\n우리 동네에서 가장 먼저 확인할 공고는 무엇인가요?", "img": null, "imgName": null}, {"n": 2, "board": "🎁 제주 생활 혜택", "title": "[긴급] 12월 31일 마감 5가지 — 에너지바우처 29만5200원", "body": "2026년이 이제 일주일 남았어요.\n\n12월 31일(목)에 끝나는 제주·서귀포 혜택 다섯 가지를\n숫자와 금액으로 먼저 정리해 드려요.\n\n지금 신청하지 않으면 내년으로 넘어가니\n해당되는 게 있는지 하나씩 확인해 보세요.\n\n────────────\n\n■ 1. 에너지바우처 — 12월 31일 마감\n\n생계·의료·주거·교육급여 수급 세대 가운데\n노인·영유아·장애인·임산부·한부모·다자녀 세대가 대상이에요.\n\n2026년 기준 1인 295,200원, 4인 이상 701,300원이에요.\n\n등유나 LPG로 난방하는 집은 147,000원이 더해져\n1인 442,200원, 4인 이상 848,300원까지 받아요.\n\n주민센터에 방문하거나 복지로에서 신청하면 되고\n사용기한은 2027년 5월 31일까지예요.\n\n────────────\n\n■ 2. 아동건강체험활동비 — 12월 31일 마감\n\n9세 이상 12세 이하 초등학생 가운데\n기준 중위소득 120% 이하 가구 아동에게 월 5만원을 줘요.\n\n탐나는전으로 매월 15일 충전되고,\n신청한 달부터 지급돼 소급 지급은 없어요.\n\n정부24나 주민센터에서 신청하면 돼요.\n\n────────────\n\n■ 3. 제주 주택 중개수수료 지원 — 12월 31일 마감\n\n19~39세 청년, 혼인 7년 이내 신혼부부, 수급자·차상위·한부모 가구가\n3억원 이하 주택을 매매·전월세 계약하면 받을 수 있어요.\n\n중개보수 30만원(부가세 포함) 이내에서 지원하고,\n계약 체결일부터 1년 이내에 신청해야 해요.\n\n2년에 1회, 최대 3회까지 받을 수 있어요.\n\n────────────\n\n■ 4. LH 전세임대 수시모집 — 12월 31일 마감\n\n청년 1순위, 신혼·신생아Ⅰ·Ⅱ, 다자녀 유형을\nLH청약플러스에서 수시로 받고 있어요.\n\n2027년에는 유형별 지원한도가 1,000만원씩 올라요.\n수도권 기준 청년 1억 3,000만원, 다자녀 최대 1억 6,500만원이에요.\n\n────────────\n\n■ 5. 제주 고향사랑기부 연말 행사 — 12월 31일 마감\n\n제주도민은 제주도에 기부할 수 없고 다른 시·도에 기부하면 돼요.\n10만원까지 전액 세액공제에 답례품 30% 이내도 받아요.\n\n웰로에서 제주에 10만원 이상 기부하면\n매일 선착순 700명에게 웰포인트 1만원을 줘요.\n\n20만원 이상은 선착순 1,000명에게 춘식이 뽑기 기회가 있고,\n10만원 이상이면 탐나는 제주패스도 발급돼요.\n\n────────────\n\n■ 오늘 바로 확인하세요\n\n기관마다 예산이 먼저 떨어지면 조기 마감될 수 있어요.\n금액과 자격은 각 기관 공고에서 꼭 확인해 주세요.\n\n12월 31일 전에 꼭 챙겨야 할 혜택,\n몇 번인가요? 댓글로 알려 주세요!", "img": "assets/jeju/card_01.png", "imgName": "제주서귀포-01-12월31일마감-5가지.png"}, {"n": 3, "board": "💰 주거급여·주거비", "title": "[저장용] 2027 주거급여 — 제주·서귀포 1인 23만4000원", "body": "2027년 1월 1일부터 주거급여 기준임대료가 올라요.\n\n국토교통부 고시 제2026-455호에 따르면\n2026년보다 월 1만 2,000원에서 5만원까지 인상돼요.\n\n────────────\n\n■ 제주시·서귀포시는 모두 4급지\n\n주거급여 급지는 서울 1급지, 경기·인천 2급지,\n광역시·세종시·수도권 외 특례시 3급지, 그 외 지역 4급지예요.\n\n제주시와 서귀포시는 모두 4급지에 해당해요.\n\n────────────\n\n■ 2027년 4급지 기준임대료 (월)\n\n1인 234,000원 · 2인 265,000원\n\n3인 318,000원 · 4인 369,000원\n\n5인 382,000원 · 6인 452,000원\n\n────────────\n\n■ 2026년과 비교해 보면\n\n1인 가구는 212,000원에서 234,000원으로\n월 22,000원이 올라요.\n\n4인 가구는 329,000원에서 369,000원으로 월 40,000원,\n6인 가구는 402,000원에서 452,000원으로 월 50,000원이 올라요.\n\n────────────\n\n■ 선정기준도 함께 오릅니다\n\n2027년 주거급여 선정기준은 기준 중위소득의 48% 이하예요.\n\n1인 1,313,300원 · 2인 2,150,710원\n3인 2,744,684원 · 4인 3,326,345원\n\n소득인정액이 이 금액 이하이면 신청할 수 있어요.\n\n────────────\n\n■ 꼭 알아 둘 두 가지\n\n기준임대료는 받을 수 있는 상한이에요.\n실제 지급액은 실제 임차료와 소득인정액에 따라 달라져요.\n\n보증금은 연 4%를 월로 나눠 월세에 더해 계산해요.\n보증금 1,000만 원이면 월 3만 3,333원이 더해져요.\n\n────────────\n\n■ 신청은 지금 하는 게 좋습니다\n\n주민센터에 방문하거나 복지로에서 신청하면 돼요.\n\n급여는 신청한 달부터 시작되니\n1월을 기다리지 말고 지금 신청해 두는 게 좋아요.\n\n이 기준은 2027년 1월 1일부터 적용돼요.\n\n────────────\n\n제주·서귀포 주거급여, 지금 받고 계신가요?\n궁금한 점을 댓글로 남겨 주세요!", "img": "assets/jeju/card_02.png", "imgName": "제주서귀포-02-2027-주거급여.png"}, {"n": 4, "board": "🏢 LH·제주개발공사 공고", "title": "[행복주택] 삼도·일도 행복주택 57명 — 12월 28일 당첨 발표", "body": "제주시 삼도이동과 일도이동 행복주택 예비입주자 57명의\n당첨자가 12월 28일(월) 오후 4시 이후 발표돼요.\n\nLH청약플러스와 ARS에서 확인할 수 있어요.\n\n────────────\n\n■ 3개 단지, 예비입주자 57명\n\n· 일도이동 행복주택(삼성로 134) : 28명\n  16A 대학생·청년 15명 · 21A 청년 3명 · 44A 신혼·한부모 10명\n\n· 삼도이동 H-1BL(탑동로13길 27) : 19명\n  26A 청년 8명 · 26A 주거급여수급자 2명 · 26B 고령자 2명 · 36A 신혼·한부모 7명\n\n· 삼도이동 H-2BL(탑동로13길 40) : 10명\n  26A 청년 10명\n\n────────────\n\n■ 임대조건\n\n· 일도이동 : 보증금 2,886만 6,000원~7,592만원\n  월 13만 2,300원~34만 7,960원\n\n· 삼도이동 H-1BL : 보증금 2,877만원~5,152만원\n  월 13만 1,860원~23만 6,130원\n\n· 삼도이동 H-2BL : 보증금 3,260만 6,000원~3,452만 4,000원\n  월 14만 9,440원~15만 8,230원\n\n────────────\n\n■ 일정과 확인 방법\n\n공고일은 2026년 9월 18일, 접수는 10월 1일~2일,\n서류제출은 10월 8일~14일에 끝났어요.\n\n당첨자 발표는 12월 28일(월) 16시 이후예요.\nLH청약플러스 홈페이지와 ARS에서 확인하면 돼요.\n\n계약은 예비입주자 순번에 따라 공가가 생기면\n개별 안내를 받아 순차로 진행돼요.\n\n────────────\n\n■ 예비입주자는 바로 입주가 아니에요\n\n예비입주자는 기존 입주자가 나가 빈집이 생기면\n순번에 따라 계약하는 방식이에요.\n\n삼도이동 H-2BL 26A형은 공가 1호가 있어\n당첨 발표 후 우선 계약이 진행될 수 있어요.\n\n────────────\n\n이번 일도·삼도 행복주택에 신청하셨나요?\n결과를 기다리는 마음, 댓글로 남겨 주세요!", "img": "assets/jeju/card_03.png", "imgName": "제주서귀포-03-삼도일도-행복주택-57명.png"}, {"n": 5, "board": "🏢 LH·제주개발공사 공고", "title": "[지역] 제주개발공사 행복주택 138세대 — 마음에온 6개 단지", "body": "제주개발공사가 공급하는 마음에온 행복주택 6개 단지에서\n예비입주자 138세대를 모집했어요.\n\n공고는 11월 30일, 접수는 12월 9일~10일 이틀이었고\n이미 마감된 상태예요.\n\n────────────\n\n■ 6개 단지\n\n· 마음에온 아라 · 함덕 · 삼도1차\n\n· 마음에온 한림 · 삼도2차 · 건입\n\n제주시 동 지역과 함덕·한림 등 읍 지역에 걸쳐 있어요.\n\n────────────\n\n■ 누가 신청할 수 있나요\n\n대학생, 청년, 신혼부부·한부모가족, 고령자,\n주거급여수급자를 계층별로 나눠 모집해요.\n\n임대보증금과 임대료는 공급계층에 따라\n주변 시세의 60~80% 수준이에요.\n\n신청 자격은 모집공고일인 11월 30일 기준으로 심사해요.\n\n────────────\n\n■ 접수 방법과 다음 일정\n\n접수는 제주개발공사 방문 또는 이메일로 받았어요.\n단지별 모집 계층과 인원은 공고문에 따로 적혀 있어요.\n\n예비입주자는 기존 입주자가 나가 빈집이 생기면\n순번에 따라 계약 안내를 받아요.\n\n다음 모집 일정은 아직 공고 전이에요.\n제주개발공사 공지사항을 지켜봐 주세요.\n\n────────────\n\n■ 함께 본 법환 통합공공임대\n\n서귀포시 신중로 46 법환 통합공공임대(일자리연계형) 2차 재모집은\n17세대를 뽑았고 12월 9일 당첨자가 발표됐어요.\n\n30㎡형 보증금 1,359만 7,000원 · 월 121,210원이에요.\n\n최대 거주기간은 10년(자녀가 있으면 14년)이고 분양전환은 안 돼요.\n\n────────────\n\n■ 마음에온 다음 모집, 기다려 볼까요?\n\n제주개발공사 행복주택에 관심 있으신가요?\n어느 단지가 궁금한지 댓글로 남겨 주세요!", "img": "assets/jeju/card_04.png", "imgName": "제주서귀포-04-마음에온-행복주택-138세대.png"}, {"n": 6, "board": "💰 주거급여·주거비", "title": "[청년] 버팀목·월세 대출 만 39세까지 — 보증금 4억원", "body": "12월 22일 제54회 국무회의에서 확정된\n2027년 주거 대책 가운데 청년 대출 소식이에요.\n\n────────────\n\n■ 지원 연령이 만 39세까지로\n\n청년 버팀목 전세자금대출과 청년 보증부 월세대출의\n지원 연령이 만 19~34세에서 만 19~39세로 넓어져요.\n\n────────────\n\n■ 대상 주택 보증금 기준\n\n· 청년 버팀목 : 전세보증금 3억원 이하에서 4억원 이하로\n\n· 청년 보증부 월세 : 보증금 6,500만원에서 1억원 이하로\n  월세 기준 70만원은 그대로예요.\n\n· 일반 버팀목 : 수도권 3억원→4억원, 지방 2억원→3억원\n\n수도권 밖은 지방 기준이 적용되니 제주는 일반 버팀목도 3억원으로 올라요.\n\n────────────\n\n■ 대출 한도는 그대로\n\n대출 한도는 현행 수준을 유지해요.\n\n예를 들어 연소득 3,500만원 직장인이 수도권에서 2억원 전세를 구하면\n청년 버팀목은 1억 5,000만원, 일반 버팀목은 1억 2,000만원이에요.\n\n────────────\n\n■ 전세임대 한도도 1,000만원씩 올라요\n\n· 수도권 기준 청년 : 1억 2,000만원 → 1억 3,000만원\n\n· 신혼·신생아Ⅰ : 1억 4,500만원 → 1억 5,500만원\n\n· 다자녀 : 1억 5,500만원 → 최대 1억 6,500만원\n\n2026년 제주(그 밖의 지역) 청년 1인 기준 한도는 8,500만원이었어요.\n제주 한도도 같은 폭으로 오르는지는 공고에서 확인해 주세요.\n\n────────────\n\n■ 시행일은 아직 공고 전\n\n이 내용은 국무회의에서 확정된 방향이에요.\n시행일과 세부 조건은 아직 공고 전이니 확정되면 따로 정리할게요.\n\n3개월 이상 비어 있는 LH 공적임대는\n소득·자산 기준을 한시적으로 적용하지 않는 방안도 함께 나왔어요.\n\n────────────\n\n만 39세 이하 청년 버팀목 대출,\n내년에 이용해 볼 계획이 있으신가요?\n\n댓글로 알려 주세요!", "img": "assets/jeju/card_05.png", "imgName": "제주서귀포-05-청년-버팀목월세대출.png"}, {"n": 7, "board": "💰 주거급여·주거비", "title": "[청년] 제주 청년 주거비 5종 — 월세 20만·보증료 40만원", "body": "제주에서 청년이 받을 수 있는 주거비 지원 다섯 가지를\n한 번에 정리해 드려요.\n\n────────────\n\n■ 1. 청년월세 지원 (19~34세)\n\n부모와 따로 사는 무주택 청년이 대상이에요.\n청년가구 기준 중위소득 60% 이하, 원가구 100% 이하예요.\n\n월 최대 20만원씩 최대 24개월을 받아요.\n2026년 접수는 3월 30일~5월 29일로 마감됐어요.\n\n────────────\n\n■ 2. 제주 청년 희망충전 월세 (35~39세)\n\n35~39세 무주택 청년 세대주를 위한 제주도 사업이에요.\n\n기준 중위소득 60% 이하, 재산 1억 2,200만원 이하가 조건이고\n월 최대 20만원씩 최대 12개월을 받아요.\n\n연중 상시 신청하고 예산이 떨어지면 조기 마감돼요.\n\n────────────\n\n■ 3. 청년 이사비 지원\n\n2026년 1월 1일 이후 제주에 전입하거나 도내에서 이사한\n19~39세 무주택 청년에게 실제 이사비를 최대 40만원 지원해요.\n\n2026년 접수는 10월 2일~11월 20일로 마감됐어요.\n\n────────────\n\n■ 4. 주택 중개수수료 지원\n\n19~39세 청년, 혼인 7년 이내 신혼부부, 수급자·차상위·한부모가\n3억원 이하 주택을 계약하면 중개보수 30만원 이내를 지원해요.\n\n계약일부터 1년 이내 신청이고 2026년 12월 31일까지 받아요.\n\n────────────\n\n■ 5. 전세보증금반환보증 보증료 지원\n\n임차보증금 3억원 이하, 연소득 청년 5,000만원 이하\n(신혼부부 7,500만원, 그 외 6,000만원) 무주택 임차인이 대상이에요.\n\n청년·신혼부부는 납부한 보증료 전액, 청년 외는 90%를\n최대 40만원까지 지원해요.\n\n2026년 접수는 12월 15일로 마감됐어요.\n\n────────────\n\n■ 2027년 일정은 공고 전\n\n2027년 접수 일정은 아직 공고 전이에요.\n\n지금 바로 신청할 수 있는 건 중개수수료 지원이고,\n나머지는 다음 공고가 나오면 알려 드릴게요.\n\n────────────\n\n청년 주거비 5종 가운데 해당되는 게 있으신가요?\n궁금한 지원을 댓글로 남겨 주세요!", "img": "assets/jeju/card_06.png", "imgName": "제주서귀포-06-제주-청년주거비-5종.png"}, {"n": 8, "board": "💰 주거급여·주거비", "title": "[신혼·출산] 전세이자 최대 190만원·월세 3만원 총정리", "body": "신혼부부와 자녀출산 가구가 제주에서 받을 수 있는\n주거 지원을 정리해 드려요.\n\n────────────\n\n■ 1. 전세자금 대출이자 지원\n\n혼인신고 또는 자녀 출산 후 7년 이내 무주택 가구가 대상이에요.\n\n대출잔액의 1.5%, 최대 150만원을 지원하고\n2자녀 이상·장애인·다문화 가구는 2%, 최대 190만원이에요.\n\n2026년 3차 접수는 9월 7일~30일로 마감됐어요.\n\n────────────\n\n■ 2. 3만원 주택\n\n공공임대주택(분양전환형 제외)에 사는 신혼·출산 가구가 대상이에요.\n\n월 임대료 가운데 3만원만 내면\n나머지는 제주도가 지원해요.\n\n2026년 3차 접수는 9월 16일~10월 9일로 마감됐어요.\n\n────────────\n\n■ 3. 하영드림 주택마련 지원\n\n주택 구입자금 대출을 받은 7년 이내 신혼부부·자녀출산 가구에게\n대출이자 최대 1.5%를 3억원 이내에서 지원해요.\n\n전용 85㎡ 이하·6억원 이하 주택이 대상이고,\n2026년 접수는 5월 4일~6월 22일로 마감됐어요.\n\n────────────\n\n■ 4. 둘째자녀 출산가구 주거임차비\n\n2021년 1월 1일 이후 둘째 이상 자녀를 출산한 무주택 가구에\n연 280만원, 최대 5년간 1,400만원을 지원해요.\n\n────────────\n\n■ 5. 공공임대주택 임대차보증금 지원\n\n2016년 이후 신규 공급된 국민임대·행복주택·매입임대 입주자는\n임대차보증금의 평균 50% 내외를 지원받아요.\n\n보증금은 공공임대 사업자를 통해 간접 지원되고\n퇴거할 때 회수돼요.\n\n────────────\n\n■ 신청 전에 확인하세요\n\n전세이자 지원과 3만원 주택은 다른 주거비 지원과\n중복해서 받을 수 없는 경우가 있어요.\n\n2027년 일정은 아직 공고 전이니\n신청 전 제주도 공고문을 꼭 확인해 주세요.\n\n────────────\n\n신혼부부·출산가구 주거 지원 가운데\n가장 먼저 챙기고 싶은 건 무엇인가요?\n\n댓글로 알려 주세요!", "img": "assets/jeju/card_07.png", "imgName": "제주서귀포-07-신혼출산-주거지원.png"}, {"n": 9, "board": "🏢 LH·제주개발공사 공고", "title": "[결산] 12월 제주 공공임대 — 영구임대 100호·통합 17세대", "body": "12월 한 달 동안 제주에서 진행된\nLH와 제주개발공사 공공임대 모집을 정리했어요.\n\n12월 24일 기준 제주지역 LH 접수 중인 공고는 없고,\n다음 공고는 LH청약플러스에 올라오면 확인할 수 있어요.\n\n────────────\n\n■ 1. 서귀포동홍3 영구임대 — 100호\n\n서귀포시 태평로512번길 9, 1993년 입주를 시작한 400호 단지예요.\n\n11월 30일~12월 2일 읍·면·동 행정복지센터에서 현장 접수했고\n당첨자 발표는 2027년 3월 24일 오후 2시 이후예요.\n\n보증금 246만 9,000원~285만 7,000원,\n월 임대료 4만 9,120원~5만 6,840원(가군 기준)이에요.\n\n────────────\n\n■ 2. 법환 통합공공임대 — 17세대\n\n서귀포시 신중로 46, 제주개발공사가 공급하는 70세대 단지예요.\n\n2차 재모집 17세대는 11월 3일~4일 접수했고\n12월 9일 당첨자가 발표됐어요.\n\n30㎡형 보증금 1,359만 7,000원 · 월 121,210원이에요.\n\n────────────\n\n■ 3. 든든전세주택 — 제주시·서귀포시\n\n서귀포시 비분양전환형은 12월 1일,\n제주시 분양전환형은 12월 11일 당첨자가 발표됐어요.\n\n────────────\n\n■ 4. 매입임대 — 다자녀·청년\n\n다자녀 매입임대(서귀포시)는 12월 4일,\n청년 매입임대(제주시)는 12월 14일 당첨자가 발표됐어요.\n\n────────────\n\n■ 이제 남은 건 12월 28일 행복주택\n\n제주 일도·삼도 행복주택 예비입주자 57명의\n당첨자 발표가 12월 28일 오후 4시 이후에 있어요.\n\n자세한 단지별 인원은 앞 글의 행복주택 소식을 봐 주세요.\n\n────────────\n\n12월 제주 공공임대 공고 가운데\n놓친 게 있으신가요? 댓글로 알려 주세요!", "img": "assets/jeju/card_08.png", "imgName": "제주서귀포-08-12월-제주공공임대-결산.png"}, {"n": 10, "board": "🎁 제주 생활 혜택", "title": "[난방비] 에너지바우처 12월 31일 마감 — 등유·LPG 14만7000원", "body": "2026년 에너지바우처 신청이 12월 31일(목)에 끝나요.\n\n아직 신청하지 않은 대상 가구는\n마감 전에 주민센터나 복지로에서 신청해야 해요.\n\n────────────\n\n■ 얼마나 받나요\n\n· 1인 : 295,200원\n\n· 2인 : 407,500원\n\n· 3인 : 532,700원\n\n· 4인 이상 : 701,300원\n\n────────────\n\n■ 등유·LPG로 난방하면 14만 7,000원 더\n\n등유나 LPG를 주 난방으로 쓰는 바우처 가구는\n가구원 수와 관계없이 147,000원을 더 받아요.\n\n· 1인 442,200원 · 2인 554,500원\n\n· 3인 679,700원 · 4인 이상 848,300원\n\n1차 대상자는 12월 9일부터 기존 국민행복카드로 쓸 수 있고,\n결제 이력으로 확인되지 않으면 12월 14일부터 주민센터에서 신청할 수 있어요.\n\n연탄전환 바우처도 576,000원에서 723,000원으로 올라요.\n\n────────────\n\n■ 누가 받을 수 있나요\n\n생계·의료·주거·교육급여 가운데 하나를 받으면서\n노인·영유아·장애인·임산부·중증질환자·한부모·소년소녀가정·다자녀 세대가 대상이에요.\n\n세대원 모두가 보장시설 수급자이면 제외돼요.\n\n────────────\n\n■ 사용기한과 신청 방법\n\n동절기 바우처는 2027년 5월 31일까지 사용할 수 있어요.\n전기·도시가스 요금 차감이나 국민행복카드 결제로 써요.\n\n지난해 수급자 가운데 변동이 없으면 자동으로 신청되고,\n새로 대상이 됐다면 주민센터나 복지로에서 신청하면 돼요.\n\n────────────\n\n■ 기름보일러·LPG 집은 꼭 확인하세요\n\n등유·LPG 추가 지원은 기존 바우처 사용 내역으로 자동 선정되고,\n확인이 안 되면 주민센터에서 확인받을 수 있어요.\n\n12월 31일이 지나면 올해 지원은 받을 수 없어요.\n\n────────────\n\n에너지바우처, 벌써 신청하셨나요?\n아직이라면 서두르세요! 댓글로 상황을 알려 주세요!", "img": "assets/jeju/card_09.png", "imgName": "제주서귀포-09-에너지바우처.png"}, {"n": 11, "board": "💬 후기·자유수다", "title": "[투표] 2027년 가장 기다리는 제주 주거 지원은? 1~5번", "body": "2027년 1월 1일이 일주일 앞으로 다가왔어요.\n\n내년에 새로 생기거나 오르는 제주 주거 소식 다섯 가지 중\n가장 기다리는 것을 골라 주세요.\n\n────────────\n\n■ 1번 주거급여 인상\n\n2027년 1월 1일부터 기준임대료가 오르고\n선정기준도 1인 131만 3,300원까지 넓어져요.\n\n제주·서귀포 1인 가구는 월 23만 4,000원이에요.\n\n────────────\n\n■ 2번 청년 버팀목·월세 대출 39세 확대\n\n국무회의에서 확정된 방향으로,\n만 39세까지 청년 버팀목과 보증부 월세 대출을 받을 수 있어요.\n\n청년 버팀목 대상 보증금도 3억원에서 4억원으로 올라요.\n시행일은 아직 공고 전이에요.\n\n────────────\n\n■ 3번 삼도·일도 행복주택 당첨 발표\n\n일도이동과 삼도이동 행복주택 예비입주자 57명의\n당첨자가 12월 28일 오후 4시 이후 발표돼요.\n\n────────────\n\n■ 4번 제주개발공사 행복주택 다음 모집\n\n마음에온 6개 단지 138세대 모집은 12월 10일 마감됐어요.\n다음 모집 공고가 언제 나올지 기다리고 있어요.\n\n────────────\n\n■ 5번 신혼부부·출산가구 지원 다음 접수\n\n전세자금 대출이자 최대 190만원과 3만원 주택은\n2026년 접수가 마무리됐어요.\n\n2027년 다음 접수 일정이 기다려져요.\n\n────────────\n\n■ 참여 방법\n\n1번부터 5번 중 고르고 싶은 번호를\n한 줄 이유와 함께 댓글로 남겨 주세요.\n\n가장 많이 나온 번호는 다음 글에서 자세히 다뤄 드려요.\n\n────────────\n\n2027년 제주에서 가장 기다리는 주거 소식은 몇 번인가요?\n두 번 골라도 좋아요!", "img": "assets/jeju/card_10.png", "imgName": "제주서귀포-10-투표-제주주거지원.png"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = 'daangn-copy-' + DATA.slug + '-v1';
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : a.body;
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>

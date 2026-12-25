@@ -1,0 +1,1831 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="성남·분당·광주 LH·청약·임대 쏙쏙 신규 당근 카페 첫 글 15편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 성남·분당·광주 LH·청약·임대 쏙쏙 원클릭 복붙함 · 2026-12-25</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #4338ca;
+    --accent-dark: #3730a3;
+    --accent-soft: #eef2ff;
+    --accent-line: #c7d2fe;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 성남·분당·광주 LH·청약·임대 쏙쏙 복붙함</span>
+      <span class="topcount" id="topcount">0 / 15</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 첫 글 · 원클릭 복붙함</p>
+      <h1>성남·분당·광주 LH·청약·임대 쏙쏙</h1>
+      <p class="meta">2026-12-25(금) · 1번 계정 · 성남시(분당·수정·중원) · 경기 광주시 · 공지 1편 + 글 14편 = 15편</p>
+      <ol class="howto">
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>)</li>
+        <li><b>📋 본문 복사</b> → 본문 칸에 <b>길게 눌러 붙여넣기</b> (줄바꿈·빈 줄 그대로 들어가요)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 15편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button><button type="button" class="chip" data-jump="12" aria-label="12번 글로 이동">12</button><button type="button" class="chip" data-jump="13" aria-label="13번 글로 이동">13</button><button type="button" class="chip" data-jump="14" aria-label="14번 글로 이동">14</button><button type="button" class="chip" data-jump="15" aria-label="15번 글로 이동">15</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[성남·분당·광주] 우리 동네 LH·GH 임대단지, 동네만 남기면 찾아드려요</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">98줄 · 1662자</span></summary>
+            <pre class="bodytext">안녕하세요, 「성남·분당·광주 LH·청약·임대 쏙쏙」에 오신 걸 환영해요!
+
+성남·분당·광주의 LH·GH 전세임대와 청약 소식을 함께 나누는 곳이에요.
+새로 문을 연 카페인 만큼 꼭 읽어 주시면 좋은 규칙을 정리했어요.
+
+────────────
+
+■ 이곳에서 나누는 이야기
+
+· 📢 공지사항 : 카페 소식과 꼭 지켜 주실 규칙
+
+· 👋 가입인사 : 사는 동네와 찾는 임대 유형 한 줄 인사
+
+· ✅ 매일 출석체크 : &quot;출석&quot;과 오늘의 한 줄
+
+· 🏙️ 청약·공공분양 : 성남·분당·광주 분양 일정과 자격
+
+· 🏠 청년·신혼 매입임대 : LH·GH 매입임대 공고와 단지
+
+· 🏢 행복주택·영구임대 : 경기행복주택, 성남금토, 판교2밸리
+
+· 🔑 전세임대·주거비 : 전세임대 4종, 월세·보증금 지원
+
+· 🙋 내 조건 물어봐요 : 동네와 조건을 남기면 맞춤 안내
+
+· 🎁 생활할인·핫딜 : 마트·통신·교통·생활비 절약 정보
+
+· 💬 후기·자유수다 : 신청 후기, 발표 결과, 동네 이야기
+
+────────────
+
+■ 우리 동네 LH·GH 임대단지, 동네만 남기면 바로 찾아드려요
+
+· 사는 동네와 가구 형태, 찾는 유형을 댓글로 남겨 주세요.
+
+· 청년·신혼·신생아·다자녀·고령자 중 해당하는 유형을 적어 주세요.
+
+· 신청 전이라면 궁금한 공고 이름과 마감일을 함께 적어 주세요.
+
+· 운영진이 맞는 단지와 다음 공고를 댓글로 차근차근 안내해 드려요.
+
+────────────
+
+■ 꼭 지켜 주세요 (어기면 경고 없이 삭제·강퇴)
+
+· 외부 링크·오픈채팅방 금지 : 오픈채팅방 초대, 타 카페 주소,
+  외부 사이트 주소를 글·댓글에 남기지 않아요.
+
+· 전화번호·개인정보 금지 : 실명, 전화번호, 주소, 주민등록번호를
+  올리거나 남에게 묻지 않아요.
+
+· 허위·과장 정보 금지 : 확인되지 않은 소문, &quot;무조건 당첨&quot; 같은
+  말은 올리지 않아요.
+
+· 상업 글 금지 : 대행 업체, 분양 대행, 투자 권유, 자료 거래 글은
+  삭제해요.
+
+· 비방·욕설 금지 : 서로 존중하는 말투로 써 주세요. 의견이 갈리는
+  정치·종교 글은 올리지 않아요.
+
+· 중복 글 금지 : 같은 공고를 여러 번 올리거나 다른 글의 내용을
+  그대로 옮기지 않아요.
+
+· 개인 사정 글 금지 : 주소·계약 조건처럼 개인을 특정할 수 있는
+  이야기는 🙋 내 조건 물어봐요 게시판에 동네만 적어 주세요.
+
+────────────
+
+■ 정보 글은 이렇게 써 주세요
+
+· 제목에 동네와 날짜·숫자를 넣어 주세요.
+
+· 본문 첫 줄에 공고 이름과 마감일을 적어 주세요.
+
+· 자격·금액·일정·신청 방법·준비물 순서로 쓰면 읽기 쉬워요.
+
+· 출처는 기관 이름만 적고 외부 링크는 붙이지 않아요.
+
+· 확인되지 않은 내용은 &quot;공고 전&quot;이라고 꼭 적어 주세요.
+
+────────────
+
+■ 가입하면 이렇게 시작해요
+
+· 가입인사 게시판에 동네와 찾는 유형을 한 줄로 남겨 주세요.
+
+· 매일 출석체크에 &quot;출석&quot;과 오늘의 한 줄을 남겨 주세요.
+
+· 🙋 내 조건 물어봐요에 조건을 남기면 운영진이 댓글로 찾아 드려요.
+
+────────────
+
+성남·분당·광주의 LH·GH 소식은 매일 정리해 올려요.
+궁금한 공고가 있으면 언제든 댓글로 남겨 주세요.
+
+🙋 내 조건 물어봐요
+사는 동네와 가구 형태, 찾는 임대 유형이 어떻게 되시나요?
+댓글로 남겨 주시면 맞는 단지와 다음 공고를 찾아 드려요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🔑 전세임대·주거비</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급공고] LH 전세임대 4종 12월 31일 18시 마감 · 성남·광주</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] LH 전세임대 4종 12월 31일 18시 마감 · 성남·광주"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_02.png" download="성남쏙쏙-02-LH전세임대-4종-12월31일마감.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">94줄 · 1465자</span></summary>
+            <pre class="bodytext">성남·분당·광주 무주택 가구가 지금 신청할 수 있는
+LH 전세임대 4종이 함께 12월 31일 18시에 마감돼요.
+청년·신혼·다자녀 중 내 상황에 맞는 유형을 골라야 해요.
+
+전세임대는 내가 찾은 전셋집을 LH가 집주인과 계약하고
+나에게 저렴하게 다시 빌려주는 제도예요.
+
+────────────
+
+■ 4개 유형과 공급 호수
+
+· 청년 1순위 : 7,000호 · 만 19~39세 미혼 무주택 청년
+
+· 신혼·신생아Ⅰ : 5,700호 · 혼인 7년 이내·신생아 가구
+
+· 신혼·신생아Ⅱ : 1,170호 · 소득 기준이 더 넓은 유형
+
+· 다자녀 : 2,250호 · 미성년 자녀 2명 이상 무주택 가구
+
+· 네 유형 모두 12월 31일 18시에 접수가 끝나요.
+
+────────────
+
+■ 청년은 1순위 공고예요
+
+· 이번 청년 전세임대는 1순위만 접수해요.
+
+· 생계·주거·의료급여 수급 가구, 지원대상 한부모가족,
+  차상위계층 가구의 청년이 대상이에요.
+
+· 2순위와 3순위 공고는 아직 나오지 않았어요.
+
+────────────
+
+■ 수도권 지원 한도와 내 보증금
+
+· 청년 : 1인 1억 2,000만 원 · 2인 셰어 1억 5,000만 원
+  3인 셰어는 2억 원이에요.
+
+· 신혼·신생아Ⅰ 1억 4,500만 원 · Ⅱ 2억 4,000만 원
+
+· 다자녀 : 1억 5,500만 원
+  미성년 자녀가 2명을 넘으면 1명당 2,000만 원 추가
+
+· 내는 보증금 : 청년 100만 원(2·3순위 200만 원)
+  Ⅰ 5% · Ⅱ 20% · 다자녀 2%예요.
+
+────────────
+
+■ 총액은 한도의 250%까지
+
+· 한도를 넘는 전세금을 내가 부담하면 총액 250% 이내에서 지원돼요.
+
+· 청년 1인 3억 원 · 신혼Ⅰ 3억 6,250만 원 · Ⅱ 6억 원
+
+· 다자녀 3억 8,750만 원 · 5인 이상 가구는 예외예요.
+
+· 전용 85㎡ 이하 · 부채비율 90% 이하 주택만 지원돼요.
+
+────────────
+
+■ 소득·자산과 거주 기간
+
+· 소득 : 신혼Ⅰ 70%(맞벌이 90%) · Ⅱ 130%(맞벌이 200%)
+
+· 총자산 : 신혼Ⅰ 3억 4,500만 원 · Ⅱ 3억 6,200만 원
+
+· 자동차 : 모두 4,542만 원 이하
+
+· 거주 : 청년 최장 10년(혼인 시 20년) · 다자녀 20년
+  신혼Ⅰ 20년 · 신혼Ⅱ 10년(유자녀 14년)
+
+· 서류 : 신청일 기준 2주 이내 발급분
+
+────────────
+
+■ 신청 방법
+
+· LH청약플러스 인터넷과 모바일 앱에서만 접수해요.
+
+· 순위별·지역별로 겹쳐 신청하면 모두 무효예요.
+
+· 신청이 호수를 넘으면 조기에 마감될 수 있어요.
+
+· 서류 준비부터 자격 검증까지 약 10주가 걸려요.
+
+────────────
+
+지금 사는 동네와 가족 형태, 찾는 전세금을 적어 두고
+유형별 조건을 나란히 비교해 보세요.
+
+🙋 내 조건 물어봐요
+사는 동네와 가족 형태, 찾는 전세금이 어떻게 되시나요?
+댓글로 남겨 주시면 유리한 유형을 함께 따져 볼게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🏢 행복주택·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급공고] 3개월 공실 LH 임대 소득·자산 면제 · 성남·광주 1월 중순</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] 3개월 공실 LH 임대 소득·자산 면제 · 성남·광주 1월 중순"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_03.png" download="성남쏙쏙-03-3개월공실-LH임대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">68줄 · 1004자</span></summary>
+            <pre class="bodytext">국토교통부가 12월 22일 &#x27;주거 안심&#x27; 대책을 내놓았어요.
+3개월 넘게 비어 있는 LH 공적임대는
+입주자를 뽑을 때 소득·자산 기준을 한시적으로 없애요.
+
+첫 입주자 공고는 2027년 1월 중순에 나올 예정이에요.
+
+────────────
+
+■ 무엇이 바뀌나요
+
+· 3개월 이상 공실인 LH 공적임대는 소득·자산 기준 면제
+
+· 1년 동안 시행한 뒤 연장 여부를 결정해요.
+
+· 청년형 등 공실이 많은 유형은 일반 무주택자도 입주 가능
+
+· 건설임대는 입주 2년 6개월 전부터 미리 공고해요.
+
+· 신축매입임대는 골조공사 착공 직후부터 공고해요.
+
+────────────
+
+■ 규모가 얼마나 되나요
+
+· 2026년 9월 기준 수도권 LH 임대 공실 2만 1,381호
+
+· 서울 약 1,300호 · 경기 약 1만 8,000호 · 인천 약 2,000호
+
+· 경기도에 공실이 가장 많아요.
+
+· 2027년 수도권 공적임대 4만 4,000호를 조기 공고해요.
+
+· 건설임대 2만 1,000호 · 매입임대 최대 2만 3,000호
+
+· 주택도시보증공사 든든전세도 5,400호 조기 공급
+
+────────────
+
+■ 성남·광주에서 볼 점
+
+· 성남·광주에는 LH 행복주택과 국민임대가 여럿 있어요.
+
+· 그동안 소득·자산 기준에 걸렸다면 이번 기회에 확인해 보세요.
+
+· 유형별 입주 제한이 풀리면 일반 가구도 신청할 수 있어요.
+
+· 정확한 대상 단지와 자격은 1월 중순 공고문에서 확인해요.
+
+────────────
+
+■ 준비할 것
+
+· 무주택 여부와 세대원 소득·재산을 미리 확인하세요.
+
+· 가족관계증명서와 주민등록등본 발급 수단을 준비해 두세요.
+
+· LH청약플러스 회원가입과 인증서도 미리 확인해 주세요.
+
+· 공고가 나오면 단지마다 조건이 다르니 원문을 보세요.
+
+────────────
+
+소득이 조금 넘어 포기했던 분이라면
+내년 1월 첫 공고를 눈여겨보세요.
+
+🙋 내 조건 물어봐요
+지금 사는 동네와 가족 형태가 어떻게 되시나요?
+댓글로 남겨 주시면 신청 가능한 유형을 함께 찾아드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">🏙️ 청약·공공분양</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 분당 재건축 3차 1만5,420가구 확정 · 2월 22~26일 초안 접수</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 분당 재건축 3차 1만5,420가구 확정 · 2월 22~26일 초안 접수"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_04.png" download="성남쏙쏙-04-분당재건축-3차.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">70줄 · 1111자</span></summary>
+            <pre class="bodytext">분당 재건축 3차 특별정비구역 지정 가능 물량이
+1만 5,420가구로 확정됐어요.
+12월 21일 국토교통부와 성남시가 함께 결정했어요.
+
+당초 9,286가구에서 6,134가구 늘어난 규모예요.
+
+────────────
+
+■ 숫자로 보기
+
+· 2027년 1기 신도시 지정 가능 물량 : 9만 9,017가구
+
+· 분당 : 9,286가구에서 1만 5,420가구로 늘었어요.
+
+· 증가폭 6,134가구 · 66.1% 늘어난 셈이에요.
+
+· 예비 특별정비구역 1만 5,000가구까지 더하면
+  총 3만 420가구를 선정할 계획이에요.
+
+· 예비 구역은 2028~2030년 물량으로 매년 5,000가구 안팎이에요.
+
+────────────
+
+■ 2027년 일정
+
+· 2월 22~26일 초안(자문 신청) 접수
+
+· 4월 15~16일 평가 제안서 접수 · 5월 21일 평가 결과 발표
+
+· 6월 1~7월 30일 본안 제안서 접수
+
+· 9월부터 본안 접수 순으로 특별정비구역 지정 고시
+
+· 초안은 토지등소유자 누구나, 평가·본안은 주민대표단이나
+  예비 사업시행자가 내야 해요.
+
+────────────
+
+■ 동의서 규칙
+
+· 선도지구나 2차에 신청했다가 탈락한 구역은
+  초안·평가 제안 때 50% 동의서가 필요 없어요.
+
+· 대신 3차에 선정되면 본안 제안 때 동의서를 내요.
+
+· 처음 신청하는 구역은 평가 제안 때 동의서를 붙여야 해요.
+
+· 소규모 구역과 단독주택·빌라 결합 구역은
+  공공기여금을 최대 30%까지 낮춰 줘요.
+
+────────────
+
+■ 이미 진행 중인 곳
+
+· 선도지구 4곳 1만 2,055가구 : 시범단지2 · 샛별마을 ·
+  목련마을 · 양지마을 → 특별정비구역 지정 완료
+
+· 2차 5개 구역 1만 3,429가구 : 이매촌1 · 시범단지1 ·
+  파크타운 · 푸른마을 · 한솔마을2 → 12월 14일 심의 통과
+
+· 시범단지1은 2029년 상반기 이주 · 2034년 입주 목표
+
+────────────
+
+분당 2027년 물량은 올해 신청한 5만 2,608가구의 30%가 안 돼요.
+관심 있는 구역은 2월 초안 접수 전에 주민 동의를 모아 두세요.
+
+🙋 내 조건 물어봐요
+분당 어느 구역에 관심이 있으신가요?
+댓글로 단지 이름을 남겨 주시면 일정을 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">🏢 행복주택·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[예비입주자] 성남·광주 경기행복주택 214호 · 적격자 안내 2월 24일</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [예비입주자] 성남·광주 경기행복주택 214호 · 적격자 안내 2월 24일"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_05.png" download="성남쏙쏙-05-경기행복주택-예비214호.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">85줄 · 1289자</span></summary>
+            <pre class="bodytext">2026년 하반기 경기행복주택 예비입주자 추가 공고에서
+성남과 광주에 모두 214호가 나왔어요.
+지금은 예비입주자로 뽑힌 분들이 자격 조사를 기다리는 단계예요.
+
+────────────
+
+■ 성남·광주 공급 내역
+
+· 성남판교 : 141호 · 분당구 판교로319번길 14 · 300세대 단지
+
+· 판교2밸리 : 3호 · 수정구 금토로 44 · 고령자만 신청
+
+· 경기광주역 : 70호 · 광주시 광주역8로 14 · 500세대 단지
+
+────────────
+
+■ 보증금과 월 임대료
+
+· 성남판교 16A 60호 : 4,644만 원 · 월 18만 원부터
+
+· 성남판교 16A 60호 : 4,918만 원 · 월 19만 원
+
+· 성남판교 26A2B 7호 : 7,281만 원 · 월 28만 원
+
+· 성남판교 26A2B 7호 : 7,710만 원 · 월 29만 원
+
+· 성남판교 26A1 7호 : 8,138만 원 · 월 31만 원
+
+· 판교2밸리 26형 3호 : 8,056만 원 · 월 30만 원
+
+· 경기광주역 36A1 20호 : 5,744만 원 · 월 22만 원
+
+· 경기광주역 36A1 20호 : 6,082만 원 · 월 24만 원
+
+· 경기광주역 44A 30호 : 8,022만 원 · 월 31만 원
+
+────────────
+
+■ 일정
+
+· 공고 10월 16일 · 접수 10월 26~28일
+
+· 예비입주자 발표 11월 4일 17시 이후
+
+· 서류 제출 11월 5~13일
+
+· 입주자격 조사 약 3개월 · 적격자 안내 2027년 2월 24일까지
+
+· 계약은 공실이 생기면 순번대로 이뤄져요.
+
+· 실제 입주까지 1년 이상 걸릴 수 있어요.
+
+────────────
+
+■ 신청 자격
+
+· 청년 : 만 19~39세 미혼 무주택 · 소득에 따라 임대료가 달라요.
+
+· 신혼·한부모 : 혼인 7년 이내 또는 만 6세 이하 자녀
+
+· 고령자 : 만 65세 이상 · 판교2밸리 3호가 해당돼요.
+
+· 1세대 1주택만 신청할 수 있고 중복 신청은 무효예요.
+
+· 이번 공고로 예비입주자가 되면 다른 행복주택 지위는 끝나요.
+
+────────────
+
+■ 다음 공고를 기다린다면
+
+· 보증금을 올리면 월세를 낮출 수 있어요.
+  전환 이율은 연 7%와 3.5%예요.
+
+· 내년 상반기 경기행복주택 공고는 GH청약센터에 올라와요.
+
+· 성남시 홈페이지 행복주택 공고도 함께 확인해 보세요.
+
+────────────
+
+예비입주자로 뽑혔다면 서류 제출 기간을 놓치지 마세요.
+미제출 시 선정이 취소돼요.
+
+🙋 내 조건 물어봐요
+성남·광주 어느 동네에서 살고 계신가요?
+댓글로 동네와 가구 형태를 남겨 주시면 맞는 단지를 찾아드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">🏢 행복주택·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 성남금토 A-4 신혼희망타운 행복주택 187호 · 1월 7일 발표</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 성남금토 A-4 신혼희망타운 행복주택 187호 · 1월 7일 발표"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_06.png" download="성남쏙쏙-06-성남금토-A4-신혼희망타운.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">78줄 · 1068자</span></summary>
+            <pre class="bodytext">성남 수정구 금토동 성남금토 공공주택지구 A-4블록에
+신혼희망타운 행복주택 384세대가 들어와요.
+이번 공고에서는 187호를 뽑았고, 1월 7일에 당첨자를 발표해요.
+
+────────────
+
+■ 단지 개요
+
+· 위치 : 성남시 수정구 금토동 417-4 · 지역난방
+
+· 규모 : 384세대 중 이번 공고 187호
+
+· 면적 : 전용 55.83~55.99㎡ · 55A~55F 9개 타입
+
+· 입주 예정 : 2027년 11월
+
+· 접수 8월 24~26일 · 서류 9월 8~14일
+
+────────────
+
+■ 타입별 공급 호수
+
+· 55A 24호 · 55AS 3호 · 55B 49호 · 55BS 10호
+
+· 55C 42호 · 55CS 2호 · 55D 23호
+
+· 55E 24호 · 55F 10호
+
+────────────
+
+■ 임대 조건
+
+· 55A·55AS·55F : 보증금 1억 9,240만 원
+  월 78만 5,630원
+
+· 55B·55BS·55C·55CS·55D·55E : 보증금 1억 9,280만 원
+  월 78만 7,260원
+
+· 보증금을 올리면 월세를 낮출 수 있어요(100만 원 단위).
+
+· 최대 증액 시 보증금 2억 8,640만 원 · 월 31만 5,630원
+
+· 최대 감액 시 보증금 3,040만 원 · 월 125만 8,130원
+
+· 계약금은 보증금의 5% 수준이에요.
+
+────────────
+
+■ 거주 기간과 자격
+
+· 신혼부부·예비신혼부부·한부모가족이 대상이에요.
+
+· 자녀가 없으면 최장 10년 · 자녀가 있으면 최장 14년
+
+· 소득이 기준을 넘으면 임대료가 최대 140%까지 올라요.
+
+· 임대료는 매년 4월 1일 기준으로 갱신돼요.
+
+· 판교 제2테크노밸리와 가깝지만 지하철역은 멀어요.
+
+────────────
+
+■ 남은 일정
+
+· 당첨자 발표 2027년 1월 7일
+
+· 계약 2027년 1월 19~21일
+
+· 입주 2027년 11월 예정
+
+────────────
+
+성남금토 A-4는 신혼희망타운 공공분양 766세대와 함께
+1,150세대 대단지로 조성돼요.
+
+🙋 내 조건 물어봐요
+혼인 기간과 자녀 나이가 어떻게 되시나요?
+댓글로 남겨 주시면 신청 자격을 함께 확인해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">🏢 행복주택·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 성남·광주 공공임대 단지 30곳 · 행복주택·국민임대 임대료</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 성남·광주 공공임대 단지 30곳 · 행복주택·국민임대 임대료"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_07.png" download="성남쏙쏙-07-공공임대단지-30곳.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">68줄 · 1101자</span></summary>
+            <pre class="bodytext">성남과 광주에 있는 LH·GH 공공임대 단지 30곳을 모았어요.
+2026년 12월 4일 기준 마이홈에 올라온 기본 임대조건이에요.
+실제 금액은 공고와 계약 시점에 따라 달라질 수 있어요.
+
+────────────
+
+■ 성남 행복주택 13곳
+
+· 분당 2곳 : 성남판교 · 판교해링턴플레이스
+
+· 수정 9곳 : 단대동 · 성남고등 A-1 · 성남단대 · 판교2밸리 ·
+  판교제2테크노밸리 A1 · 성남복정1 A2·A3 · 성남위례 A2-15BL ·
+  위례자이 더 시티
+
+· 중원 2곳 : 성남산단3단지 · 성남하대원
+
+· 가장 저렴 : 단대동 행복주택 60세대 · 월 9만~27만 원
+
+· 가장 큰 곳 : 성남고등 A-1 1,040세대 · 월 18만~38만 원
+
+· 신혼희망타운형 : 복정1 A2·A3 · 위례자이 더 시티 47~56㎡
+
+────────────
+
+■ 성남 국민임대 16곳
+
+· 분당 5곳 : 백현마을 3·4 · 봇들마을 5·6 · 성남판교대장 A-9
+
+· 수정 4곳 : 고등마을 · 성남단대 2단지 · 위례35단지 ·
+  위례A2-1BL
+
+· 중원 7곳 : 섬마을휴먼시아 1·2·4·8·9 · 성남여수1 ·
+  성남중동3 2단지
+
+· 가장 큰 곳 : 위례A2-1BL 2,334세대 · 월 16만~30만 원
+
+· 백현마을 3단지 : 40~52㎡ · 보증금 3,249만~5,481만 ·
+  월 22만~37만 원
+
+· 봇들마을 5단지 : 40~52㎡ · 보증금 2,860만~5,584만 원
+
+────────────
+
+■ 광주 행복주택 1곳
+
+· 경기광주역 : 500세대 · 전용 22~45㎡
+
+· 주소 : 광주시 광주역8로 14 · 경강선 경기광주역
+
+· 보증금 3,551만~6,880만 원 · 월 13만~23만 원
+
+────────────
+
+■ 어디서 확인하나요
+
+· 마이홈포털과 LH청약플러스 · GH청약센터에서 단지 정보를 봐요.
+
+· 공고가 나오면 정해진 접수 기간에 신청해야 해요.
+
+· 위 금액은 기본 임대조건이라 공고마다 달라요.
+
+────────────
+
+관심 단지가 있으면 공고 알림을 걸어 두고 기다려 보세요.
+
+🙋 내 조건 물어봐요
+성남·광주 어느 동네 단지가 궁금하신가요?
+댓글로 남겨 주시면 임대조건과 다음 공고를 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">🏢 행복주택·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 성남·광주 행복주택·국민임대 소득·자산 기준 6가지</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 성남·광주 행복주택·국민임대 소득·자산 기준 6가지"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_08.png" download="성남쏙쏙-08-소득자산기준-6가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">78줄 · 1132자</span></summary>
+            <pre class="bodytext">행복주택과 국민임대는 무주택 여부와 소득, 자산, 자동차
+기준을 모두 통과해야 신청할 수 있어요.
+2026년 기준 숫자로 하나씩 정리했어요.
+
+────────────
+
+■ 1. 세대원 전원 무주택
+
+· 신청자와 배우자, 같은 세대에 등재된 직계존비속이
+  주택과 분양권을 갖고 있으면 안 돼요.
+
+· 공고일부터 계약 종료 때까지 무주택을 유지해야 해요.
+
+────────────
+
+■ 2. 소득 기준 (2026년 도시근로자 월평균소득)
+
+· 행복주택 청년 : 1인 457만 6,036원 이하
+  2인 645만 2,897원 · 3인 816만 8,429원 이하
+
+· 국민임대 70% : 1인 343만 2,027원 · 3인 571만 7,900원
+  4인 616만 1,541원 · 5인 652만 8,890원 이하
+
+· 국민임대 60㎡ 초과는 100%까지 : 1인 457만 6,036원
+
+· 1인 가구 20%p · 2인 가구 10%p 가산된 금액이에요.
+
+────────────
+
+■ 3. 자산 기준
+
+· 행복주택 청년 : 총자산 2억 5,100만 원 이하
+
+· 행복주택 신혼·고령자 : 총자산 3억 4,500만 원 이하
+
+· 국민임대 : 총자산 3억 4,500만 원 이하
+
+· 영구임대 : 총자산 2억 4,100만 원 이하
+
+· 총자산은 부동산·금융·자동차를 더하고 부채를 뺀 금액이에요.
+
+────────────
+
+■ 4. 자동차 기준
+
+· 행복주택·국민임대 : 4,542만 원 이하
+
+· 영구임대 : 3,708만 원 이하
+
+· 비영업용 승용차 기준이고 1대 가액으로 봐요.
+
+────────────
+
+■ 5. 자녀가 있으면 기준이 올라가요
+
+· 2023년 3월 28일 이후 출생 자녀가 1명이면 10%p
+
+· 2명 이상이면 20%p 소득·자산 기준이 가산돼요.
+
+────────────
+
+■ 6. 놓치기 쉬운 것
+
+· 전세보증금은 자산에 더하고 전세대출은 부채로 빼요.
+
+· 보통예금은 최근 3개월 평균잔액으로 계산해요.
+
+· 같은 유형에 예비입주자로 뽑히면 다른 행복주택 지위는 끝나요.
+
+· 실제 기준은 단지 공고문에 적힌 숫자가 우선이에요.
+
+────────────
+
+내 조건이 기준에 맞는지 미리 계산해 보세요.
+
+🙋 내 조건 물어봐요
+가구원 수와 월소득이 어떻게 되시나요?
+댓글로 남겨 주시면 기준과 비교해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🔑 전세임대·주거비</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 성남 청년 월세·이사비 20만 원 · 전세 보증료 40만 원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 성남 청년 월세·이사비 20만 원 · 전세 보증료 40만 원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_09.png" download="성남쏙쏙-09-청년월세-이사비.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">73줄 · 1102자</span></summary>
+            <pre class="bodytext">성남시가 취업 청년의 주거비를 돕는 두 가지 사업을 해요.
+2026년 기준 내용이고, 내년 상반기 공고 일정도 함께 정리했어요.
+
+────────────
+
+■ 1. 취업청년 전월세·이사비 지원
+
+· 대상 : 부모와 따로 사는 19~39세 무주택 취·창업 청년
+
+· 거주 : 공고일 1개월 전부터 성남시에 거주
+
+· 소득 : 1인 연 1,846만~4,000만 원
+  부부는 연 3,023만~7,000만 원
+
+· 주택 : 전용 85㎡ 이하 · 환산보증금 3억 원 이하
+
+· 계약 : 본인이 세대주이자 임차인이어야 해요.
+
+· 지원 : 전세대출 이자 또는 월세 중 하나를 월 20만 원
+  최대 12개월(생애 1회)
+
+· 따로 부동산 중개비·이사비 최대 40만 원을 줘요.
+
+────────────
+
+■ 2026년 규모와 일정
+
+· 2026년 1,050명 · 사업비 24억 원
+
+· 상반기 접수 3월 · 하반기 접수 10월 7~16일
+
+· 2027년 상반기 공고는 아직 나오지 않았어요.
+
+· 신청은 성남 청년 정보 플랫폼에서 온라인으로만 받아요.
+
+· 공공임대 거주자와 주거급여 수급자는 제외돼요.
+
+────────────
+
+■ 2. 전세보증금반환보증 보증료 지원
+
+· 대상 : 전세보증금 3억 원 이하 무주택 임차인
+
+· 소득 : 청년 19~39세 연 5,000만 원 이하
+  청년 외 6,000만 원 · 신혼부부 7,500만 원 이하
+
+· 지원 : 납부한 보증료를 최대 40만 원까지 돌려줘요.
+
+· 청년과 신혼부부는 전액, 그 외는 90%까지 지원돼요.
+
+· 신청 : 정부24 온라인 또는 동 행정복지센터 방문
+
+· 연중 신청하지만 예산이 떨어지면 조기 마감돼요.
+
+────────────
+
+■ 확인 순서
+
+· 먼저 내 나이와 소득이 기준 안에 드는지 확인하세요.
+
+· 전월세 지원과 보증료 지원은 함께 받을 수 있어요.
+
+· 다만 전월세 지원은 공공임대 거주자와
+  국토교통부 청년월세 수혜자는 받을 수 없어요.
+
+────────────
+
+2027년 상반기 공고가 예정돼 있어요.
+공고가 나오면 서류부터 미리 준비해 두세요.
+
+🙋 내 조건 물어봐요
+나이와 소득, 월세 또는 전세 보증금이 어떻게 되시나요?
+댓글로 남겨 주시면 받을 수 있는 지원을 함께 따져 볼게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🔑 전세임대·주거비</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 광주시 청년월세 월 20만 원 · 신혼 전월세 이자 지원</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 광주시 청년월세 월 20만 원 · 신혼 전월세 이자 지원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_10.png" download="성남쏙쏙-10-광주시-청년월세.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">74줄 · 1130자</span></summary>
+            <pre class="bodytext">경기 광주시도 청년과 신혼부부를 위한 주거비 지원을 해요.
+2026년에 진행한 두 사업의 기준을 정리했어요.
+2027년 공고는 아직 나오지 않았어요.
+
+────────────
+
+■ 1. 청년월세 지원사업
+
+· 대상 : 만 19~34세 · 부모와 따로 사는 무주택 청년
+
+· 소득 : 청년가구 기준중위소득 60% 이하
+  원가구 기준중위소득 100% 이하
+
+· 재산 : 청년가구 1억 2,200만 원 이하
+  원가구 4억 7,000만 원 이하
+
+· 주택 : 임차보증금 5,000만 원 이하 · 월세 70만 원 이하
+
+· 지원 : 실제 낸 월세를 월 최대 20만 원 · 최대 24개월
+  생애 1회 한정
+
+· 2026년 접수 3월 30일~5월 29일 · 9월 중 선정 발표
+
+· 신청 : 복지로 또는 주소지 동 행정복지센터 · 청약통장 필요
+
+────────────
+
+■ 2. 신혼부부 전월세자금 대출이자 지원
+
+· 대상 : 광주시에 둘 다 주민등록을 둔 무주택 신혼부부
+  혼인신고일 7년 이내
+
+· 주택 : 광주시 소재 전용 85㎡ 이하 임차주택
+
+· 소득 : 부부 합산 기준중위소득 180% 이하
+  2인 755만 9,000원 · 3인 964만 7,000원
+  4인 1,169만 1,000원 이하
+
+· 대출 : 금융권 전월세자금 대출을 받은 경우
+
+· 지원 : 전세보증금 대출잔액의 1.0%
+  월세보증금 대출잔액의 1.5% · 연 1회 최대 100만 원
+
+· 최대 5년까지 지원해요.
+
+· 2026년 접수 2월 23일~3월 6일 · 2027년 일정은 공고 전이에요.
+
+────────────
+
+■ 3. 청년 주거급여 분리지급
+
+· 주거급여를 받는 부모와 따로 사는 만 19~30세 미혼 자녀
+
+· 청년 명의 임대차계약과 전입신고가 있어야 해요.
+
+· 부모 가구의 주소지 읍면동에서 신청해요.
+
+────────────
+
+■ 신청 전 확인
+
+· 두 사업 모두 공공임대 거주자와 수급자는 제외될 수 있어요.
+
+· 신청 서류는 공고일 이후 발급분으로 준비하세요.
+
+· 자세한 일정은 광주시청 홈페이지 공고에서 확인해요.
+
+────────────
+
+올해 놓쳤다면 내년 2~3월 공고를 기다려 보세요.
+
+🙋 내 조건 물어봐요
+나이와 혼인 기간, 사는 동네가 어떻게 되시나요?
+댓글로 남겨 주시면 맞는 사업을 함께 찾아드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">🏙️ 청약·공공분양</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 경기광주역세권2 4,500호 · 장지동 48만㎡ 2027년 지구 지정</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_11.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_11.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 경기광주역세권2 4,500호 · 장지동 48만㎡ 2027년 지구 지정"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_11.png" download="성남쏙쏙-11-경기광주역세권2.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">67줄 · 924자</span></summary>
+            <pre class="bodytext">경기 광주시 장지동 일원 48만㎡에
+경기광주역세권2 공공주택지구가 들어설 예정이에요.
+2026년 8월 13일 정부가 후보지로 발표한 곳이에요.
+
+LH가 시행을 맡아 4,500호를 공급할 계획이에요.
+
+────────────
+
+■ 사업 개요
+
+· 위치 : 경기 광주시 장지동 일원 · 48만㎡(15만 평)
+
+· 공급 규모 : 4,500호 · 조정될 수 있어요.
+
+· 시행 : 한국토지주택공사(LH) 예정
+
+· 성격 : 판교테크노밸리·용인 반도체클러스터와 잇는
+  청년 특화 주거단지
+
+· 교통 : 경강선 경기광주역 인접 · 수서광주선 2031년 개통 목표
+
+────────────
+
+■ 일정
+
+· 2027년 하반기 지구 지정
+
+· 2029년 하반기 보상 완료
+
+· 2030년 상반기 주택 착공 목표
+
+· 공공분양과 임대 비율, 분양가, 청약 자격은
+  지구계획이 나와야 확정돼요.
+
+────────────
+
+■ 달라진 점
+
+· 광주시는 2018년부터 장지동 45만㎡ 도시개발을 추진했어요.
+
+· 총사업비 7,312억 원 · 환지와 수용을 섞은 방식이었어요.
+
+· 공공택지 후보지가 되면서 LH의 전면 수용 방식으로 바뀌었어요.
+
+· 토지주 비상대책위원회는 감사원에 공익감사를 청구했어요.
+
+· 기존 계획보다 착공이 2년가량 늦춰질 수 있어요.
+
+────────────
+
+■ 함께 보면 좋은 것
+
+· 장지동·양벌동·역동 일원은 5년간 토지거래허가구역이에요.
+
+· 지구계획이 나오면 청약 자격과 평형을 확인할 수 있어요.
+
+· 광주시에는 신현3지구·직동지구·궁평공원 등
+  민간 분양 예정 단지도 함께 있어요.
+
+────────────
+
+지구 지정은 2027년 하반기 예정이에요.
+그 전까지는 지구계획 변경 공고를 보면서 기다리면 돼요.
+
+🙋 내 조건 물어봐요
+광주 어느 동네에 관심이 있으신가요?
+댓글로 남겨 주시면 가까운 단지와 일정을 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-12" data-n="12">
+        <div class="card-head">
+          <span class="num">12</span>
+          <span class="badge">🏙️ 청약·공공분양</span>
+          <label class="check"><input type="checkbox" data-check="12" aria-label="12번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 2027년 성남 공공분양 복정1 B-2 735호 · 금토 A-4 766호</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="12">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="12">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_12.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_12.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027년 성남 공공분양 복정1 B-2 735호 · 금토 A-4 766호"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_12.png" download="성남쏙쏙-12-2027-공공분양-복정1-금토.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">65줄 · 988자</span></summary>
+            <pre class="bodytext">2027년 성남에서는 복정1지구 B-2블록 공공분양과
+금토 A-4블록 신혼희망타운이 대표적이에요.
+2026년 12월 기준으로 확인된 일정을 정리했어요.
+
+────────────
+
+■ 2027년 하반기 공공분양 예정
+
+· 성남복정1 B-2블록 : 735호 · 2027년 하반기 공급 계획
+
+· 8월 13일 정부 공급계획안에 처음 올라왔어요.
+
+· 9월 18일 지구계획 변경고시로 민간분양에서
+  공공분양으로 바뀌었어요.
+
+· 면적은 전용 60㎡ 초과~85㎡ 이하로 계획돼 있어요.
+
+· 입주자 공고는 아직 나오지 않았어요.
+
+· 2026년 11월 기준 분양가와 84㎡ 물량은 미정이에요.
+
+────────────
+
+■ 2027년 입주 예정
+
+· 성남금토 A-4블록 신혼희망타운 공공분양 766세대
+  2027년 11월 입주 · 1,150세대 중 766세대 분양
+
+· 성남금토 A-4블록 행복주택 384세대 · 2027년 11월
+
+· 판교테크노밸리 중흥 S클래스 317세대 · 2027년 2월
+
+· 산성역 헤리스톤 3,487세대 · 2027년 12월
+
+· 해링턴 스퀘어 신흥역 1,972세대 · 2027년 12월
+
+────────────
+
+■ 이미 끝난 2026년분
+
+· 성남복정2 A1 신혼희망타운 594세대 : 계약 12월 7~10일
+
+· 분양가 최고 7억 9,831만~8억 1,214만 원 · 입주 2030년 5월
+
+· 성남낙생 A-1 e편한세상 분당 퍼스트빌리지 933세대
+  2029년 2월 입주 예정
+
+────────────
+
+■ 2027년 성남 입주 물량
+
+· 2027년 성남 입주 예정 10,738세대
+
+· 수정구 6,097세대 · 분당구 2,669세대 · 중원구 1,972세대
+
+· 상반기보다 하반기에 입주가 몰려 있어요.
+
+────────────
+
+공공분양은 공고 전이라 계획이 바뀔 수 있어요.
+LH청약플러스 공고를 계속 지켜보세요.
+
+🙋 내 조건 물어봐요
+성남 어느 지구에 관심이 있으신가요?
+댓글로 남겨 주시면 다음 공고 일정을 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-13" data-n="13">
+        <div class="card-head">
+          <span class="num">13</span>
+          <span class="badge">🏙️ 청약·공공분양</span>
+          <label class="check"><input type="checkbox" data-check="13" aria-label="13번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 12월 24일~2월 24일 성남·광주 꼭 챙길 일정 9개</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="13">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="13">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_13.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_13.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 12월 24일~2월 24일 성남·광주 꼭 챙길 일정 9개"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_13.png" download="성남쏙쏙-13-꼭챙길일정-9개.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">62줄 · 820자</span></summary>
+            <pre class="bodytext">성남·분당·광주에서 놓치기 쉬운 일정을 날짜순으로 모았어요.
+2026년 12월 24일부터 2027년 2월 24일까지예요.
+
+────────────
+
+■ 12월
+
+· 12월 24일 : 남한산성입구역 한신더휴 아르크엘 2순위 접수
+
+· 12월 31일 : LH 전세임대 4종 18시 마감
+
+· 12월 31일 : 남한산성입구역 한신더휴 아르크엘 당첨 발표
+
+────────────
+
+■ 1월
+
+· 1월 6~9일 : 한신더휴 아르크엘 서류 접수
+
+· 1월 7일 : 성남금토 A-4 신혼희망타운 행복주택 당첨 발표
+
+· 1월 12~14일 : 한신더휴 아르크엘 정당 계약
+
+· 1월 중순 : LH 3개월 공실 임대 첫 입주자 공고
+
+· 1월 19~21일 : 성남금토 A-4 행복주택 계약
+
+· 1월 26일 : 경기남부 집주인 임대주택 예비입주자 발표
+
+────────────
+
+■ 2월
+
+· 2월 22~26일 : 분당 재건축 3차 초안(자문 신청) 접수
+
+· 2월 24일 : 경기행복주택 적격자 안내 마지막 날
+
+────────────
+
+■ 2027년 상반기
+
+· 성남시 취업청년 전월세·이사비 2027년 상반기 공고 예정
+
+· 광주시 신혼부부 전월세 대출이자 2027년 일정은 공고 전
+
+────────────
+
+■ 챙길 것
+
+· 서류는 공고일 이후 발급분이어야 해요.
+
+· 당첨 발표일과 계약 기간이 겹치지 않는지 확인하세요.
+
+· 일정은 기관 사정으로 바뀔 수 있어 원문 공고를 봐 주세요.
+
+────────────
+
+날짜를 달력에 미리 적어 두면 놓치지 않아요.
+
+🙋 내 조건 물어봐요
+지금 준비 중인 공고가 있으신가요?
+댓글로 남겨 주시면 남은 일정을 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-14" data-n="14">
+        <div class="card-head">
+          <span class="num">14</span>
+          <span class="badge">💬 후기·자유수다</span>
+          <label class="check"><input type="checkbox" data-check="14" aria-label="14번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 성남·분당·광주 어디서 살까요? 보기 1~5번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="14">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="14">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_14.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_14.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 성남·분당·광주 어디서 살까요? 보기 1~5번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_14.png" download="성남쏙쏙-14-투표-어디서살까요.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">53줄 · 752자</span></summary>
+            <pre class="bodytext">성남과 광주 곳곳에 새 공공임대와 분양이 쏟아지고 있어요.
+지금 사정에 맞는 동네를 골라 보세요.
+12월 29일까지 댓글로 번호를 받아 결과를 안내할게요.
+
+────────────
+
+■ 보기
+
+· 1번 : 분당 정자·수내·서현
+  백현마을 국민임대 3,696세대 · 더샵 분당센트로 647세대
+
+· 2번 : 수정구 판교·위례·금토
+  금토 A-4 1,150세대 · 위례35단지 국민임대 2,018세대
+
+· 3번 : 중원구 금광·단대·신흥
+  한신더휴 아르크엘 140세대 · 해링턴 스퀘어 1,972세대
+
+· 4번 : 광주 경기광주역·역세권
+  경기광주역 행복주택 500세대 · 경기광주역세권2 4,500호
+
+· 5번 : 광주 초월·곤지암·태전
+  직동지구 2,545세대 · 궁평공원 1,080세대 · 신현3지구 952세대
+
+────────────
+
+■ 투표 방법
+
+· 댓글에 번호와 한 줄 이유를 남겨 주세요.
+
+· 예시 : 4번, 경강선으로 판교까지 15분이라서요.
+
+· 12월 29일까지 받은 댓글을 모아 결과를 알려드려요.
+
+· 정답은 없어요. 지금 사정이 가장 중요해요.
+
+────────────
+
+■ 고를 때 보면 좋은 것
+
+· 통근 시간과 환승 횟수
+
+· 아이 학교와 어린이집
+
+· 보증금 대비 월세 부담
+
+· 1번과 2번은 판교 출근, 4번과 5번은 새 단지가 많아요.
+
+────────────
+
+🙋 내 조건 물어봐요
+어느 동네에서 살고 싶으신가요?
+댓글로 번호와 통근지, 가구 형태를 남겨 주시면
+동네별 장단점을 정리해 드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-15" data-n="15">
+        <div class="card-head">
+          <span class="num">15</span>
+          <span class="badge">💬 후기·자유수다</span>
+          <label class="check"><input type="checkbox" data-check="15" aria-label="15번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 성남·광주 전세살이 가장 힘든 점은? 보기 1~5번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="15">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="15">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/seongnam/card_15.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/seongnam/card_15.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 성남·광주 전세살이 가장 힘든 점은? 보기 1~5번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/seongnam/card_15.png" download="성남쏙쏙-15-투표-전세살이-힘든점.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">59줄 · 778자</span></summary>
+            <pre class="bodytext">성남·분당·광주는 전세금이 높아서 시작부터 부담이 커요.
+지금 살고 있거나 준비 중인 분들은 어느 점이 가장 힘든가요?
+12월 29일까지 댓글로 번호를 받아요.
+
+────────────
+
+■ 보기
+
+· 1번 : 보증금 마련
+
+· 2번 : 매달 나가는 월세
+
+· 3번 : 2년마다 오르는 갱신 협상
+
+· 4번 : 오래된 집의 수리와 관리비
+
+· 5번 : 이사 비용과 중개비
+
+────────────
+
+■ 숫자로 보는 성남·광주 전셋값
+
+· 성남시 취업청년 전월세 지원은 환산보증금 3억 원
+  85㎡ 이하 주택이 대상이에요.
+
+· 광주시 청년월세 지원은 보증금 5,000만 원 이하
+  월세 70만 원 이하 주택이 대상이에요.
+
+· LH 전세임대는 한도의 250%까지 지원해 줘요.
+
+· 전세보증금반환보증 보증료는 최대 40만 원 돌려받아요.
+
+────────────
+
+■ 투표 방법
+
+· 댓글에 번호와 한 줄 사연을 남겨 주세요.
+
+· 예시 : 3번, 올해 보증금이 2,000만 원 올랐어요.
+
+· 12월 29일까지 모아 결과를 알려드려요.
+
+────────────
+
+■ 조금이나마 덜어 주는 제도
+
+· 1번은 LH 전세임대와 전세자금 대출을 함께 비교해 보세요.
+
+· 2번은 월세와 보증금을 바꾸는 전환 제도를 확인해 보세요.
+
+· 5번은 전세보증금반환보증 보증료 지원을 챙기세요.
+
+────────────
+
+당연히 다 힘들지만, 가장 급한 것부터 하나씩 풀어 봐요.
+
+🙋 내 조건 물어봐요
+지금 사는 동네와 전세금이 얼마인가요?
+댓글로 남겨 주시면 지금 쓸 수 있는 제도를 찾아드릴게요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🔕 12/24 마감으로 뺀 글 1편 (참고용 · 올리지 않아요)</summary>
+      <p><b>[긴급공고] 성남 금광동 한신더휴 아르크엘 140세대 12월 24일 마감</b> — 2순위 접수가 2026-12-24에 끝나서 이 페이지에서는 맨 아래로 뺐어요. 이미 지난 일정 정리(post_13)에 한신더휴 일정은 남아 있습니다.</p>
+    </details>
+    <footer>
+      2026-12-25(금) · 성남·분당·광주 LH·청약·임대 쏙쏙 · 첫 글 15편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "seongnam", "cafe": "성남·분당·광주 LH·청약·임대 쏙쏙", "date": "2026-12-25", "items": [{"n": 1, "board": "📢 공지사항", "title": "[성남·분당·광주] 우리 동네 LH·GH 임대단지, 동네만 남기면 찾아드려요", "body": "안녕하세요, 「성남·분당·광주 LH·청약·임대 쏙쏙」에 오신 걸 환영해요!\n\n성남·분당·광주의 LH·GH 전세임대와 청약 소식을 함께 나누는 곳이에요.\n새로 문을 연 카페인 만큼 꼭 읽어 주시면 좋은 규칙을 정리했어요.\n\n────────────\n\n■ 이곳에서 나누는 이야기\n\n· 📢 공지사항 : 카페 소식과 꼭 지켜 주실 규칙\n\n· 👋 가입인사 : 사는 동네와 찾는 임대 유형 한 줄 인사\n\n· ✅ 매일 출석체크 : \"출석\"과 오늘의 한 줄\n\n· 🏙️ 청약·공공분양 : 성남·분당·광주 분양 일정과 자격\n\n· 🏠 청년·신혼 매입임대 : LH·GH 매입임대 공고와 단지\n\n· 🏢 행복주택·영구임대 : 경기행복주택, 성남금토, 판교2밸리\n\n· 🔑 전세임대·주거비 : 전세임대 4종, 월세·보증금 지원\n\n· 🙋 내 조건 물어봐요 : 동네와 조건을 남기면 맞춤 안내\n\n· 🎁 생활할인·핫딜 : 마트·통신·교통·생활비 절약 정보\n\n· 💬 후기·자유수다 : 신청 후기, 발표 결과, 동네 이야기\n\n────────────\n\n■ 우리 동네 LH·GH 임대단지, 동네만 남기면 바로 찾아드려요\n\n· 사는 동네와 가구 형태, 찾는 유형을 댓글로 남겨 주세요.\n\n· 청년·신혼·신생아·다자녀·고령자 중 해당하는 유형을 적어 주세요.\n\n· 신청 전이라면 궁금한 공고 이름과 마감일을 함께 적어 주세요.\n\n· 운영진이 맞는 단지와 다음 공고를 댓글로 차근차근 안내해 드려요.\n\n────────────\n\n■ 꼭 지켜 주세요 (어기면 경고 없이 삭제·강퇴)\n\n· 외부 링크·오픈채팅방 금지 : 오픈채팅방 초대, 타 카페 주소,\n  외부 사이트 주소를 글·댓글에 남기지 않아요.\n\n· 전화번호·개인정보 금지 : 실명, 전화번호, 주소, 주민등록번호를\n  올리거나 남에게 묻지 않아요.\n\n· 허위·과장 정보 금지 : 확인되지 않은 소문, \"무조건 당첨\" 같은\n  말은 올리지 않아요.\n\n· 상업 글 금지 : 대행 업체, 분양 대행, 투자 권유, 자료 거래 글은\n  삭제해요.\n\n· 비방·욕설 금지 : 서로 존중하는 말투로 써 주세요. 의견이 갈리는\n  정치·종교 글은 올리지 않아요.\n\n· 중복 글 금지 : 같은 공고를 여러 번 올리거나 다른 글의 내용을\n  그대로 옮기지 않아요.\n\n· 개인 사정 글 금지 : 주소·계약 조건처럼 개인을 특정할 수 있는\n  이야기는 🙋 내 조건 물어봐요 게시판에 동네만 적어 주세요.\n\n────────────\n\n■ 정보 글은 이렇게 써 주세요\n\n· 제목에 동네와 날짜·숫자를 넣어 주세요.\n\n· 본문 첫 줄에 공고 이름과 마감일을 적어 주세요.\n\n· 자격·금액·일정·신청 방법·준비물 순서로 쓰면 읽기 쉬워요.\n\n· 출처는 기관 이름만 적고 외부 링크는 붙이지 않아요.\n\n· 확인되지 않은 내용은 \"공고 전\"이라고 꼭 적어 주세요.\n\n────────────\n\n■ 가입하면 이렇게 시작해요\n\n· 가입인사 게시판에 동네와 찾는 유형을 한 줄로 남겨 주세요.\n\n· 매일 출석체크에 \"출석\"과 오늘의 한 줄을 남겨 주세요.\n\n· 🙋 내 조건 물어봐요에 조건을 남기면 운영진이 댓글로 찾아 드려요.\n\n────────────\n\n성남·분당·광주의 LH·GH 소식은 매일 정리해 올려요.\n궁금한 공고가 있으면 언제든 댓글로 남겨 주세요.\n\n🙋 내 조건 물어봐요\n사는 동네와 가구 형태, 찾는 임대 유형이 어떻게 되시나요?\n댓글로 남겨 주시면 맞는 단지와 다음 공고를 찾아 드려요.", "img": null, "imgName": null}, {"n": 2, "board": "🔑 전세임대·주거비", "title": "[긴급공고] LH 전세임대 4종 12월 31일 18시 마감 · 성남·광주", "body": "성남·분당·광주 무주택 가구가 지금 신청할 수 있는\nLH 전세임대 4종이 함께 12월 31일 18시에 마감돼요.\n청년·신혼·다자녀 중 내 상황에 맞는 유형을 골라야 해요.\n\n전세임대는 내가 찾은 전셋집을 LH가 집주인과 계약하고\n나에게 저렴하게 다시 빌려주는 제도예요.\n\n────────────\n\n■ 4개 유형과 공급 호수\n\n· 청년 1순위 : 7,000호 · 만 19~39세 미혼 무주택 청년\n\n· 신혼·신생아Ⅰ : 5,700호 · 혼인 7년 이내·신생아 가구\n\n· 신혼·신생아Ⅱ : 1,170호 · 소득 기준이 더 넓은 유형\n\n· 다자녀 : 2,250호 · 미성년 자녀 2명 이상 무주택 가구\n\n· 네 유형 모두 12월 31일 18시에 접수가 끝나요.\n\n────────────\n\n■ 청년은 1순위 공고예요\n\n· 이번 청년 전세임대는 1순위만 접수해요.\n\n· 생계·주거·의료급여 수급 가구, 지원대상 한부모가족,\n  차상위계층 가구의 청년이 대상이에요.\n\n· 2순위와 3순위 공고는 아직 나오지 않았어요.\n\n────────────\n\n■ 수도권 지원 한도와 내 보증금\n\n· 청년 : 1인 1억 2,000만 원 · 2인 셰어 1억 5,000만 원\n  3인 셰어는 2억 원이에요.\n\n· 신혼·신생아Ⅰ 1억 4,500만 원 · Ⅱ 2억 4,000만 원\n\n· 다자녀 : 1억 5,500만 원\n  미성년 자녀가 2명을 넘으면 1명당 2,000만 원 추가\n\n· 내는 보증금 : 청년 100만 원(2·3순위 200만 원)\n  Ⅰ 5% · Ⅱ 20% · 다자녀 2%예요.\n\n────────────\n\n■ 총액은 한도의 250%까지\n\n· 한도를 넘는 전세금을 내가 부담하면 총액 250% 이내에서 지원돼요.\n\n· 청년 1인 3억 원 · 신혼Ⅰ 3억 6,250만 원 · Ⅱ 6억 원\n\n· 다자녀 3억 8,750만 원 · 5인 이상 가구는 예외예요.\n\n· 전용 85㎡ 이하 · 부채비율 90% 이하 주택만 지원돼요.\n\n────────────\n\n■ 소득·자산과 거주 기간\n\n· 소득 : 신혼Ⅰ 70%(맞벌이 90%) · Ⅱ 130%(맞벌이 200%)\n\n· 총자산 : 신혼Ⅰ 3억 4,500만 원 · Ⅱ 3억 6,200만 원\n\n· 자동차 : 모두 4,542만 원 이하\n\n· 거주 : 청년 최장 10년(혼인 시 20년) · 다자녀 20년\n  신혼Ⅰ 20년 · 신혼Ⅱ 10년(유자녀 14년)\n\n· 서류 : 신청일 기준 2주 이내 발급분\n\n────────────\n\n■ 신청 방법\n\n· LH청약플러스 인터넷과 모바일 앱에서만 접수해요.\n\n· 순위별·지역별로 겹쳐 신청하면 모두 무효예요.\n\n· 신청이 호수를 넘으면 조기에 마감될 수 있어요.\n\n· 서류 준비부터 자격 검증까지 약 10주가 걸려요.\n\n────────────\n\n지금 사는 동네와 가족 형태, 찾는 전세금을 적어 두고\n유형별 조건을 나란히 비교해 보세요.\n\n🙋 내 조건 물어봐요\n사는 동네와 가족 형태, 찾는 전세금이 어떻게 되시나요?\n댓글로 남겨 주시면 유리한 유형을 함께 따져 볼게요.", "img": "assets/seongnam/card_02.png", "imgName": "성남쏙쏙-02-LH전세임대-4종-12월31일마감.png"}, {"n": 3, "board": "🏢 행복주택·영구임대", "title": "[긴급공고] 3개월 공실 LH 임대 소득·자산 면제 · 성남·광주 1월 중순", "body": "국토교통부가 12월 22일 '주거 안심' 대책을 내놓았어요.\n3개월 넘게 비어 있는 LH 공적임대는\n입주자를 뽑을 때 소득·자산 기준을 한시적으로 없애요.\n\n첫 입주자 공고는 2027년 1월 중순에 나올 예정이에요.\n\n────────────\n\n■ 무엇이 바뀌나요\n\n· 3개월 이상 공실인 LH 공적임대는 소득·자산 기준 면제\n\n· 1년 동안 시행한 뒤 연장 여부를 결정해요.\n\n· 청년형 등 공실이 많은 유형은 일반 무주택자도 입주 가능\n\n· 건설임대는 입주 2년 6개월 전부터 미리 공고해요.\n\n· 신축매입임대는 골조공사 착공 직후부터 공고해요.\n\n────────────\n\n■ 규모가 얼마나 되나요\n\n· 2026년 9월 기준 수도권 LH 임대 공실 2만 1,381호\n\n· 서울 약 1,300호 · 경기 약 1만 8,000호 · 인천 약 2,000호\n\n· 경기도에 공실이 가장 많아요.\n\n· 2027년 수도권 공적임대 4만 4,000호를 조기 공고해요.\n\n· 건설임대 2만 1,000호 · 매입임대 최대 2만 3,000호\n\n· 주택도시보증공사 든든전세도 5,400호 조기 공급\n\n────────────\n\n■ 성남·광주에서 볼 점\n\n· 성남·광주에는 LH 행복주택과 국민임대가 여럿 있어요.\n\n· 그동안 소득·자산 기준에 걸렸다면 이번 기회에 확인해 보세요.\n\n· 유형별 입주 제한이 풀리면 일반 가구도 신청할 수 있어요.\n\n· 정확한 대상 단지와 자격은 1월 중순 공고문에서 확인해요.\n\n────────────\n\n■ 준비할 것\n\n· 무주택 여부와 세대원 소득·재산을 미리 확인하세요.\n\n· 가족관계증명서와 주민등록등본 발급 수단을 준비해 두세요.\n\n· LH청약플러스 회원가입과 인증서도 미리 확인해 주세요.\n\n· 공고가 나오면 단지마다 조건이 다르니 원문을 보세요.\n\n────────────\n\n소득이 조금 넘어 포기했던 분이라면\n내년 1월 첫 공고를 눈여겨보세요.\n\n🙋 내 조건 물어봐요\n지금 사는 동네와 가족 형태가 어떻게 되시나요?\n댓글로 남겨 주시면 신청 가능한 유형을 함께 찾아드릴게요.", "img": "assets/seongnam/card_03.png", "imgName": "성남쏙쏙-03-3개월공실-LH임대.png"}, {"n": 4, "board": "🏙️ 청약·공공분양", "title": "[저장용] 분당 재건축 3차 1만5,420가구 확정 · 2월 22~26일 초안 접수", "body": "분당 재건축 3차 특별정비구역 지정 가능 물량이\n1만 5,420가구로 확정됐어요.\n12월 21일 국토교통부와 성남시가 함께 결정했어요.\n\n당초 9,286가구에서 6,134가구 늘어난 규모예요.\n\n────────────\n\n■ 숫자로 보기\n\n· 2027년 1기 신도시 지정 가능 물량 : 9만 9,017가구\n\n· 분당 : 9,286가구에서 1만 5,420가구로 늘었어요.\n\n· 증가폭 6,134가구 · 66.1% 늘어난 셈이에요.\n\n· 예비 특별정비구역 1만 5,000가구까지 더하면\n  총 3만 420가구를 선정할 계획이에요.\n\n· 예비 구역은 2028~2030년 물량으로 매년 5,000가구 안팎이에요.\n\n────────────\n\n■ 2027년 일정\n\n· 2월 22~26일 초안(자문 신청) 접수\n\n· 4월 15~16일 평가 제안서 접수 · 5월 21일 평가 결과 발표\n\n· 6월 1~7월 30일 본안 제안서 접수\n\n· 9월부터 본안 접수 순으로 특별정비구역 지정 고시\n\n· 초안은 토지등소유자 누구나, 평가·본안은 주민대표단이나\n  예비 사업시행자가 내야 해요.\n\n────────────\n\n■ 동의서 규칙\n\n· 선도지구나 2차에 신청했다가 탈락한 구역은\n  초안·평가 제안 때 50% 동의서가 필요 없어요.\n\n· 대신 3차에 선정되면 본안 제안 때 동의서를 내요.\n\n· 처음 신청하는 구역은 평가 제안 때 동의서를 붙여야 해요.\n\n· 소규모 구역과 단독주택·빌라 결합 구역은\n  공공기여금을 최대 30%까지 낮춰 줘요.\n\n────────────\n\n■ 이미 진행 중인 곳\n\n· 선도지구 4곳 1만 2,055가구 : 시범단지2 · 샛별마을 ·\n  목련마을 · 양지마을 → 특별정비구역 지정 완료\n\n· 2차 5개 구역 1만 3,429가구 : 이매촌1 · 시범단지1 ·\n  파크타운 · 푸른마을 · 한솔마을2 → 12월 14일 심의 통과\n\n· 시범단지1은 2029년 상반기 이주 · 2034년 입주 목표\n\n────────────\n\n분당 2027년 물량은 올해 신청한 5만 2,608가구의 30%가 안 돼요.\n관심 있는 구역은 2월 초안 접수 전에 주민 동의를 모아 두세요.\n\n🙋 내 조건 물어봐요\n분당 어느 구역에 관심이 있으신가요?\n댓글로 단지 이름을 남겨 주시면 일정을 정리해 드릴게요.", "img": "assets/seongnam/card_04.png", "imgName": "성남쏙쏙-04-분당재건축-3차.png"}, {"n": 5, "board": "🏢 행복주택·영구임대", "title": "[예비입주자] 성남·광주 경기행복주택 214호 · 적격자 안내 2월 24일", "body": "2026년 하반기 경기행복주택 예비입주자 추가 공고에서\n성남과 광주에 모두 214호가 나왔어요.\n지금은 예비입주자로 뽑힌 분들이 자격 조사를 기다리는 단계예요.\n\n────────────\n\n■ 성남·광주 공급 내역\n\n· 성남판교 : 141호 · 분당구 판교로319번길 14 · 300세대 단지\n\n· 판교2밸리 : 3호 · 수정구 금토로 44 · 고령자만 신청\n\n· 경기광주역 : 70호 · 광주시 광주역8로 14 · 500세대 단지\n\n────────────\n\n■ 보증금과 월 임대료\n\n· 성남판교 16A 60호 : 4,644만 원 · 월 18만 원부터\n\n· 성남판교 16A 60호 : 4,918만 원 · 월 19만 원\n\n· 성남판교 26A2B 7호 : 7,281만 원 · 월 28만 원\n\n· 성남판교 26A2B 7호 : 7,710만 원 · 월 29만 원\n\n· 성남판교 26A1 7호 : 8,138만 원 · 월 31만 원\n\n· 판교2밸리 26형 3호 : 8,056만 원 · 월 30만 원\n\n· 경기광주역 36A1 20호 : 5,744만 원 · 월 22만 원\n\n· 경기광주역 36A1 20호 : 6,082만 원 · 월 24만 원\n\n· 경기광주역 44A 30호 : 8,022만 원 · 월 31만 원\n\n────────────\n\n■ 일정\n\n· 공고 10월 16일 · 접수 10월 26~28일\n\n· 예비입주자 발표 11월 4일 17시 이후\n\n· 서류 제출 11월 5~13일\n\n· 입주자격 조사 약 3개월 · 적격자 안내 2027년 2월 24일까지\n\n· 계약은 공실이 생기면 순번대로 이뤄져요.\n\n· 실제 입주까지 1년 이상 걸릴 수 있어요.\n\n────────────\n\n■ 신청 자격\n\n· 청년 : 만 19~39세 미혼 무주택 · 소득에 따라 임대료가 달라요.\n\n· 신혼·한부모 : 혼인 7년 이내 또는 만 6세 이하 자녀\n\n· 고령자 : 만 65세 이상 · 판교2밸리 3호가 해당돼요.\n\n· 1세대 1주택만 신청할 수 있고 중복 신청은 무효예요.\n\n· 이번 공고로 예비입주자가 되면 다른 행복주택 지위는 끝나요.\n\n────────────\n\n■ 다음 공고를 기다린다면\n\n· 보증금을 올리면 월세를 낮출 수 있어요.\n  전환 이율은 연 7%와 3.5%예요.\n\n· 내년 상반기 경기행복주택 공고는 GH청약센터에 올라와요.\n\n· 성남시 홈페이지 행복주택 공고도 함께 확인해 보세요.\n\n────────────\n\n예비입주자로 뽑혔다면 서류 제출 기간을 놓치지 마세요.\n미제출 시 선정이 취소돼요.\n\n🙋 내 조건 물어봐요\n성남·광주 어느 동네에서 살고 계신가요?\n댓글로 동네와 가구 형태를 남겨 주시면 맞는 단지를 찾아드릴게요.", "img": "assets/seongnam/card_05.png", "imgName": "성남쏙쏙-05-경기행복주택-예비214호.png"}, {"n": 6, "board": "🏢 행복주택·영구임대", "title": "[저장용] 성남금토 A-4 신혼희망타운 행복주택 187호 · 1월 7일 발표", "body": "성남 수정구 금토동 성남금토 공공주택지구 A-4블록에\n신혼희망타운 행복주택 384세대가 들어와요.\n이번 공고에서는 187호를 뽑았고, 1월 7일에 당첨자를 발표해요.\n\n────────────\n\n■ 단지 개요\n\n· 위치 : 성남시 수정구 금토동 417-4 · 지역난방\n\n· 규모 : 384세대 중 이번 공고 187호\n\n· 면적 : 전용 55.83~55.99㎡ · 55A~55F 9개 타입\n\n· 입주 예정 : 2027년 11월\n\n· 접수 8월 24~26일 · 서류 9월 8~14일\n\n────────────\n\n■ 타입별 공급 호수\n\n· 55A 24호 · 55AS 3호 · 55B 49호 · 55BS 10호\n\n· 55C 42호 · 55CS 2호 · 55D 23호\n\n· 55E 24호 · 55F 10호\n\n────────────\n\n■ 임대 조건\n\n· 55A·55AS·55F : 보증금 1억 9,240만 원\n  월 78만 5,630원\n\n· 55B·55BS·55C·55CS·55D·55E : 보증금 1억 9,280만 원\n  월 78만 7,260원\n\n· 보증금을 올리면 월세를 낮출 수 있어요(100만 원 단위).\n\n· 최대 증액 시 보증금 2억 8,640만 원 · 월 31만 5,630원\n\n· 최대 감액 시 보증금 3,040만 원 · 월 125만 8,130원\n\n· 계약금은 보증금의 5% 수준이에요.\n\n────────────\n\n■ 거주 기간과 자격\n\n· 신혼부부·예비신혼부부·한부모가족이 대상이에요.\n\n· 자녀가 없으면 최장 10년 · 자녀가 있으면 최장 14년\n\n· 소득이 기준을 넘으면 임대료가 최대 140%까지 올라요.\n\n· 임대료는 매년 4월 1일 기준으로 갱신돼요.\n\n· 판교 제2테크노밸리와 가깝지만 지하철역은 멀어요.\n\n────────────\n\n■ 남은 일정\n\n· 당첨자 발표 2027년 1월 7일\n\n· 계약 2027년 1월 19~21일\n\n· 입주 2027년 11월 예정\n\n────────────\n\n성남금토 A-4는 신혼희망타운 공공분양 766세대와 함께\n1,150세대 대단지로 조성돼요.\n\n🙋 내 조건 물어봐요\n혼인 기간과 자녀 나이가 어떻게 되시나요?\n댓글로 남겨 주시면 신청 자격을 함께 확인해 드릴게요.", "img": "assets/seongnam/card_06.png", "imgName": "성남쏙쏙-06-성남금토-A4-신혼희망타운.png"}, {"n": 7, "board": "🏢 행복주택·영구임대", "title": "[저장용] 성남·광주 공공임대 단지 30곳 · 행복주택·국민임대 임대료", "body": "성남과 광주에 있는 LH·GH 공공임대 단지 30곳을 모았어요.\n2026년 12월 4일 기준 마이홈에 올라온 기본 임대조건이에요.\n실제 금액은 공고와 계약 시점에 따라 달라질 수 있어요.\n\n────────────\n\n■ 성남 행복주택 13곳\n\n· 분당 2곳 : 성남판교 · 판교해링턴플레이스\n\n· 수정 9곳 : 단대동 · 성남고등 A-1 · 성남단대 · 판교2밸리 ·\n  판교제2테크노밸리 A1 · 성남복정1 A2·A3 · 성남위례 A2-15BL ·\n  위례자이 더 시티\n\n· 중원 2곳 : 성남산단3단지 · 성남하대원\n\n· 가장 저렴 : 단대동 행복주택 60세대 · 월 9만~27만 원\n\n· 가장 큰 곳 : 성남고등 A-1 1,040세대 · 월 18만~38만 원\n\n· 신혼희망타운형 : 복정1 A2·A3 · 위례자이 더 시티 47~56㎡\n\n────────────\n\n■ 성남 국민임대 16곳\n\n· 분당 5곳 : 백현마을 3·4 · 봇들마을 5·6 · 성남판교대장 A-9\n\n· 수정 4곳 : 고등마을 · 성남단대 2단지 · 위례35단지 ·\n  위례A2-1BL\n\n· 중원 7곳 : 섬마을휴먼시아 1·2·4·8·9 · 성남여수1 ·\n  성남중동3 2단지\n\n· 가장 큰 곳 : 위례A2-1BL 2,334세대 · 월 16만~30만 원\n\n· 백현마을 3단지 : 40~52㎡ · 보증금 3,249만~5,481만 ·\n  월 22만~37만 원\n\n· 봇들마을 5단지 : 40~52㎡ · 보증금 2,860만~5,584만 원\n\n────────────\n\n■ 광주 행복주택 1곳\n\n· 경기광주역 : 500세대 · 전용 22~45㎡\n\n· 주소 : 광주시 광주역8로 14 · 경강선 경기광주역\n\n· 보증금 3,551만~6,880만 원 · 월 13만~23만 원\n\n────────────\n\n■ 어디서 확인하나요\n\n· 마이홈포털과 LH청약플러스 · GH청약센터에서 단지 정보를 봐요.\n\n· 공고가 나오면 정해진 접수 기간에 신청해야 해요.\n\n· 위 금액은 기본 임대조건이라 공고마다 달라요.\n\n────────────\n\n관심 단지가 있으면 공고 알림을 걸어 두고 기다려 보세요.\n\n🙋 내 조건 물어봐요\n성남·광주 어느 동네 단지가 궁금하신가요?\n댓글로 남겨 주시면 임대조건과 다음 공고를 정리해 드릴게요.", "img": "assets/seongnam/card_07.png", "imgName": "성남쏙쏙-07-공공임대단지-30곳.png"}, {"n": 8, "board": "🏢 행복주택·영구임대", "title": "[체크리스트] 성남·광주 행복주택·국민임대 소득·자산 기준 6가지", "body": "행복주택과 국민임대는 무주택 여부와 소득, 자산, 자동차\n기준을 모두 통과해야 신청할 수 있어요.\n2026년 기준 숫자로 하나씩 정리했어요.\n\n────────────\n\n■ 1. 세대원 전원 무주택\n\n· 신청자와 배우자, 같은 세대에 등재된 직계존비속이\n  주택과 분양권을 갖고 있으면 안 돼요.\n\n· 공고일부터 계약 종료 때까지 무주택을 유지해야 해요.\n\n────────────\n\n■ 2. 소득 기준 (2026년 도시근로자 월평균소득)\n\n· 행복주택 청년 : 1인 457만 6,036원 이하\n  2인 645만 2,897원 · 3인 816만 8,429원 이하\n\n· 국민임대 70% : 1인 343만 2,027원 · 3인 571만 7,900원\n  4인 616만 1,541원 · 5인 652만 8,890원 이하\n\n· 국민임대 60㎡ 초과는 100%까지 : 1인 457만 6,036원\n\n· 1인 가구 20%p · 2인 가구 10%p 가산된 금액이에요.\n\n────────────\n\n■ 3. 자산 기준\n\n· 행복주택 청년 : 총자산 2억 5,100만 원 이하\n\n· 행복주택 신혼·고령자 : 총자산 3억 4,500만 원 이하\n\n· 국민임대 : 총자산 3억 4,500만 원 이하\n\n· 영구임대 : 총자산 2억 4,100만 원 이하\n\n· 총자산은 부동산·금융·자동차를 더하고 부채를 뺀 금액이에요.\n\n────────────\n\n■ 4. 자동차 기준\n\n· 행복주택·국민임대 : 4,542만 원 이하\n\n· 영구임대 : 3,708만 원 이하\n\n· 비영업용 승용차 기준이고 1대 가액으로 봐요.\n\n────────────\n\n■ 5. 자녀가 있으면 기준이 올라가요\n\n· 2023년 3월 28일 이후 출생 자녀가 1명이면 10%p\n\n· 2명 이상이면 20%p 소득·자산 기준이 가산돼요.\n\n────────────\n\n■ 6. 놓치기 쉬운 것\n\n· 전세보증금은 자산에 더하고 전세대출은 부채로 빼요.\n\n· 보통예금은 최근 3개월 평균잔액으로 계산해요.\n\n· 같은 유형에 예비입주자로 뽑히면 다른 행복주택 지위는 끝나요.\n\n· 실제 기준은 단지 공고문에 적힌 숫자가 우선이에요.\n\n────────────\n\n내 조건이 기준에 맞는지 미리 계산해 보세요.\n\n🙋 내 조건 물어봐요\n가구원 수와 월소득이 어떻게 되시나요?\n댓글로 남겨 주시면 기준과 비교해 드릴게요.", "img": "assets/seongnam/card_08.png", "imgName": "성남쏙쏙-08-소득자산기준-6가지.png"}, {"n": 9, "board": "🔑 전세임대·주거비", "title": "[저장용] 성남 청년 월세·이사비 20만 원 · 전세 보증료 40만 원", "body": "성남시가 취업 청년의 주거비를 돕는 두 가지 사업을 해요.\n2026년 기준 내용이고, 내년 상반기 공고 일정도 함께 정리했어요.\n\n────────────\n\n■ 1. 취업청년 전월세·이사비 지원\n\n· 대상 : 부모와 따로 사는 19~39세 무주택 취·창업 청년\n\n· 거주 : 공고일 1개월 전부터 성남시에 거주\n\n· 소득 : 1인 연 1,846만~4,000만 원\n  부부는 연 3,023만~7,000만 원\n\n· 주택 : 전용 85㎡ 이하 · 환산보증금 3억 원 이하\n\n· 계약 : 본인이 세대주이자 임차인이어야 해요.\n\n· 지원 : 전세대출 이자 또는 월세 중 하나를 월 20만 원\n  최대 12개월(생애 1회)\n\n· 따로 부동산 중개비·이사비 최대 40만 원을 줘요.\n\n────────────\n\n■ 2026년 규모와 일정\n\n· 2026년 1,050명 · 사업비 24억 원\n\n· 상반기 접수 3월 · 하반기 접수 10월 7~16일\n\n· 2027년 상반기 공고는 아직 나오지 않았어요.\n\n· 신청은 성남 청년 정보 플랫폼에서 온라인으로만 받아요.\n\n· 공공임대 거주자와 주거급여 수급자는 제외돼요.\n\n────────────\n\n■ 2. 전세보증금반환보증 보증료 지원\n\n· 대상 : 전세보증금 3억 원 이하 무주택 임차인\n\n· 소득 : 청년 19~39세 연 5,000만 원 이하\n  청년 외 6,000만 원 · 신혼부부 7,500만 원 이하\n\n· 지원 : 납부한 보증료를 최대 40만 원까지 돌려줘요.\n\n· 청년과 신혼부부는 전액, 그 외는 90%까지 지원돼요.\n\n· 신청 : 정부24 온라인 또는 동 행정복지센터 방문\n\n· 연중 신청하지만 예산이 떨어지면 조기 마감돼요.\n\n────────────\n\n■ 확인 순서\n\n· 먼저 내 나이와 소득이 기준 안에 드는지 확인하세요.\n\n· 전월세 지원과 보증료 지원은 함께 받을 수 있어요.\n\n· 다만 전월세 지원은 공공임대 거주자와\n  국토교통부 청년월세 수혜자는 받을 수 없어요.\n\n────────────\n\n2027년 상반기 공고가 예정돼 있어요.\n공고가 나오면 서류부터 미리 준비해 두세요.\n\n🙋 내 조건 물어봐요\n나이와 소득, 월세 또는 전세 보증금이 어떻게 되시나요?\n댓글로 남겨 주시면 받을 수 있는 지원을 함께 따져 볼게요.", "img": "assets/seongnam/card_09.png", "imgName": "성남쏙쏙-09-청년월세-이사비.png"}, {"n": 10, "board": "🔑 전세임대·주거비", "title": "[저장용] 광주시 청년월세 월 20만 원 · 신혼 전월세 이자 지원", "body": "경기 광주시도 청년과 신혼부부를 위한 주거비 지원을 해요.\n2026년에 진행한 두 사업의 기준을 정리했어요.\n2027년 공고는 아직 나오지 않았어요.\n\n────────────\n\n■ 1. 청년월세 지원사업\n\n· 대상 : 만 19~34세 · 부모와 따로 사는 무주택 청년\n\n· 소득 : 청년가구 기준중위소득 60% 이하\n  원가구 기준중위소득 100% 이하\n\n· 재산 : 청년가구 1억 2,200만 원 이하\n  원가구 4억 7,000만 원 이하\n\n· 주택 : 임차보증금 5,000만 원 이하 · 월세 70만 원 이하\n\n· 지원 : 실제 낸 월세를 월 최대 20만 원 · 최대 24개월\n  생애 1회 한정\n\n· 2026년 접수 3월 30일~5월 29일 · 9월 중 선정 발표\n\n· 신청 : 복지로 또는 주소지 동 행정복지센터 · 청약통장 필요\n\n────────────\n\n■ 2. 신혼부부 전월세자금 대출이자 지원\n\n· 대상 : 광주시에 둘 다 주민등록을 둔 무주택 신혼부부\n  혼인신고일 7년 이내\n\n· 주택 : 광주시 소재 전용 85㎡ 이하 임차주택\n\n· 소득 : 부부 합산 기준중위소득 180% 이하\n  2인 755만 9,000원 · 3인 964만 7,000원\n  4인 1,169만 1,000원 이하\n\n· 대출 : 금융권 전월세자금 대출을 받은 경우\n\n· 지원 : 전세보증금 대출잔액의 1.0%\n  월세보증금 대출잔액의 1.5% · 연 1회 최대 100만 원\n\n· 최대 5년까지 지원해요.\n\n· 2026년 접수 2월 23일~3월 6일 · 2027년 일정은 공고 전이에요.\n\n────────────\n\n■ 3. 청년 주거급여 분리지급\n\n· 주거급여를 받는 부모와 따로 사는 만 19~30세 미혼 자녀\n\n· 청년 명의 임대차계약과 전입신고가 있어야 해요.\n\n· 부모 가구의 주소지 읍면동에서 신청해요.\n\n────────────\n\n■ 신청 전 확인\n\n· 두 사업 모두 공공임대 거주자와 수급자는 제외될 수 있어요.\n\n· 신청 서류는 공고일 이후 발급분으로 준비하세요.\n\n· 자세한 일정은 광주시청 홈페이지 공고에서 확인해요.\n\n────────────\n\n올해 놓쳤다면 내년 2~3월 공고를 기다려 보세요.\n\n🙋 내 조건 물어봐요\n나이와 혼인 기간, 사는 동네가 어떻게 되시나요?\n댓글로 남겨 주시면 맞는 사업을 함께 찾아드릴게요.", "img": "assets/seongnam/card_10.png", "imgName": "성남쏙쏙-10-광주시-청년월세.png"}, {"n": 11, "board": "🏙️ 청약·공공분양", "title": "[저장용] 경기광주역세권2 4,500호 · 장지동 48만㎡ 2027년 지구 지정", "body": "경기 광주시 장지동 일원 48만㎡에\n경기광주역세권2 공공주택지구가 들어설 예정이에요.\n2026년 8월 13일 정부가 후보지로 발표한 곳이에요.\n\nLH가 시행을 맡아 4,500호를 공급할 계획이에요.\n\n────────────\n\n■ 사업 개요\n\n· 위치 : 경기 광주시 장지동 일원 · 48만㎡(15만 평)\n\n· 공급 규모 : 4,500호 · 조정될 수 있어요.\n\n· 시행 : 한국토지주택공사(LH) 예정\n\n· 성격 : 판교테크노밸리·용인 반도체클러스터와 잇는\n  청년 특화 주거단지\n\n· 교통 : 경강선 경기광주역 인접 · 수서광주선 2031년 개통 목표\n\n────────────\n\n■ 일정\n\n· 2027년 하반기 지구 지정\n\n· 2029년 하반기 보상 완료\n\n· 2030년 상반기 주택 착공 목표\n\n· 공공분양과 임대 비율, 분양가, 청약 자격은\n  지구계획이 나와야 확정돼요.\n\n────────────\n\n■ 달라진 점\n\n· 광주시는 2018년부터 장지동 45만㎡ 도시개발을 추진했어요.\n\n· 총사업비 7,312억 원 · 환지와 수용을 섞은 방식이었어요.\n\n· 공공택지 후보지가 되면서 LH의 전면 수용 방식으로 바뀌었어요.\n\n· 토지주 비상대책위원회는 감사원에 공익감사를 청구했어요.\n\n· 기존 계획보다 착공이 2년가량 늦춰질 수 있어요.\n\n────────────\n\n■ 함께 보면 좋은 것\n\n· 장지동·양벌동·역동 일원은 5년간 토지거래허가구역이에요.\n\n· 지구계획이 나오면 청약 자격과 평형을 확인할 수 있어요.\n\n· 광주시에는 신현3지구·직동지구·궁평공원 등\n  민간 분양 예정 단지도 함께 있어요.\n\n────────────\n\n지구 지정은 2027년 하반기 예정이에요.\n그 전까지는 지구계획 변경 공고를 보면서 기다리면 돼요.\n\n🙋 내 조건 물어봐요\n광주 어느 동네에 관심이 있으신가요?\n댓글로 남겨 주시면 가까운 단지와 일정을 정리해 드릴게요.", "img": "assets/seongnam/card_11.png", "imgName": "성남쏙쏙-11-경기광주역세권2.png"}, {"n": 12, "board": "🏙️ 청약·공공분양", "title": "[저장용] 2027년 성남 공공분양 복정1 B-2 735호 · 금토 A-4 766호", "body": "2027년 성남에서는 복정1지구 B-2블록 공공분양과\n금토 A-4블록 신혼희망타운이 대표적이에요.\n2026년 12월 기준으로 확인된 일정을 정리했어요.\n\n────────────\n\n■ 2027년 하반기 공공분양 예정\n\n· 성남복정1 B-2블록 : 735호 · 2027년 하반기 공급 계획\n\n· 8월 13일 정부 공급계획안에 처음 올라왔어요.\n\n· 9월 18일 지구계획 변경고시로 민간분양에서\n  공공분양으로 바뀌었어요.\n\n· 면적은 전용 60㎡ 초과~85㎡ 이하로 계획돼 있어요.\n\n· 입주자 공고는 아직 나오지 않았어요.\n\n· 2026년 11월 기준 분양가와 84㎡ 물량은 미정이에요.\n\n────────────\n\n■ 2027년 입주 예정\n\n· 성남금토 A-4블록 신혼희망타운 공공분양 766세대\n  2027년 11월 입주 · 1,150세대 중 766세대 분양\n\n· 성남금토 A-4블록 행복주택 384세대 · 2027년 11월\n\n· 판교테크노밸리 중흥 S클래스 317세대 · 2027년 2월\n\n· 산성역 헤리스톤 3,487세대 · 2027년 12월\n\n· 해링턴 스퀘어 신흥역 1,972세대 · 2027년 12월\n\n────────────\n\n■ 이미 끝난 2026년분\n\n· 성남복정2 A1 신혼희망타운 594세대 : 계약 12월 7~10일\n\n· 분양가 최고 7억 9,831만~8억 1,214만 원 · 입주 2030년 5월\n\n· 성남낙생 A-1 e편한세상 분당 퍼스트빌리지 933세대\n  2029년 2월 입주 예정\n\n────────────\n\n■ 2027년 성남 입주 물량\n\n· 2027년 성남 입주 예정 10,738세대\n\n· 수정구 6,097세대 · 분당구 2,669세대 · 중원구 1,972세대\n\n· 상반기보다 하반기에 입주가 몰려 있어요.\n\n────────────\n\n공공분양은 공고 전이라 계획이 바뀔 수 있어요.\nLH청약플러스 공고를 계속 지켜보세요.\n\n🙋 내 조건 물어봐요\n성남 어느 지구에 관심이 있으신가요?\n댓글로 남겨 주시면 다음 공고 일정을 정리해 드릴게요.", "img": "assets/seongnam/card_12.png", "imgName": "성남쏙쏙-12-2027-공공분양-복정1-금토.png"}, {"n": 13, "board": "🏙️ 청약·공공분양", "title": "[체크리스트] 12월 24일~2월 24일 성남·광주 꼭 챙길 일정 9개", "body": "성남·분당·광주에서 놓치기 쉬운 일정을 날짜순으로 모았어요.\n2026년 12월 24일부터 2027년 2월 24일까지예요.\n\n────────────\n\n■ 12월\n\n· 12월 24일 : 남한산성입구역 한신더휴 아르크엘 2순위 접수\n\n· 12월 31일 : LH 전세임대 4종 18시 마감\n\n· 12월 31일 : 남한산성입구역 한신더휴 아르크엘 당첨 발표\n\n────────────\n\n■ 1월\n\n· 1월 6~9일 : 한신더휴 아르크엘 서류 접수\n\n· 1월 7일 : 성남금토 A-4 신혼희망타운 행복주택 당첨 발표\n\n· 1월 12~14일 : 한신더휴 아르크엘 정당 계약\n\n· 1월 중순 : LH 3개월 공실 임대 첫 입주자 공고\n\n· 1월 19~21일 : 성남금토 A-4 행복주택 계약\n\n· 1월 26일 : 경기남부 집주인 임대주택 예비입주자 발표\n\n────────────\n\n■ 2월\n\n· 2월 22~26일 : 분당 재건축 3차 초안(자문 신청) 접수\n\n· 2월 24일 : 경기행복주택 적격자 안내 마지막 날\n\n────────────\n\n■ 2027년 상반기\n\n· 성남시 취업청년 전월세·이사비 2027년 상반기 공고 예정\n\n· 광주시 신혼부부 전월세 대출이자 2027년 일정은 공고 전\n\n────────────\n\n■ 챙길 것\n\n· 서류는 공고일 이후 발급분이어야 해요.\n\n· 당첨 발표일과 계약 기간이 겹치지 않는지 확인하세요.\n\n· 일정은 기관 사정으로 바뀔 수 있어 원문 공고를 봐 주세요.\n\n────────────\n\n날짜를 달력에 미리 적어 두면 놓치지 않아요.\n\n🙋 내 조건 물어봐요\n지금 준비 중인 공고가 있으신가요?\n댓글로 남겨 주시면 남은 일정을 정리해 드릴게요.", "img": "assets/seongnam/card_13.png", "imgName": "성남쏙쏙-13-꼭챙길일정-9개.png"}, {"n": 14, "board": "💬 후기·자유수다", "title": "[투표] 성남·분당·광주 어디서 살까요? 보기 1~5번", "body": "성남과 광주 곳곳에 새 공공임대와 분양이 쏟아지고 있어요.\n지금 사정에 맞는 동네를 골라 보세요.\n12월 29일까지 댓글로 번호를 받아 결과를 안내할게요.\n\n────────────\n\n■ 보기\n\n· 1번 : 분당 정자·수내·서현\n  백현마을 국민임대 3,696세대 · 더샵 분당센트로 647세대\n\n· 2번 : 수정구 판교·위례·금토\n  금토 A-4 1,150세대 · 위례35단지 국민임대 2,018세대\n\n· 3번 : 중원구 금광·단대·신흥\n  한신더휴 아르크엘 140세대 · 해링턴 스퀘어 1,972세대\n\n· 4번 : 광주 경기광주역·역세권\n  경기광주역 행복주택 500세대 · 경기광주역세권2 4,500호\n\n· 5번 : 광주 초월·곤지암·태전\n  직동지구 2,545세대 · 궁평공원 1,080세대 · 신현3지구 952세대\n\n────────────\n\n■ 투표 방법\n\n· 댓글에 번호와 한 줄 이유를 남겨 주세요.\n\n· 예시 : 4번, 경강선으로 판교까지 15분이라서요.\n\n· 12월 29일까지 받은 댓글을 모아 결과를 알려드려요.\n\n· 정답은 없어요. 지금 사정이 가장 중요해요.\n\n────────────\n\n■ 고를 때 보면 좋은 것\n\n· 통근 시간과 환승 횟수\n\n· 아이 학교와 어린이집\n\n· 보증금 대비 월세 부담\n\n· 1번과 2번은 판교 출근, 4번과 5번은 새 단지가 많아요.\n\n────────────\n\n🙋 내 조건 물어봐요\n어느 동네에서 살고 싶으신가요?\n댓글로 번호와 통근지, 가구 형태를 남겨 주시면\n동네별 장단점을 정리해 드릴게요.", "img": "assets/seongnam/card_14.png", "imgName": "성남쏙쏙-14-투표-어디서살까요.png"}, {"n": 15, "board": "💬 후기·자유수다", "title": "[투표] 성남·광주 전세살이 가장 힘든 점은? 보기 1~5번", "body": "성남·분당·광주는 전세금이 높아서 시작부터 부담이 커요.\n지금 살고 있거나 준비 중인 분들은 어느 점이 가장 힘든가요?\n12월 29일까지 댓글로 번호를 받아요.\n\n────────────\n\n■ 보기\n\n· 1번 : 보증금 마련\n\n· 2번 : 매달 나가는 월세\n\n· 3번 : 2년마다 오르는 갱신 협상\n\n· 4번 : 오래된 집의 수리와 관리비\n\n· 5번 : 이사 비용과 중개비\n\n────────────\n\n■ 숫자로 보는 성남·광주 전셋값\n\n· 성남시 취업청년 전월세 지원은 환산보증금 3억 원\n  85㎡ 이하 주택이 대상이에요.\n\n· 광주시 청년월세 지원은 보증금 5,000만 원 이하\n  월세 70만 원 이하 주택이 대상이에요.\n\n· LH 전세임대는 한도의 250%까지 지원해 줘요.\n\n· 전세보증금반환보증 보증료는 최대 40만 원 돌려받아요.\n\n────────────\n\n■ 투표 방법\n\n· 댓글에 번호와 한 줄 사연을 남겨 주세요.\n\n· 예시 : 3번, 올해 보증금이 2,000만 원 올랐어요.\n\n· 12월 29일까지 모아 결과를 알려드려요.\n\n────────────\n\n■ 조금이나마 덜어 주는 제도\n\n· 1번은 LH 전세임대와 전세자금 대출을 함께 비교해 보세요.\n\n· 2번은 월세와 보증금을 바꾸는 전환 제도를 확인해 보세요.\n\n· 5번은 전세보증금반환보증 보증료 지원을 챙기세요.\n\n────────────\n\n당연히 다 힘들지만, 가장 급한 것부터 하나씩 풀어 봐요.\n\n🙋 내 조건 물어봐요\n지금 사는 동네와 전세금이 얼마인가요?\n댓글로 남겨 주시면 지금 쓸 수 있는 제도를 찾아드릴게요.", "img": "assets/seongnam/card_15.png", "imgName": "성남쏙쏙-15-투표-전세살이-힘든점.png"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = 'daangn-copy-' + DATA.slug + '-v1';
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : a.body;
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
