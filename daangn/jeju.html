@@ -1211,6 +1211,15 @@ LH와 제주개발공사 공공임대 모집을 정리했어요.
       });
     }
 
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
     function flash(btn, label) {
       if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
       btn.classList.add('done');
@@ -1296,7 +1305,7 @@ LH와 제주개발공사 공공임대 모집을 정리했어요.
       var a = BY_N[btn.getAttribute('data-n')];
       if (!a) return;
       var kind = btn.getAttribute('data-copy');
-      var text = kind === 'title' ? a.title : a.body;
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
       copyText(text).then(function () {
         flash(btn, '복사됨! ✅');
         toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
