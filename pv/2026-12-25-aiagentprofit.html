@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 25일 (금) AI 에이전트 수익화 연구소(네이버 카페 aiagentprofit) 발행용 글 2편 — 제목·본문(서식 그대로)·대표 카드 이미지를 PC·모바일에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 25일 (금) · AI 에이전트 수익화 연구소</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 홈</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 25일 (금) · AI 에이전트 수익화 연구소</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 25일 (금) · AI 에이전트 수익화 연구소 · PC·모바일용</span></h1>
+      <p class="sub">AI 에이전트 수익화 연구소(카페 <b>aiagentprofit</b>) 리메이크 글 2편이에요. 버튼 한 번으로 제목과 본문(서식 그대로)을 복사하고, 대표 카드 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 게시판을 고릅니다. (1번 글 → <b>AI 에이전트 뉴스·비교</b> / 2번 글 → <b>🎁 초대장·이벤트 나눔</b>)</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (모바일은 길게 눌러 붙여넣기)</li>
+          <li><b>📋 서식 포함 본문 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px 진한 회색 · 소제목 24px 굵게 파랑, 핵심 빨강·파랑 굵게, 빈 줄 1줄까지 그대로)</li>
+          <li><b>⬇️ 이미지 저장</b> → 새 탭 없이 PNG로 받아져요(안 되면 길게 눌러 저장). 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>2번 글과 1번 글 끝에는 <b style="color:#dc2626">[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]</b> 자리가 있어요. 붙여넣은 뒤 새 초대 링크 한 줄로 바꿔 올리시면 돼요.</li>
+        </ol>
+      </div>
+    </div>
+
+
+  <section class="art" id="art-aiagentprofit-compare-1225" aria-labelledby="ttl-aiagentprofit-compare-1225">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">AI 에이전트 수익화 연구소</span>
+      <span class="host">cafe.naver.com/aiagentprofit</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">추천 게시판</span>
+      <strong class="board-name">AI 에이전트 뉴스·비교</strong>
+      <span class="vis">12/25(금) 발행용</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-aiagentprofit-compare-1225">피클 · 뮤즈 · 톡톡박사 · 모두의AI, 2027년 기준 한눈에 비교 정리</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="aiagentprofit-compare-1225">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="aiagentprofit-compare-1225">📋 서식 포함 본문 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-25-aiagentprofit/card-1.png" target="_blank" rel="noopener" title="대표 카드 이미지 원본 보기">
+        <img src="assets/2026-12-25-aiagentprofit/card-1.png" alt="대표 카드 이미지 — 피클·뮤즈·톡톡박사·모두의AI, 2027년 기준 4대 AI 비교" width="1200" height="800" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1200×800 PNG</p>
+        <p class="cover-name">card-1.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-25-aiagentprofit/card-1.png" download="AI수익화연구소-4대AI비교-대표-2026-12-25.png" data-save-img="aiagentprofit-compare-1225">⬇️ 이미지 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px 진한 회색(#1f2937)</strong> · <strong>소제목 24px 굵게 파랑(#1d4ed8)</strong> · <strong style="color:#1d4ed8">핵심 파랑 굵게</strong> · <strong style="color:#dc2626">핵심 빨강(#dc2626) 굵게</strong> · 문단 사이 빈 줄 1줄까지 그대로 복사돼요. 안 되는 브라우저에서는 자동으로 선택 복사 방식으로 넘어가요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클AI #뮤즈AI #톡톡박사 #모두의AI #AI비서 #AI에이전트 #AI수익화 #AI자동화 #피클초대장 #2027AI비교</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;color:#1f2937;">2026년 12월 지금, 한국에서 가장 많이 찾는 AI 비서는</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>피클 AI(Pickle)</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>뮤즈 AI(Meta Muse)</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>톡톡박사</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>모두의AI</b></span><span style="font-size:19px;color:#1f2937;"> 4가지예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">이름만 들어도 헷갈리는 네 가지를</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>'자동화 · 수익화 · 실생활 기준'</b></span><span style="font-size:19px;color:#1f2937;">으로 깔끔하게 비교해 봤습니다!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>(기능·요금·혜택은 서비스 정책에 따라 바뀔 수 있어요.)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 1. 피클 AI (Pickle) — 말로 시키면 직접 끝내 오는 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 답만 하는 챗봇이 아니라, 부탁한 일을 </span><span style="font-size:19px;color:#dc2626;"><b>직접 처리해 결과를 가져다주는</b></span><span style="font-size:19px;color:#1f2937;"> 개인 AI 비서예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>메일·캘린더 자동 브리핑</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>반복 일정 자동화</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>브라우저 조회·예약·신청서 작성</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전화 확인</b></span><span style="font-size:19px;color:#1f2937;">까지 한 번에 맡길 수 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>최근 포인트:</b></span><span style="font-size:19px;color:#1f2937;"> 직접 만든 도구를 올리고 공유할 수 있는 </span><span style="font-size:19px;color:#1d4ed8;"><b>미니앱 스토어</b></span><span style="font-size:19px;color:#1f2937;"> 생태계까지 열려서, 1인 사업자·부업 하시는 분들의 활용 폭이 훨씬 넓어졌어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>기본 무료</b></span><span style="font-size:19px;color:#1f2937;"> + 하루 사용량 한도(매일 새벽 4시 초기화). 초대장으로 가입하면 초대한 사람·가입한 사람 모두 </span><span style="font-size:19px;color:#dc2626;"><b>전체 초기화 티켓</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 메일·정리·조회·반복 업무를 통째로 맡기고 싶은 직장인·자영업자·1인 사업자</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 2. 뮤즈 AI (Meta Muse) — 이미지·10초 영상까지 만드는 메타의 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 2026년 12월 10일 한국에 출시된 메타의 개인 AI 비서로, 만 18세 이상이면 메타 계정으로 앱·PC 웹에서 </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 시작</b></span><span style="font-size:19px;color:#1f2937;">해요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> 채팅으로 </span><span style="font-size:19px;color:#1d4ed8;"><b>문서·표·이미지</b></span><span style="font-size:19px;color:#1f2937;">를 만들고, 소리가 들어간 </span><span style="font-size:19px;color:#dc2626;"><b>10초 안팎 세로 영상</b></span><span style="font-size:19px;color:#1f2937;">까지 제작해요. 11번가·무신사·요기요·올리브영 등 </span><span style="font-size:19px;color:#1d4ed8;"><b>국내 서비스 연동</b></span><span style="font-size:19px;color:#1f2937;">도 돼요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>기본 무료</b></span><span style="font-size:19px;color:#1f2937;"> + 사용량 한도(더 쓰면 유료 구독). 초대 코드는 필수가 아니지만, 가입 후 </span><span style="font-size:19px;color:#dc2626;"><b>48시간 내 입력하면 양쪽 보너스</b></span><span style="font-size:19px;color:#1f2937;">가 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 인스타·스레드용 이미지·숏폼을 한 곳에서 만들고 싶은 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 3. 톡톡박사 — 카카오톡에서 바로 쓰는 생활·공공 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 별도 앱 설치 없이 카카오톡에서 바로 만나는 카카오 컨소시엄의 '모두의AI' 서비스예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>정부 혜택·미세먼지·청약 정보 '선톡' 알림</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전자증명서 발급</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>국민연금 조회</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>KTX 조회·예매</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>HWP 편집</b></span><span style="font-size:19px;color:#1f2937;">까지 대화로 이어져요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> 기본 대화와 공공 서비스 </span><span style="font-size:19px;color:#1d4ed8;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">(일부 민간 특화 서비스는 추후 유료화 가능).</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 새 앱 깔기 싫고, 카톡 안에서 혜택·증명서·KTX까지 끝내고 싶은 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 4. 모두의AI — 정부 지원 국민 AI 3종 묶음</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 과기정통부 지원으로 SK텔레콤·카카오·KT 세 팀이 만든 대국민 AI 서비스예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>세 가지 갈래:</b></span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- SKT '에이닷올': 전화 대신 걸기(SKT 가입자 우선) · 공공 증명서 79종 · KTX 예매</span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- 카카오 '톡톡박사': 카카오톡 · PC 웹 이용</span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- KT '이음큐브': 앱·웹·전화·지니TV·다음 포털 · 큰 글씨 '간편모드'</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> 기본 대화와 공공 서비스 </span><span style="font-size:19px;color:#dc2626;"><b>무제한 무료</b></span><span style="font-size:19px;color:#1f2937;">(최소 2030년까지 지원 기조).</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 전화·TV처럼 익숙한 방식으로 쓰고 싶은 분, 부모님께 추천할 AI를 찾는 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 한눈에 비교</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>피클 AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>직접 실행·자동화·미니앱</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">+하루 한도 / 1인 사업자·업무 자동화 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>뮤즈 AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>이미지·10초 영상·커머스 연동</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">+한도 / SNS 콘텐츠 제작 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>톡톡박사</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>카톡 속 생활·공공 혜택</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;"> / 별도 앱 없이 간편 사용 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>모두의AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>전화·문자·TV 간편모드</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>기본·공공 무료</b></span><span style="font-size:19px;color:#1f2937;"> / 부모님·공공서비스 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 마무리</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">'무조건 하나만 정답'은 없어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>직접 일 처리·자동화는 피클 AI</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>이미지·짧은 영상은 뮤즈 AI</b></span><span style="font-size:19px;color:#1f2937;">,</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>카톡 속 공공 혜택은 톡톡박사</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전화·TV 간편 사용은 모두의AI</b></span><span style="font-size:19px;color:#1f2937;">가 잘 맞아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클 AI 바로 시작하실 분은 아래 초대 링크로 들어가 보세요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점이나 먼저 써 본 후기는 댓글로 편하게 남겨 주세요!</span></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-aiagentprofit-compare-1225" aria-hidden="true"><p><span style="font-size:19px;color:#1f2937;">2026년 12월 지금, 한국에서 가장 많이 찾는 AI 비서는</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>피클 AI(Pickle)</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>뮤즈 AI(Meta Muse)</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>톡톡박사</b></span><span style="font-size:19px;color:#1f2937;"> · </span><span style="font-size:19px;color:#1d4ed8;"><b>모두의AI</b></span><span style="font-size:19px;color:#1f2937;"> 4가지예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">이름만 들어도 헷갈리는 네 가지를</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>'자동화 · 수익화 · 실생활 기준'</b></span><span style="font-size:19px;color:#1f2937;">으로 깔끔하게 비교해 봤습니다!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>(기능·요금·혜택은 서비스 정책에 따라 바뀔 수 있어요.)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 1. 피클 AI (Pickle) — 말로 시키면 직접 끝내 오는 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 답만 하는 챗봇이 아니라, 부탁한 일을 </span><span style="font-size:19px;color:#dc2626;"><b>직접 처리해 결과를 가져다주는</b></span><span style="font-size:19px;color:#1f2937;"> 개인 AI 비서예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>메일·캘린더 자동 브리핑</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>반복 일정 자동화</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>브라우저 조회·예약·신청서 작성</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전화 확인</b></span><span style="font-size:19px;color:#1f2937;">까지 한 번에 맡길 수 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>최근 포인트:</b></span><span style="font-size:19px;color:#1f2937;"> 직접 만든 도구를 올리고 공유할 수 있는 </span><span style="font-size:19px;color:#1d4ed8;"><b>미니앱 스토어</b></span><span style="font-size:19px;color:#1f2937;"> 생태계까지 열려서, 1인 사업자·부업 하시는 분들의 활용 폭이 훨씬 넓어졌어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>기본 무료</b></span><span style="font-size:19px;color:#1f2937;"> + 하루 사용량 한도(매일 새벽 4시 초기화). 초대장으로 가입하면 초대한 사람·가입한 사람 모두 </span><span style="font-size:19px;color:#dc2626;"><b>전체 초기화 티켓</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 메일·정리·조회·반복 업무를 통째로 맡기고 싶은 직장인·자영업자·1인 사업자</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 2. 뮤즈 AI (Meta Muse) — 이미지·10초 영상까지 만드는 메타의 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 2026년 12월 10일 한국에 출시된 메타의 개인 AI 비서로, 만 18세 이상이면 메타 계정으로 앱·PC 웹에서 </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 시작</b></span><span style="font-size:19px;color:#1f2937;">해요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> 채팅으로 </span><span style="font-size:19px;color:#1d4ed8;"><b>문서·표·이미지</b></span><span style="font-size:19px;color:#1f2937;">를 만들고, 소리가 들어간 </span><span style="font-size:19px;color:#dc2626;"><b>10초 안팎 세로 영상</b></span><span style="font-size:19px;color:#1f2937;">까지 제작해요. 11번가·무신사·요기요·올리브영 등 </span><span style="font-size:19px;color:#1d4ed8;"><b>국내 서비스 연동</b></span><span style="font-size:19px;color:#1f2937;">도 돼요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>기본 무료</b></span><span style="font-size:19px;color:#1f2937;"> + 사용량 한도(더 쓰면 유료 구독). 초대 코드는 필수가 아니지만, 가입 후 </span><span style="font-size:19px;color:#dc2626;"><b>48시간 내 입력하면 양쪽 보너스</b></span><span style="font-size:19px;color:#1f2937;">가 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 인스타·스레드용 이미지·숏폼을 한 곳에서 만들고 싶은 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 3. 톡톡박사 — 카카오톡에서 바로 쓰는 생활·공공 AI 비서</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 별도 앱 설치 없이 카카오톡에서 바로 만나는 카카오 컨소시엄의 '모두의AI' 서비스예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>강점:</b></span><span style="font-size:19px;color:#1f2937;"> </span><span style="font-size:19px;color:#1d4ed8;"><b>정부 혜택·미세먼지·청약 정보 '선톡' 알림</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전자증명서 발급</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>국민연금 조회</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>KTX 조회·예매</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>HWP 편집</b></span><span style="font-size:19px;color:#1f2937;">까지 대화로 이어져요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> 기본 대화와 공공 서비스 </span><span style="font-size:19px;color:#1d4ed8;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">(일부 민간 특화 서비스는 추후 유료화 가능).</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 새 앱 깔기 싫고, 카톡 안에서 혜택·증명서·KTX까지 끝내고 싶은 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 4. 모두의AI — 정부 지원 국민 AI 3종 묶음</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>한 줄 소개:</b></span><span style="font-size:19px;color:#1f2937;"> 과기정통부 지원으로 SK텔레콤·카카오·KT 세 팀이 만든 대국민 AI 서비스예요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>세 가지 갈래:</b></span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- SKT '에이닷올': 전화 대신 걸기(SKT 가입자 우선) · 공공 증명서 79종 · KTX 예매</span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- 카카오 '톡톡박사': 카카오톡 · PC 웹 이용</span></p>
+<p><br></p>
+<p>&nbsp;&nbsp;<span style="font-size:19px;color:#1f2937;">- KT '이음큐브': 앱·웹·전화·지니TV·다음 포털 · 큰 글씨 '간편모드'</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>무료 범위:</b></span><span style="font-size:19px;color:#1f2937;"> 기본 대화와 공공 서비스 </span><span style="font-size:19px;color:#dc2626;"><b>무제한 무료</b></span><span style="font-size:19px;color:#1f2937;">(최소 2030년까지 지원 기조).</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>추천 대상:</b></span><span style="font-size:19px;color:#1f2937;"> 전화·TV처럼 익숙한 방식으로 쓰고 싶은 분, 부모님께 추천할 AI를 찾는 분</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 한눈에 비교</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>피클 AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>직접 실행·자동화·미니앱</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">+하루 한도 / 1인 사업자·업무 자동화 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>뮤즈 AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>이미지·10초 영상·커머스 연동</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;">+한도 / SNS 콘텐츠 제작 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>톡톡박사</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>카톡 속 생활·공공 혜택</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>무료</b></span><span style="font-size:19px;color:#1f2937;"> / 별도 앱 없이 간편 사용 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#1d4ed8;"><b>모두의AI</b></span><span style="font-size:19px;color:#1f2937;"> — </span><span style="font-size:19px;color:#1d4ed8;"><b>전화·문자·TV 간편모드</b></span><span style="font-size:19px;color:#1f2937;"> / </span><span style="font-size:19px;color:#dc2626;"><b>기본·공공 무료</b></span><span style="font-size:19px;color:#1f2937;"> / 부모님·공공서비스 추천</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 마무리</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">'무조건 하나만 정답'은 없어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>직접 일 처리·자동화는 피클 AI</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>이미지·짧은 영상은 뮤즈 AI</b></span><span style="font-size:19px;color:#1f2937;">,</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>카톡 속 공공 혜택은 톡톡박사</b></span><span style="font-size:19px;color:#1f2937;">, </span><span style="font-size:19px;color:#1d4ed8;"><b>전화·TV 간편 사용은 모두의AI</b></span><span style="font-size:19px;color:#1f2937;">가 잘 맞아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클 AI 바로 시작하실 분은 아래 초대 링크로 들어가 보세요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점이나 먼저 써 본 후기는 댓글로 편하게 남겨 주세요!</span></p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-aiagentprofit-invite-1225" aria-labelledby="ttl-aiagentprofit-invite-1225">
+    <div class="art-head">
+      <span class="num">2</span>
+      <span class="cafe">AI 에이전트 수익화 연구소</span>
+      <span class="host">cafe.naver.com/aiagentprofit</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">추천 게시판</span>
+      <strong class="board-name">🎁 초대장·이벤트 나눔</strong>
+      <span class="vis">12/25(금) 발행용</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-aiagentprofit-invite-1225">[12/25] 피클(Pickle) AI 비서 초대장 링크 바로 나눔합니다</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="aiagentprofit-invite-1225">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="aiagentprofit-invite-1225">📋 서식 포함 본문 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-25-aiagentprofit/card-2.png" target="_blank" rel="noopener" title="대표 카드 이미지 원본 보기">
+        <img src="assets/2026-12-25-aiagentprofit/card-2.png" alt="대표 카드 이미지 — [12/25] 피클(Pickle) AI 비서 초대장 링크 바로 나눔" width="1200" height="800" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1200×800 PNG</p>
+        <p class="cover-name">card-2.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-25-aiagentprofit/card-2.png" download="AI수익화연구소-피클초대장나눔-대표-2026-12-25.png" data-save-img="aiagentprofit-invite-1225">⬇️ 이미지 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px 진한 회색(#1f2937)</strong> · <strong>소제목 24px 굵게 파랑(#1d4ed8)</strong> · <strong style="color:#1d4ed8">핵심 파랑 굵게</strong> · <strong style="color:#dc2626">핵심 빨강(#dc2626) 굵게</strong> · 문단 사이 빈 줄 1줄까지 그대로 복사돼요. 안 되는 브라우저에서는 자동으로 선택 복사 방식으로 넘어가요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클초대장 #피클초대링크 #피클AI #AI비서 #AI에이전트 #AI수익화 #무료나눔 #초대장나눔 #피클가입 #AI자동화</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 비서 초대장, 오늘 바로 쓰실 수 있게 열어 둡니다!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">댓글 신청 기다리지 않으셔도 아래 링크로 바로 가입하실 수 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 바로 가입하는 피클 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 위 링크를 누르면 </span><span style="font-size:19px;color:#1d4ed8;"><b>피클 가입 화면</b></span><span style="font-size:19px;color:#1f2937;">으로 바로 넘어갑니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#dc2626;"><b>선착순</b></span><span style="font-size:19px;color:#1f2937;"> 인원만큼만 열리니 먼저 쓰신 분이 우선이에요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 초대장으로 가입하시면 초대한 사람·가입한 사람 모두 </span><span style="font-size:19px;color:#dc2626;"><b>전체 초기화 티켓</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 가입하신 뒤에는 한 줄만 남겨 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">가입 후 이 글 댓글에 </span><span style="font-size:19px;color:#1d4ed8;"><b>'가입인사'</b></span><span style="font-size:19px;color:#1f2937;">나 </span><span style="font-size:19px;color:#1d4ed8;"><b>'피클한테 첫 번째로 시켜 본 일'</b></span><span style="font-size:19px;color:#1f2937;"> 한 줄 남겨 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">처음 오신 분들이 무엇부터 써 볼지 찾는 데 큰 도움이 돼요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>예) 오늘 밀린 메일 정리를 피클한테 맡겨 봤어요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 링크가 안 열리거나 소진됐다면?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">링크가 닫혔거나 </span><span style="font-size:19px;color:#dc2626;"><b>'초대장이 소진되었습니다'</b></span><span style="font-size:19px;color:#1f2937;"> 안내가 보이면 댓글로 알려 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">새 초대장이 열리는 대로 이 글 답글로 바로 이어 올릴게요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 무료 나눔만 합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>AI 에이전트 수익화 연구소</b></span><span style="font-size:19px;color:#1f2937;">에서는</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">실전 자동화 · 미니앱 · 부수입 활용법을 계속 정리해 올리고 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점은 댓글로 편하게 물어보세요!</span></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-aiagentprofit-invite-1225" aria-hidden="true"><p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 비서 초대장, 오늘 바로 쓰실 수 있게 열어 둡니다!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">댓글 신청 기다리지 않으셔도 아래 링크로 바로 가입하실 수 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 바로 가입하는 피클 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 위 링크를 누르면 </span><span style="font-size:19px;color:#1d4ed8;"><b>피클 가입 화면</b></span><span style="font-size:19px;color:#1f2937;">으로 바로 넘어갑니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#dc2626;"><b>선착순</b></span><span style="font-size:19px;color:#1f2937;"> 인원만큼만 열리니 먼저 쓰신 분이 우선이에요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 초대장으로 가입하시면 초대한 사람·가입한 사람 모두 </span><span style="font-size:19px;color:#dc2626;"><b>전체 초기화 티켓</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 가입하신 뒤에는 한 줄만 남겨 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">가입 후 이 글 댓글에 </span><span style="font-size:19px;color:#1d4ed8;"><b>'가입인사'</b></span><span style="font-size:19px;color:#1f2937;">나 </span><span style="font-size:19px;color:#1d4ed8;"><b>'피클한테 첫 번째로 시켜 본 일'</b></span><span style="font-size:19px;color:#1f2937;"> 한 줄 남겨 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">처음 오신 분들이 무엇부터 써 볼지 찾는 데 큰 도움이 돼요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>예) 오늘 밀린 메일 정리를 피클한테 맡겨 봤어요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#1d4ed8;"><b>■ 링크가 안 열리거나 소진됐다면?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">링크가 닫혔거나 </span><span style="font-size:19px;color:#dc2626;"><b>'초대장이 소진되었습니다'</b></span><span style="font-size:19px;color:#1f2937;"> 안내가 보이면 댓글로 알려 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">새 초대장이 열리는 대로 이 글 답글로 바로 이어 올릴게요!</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 무료 나눔만 합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1d4ed8;"><b>AI 에이전트 수익화 연구소</b></span><span style="font-size:19px;color:#1f2937;">에서는</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">실전 자동화 · 미니앱 · 부수입 활용법을 계속 정리해 올리고 있어요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점은 댓글로 편하게 물어보세요!</span></p>
+<p><br></p></div>
+  </section>
+<footer>
+      2026-12-25 (금) AI 에이전트 수익화 연구소 2편 전용 페이지 · <a href="../">홈</a> · <a href="../naver.html">📝 네이버 복붙함</a>
+    </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-25", "slot": "aiagentprofit", "articles": [{"id": "aiagentprofit-compare-1225", "n": "1", "cafe": "AI 에이전트 수익화 연구소", "cafeHost": "cafe.naver.com/aiagentprofit", "cafeUrl": "https://cafe.naver.com/aiagentprofit", "board": "AI 에이전트 뉴스·비교", "visibility": "12/25(금) 발행용", "title": "피클 · 뮤즈 · 톡톡박사 · 모두의AI, 2027년 기준 한눈에 비교 정리", "tags": "#피클AI #뮤즈AI #톡톡박사 #모두의AI #AI비서 #AI에이전트 #AI수익화 #AI자동화 #피클초대장 #2027AI비교", "img": "assets/2026-12-25-aiagentprofit/card-1.png", "imgName": "AI수익화연구소-4대AI비교-대표-2026-12-25.png", "imgAlt": "대표 카드 이미지 — 피클·뮤즈·톡톡박사·모두의AI, 2027년 기준 4대 AI 비교", "html": "<p><span style=\"font-size:19px;color:#1f2937;\">2026년 12월 지금, 한국에서 가장 많이 찾는 AI 비서는<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>피클 AI(Pickle)<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>뮤즈 AI(Meta Muse)<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>톡톡박사<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>모두의AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 4가지예요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">이름만 들어도 헷갈리는 네 가지를<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>'자동화 · 수익화 · 실생활 기준'<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">으로 깔끔하게 비교해 봤습니다!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>(기능·요금·혜택은 서비스 정책에 따라 바뀔 수 있어요.)<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 1. 피클 AI (Pickle) — 말로 시키면 직접 끝내 오는 AI 비서<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>한 줄 소개:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 답만 하는 챗봇이 아니라, 부탁한 일을 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>직접 처리해 결과를 가져다주는<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 개인 AI 비서예요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>강점:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>메일·캘린더 자동 브리핑<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>반복 일정 자동화<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>브라우저 조회·예약·신청서 작성<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>전화 확인<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">까지 한 번에 맡길 수 있어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>최근 포인트:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 직접 만든 도구를 올리고 공유할 수 있는 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>미니앱 스토어<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 생태계까지 열려서, 1인 사업자·부업 하시는 분들의 활용 폭이 훨씬 넓어졌어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료 범위:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>기본 무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> + 하루 사용량 한도(매일 새벽 4시 초기화). 초대장으로 가입하면 초대한 사람·가입한 사람 모두 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>전체 초기화 티켓<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">을 받아요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>추천 대상:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 메일·정리·조회·반복 업무를 통째로 맡기고 싶은 직장인·자영업자·1인 사업자<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 2. 뮤즈 AI (Meta Muse) — 이미지·10초 영상까지 만드는 메타의 AI 비서<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>한 줄 소개:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 2026년 12월 10일 한국에 출시된 메타의 개인 AI 비서로, 만 18세 이상이면 메타 계정으로 앱·PC 웹에서 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료 시작<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">해요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>강점:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 채팅으로 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>문서·표·이미지<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">를 만들고, 소리가 들어간 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>10초 안팎 세로 영상<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">까지 제작해요. 11번가·무신사·요기요·올리브영 등 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>국내 서비스 연동<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">도 돼요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료 범위:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>기본 무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> + 사용량 한도(더 쓰면 유료 구독). 초대 코드는 필수가 아니지만, 가입 후 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>48시간 내 입력하면 양쪽 보너스<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">가 있어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>추천 대상:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 인스타·스레드용 이미지·숏폼을 한 곳에서 만들고 싶은 분<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 3. 톡톡박사 — 카카오톡에서 바로 쓰는 생활·공공 AI 비서<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>한 줄 소개:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 별도 앱 설치 없이 카카오톡에서 바로 만나는 카카오 컨소시엄의 '모두의AI' 서비스예요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>강점:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>정부 혜택·미세먼지·청약 정보 '선톡' 알림<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>전자증명서 발급<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>국민연금 조회<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>KTX 조회·예매<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>HWP 편집<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">까지 대화로 이어져요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료 범위:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 기본 대화와 공공 서비스 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">(일부 민간 특화 서비스는 추후 유료화 가능).<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>추천 대상:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 새 앱 깔기 싫고, 카톡 안에서 혜택·증명서·KTX까지 끝내고 싶은 분<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 4. 모두의AI — 정부 지원 국민 AI 3종 묶음<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>한 줄 소개:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 과기정통부 지원으로 SK텔레콤·카카오·KT 세 팀이 만든 대국민 AI 서비스예요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>세 가지 갈래:<\/b><\/span><\/p>\n<p><br><\/p>\n<p>&nbsp;&nbsp;<span style=\"font-size:19px;color:#1f2937;\">- SKT '에이닷올': 전화 대신 걸기(SKT 가입자 우선) · 공공 증명서 79종 · KTX 예매<\/span><\/p>\n<p><br><\/p>\n<p>&nbsp;&nbsp;<span style=\"font-size:19px;color:#1f2937;\">- 카카오 '톡톡박사': 카카오톡 · PC 웹 이용<\/span><\/p>\n<p><br><\/p>\n<p>&nbsp;&nbsp;<span style=\"font-size:19px;color:#1f2937;\">- KT '이음큐브': 앱·웹·전화·지니TV·다음 포털 · 큰 글씨 '간편모드'<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>무료 범위:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 기본 대화와 공공 서비스 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>무제한 무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">(최소 2030년까지 지원 기조).<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>추천 대상:<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 전화·TV처럼 익숙한 방식으로 쓰고 싶은 분, 부모님께 추천할 AI를 찾는 분<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 한눈에 비교<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>피클 AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>직접 실행·자동화·미니앱<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">+하루 한도 / 1인 사업자·업무 자동화 추천<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>뮤즈 AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>이미지·10초 영상·커머스 연동<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">+한도 / SNS 콘텐츠 제작 추천<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>톡톡박사<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>카톡 속 생활·공공 혜택<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / 별도 앱 없이 간편 사용 추천<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>모두의AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>전화·문자·TV 간편모드<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>기본·공공 무료<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> / 부모님·공공서비스 추천<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 마무리<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">'무조건 하나만 정답'은 없어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>직접 일 처리·자동화는 피클 AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>이미지·짧은 영상은 뮤즈 AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">,<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>카톡 속 공공 혜택은 톡톡박사<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">, <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>전화·TV 간편 사용은 모두의AI<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">가 잘 맞아요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">피클 AI 바로 시작하실 분은 아래 초대 링크로 들어가 보세요!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">궁금한 점이나 먼저 써 본 후기는 댓글로 편하게 남겨 주세요!<\/span><\/p>\n<p><br><\/p>", "plain": "2026년 12월 지금, 한국에서 가장 많이 찾는 AI 비서는\n\n피클 AI(Pickle) · 뮤즈 AI(Meta Muse) · 톡톡박사 · 모두의AI 4가지예요.\n\n이름만 들어도 헷갈리는 네 가지를\n\n'자동화 · 수익화 · 실생활 기준'으로 깔끔하게 비교해 봤습니다!\n\n(기능·요금·혜택은 서비스 정책에 따라 바뀔 수 있어요.)\n\n────────────\n\n■ 1. 피클 AI (Pickle) — 말로 시키면 직접 끝내 오는 AI 비서\n\n· 한 줄 소개: 답만 하는 챗봇이 아니라, 부탁한 일을 직접 처리해 결과를 가져다주는 개인 AI 비서예요.\n\n· 강점: 메일·캘린더 자동 브리핑, 반복 일정 자동화, 브라우저 조회·예약·신청서 작성, 전화 확인까지 한 번에 맡길 수 있어요.\n\n· 최근 포인트: 직접 만든 도구를 올리고 공유할 수 있는 미니앱 스토어 생태계까지 열려서, 1인 사업자·부업 하시는 분들의 활용 폭이 훨씬 넓어졌어요.\n\n· 무료 범위: 기본 무료 + 하루 사용량 한도(매일 새벽 4시 초기화). 초대장으로 가입하면 초대한 사람·가입한 사람 모두 전체 초기화 티켓을 받아요.\n\n· 추천 대상: 메일·정리·조회·반복 업무를 통째로 맡기고 싶은 직장인·자영업자·1인 사업자\n\n────────────\n\n■ 2. 뮤즈 AI (Meta Muse) — 이미지·10초 영상까지 만드는 메타의 AI 비서\n\n· 한 줄 소개: 2026년 12월 10일 한국에 출시된 메타의 개인 AI 비서로, 만 18세 이상이면 메타 계정으로 앱·PC 웹에서 무료 시작해요.\n\n· 강점: 채팅으로 문서·표·이미지를 만들고, 소리가 들어간 10초 안팎 세로 영상까지 제작해요. 11번가·무신사·요기요·올리브영 등 국내 서비스 연동도 돼요.\n\n· 무료 범위: 기본 무료 + 사용량 한도(더 쓰면 유료 구독). 초대 코드는 필수가 아니지만, 가입 후 48시간 내 입력하면 양쪽 보너스가 있어요.\n\n· 추천 대상: 인스타·스레드용 이미지·숏폼을 한 곳에서 만들고 싶은 분\n\n────────────\n\n■ 3. 톡톡박사 — 카카오톡에서 바로 쓰는 생활·공공 AI 비서\n\n· 한 줄 소개: 별도 앱 설치 없이 카카오톡에서 바로 만나는 카카오 컨소시엄의 '모두의AI' 서비스예요.\n\n· 강점: 정부 혜택·미세먼지·청약 정보 '선톡' 알림, 전자증명서 발급, 국민연금 조회, KTX 조회·예매, HWP 편집까지 대화로 이어져요.\n\n· 무료 범위: 기본 대화와 공공 서비스 무료(일부 민간 특화 서비스는 추후 유료화 가능).\n\n· 추천 대상: 새 앱 깔기 싫고, 카톡 안에서 혜택·증명서·KTX까지 끝내고 싶은 분\n\n────────────\n\n■ 4. 모두의AI — 정부 지원 국민 AI 3종 묶음\n\n· 한 줄 소개: 과기정통부 지원으로 SK텔레콤·카카오·KT 세 팀이 만든 대국민 AI 서비스예요.\n\n· 세 가지 갈래:\n\n  - SKT '에이닷올': 전화 대신 걸기(SKT 가입자 우선) · 공공 증명서 79종 · KTX 예매\n\n  - 카카오 '톡톡박사': 카카오톡 · PC 웹 이용\n\n  - KT '이음큐브': 앱·웹·전화·지니TV·다음 포털 · 큰 글씨 '간편모드'\n\n· 무료 범위: 기본 대화와 공공 서비스 무제한 무료(최소 2030년까지 지원 기조).\n\n· 추천 대상: 전화·TV처럼 익숙한 방식으로 쓰고 싶은 분, 부모님께 추천할 AI를 찾는 분\n\n────────────\n\n■ 한눈에 비교\n\n· 피클 AI — 직접 실행·자동화·미니앱 / 무료+하루 한도 / 1인 사업자·업무 자동화 추천\n\n· 뮤즈 AI — 이미지·10초 영상·커머스 연동 / 무료+한도 / SNS 콘텐츠 제작 추천\n\n· 톡톡박사 — 카톡 속 생활·공공 혜택 / 무료 / 별도 앱 없이 간편 사용 추천\n\n· 모두의AI — 전화·문자·TV 간편모드 / 기본·공공 무료 / 부모님·공공서비스 추천\n\n────────────\n\n■ 마무리\n\n'무조건 하나만 정답'은 없어요.\n\n직접 일 처리·자동화는 피클 AI, 이미지·짧은 영상은 뮤즈 AI,\n\n카톡 속 공공 혜택은 톡톡박사, 전화·TV 간편 사용은 모두의AI가 잘 맞아요.\n\n피클 AI 바로 시작하실 분은 아래 초대 링크로 들어가 보세요!\n\n[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]\n\n궁금한 점이나 먼저 써 본 후기는 댓글로 편하게 남겨 주세요!"}, {"id": "aiagentprofit-invite-1225", "n": "2", "cafe": "AI 에이전트 수익화 연구소", "cafeHost": "cafe.naver.com/aiagentprofit", "cafeUrl": "https://cafe.naver.com/aiagentprofit", "board": "🎁 초대장·이벤트 나눔", "visibility": "12/25(금) 발행용", "title": "[12/25] 피클(Pickle) AI 비서 초대장 링크 바로 나눔합니다", "tags": "#피클초대장 #피클초대링크 #피클AI #AI비서 #AI에이전트 #AI수익화 #무료나눔 #초대장나눔 #피클가입 #AI자동화", "img": "assets/2026-12-25-aiagentprofit/card-2.png", "imgName": "AI수익화연구소-피클초대장나눔-대표-2026-12-25.png", "imgAlt": "대표 카드 이미지 — [12/25] 피클(Pickle) AI 비서 초대장 링크 바로 나눔", "html": "<p><span style=\"font-size:19px;color:#1f2937;\">피클(Pickle) AI 비서 초대장, 오늘 바로 쓰실 수 있게 열어 둡니다!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">댓글 신청 기다리지 않으셔도 아래 링크로 바로 가입하실 수 있어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 바로 가입하는 피클 초대 링크<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 위 링크를 누르면 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>피클 가입 화면<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">으로 바로 넘어갑니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>선착순<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 인원만큼만 열리니 먼저 쓰신 분이 우선이에요!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 초대장으로 가입하시면 초대한 사람·가입한 사람 모두 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>전체 초기화 티켓<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">을 받아요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 가입하신 뒤에는 한 줄만 남겨 주세요<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">가입 후 이 글 댓글에 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>'가입인사'<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">나 <\/span><span style=\"font-size:19px;color:#1d4ed8;\"><b>'피클한테 첫 번째로 시켜 본 일'<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 한 줄 남겨 주세요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">처음 오신 분들이 무엇부터 써 볼지 찾는 데 큰 도움이 돼요!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>예) 오늘 밀린 메일 정리를 피클한테 맡겨 봤어요<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#1d4ed8;\"><b>■ 링크가 안 열리거나 소진됐다면?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">링크가 닫혔거나 <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>'초대장이 소진되었습니다'<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 안내가 보이면 댓글로 알려 주세요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">새 초대장이 열리는 대로 이 글 답글로 바로 이어 올릴게요!<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 무료 나눔만 합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1d4ed8;\"><b>AI 에이전트 수익화 연구소<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">에서는<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">실전 자동화 · 미니앱 · 부수입 활용법을 계속 정리해 올리고 있어요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">궁금한 점은 댓글로 편하게 물어보세요!<\/span><\/p>\n<p><br><\/p>", "plain": "피클(Pickle) AI 비서 초대장, 오늘 바로 쓰실 수 있게 열어 둡니다!\n\n댓글 신청 기다리지 않으셔도 아래 링크로 바로 가입하실 수 있어요.\n\n────────────\n\n■ 바로 가입하는 피클 초대 링크\n\n[여기에 새 피클 초대 링크 단독 줄로 붙여넣기]\n\n· 위 링크를 누르면 피클 가입 화면으로 바로 넘어갑니다.\n\n· 선착순 인원만큼만 열리니 먼저 쓰신 분이 우선이에요!\n\n· 초대장으로 가입하시면 초대한 사람·가입한 사람 모두 전체 초기화 티켓을 받아요.\n\n────────────\n\n■ 가입하신 뒤에는 한 줄만 남겨 주세요\n\n가입 후 이 글 댓글에 '가입인사'나 '피클한테 첫 번째로 시켜 본 일' 한 줄 남겨 주세요.\n\n처음 오신 분들이 무엇부터 써 볼지 찾는 데 큰 도움이 돼요!\n\n예) 오늘 밀린 메일 정리를 피클한테 맡겨 봤어요\n\n────────────\n\n■ 링크가 안 열리거나 소진됐다면?\n\n링크가 닫혔거나 '초대장이 소진되었습니다' 안내가 보이면 댓글로 알려 주세요.\n\n새 초대장이 열리는 대로 이 글 답글로 바로 이어 올릴게요!\n\n※ 무료 나눔만 합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.\n\n────────────\n\nAI 에이전트 수익화 연구소에서는\n\n실전 자동화 · 미니앱 · 부수입 활용법을 계속 정리해 올리고 있어요.\n\n궁금한 점은 댓글로 편하게 물어보세요!"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
