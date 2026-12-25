@@ -1,0 +1,2048 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="의정부·양주·포천 LH·청약·임대 쏙쏙 신규 당근 카페 첫 글 16편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 의정부·양주·포천 LH·청약·임대 쏙쏙 원클릭 복붙함 · 2026-12-26</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #9d174d;
+    --accent-dark: #831843;
+    --accent-soft: #fdf2f8;
+    --accent-line: #fbcfe8;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 의정부·양주·포천 LH·청약·임대 쏙쏙 복붙함</span>
+      <span class="topcount" id="topcount">0 / 16</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 첫 글 · 원클릭 복붙함</p>
+      <h1>의정부·양주·포천 LH·청약·임대 쏙쏙</h1>
+      <p class="meta">2026-12-26(토) 개설 예정 · 1번 계정 · 의정부시 · 양주시(옥정·회천) · 포천시 · 공지 1편 + 글 15편 = 16편</p>
+      <ol class="howto">
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>)</li>
+        <li><b>📋 본문 복사</b> → 본문 칸에 <b>길게 눌러 붙여넣기</b> (줄바꿈·빈 줄 그대로 들어가요)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 16편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button><button type="button" class="chip" data-jump="12" aria-label="12번 글로 이동">12</button><button type="button" class="chip" data-jump="13" aria-label="13번 글로 이동">13</button><button type="button" class="chip" data-jump="14" aria-label="14번 글로 이동">14</button><button type="button" class="chip" data-jump="15" aria-label="15번 글로 이동">15</button><button type="button" class="chip" data-jump="16" aria-label="16번 글로 이동">16</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 「의정부·양주·포천 LH·청약·임대 쏙쏙」에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 828자</span></summary>
+            <pre class="bodytext">안녕하세요. 의정부·양주·포천의 청약·임대 소식을
+숫자와 날짜로 정리해 드리는 공간이에요.
+
+이 카페는 LH·GH 국민임대, 행복주택, 영구임대, 전세임대,
+청년 매입임대, 신혼부부·청년 주거 지원과 분양 일정을
+누구나 편하게 물어보고 나눌 수 있는 동네 정보방이에요.
+
+────────────
+
+■ 이렇게 운영해요
+
+· 공고는 LH청약플러스, 마이홈포털, 청약홈, GH청약센터 기준으로 정리해요.
+
+· 금액과 일정은 공고마다 달라질 수 있으니 신청 전 원문을 꼭 확인해 주세요.
+
+· 영리 목적 글과 외부 링크는 올리지 않아요.
+
+· 댓글로 동네와 조건을 남기면 다음 글에서 함께 살펴볼게요.
+
+────────────
+
+■ 게시판 안내
+
+· 📢 공지사항 : 카페 소식과 꼭 지켜 주실 규칙
+
+· 👋 가입인사 : 사는 동과 찾는 임대 한 줄 인사
+
+· 🏙️ 청약·분양 : 공공분양·민영 분양 일정과 자격
+
+· 🏢 국민·영구임대 : 국민·영구·50년임대 단지와 예비입주자
+
+· 🏠 행복주택·신혼 : 행복주택·신혼·다자녀·청년 지원
+
+· 🔑 전세·청년임대 : 전세임대·청년 매입임대·보증료
+
+· 🙋 내 조건 물어봐요 : 동네와 조건을 남기면 맞춤 안내
+
+· 💬 후기·자유수다 : 신청 후기, 발표 결과, 동네 이야기
+
+────────────
+
+■ 이런 글을 환영해요
+
+· 내 조건과 비슷한 임대 단지 후기
+
+· 청약·임대 공고 놓치지 않는 팁
+
+· 이사·전세 계약 준비 경험
+
+· 🙋 내 조건 물어봐요 질문
+
+────────────
+
+처음 오신 분은 가입인사로 사는 동과 찾는 임대를
+한 줄만 남겨 주세요. 차근차근 안내해 드릴게요.
+
+오늘은 어느 동네에서 어떤 집을 찾고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🏙️ 청약·분양</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급공고] 양주 덕계역 지웰 엘리움 2차 240세대, 12월 28일 접수</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] 양주 덕계역 지웰 엘리움 2차 240세대, 12월 28일 접수"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_01.png" download="의정부쏙쏙-01-양주지웰엘리움2차.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">76줄 · 1113자</span></summary>
+            <pre class="bodytext">※ 현재 접수 중 (마감: 12/30)
+
+양주 덕계동에 들어서는 지웰 엘리움 양주 덕계역 2회차가
+12월 28일 특별공급을 시작으로 청약 접수에 들어가요.
+
+1호선 덕계역과 323m 거리이고, 전체 1,595세대 중
+이번에 전용 49㎡ 240세대를 먼저 내놓았어요.
+
+────────────
+
+■ 단지 한눈에
+
+· 위치 : 양주시 덕계동 152번지 일원
+
+· 규모 : 지하 4층~지상 39층 · 10개동 · 1,595세대
+
+· 이번 공급 : 전용 49.99㎡ 240세대 (일반 108·특별 132)
+
+· 시공 : 대방산업개발 · 입주 2029년 4월 예정
+
+────────────
+
+■ 분양가와 특별공급
+
+· 분양가 : 최고 3억 5,100만 원 (3.3㎡당 1,704만 원)
+
+· 다자녀 24 · 신혼부부 36 · 생애최초 17세대
+
+· 신생아 24 · 노부모부양 7 · 기관추천 24세대
+
+특별공급이 132세대로 절반이 넘어요.
+남은 물량은 일반공급 108세대로 공급돼요.
+
+────────────
+
+■ 청약 일정
+
+특별공급은 12월 28일, 일반공급 1순위는 12월 29일,
+2순위는 12월 30일에 인터넷으로 접수해요.
+
+당첨자는 2027년 1월 6일에 발표하고,
+서류는 1월 15~16일, 계약은 1월 18~20일에 진행해요.
+
+────────────
+
+■ 자격과 조건
+
+· 청약통장 : 1순위 가입 12개월 이상 · 예치금 충족
+
+· 거주 : 양주시 또는 수도권 거주 · 양주시 우선
+
+· 세대주 요건 : 없음 (노부모부양만 세대주)
+
+· 전매제한 6개월 · 재당첨 제한 없음 · 거주의무 없음
+
+· 일반공급 : 49형은 가점 40% · 추첨 60%
+
+비규제지역이라 재당첨 제한이 없고,
+당첨되면 사용한 청약통장은 다시 쓸 수 없어요.
+
+────────────
+
+■ 신청 전 확인
+
+견본주택은 양주시 고읍동에 있으니 미리 다녀오면 좋아요.
+청약은 청약홈에서 인터넷으로만 받아요.
+
+12월 28일부터 사흘간 일정이고, 당첨자 발표일이 같은
+다른 단지와 중복 신청하면 모두 무효가 될 수 있어요.
+
+🙋 내 조건 물어봐요
+
+찾는 평형과 가족 수, 거주지를 댓글로 남겨 주시면
+지웰 엘리움 양주 덕계역 2차 조건을 함께 따져 드릴게요.
+
+양주에서 올해 마지막 청약, 준비하고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🏙️ 청약·분양</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 의정부법조타운 공공분양 898세대, 당첨 1월 5~6일</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 의정부법조타운 공공분양 898세대, 당첨 1월 5~6일"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_02.png" download="의정부쏙쏙-02-의정부법조타운공공분양.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">83줄 · 1308자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+
+의정부 고산동 의정부법조타운 공공분양 S1·S3블록 898세대가
+12월 18일 접수를 마치고 당첨 발표를 기다리고 있어요.
+
+청약한 분은 당첨 이후 일정을, 관심 있는 분은 다음 기회를
+미리 챙겨 볼 수 있도록 숫자부터 정리했어요.
+
+────────────
+
+■ 단지 한눈에
+
+· S1블록 : 고산동 698 일원 · 354세대 · 2030년 8월 입주
+
+· S3블록 : 고산동 536 일원 · 544세대 · 2030년 1월 입주
+
+· S1 구성 : 59㎡ 266 · 74㎡ 38 · 84㎡ 50세대
+
+· S3 구성 : 59㎡ 412 · 81㎡ 132세대 · 8개동 1~25층
+
+────────────
+
+■ 분양가
+
+· S1 59㎡ : 평균 4억 4,278만 · 최고 4억 4,807만 원
+
+· S1 74㎡ : 평균 5억 3,703만 · 최고 5억 4,283만 원
+
+· S1 84㎡ : 평균 6억 923만 · 최고 6억 1,581만 원
+
+· S3 59㎡ : 최고 4억 4,831만 원 (59A 기준)
+
+· S3 81㎡ : 최고 5억 9,352만 원 (81A 기준)
+
+분양가상한제가 적용된 공공택지 공공분양이라
+같은 시기 민간 단지보다 분양가가 낮게 잡혔어요.
+
+1층 마이너스옵션은 S3 59㎡ 기준 3억 8,000만 원대부터예요.
+발코니 확장비는 별도예요.
+
+────────────
+
+■ 일정과 계약
+
+· 공고 12월 4일 · 접수 12월 15~18일 (마감)
+
+· 당첨 발표 : S3 2027년 1월 5일 · S1 1월 6일
+
+· S3 계약 : 2027년 3월 25~31일
+
+· S1 입주 2030년 8월 · S3 입주 2030년 1월
+
+S3는 계약금 10%에 중도금 6회, 잔금은 입주 시에 내요.
+중도금 일정과 주택도시기금 융자금은 공고문에 적혀 있어요.
+
+────────────
+
+■ 청약 자격과 가점
+
+· 거주 : 수도권 거주 성년 무주택세대구성원
+
+· 우선 : 같은 순위 경쟁 시 의정부시 거주자 100% 우선
+
+· 1순위 통장 : 가입 12개월 · 12회 이상 납입
+
+· 특별공급 : 신혼·생애최초·신생아 등 유형별 별도 기준
+
+의정부시 거주자가 아니어도 수도권 거주면 신청할 수 있어요.
+다만 의정부시 거주자에게 먼저 공급하고 남은 물량이 나와요.
+
+────────────
+
+■ 당첨 뒤 할 일
+
+당첨되면 서류 발송과 계약 일정을 놓치지 않아야 해요.
+계약 전에는 무주택 요건이 계속 유지되는지도 봐야 해요.
+
+🙋 내 조건 물어봐요
+
+나이와 가족 수, 거주지를 댓글로 남겨 주시면
+다음 공고에서 맞는 유형을 함께 찾아 드릴게요.
+
+의정부법조타운 다음 공급도 기다리고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">🔑 전세·청년임대</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급공고] 의정부·양주·포천 LH 전세임대 4종, 12월 31일 마감</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] 의정부·양주·포천 LH 전세임대 4종, 12월 31일 마감"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_03.png" download="의정부쏙쏙-03-LH전세임대4종.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">81줄 · 1172자</span></summary>
+            <pre class="bodytext">※ 현재 접수 중 (마감: 12/31)
+
+LH가 2026년 수시 공고로 진행한 전세임대 4종이
+12월 31일 18시를 끝으로 접수를 마감해요.
+
+청년·신혼·신생아Ⅰ·Ⅱ·다자녀가 대상이고,
+경기도 거주자는 수도권 한도가 적용돼요.
+
+────────────
+
+■ 수도권 지원 한도
+
+· 청년 1인 : 1억 2,000만 원 · 보증금 100만 원
+
+· 청년 셰어 : 2인 1억 5,000만 · 3인 2억 원
+
+· 신혼·신생아Ⅰ : 1억 4,500만 원 · 보증금 5%
+
+· 신혼·신생아Ⅱ : 2억 4,000만 원 · 보증금 20%
+
+· 다자녀 : 1억 5,500만 원 · 보증금 2%
+
+────────────
+
+■ 거주 기간과 월 임대료
+
+전세보증금에서 입주자 보증금을 뺀 금액에
+연 1.2~2.2%의 이자를 월 임대료로 내요.
+
+· 청년 : 최장 10년 (2년 단위 4회 재계약)
+
+· 신혼·신생아Ⅰ : 최장 20년 (2년 단위 9회 재계약)
+
+· 신혼·신생아Ⅱ : 최장 10년 · 유자녀는 14년
+
+· 다자녀 : 최장 20년
+
+전세금은 지원 한도의 250%까지 쓸 수 있지만
+넘는 금액은 입주자가 직접 부담해야 해요.
+
+────────────
+
+■ 신청 자격
+
+· 청년 : 19~39세 무주택 미혼 · 수급자·한부모·차상위
+
+· 신혼·신생아Ⅰ : 소득 70% 이하 (맞벌이 90%)
+
+· 신혼·신생아Ⅱ : 소득 130% 이하 (맞벌이 200%)
+
+· 다자녀 : 미성년 자녀 2명 이상 · 소득 70% 이하 등
+
+신혼부부는 혼인 7년 이내, 신생아 가구는
+2년 이내 출산한 자녀가 있으면 신청할 수 있어요.
+
+────────────
+
+■ 경기북부 대상 주택
+
+경기북부지역본부 전세임대 중 포천시 청년 1순위가 40호예요.
+대학생 20호, 취업준비생 10호, 청년 10호로 나뉘어요.
+
+신청은 경기도 단위로 하고, 거주할 집은 한도 안에서
+직접 구해 LH에 계약을 요청하는 방식이에요.
+
+────────────
+
+■ 접수 방법
+
+LH청약플러스와 모바일 앱에서 인터넷으로만 신청해요.
+서류는 신청일 기준 2주 이내 발급분을 올려야 해요.
+
+자격 확인은 보통 10주 정도 걸리고,
+공급 물량보다 신청이 많으면 일찍 닫힐 수 있어요.
+
+🙋 내 조건 물어봐요
+
+나이와 가족 수, 사는 지역을 댓글로 남겨 주시면
+나에게 맞는 전세임대 유형을 함께 정리해 드릴게요.
+
+12월 31일 전에 신청하실 분 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">🔑 전세·청년임대</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급공고] GH 청년 매입임대 의정부 신곡동 15호, 12월 29일 서류 발표</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] GH 청년 매입임대 의정부 신곡동 15호, 12월 29일 서류 발표"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_04.png" download="의정부쏙쏙-04-GH청년매입임대신곡동.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">84줄 · 1152자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+
+경기주택도시공사(GH)의 2026년 2차 청년 매입임대 공고에서
+의정부시 신곡동 신청 단위 15호가 함께 나왔어요.
+
+접수는 12월 11일 마감됐고, 12월 29일 서류제출 대상자가
+발표돼요. 신청한 분은 발표일을 꼭 기억해 주세요.
+
+────────────
+
+■ 공고 개요
+
+· 대상 : 무주택 미혼 청년 · 대학생·취업준비생·19~39세
+
+· 신청 단위 : 경기도 6개 동 · 모두 124호
+
+· 의정부 : 신곡동 15호
+
+· 다른 지역 : 고양 원흥 15·주교 10·김포 구래 24
+
+· 파주 금촌 50 · 남양주 다산 10
+
+· 임대조건 : 시중 전세가의 30% (3순위 50%)
+
+· 거주 기간 : 최장 10년 · 입주 후 혼인 시 최장 20년
+
+────────────
+
+■ 일정과 서류
+
+· 공고 : 2026년 11월 27일
+
+· 접수 : 12월 9~11일 (1순위 9일 · 2·3순위 10~11일)
+
+· 서류 제출 대상자 발표 : 12월 29일 17시 이후
+
+· 서류 제출 : 2027년 1월 5~7일
+
+· 예비입주자 순번 발표 : 2027년 3월 31일 17시 이후
+
+서류는 등기우편으로만 받아요.
+기한 안에 보내지 않으면 예비입주자 선정에서 빠져요.
+
+────────────
+
+■ 자격과 선정
+
+· 공통 : 공고일 현재 무주택 미혼 청년
+
+· 대학생 : 재학 중 또는 입학·복학 예정자
+
+· 취업준비생 : 졸업·중퇴 후 2년 이내 미취업자
+
+· 청년 : 19~39세
+
+· 출생일 : 1986년 12월 11일~2007년 12월 10일
+
+· 제외 : 기혼자·외국인·재외국민
+
+· 자격 심사 대상은 공급 호수의 2배수
+
+────────────
+
+■ 참고할 점
+
+이번 공고는 빈집이 생겼을 때 순번대로 입주하는
+예비입주자 공고예요. 당첨이 곧 입주는 아니에요.
+
+GH 북부매입임대주택센터는 의정부시 용민로에 있어요.
+서류 보내는 곳은 공고문에 적힌 주소를 확인해 주세요.
+
+────────────
+
+■ 다음 공고를 기다린다면
+
+청년 매입임대는 1년에 여러 차례 공고가 나와요.
+신청할 동을 미리 정해 두고 GH청약센터를 확인해 보세요.
+
+🙋 내 조건 물어봐요
+
+나이와 거주지, 재학·취업 상태를 댓글로 남겨 주시면
+청년 매입임대 순위를 함께 따져 드릴게요.
+
+의정부 신곡동 청년 매입임대 신청하셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">🏢 국민·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 의정부 공공임대 48곳, 금오그린빌 1,450·양지8 1,161</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 의정부 공공임대 48곳, 금오그린빌 1,450·양지8 1,161"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_05.png" download="의정부쏙쏙-05-의정부공공임대48곳.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">90줄 · 1414자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+의정부시에는 아파트형 공공임대 단지가 48곳 있어요.
+국민임대·영구임대·행복주택·10년임대가 골고루 들어 있어요.
+
+매입·전세임대 건물까지 합치면 404곳, 17,325세대예요.
+큰 단지부터 살펴보면 내 조건에 맞는 곳을 찾기 쉬워요.
+
+────────────
+
+■ 가장 큰 국민임대 단지
+
+· 금오주공 그린빌9 : 1,450세대 · 월 9.1만~14.1만 원
+
+· 양지마을8 : 1,161세대 · 월 11.6만~29.1만 원
+
+· 용암마을13 : 996세대 · 월 17.7만~29.6만 원
+
+· 부용마을3 : 913세대 · 월 18.4만~31만 원
+
+· 녹양 휴먼시아1 : 858세대 · 월 21.2만~28.3만 원
+
+· 용암마을16 625 · 금오주공2 463 · 신곡주공3 322
+
+· 녹양 휴먼시아2 315 · 정음마을 고산2 300세대
+
+────────────
+
+■ 영구임대와 50년임대
+
+· 장암주공1단지 : 1,122세대 · 월 8.8만~13.4만 원
+
+· 의정부송산주공3단지 50년임대 : 390세대
+
+· 정음마을 고산2단지 : 영구임대 300세대 포함
+
+단독 영구임대 단지로는 장암주공1단지가 대표적이고,
+정음마을 고산2단지에도 영구임대 300세대가 함께 있어요.
+장암주공1단지는 보증금 636만 원부터라 월 부담이 낮아요.
+
+────────────
+
+■ 행복주택 5곳
+
+· 양지마을10단지 : 812세대 · 월 14.4만~25만 원
+
+· 정음마을 고산1단지 : 500세대 · 월 11.3만~24.7만 원
+
+· 녹양LH5단지 : 423세대 · 월 11.8만~26만 원
+
+· 고산 더 라피니엘 : 293세대 · 월 44.5만~45.5만 원
+
+· 의정부호원 : 166세대 · 월 13.5만~29.4만 원
+
+────────────
+
+■ 10년임대와 공공임대리츠
+
+· 의정부고산 S5BL : 1,215세대 · 월 45만 원부터
+
+· 한신 더휴 NHF : 635세대 · 월 42만 원부터
+
+· 의정부고산 S4BL : 617세대 · 월 45만 원부터
+
+· 라디언트캐슬 : 543세대 · 월 64만 원부터
+
+· 의정부민락2 B3BL 360 · 부용마을 285세대
+
+────────────
+
+■ 예비입주자 대기
+
+마이홈포털에 대기가 공개된 29개 단지에는 모두 1,595명이
+차례를 기다리고 있어요.
+
+· 대기 많은 곳 : 녹양LH5 149 · 금오 그린빌9 130명
+
+· 양지마을8 117 · 장암주공1 115 · 용암마을13 112명
+
+· 대기 적은 곳 : 수락리버시티1 · 브라운빌리지14 0명
+
+대기자는 수시로 바뀌기 때문에 신청 전에
+마이홈포털과 LH청약플러스에서 다시 확인해 주세요.
+
+🙋 내 조건 물어봐요
+
+거주 동과 가족 수, 찾는 유형을 댓글로 남겨 주시면
+의정부에서 조건에 맞는 단지를 함께 찾아 드릴게요.
+
+의정부 공공임대 중 어느 동네를 보고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">🏢 국민·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 양주 공공임대 27곳, 회천A25 1,474·옥정16 1,618</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 양주 공공임대 27곳, 회천A25 1,474·옥정16 1,618"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_06.png" download="의정부쏙쏙-06-양주공공임대27곳.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">106줄 · 1546자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+양주시에는 공공임대 단지가 27곳 있어요.
+옥정·회천 신도시와 덕정·고읍에 대단지가 모여 있어요.
+
+평균 보증금은 3,962만 원, 평균 월세는 23.4만 원으로
+전국 평균보다 월세가 6%가량 낮아요.
+
+────────────
+
+■ 옥정·회천 대단지
+
+· 옥정천년나무16 : 국민 1,384 + 영구 234 · 1,618세대
+
+· 양주옥정8 : 국민 1,206 + 영구 344 · 1,550세대
+
+· 양주옥정3단지 행복주택 : 1,500세대
+
+· 양주회천 A25BL : 국민 1,002 + 영구 472 · 1,474세대
+
+· 율정마을 국민임대 : 1,256세대
+
+· 양주옥정 A25BL 행복주택 : 1,215세대
+
+────────────
+
+■ 2026년 새로 들어온 회천 A25
+
+회천 A25BL은 2026년 9월 최초 입주를 시작한 신축이에요.
+덕계역까지 도보 14분 거리이고 1,474세대 대단지예요.
+
+· 국민임대 29~46㎡ : 보증금 1,628만~4,510만 원
+
+· 국민임대 월세 : 19.6만~35.6만 원
+
+· 영구임대 26.1㎡ : 보증금 1,952만·월 13.8만 원부터
+
+· 2026년 12월 22일 기준 예비입주자 대기 0명
+
+────────────
+
+■ 행복주택과 신혼희망타운
+
+· 양주회천 A15BL : 880세대 (2024년 준공)
+
+· 양주회천 A10(2)BL : 680세대 (2024년 준공)
+
+· 양주고읍 A14BL : 372세대
+
+· 양주회천 A17BL 신혼희망타운 : 254세대
+
+· 양주덕정1 : 280세대 · 월 7.4만 원부터
+
+· 양주고읍 LH13단지 : 508세대 · 월 8.9만 원부터
+
+양주회천 A17BL은 전용 55~56㎡ 쓰리룸으로
+신혼·한부모 가구가 노려 볼 만한 단지예요.
+
+────────────
+
+■ 고읍·덕정·백석 국민임대
+
+· 은빛마을 휴먼시아8 1,124 · 7단지 773세대
+
+· 은빛마을 휴먼시아5 531 · 6단지 503세대
+
+· 산내들마을 휴먼시아4 330 · 휴먼시아 324세대
+
+· 조은마을 덕정6단지 977 · 행복한마을 덕정8 550세대
+
+· 양주가납 주공아파트 : 390세대 · 월 7.7만 원부터
+
+· 양주회천 A14BL : 957세대
+
+────────────
+
+■ 10년임대 공공임대리츠
+
+· 양주옥정 A20(3) 901 · A20(2) 619세대
+
+· 양주옥정 A21(2) 501 · A21(1) 291세대
+
+전용 59~85㎡로 넓고, 보증금 5,277만 원부터예요.
+
+────────────
+
+■ 대기 현황
+
+대기 공개 27곳 가운데 양주는 전국보다 대기가 적은 편이에요.
+2026년 12월 22일 기준 대기자는 이래요.
+
+· 양주옥정 A25BL 30명 · 양주가납 11명
+
+· 양주옥정3단지 1명 · 양주회천 A25BL 0명
+
+· 양주고읍 A14BL 0명
+
+빈집이 나면 새 공고가 나는 단지도 있으니
+LH청약플러스를 자주 확인해 주세요.
+
+🙋 내 조건 물어봐요
+
+사는 동과 가족 수, 원하는 유형을 댓글로 남겨 주시면
+옥정·회천·덕정에서 맞는 단지를 함께 찾아 드릴게요.
+
+양주에서는 옥정과 회천 중 어디를 보고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">🏢 국민·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 포천 국민임대 4곳, 대기 240명·고운마을 1,531</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 포천 국민임대 4곳, 대기 240명·고운마을 1,531"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_07.png" download="의정부쏙쏙-07-포천국민임대4곳.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">82줄 · 1188자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+포천시에는 국민임대 단지가 4곳 있어요.
+소흘읍 2곳, 신읍동 1곳, 신북면 1곳으로 소흘읍에 큰 단지가 있어요.
+
+대기 공개 4곳의 대기자는 모두 240명으로,
+세대 100곳당 9.9명이 대기하는 셈이에요.
+
+────────────
+
+■ 단지별 현황
+
+· 고운마을 주공4단지 : 1,531세대 · 소흘읍 태봉로 124
+
+· 추산마을 주공5단지 : 466세대 · 소흘읍 태봉로 83
+
+· 포천신읍 휴먼시아 : 360세대 · 왕방로118번길 7
+
+· 산호아파트 : 59세대 · 신북면 호국로 1886번길 27
+
+────────────
+
+■ 임대 조건
+
+· 고운마을 36㎡ : 보증금 1,471만 · 월 14만 원
+
+· 고운마을 45㎡ : 보증금 1,833만 · 월 23.6만 원
+
+· 추산마을 51㎡ : 보증금 1,931만 · 월 23.2만 원
+
+· 추산마을 59㎡ : 보증금 2,247만 · 월 26.3만 원
+
+· 포천신읍 36㎡ : 보증금 1,234만 · 월 13.5만 원
+
+· 포천신읍 50㎡ : 보증금 2,165만 · 월 24.5만 원
+
+· 산호아파트 39㎡ : 보증금 997만 · 월 8.3만 원
+
+────────────
+
+■ 예비입주자 대기
+
+· 고운마을 주공4단지 : 166명
+
+· 포천신읍 휴먼시아 : 51명
+
+· 추산마을 주공5단지 : 21명
+
+· 산호아파트 : 2명
+
+도심보다 소흘읍 대단지에 대기가 몰려 있어요.
+대기가 적을수록 빈집이 나면 순번이 빨리 와요.
+
+────────────
+
+■ 최근 공고와 다음 기회
+
+포천송우4단지 국민임대 예비입주자 공고는
+2025년과 2026년 모두 7월에 올라왔어요.
+
+2026년 공고는 7월 6일에 나고 7월 21~22일 접수했어요.
+예비입주자 공고는 매년 반복되는 경우가 많아요.
+
+────────────
+
+■ 포천의 다른 공공임대
+
+포천에는 아파트형 공공임대가 8곳, 매입·전세임대 건물이
+214곳 있어요.
+
+국민임대 외에 GH 매입임대와 LH 전세임대도 함께 있어요.
+포천시 전월세 대출이자 지원도 따로 챙길 수 있어요.
+
+포천 대출이자는 신혼부부·다자녀·청년 가구가 대상이고,
+2026년 4~12월 매월 1~5일 읍면동에서 접수해요.
+
+🙋 내 조건 물어봐요
+
+사는 면·동과 가족 수를 댓글로 남겨 주시면
+포천 국민임대 조건과 다음 공고를 함께 찾아 드릴게요.
+
+포천 소흘읍과 신읍동 중 어디를 보고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🏢 국민·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[예비입주자] 의정부송산3단지 50년임대 25세대, 당첨 1월 22일</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [예비입주자] 의정부송산3단지 50년임대 25세대, 당첨 1월 22일"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_08.png" download="의정부쏙쏙-08-의정부송산3단지50년임대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">80줄 · 1167자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+
+의정부 민락동 송산주공3단지 50년 공공임대에서
+예비입주자 25세대를 뽑았고, 당첨 발표를 기다리고 있어요.
+
+공고일은 2026년 9월 10일이고, 접수는 9월 30일 하루였어요.
+당첨자는 2027년 1월 22일 16시 이후에 발표돼요.
+
+────────────
+
+■ 단지 개요
+
+· 위치 : 의정부시 효자로 38 (민락동, 송산주공3단지)
+
+· 규모 : 3개동 390세대 · 최고 20층 · 2003년 8월 준공
+
+· 주택형 : 전용 49.86㎡ 25세대
+
+· 임대 유형 : 50년 공공임대 (분양 전환 없음)
+
+· 주차 : 세대당 0.91대 (353대)
+
+────────────
+
+■ 임대 조건
+
+· 기본 보증금 : 3,216만 2,000원
+
+· 기본 월 임대료 : 12만 7,410원
+
+· 최대 전환 : 보증금 4,416만 2,000원 · 월 6만 7,410원
+
+· 전환 한도 : 보증금 증액 1,200만 · 감액 2,600만 원
+
+보증금을 올리면 월 임대료를 낮추고,
+보증금을 낮추면 월 임대료를 올리는 식으로 선택할 수 있어요.
+
+────────────
+
+■ 신청 자격과 선정
+
+· 거주 : 공고일 현재 의정부시 거주 · 성년 · 무주택세대
+
+· 1순위 : 청약통장 가입 1년 이상 · 12회 이상 납입
+
+· 소득·자산 기준 : 없음
+
+· 제한 : 최근 4년 이내 불법양도·전대 이력 없어야
+
+· 선정 : 동일순위 의정부시 거주자 우선 · 저축총액 순
+
+소득과 자산 기준이 없는 것이 50년 공공임대의 특징이에요.
+청약통장 조건만 맞으면 소득이 있어도 신청할 수 있어요.
+
+────────────
+
+■ 남은 일정
+
+· 당첨 발표 : 2027년 1월 22일 16시 이후
+
+· 계약 기간 : 2027년 1월 23일~12월 18일
+
+· 기존 예비입주자 : 5명 (2026년 9월 기준)
+
+이미 기다리는 예비자가 5명 있어서, 이번에 선정된 25명은
+그 뒤 순번으로 합류해요. 먼저 대기를 빠질수록 유리해요.
+
+────────────
+
+■ 놓친 분께
+
+예비입주자 공고는 빈집이 생길 때마다 다시 나와요.
+의정부시 내 다른 50년·국민임대 단지도 함께 확인해 보세요.
+
+🙋 내 조건 물어봐요
+
+거주 동과 가족 수, 청약통장 납입 횟수를 댓글로 남겨 주시면
+다음 예비입주자 공고를 함께 살펴 드릴게요.
+
+의정부송산3단지 공고 확인하셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🏢 국민·영구임대</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[예비입주자] 양주회천 A25 영구임대 352호, 예비 620명 3월 발표</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [예비입주자] 양주회천 A25 영구임대 352호, 예비 620명 3월 발표"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_09.png" download="의정부쏙쏙-09-양주회천A25영구임대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">75줄 · 1095자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+
+양주 덕계동 양주회천 A25BL 영구임대주택에서
+공가 352호와 예비입주자 620명을 함께 뽑은 공고가 있어요.
+
+2026년 9월 최초 입주를 시작한 신축 단지라
+다음 차례를 기다리는 분들에게 기회가 될 수 있어요.
+
+────────────
+
+■ 공고 개요
+
+· 위치 : 양주시 고덕로 92 (덕계동) · 1,474세대 단지
+
+· 영구임대 : 472세대 · 26.1㎡ · 3개동
+
+· 이번 공가 : 352호 (26A 291 · 26A1 주거약자 61)
+
+· 예비 대상 : 620명 (26A 500 · 주거약자 120)
+
+· 공고일 : 2026년 9월 21일
+
+────────────
+
+■ 임대 조건
+
+· 보증금 : 276만 4,000~1,952만 4,000원
+
+· 월 임대료 : 5만 5,040~13만 7,590원
+
+영구임대라 보증금과 월세 부담이 가장 낮은 편이에요.
+영구임대 해당 동은 2501·2505·2507동이에요.
+
+────────────
+
+■ 일정
+
+· 접수 : 2026년 10월 12~16일
+
+· 접수처 : 양주시 주소지 행정복지센터 (현장만)
+
+· 당첨 발표 : 2027년 3월 9일 17시 이후
+
+· 계약 : 2027년 3월 23~24일
+
+인터넷 신청은 받지 않고 현장 접수만 받았어요.
+공고일 기준 양주시 거주 성년자만 신청할 수 있어요.
+
+────────────
+
+■ 자격을 보는 방법
+
+영구임대 1순위는 생계·의료급여 수급자, 지원대상 한부모가족,
+65세 이상 수급권자·차상위계층, 국가유공자·장애인 등이에요.
+
+2순위는 월평균소득 50% 이하이면서
+총자산 2억 4,500만 원·자동차 4,542만 원 이하인 가구예요.
+1인 가구는 소득 70%, 2인 가구는 60%까지 올려 적용해요.
+
+────────────
+
+■ 예비 순번은 어떻게
+
+이번 예비자로 뽑히면 이미 기다리는 예비자 뒤에 붙어요.
+빈집이 생기면 순번대로 계약을 안내받아요.
+
+신축이라 당장 빈집이 없을 수도 있고,
+실제 입주까지 시간이 걸릴 수 있어요.
+
+🙋 내 조건 물어봐요
+
+가족 수와 소득, 거주 동을 댓글로 남겨 주시면
+영구임대 순위와 다음 공고를 함께 확인해 드릴게요.
+
+양주회천 A25 영구임대도 신청하셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">🏠 행복주택·신혼</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 의정부·양주 행복주택 1인 457만·국민임대 343만</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 의정부·양주 행복주택 1인 457만·국민임대 343만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_10.png" download="의정부쏙쏙-10-행복주택국민임대소득자산기준.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">92줄 · 1377자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+2027년 공고를 준비한다면 소득·자산 기준부터 맞춰 봐야 해요.
+2026년 공고에 쓰인 기준으로 두 유형을 정리했어요.
+
+────────────
+
+■ 행복주택 소득 기준
+
+· 1인 : 4,576,036원 이하 (도시근로자 120%)
+
+· 2인 : 6,452,897원 이하 (110%)
+
+· 3인 : 8,168,429원 이하 (100%)
+
+· 4인 : 8,802,202원 · 5인 9,326,985원 이하
+
+· 신혼 맞벌이 : 120% · 2인 맞벌이 130% (762만 원)
+
+· 자산 : 청년 2억 5,100만 · 자동차 4,542만 원 이하
+
+────────────
+
+■ 행복주택 대상 계층
+
+· 대학생·취업준비생 : 본인과 부모 소득 합계 100% 이하
+
+· 청년 : 19~39세 무주택 미혼 · 세대 소득 100% 이하
+
+· 신혼부부 : 혼인 7년 이내 · 소득 100% (맞벌이 120%)
+
+· 한부모가족 : 6세 이하 자녀 · 소득 100%
+
+· 고령자 : 만 65세 이상 무주택세대구성원
+
+· 주거급여수급자 : 소득·자산 기준 없음
+
+────────────
+
+■ 국민임대 소득 기준
+
+· 1인 : 3,432,027원 이하 (90%)
+
+· 2인 : 4,693,016원 이하 (80%)
+
+· 3인 : 5,717,900원 이하 (70%)
+
+· 4인 : 6,161,541원 · 5인 6,528,890원 이하
+
+· 50㎡ 미만 : 소득 50% 이하 가구에 우선 공급
+
+· 50~60㎡ : 70% 이하 · 60㎡ 초과 100% 이하
+
+국민임대는 전용면적에 따라 소득 기준이 달라져요.
+작은 집일수록 기준이 낮다는 점을 기억해 주세요.
+
+────────────
+
+■ 자산 기준
+
+· 국민임대 : 총자산 3억 4,500만 · 자동차 4,542만 원
+
+· 영구임대 : 총자산 2억 4,500만 · 자동차 4,542만 원
+
+· 자녀 1명(2023년 3월 28일 이후 출생) : 총자산 3억 7,900만
+
+· 자녀 2명 이상 : 총자산 4억 1,300만 · 자동차 5,451만
+
+· 행복주택 청년 : 총자산 2억 5,100만 · 자동차 4,542만 원
+
+조건을 맞췄다고 다 되는 것은 아니에요.
+전세보증금도 자산에 더해지고 대출은 빠져요.
+
+────────────
+
+■ 신청 전 확인
+
+· 소득은 세전 · 세대구성원 전원 합산
+
+· 2027년 공고부터 소득표와 공고문 기준이 우선
+
+· LH청약플러스 통합 공고와 마이홈포털에서 확인
+
+행복주택과 국민임대는 통합 정례 공고로 여러 단지를
+한 번에 공고하는 경우가 많아요. 공고 시기를 챙겨 보세요.
+
+🙋 내 조건 물어봐요
+
+가족 수와 월평균소득, 자동차 금액을 댓글로 남겨 주시면
+가능한 유형을 함께 계산해 드릴게요.
+
+행복주택과 국민임대 중 어느 쪽이 가까우신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-12" data-n="12">
+        <div class="card-head">
+          <span class="num">12</span>
+          <span class="badge">🔑 전세·청년임대</span>
+          <label class="check"><input type="checkbox" data-check="12" aria-label="12번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] GH 기존주택 매입임대 포천 140·양주 5, 4월 발표</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="12">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="12">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_11.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_11.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] GH 기존주택 매입임대 포천 140·양주 5, 4월 발표"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_11.png" download="의정부쏙쏙-11-GH기존주택매입임대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">75줄 · 1084자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+
+경기주택도시공사(GH)가 2026년 2차 기존주택 매입임대
+예비입주자 1,370세대를 뽑는 공고를 내고 12월 18일 접수를 마쳤어요.
+
+경기 16개 시·군 중 포천시 140호, 양주시 5호가 포함됐어요.
+당첨 발표는 2027년 4월 중에 나올 예정이에요.
+
+────────────
+
+■ 지역별 규모
+
+· 포천시 : 1형 140호 (전용 50㎡ 이하 · 1인 가구)
+
+· 양주시 : 2형 5호 (전용 50~85㎡ · 2~4인 가구)
+
+· 전체 : 16개 시·군 1,370호 (1형 340 · 2형 1,030)
+
+· 의정부시 : 이번 차수 대상 아님
+
+이번 차수에는 포천이 1인 가구용 1형만,
+양주는 2~4인 가구용 2형만 나왔어요.
+
+────────────
+
+■ 임대 조건
+
+· 시중 전세가의 30% 수준
+
+· 계약 2년 · 재계약 14회 · 자격 유지 시 최장 30년
+
+· 보증금을 더 내면 월 임대료를 60%까지 낮출 수 있어요
+
+· 전환이율 연 7% (보증금 300만 원 더 내면 월 1.75만 원↓)
+
+금액은 집마다 달라서 예비입주자로 뽑힌 뒤
+계약 안내 때 개별로 알려 줘요.
+
+────────────
+
+■ 신청 자격
+
+· 공통 : 공고일 현재 해당 시·군 거주 무주택세대
+
+· 1순위 : 수급자 · 한부모 · 주거지원 시급가구
+
+· 1순위 : 저소득 고령자(65세 이상) · 장애인(소득 70%)
+
+· 2순위 : 월평균소득 50% 이하 (1인 2,669,354원)
+
+· 2순위 : 장애인(소득 100% 이하)
+
+· 자산 : 총자산 2억 4,500만 · 자동차 4,542만 원 이하
+
+────────────
+
+■ 일정과 준비물
+
+· 공고 : 2026년 11월 30일
+
+· 접수 : 12월 14~18일 · 주소지 행정복지센터 방문
+
+· 발표 : 2027년 4월 중 · GH 홈페이지
+
+· 서류 : 공고일 이후 발급분만 인정
+
+예비입주자로 뽑혀도 빈집이 생겨야 입주할 수 있어요.
+동·호수와 금액은 계약 안내 때 정해져요.
+
+🙋 내 조건 물어봐요
+
+거주 시·군과 가족 수를 댓글로 남겨 주시면
+GH 매입임대 순위와 다음 공고를 함께 볼게요.
+
+포천·양주 GH 매입임대 신청하셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-13" data-n="13">
+        <div class="card-head">
+          <span class="num">13</span>
+          <span class="badge">🔑 전세·청년임대</span>
+          <label class="check"><input type="checkbox" data-check="13" aria-label="13번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 의정부·양주·포천 청년·신혼 주거 지원 4가지</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="13">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="13">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_12.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_12.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 의정부·양주·포천 청년·신혼 주거 지원 4가지"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_12.png" download="의정부쏙쏙-12-청년신혼주거지원4가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">102줄 · 1552자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+청년과 신혼부부가 의정부·양주·포천에서 챙길 수 있는
+주거 지원 사업을 네 가지로 정리했어요.
+
+기준과 신청 시기는 해마다 달라지니, 공고가 나오면
+접수 기간부터 확인하는 것이 좋아요.
+
+────────────
+
+■ 청년월세 지원 (전국 공통)
+
+· 대상 : 19~34세 부모와 별도 거주 무주택 청년
+
+· 지원 : 월 최대 20만 원 × 24개월 · 생애 1회
+
+· 소득 : 청년가구 중위 60% · 원가구 중위 100% 이하
+
+· 재산 : 청년가구 1억 2,200만 · 원가구 4억 7,000만
+
+· 2026년 접수 : 3월 30일~5월 29일 · 9월 선정 발표
+
+· 신청 : 복지로 · 주소지 행정복지센터
+
+2026년에는 신청 가능 출생연도가 1991~2007년생이었어요.
+공공임대 거주자와 2촌 이내 임차인은 빠져요.
+
+────────────
+
+■ 포천시 전월세 보증금 대출이자
+
+· 대상 : 신혼부부 · 다자녀 · 청년 단독 가구
+
+· 신혼 : 혼인 7년 이내 · 소득 중위 180% 이하
+
+· 다자녀 : 자녀 2명 이상(18세 미만 1명 이상) · 180%
+
+· 청년 : 19~39세 단독가구 · 소득 중위 150% 이하
+
+· 주택 : 포천 소재 전용 85㎡ 이하 · 대출잔액 2억 이하
+
+· 지원 : 대출잔액의 2% 이내 · 연 최대 200만 원
+
+· 기간 : 2026년 4~12월 · 매월 1~5일 접수
+
+· 신청 : 읍면동 행정복지센터 방문 (우편 불가)
+
+────────────
+
+■ 전세보증금 반환보증 보증료 (의정부·양주)
+
+· 대상 : 보증금 3억 원 이하 무주택 임차인
+
+· 보증 : HUG · HF · SGI 전세보증금반환보증 가입자
+
+· 소득 : 청년 5,000만 · 신혼 7,500만 · 청년 외 6,000만
+
+· 지원 : 청년·신혼 보증료 전액 · 청년 외 90%
+
+· 한도 : 최대 40만 원 · 2025년 3월 30일 전 가입은 30만 원
+
+· 신청 : 정부24 · HUG 안심전세포털 · 시청·행정복지센터
+
+상시 접수이고, 예산이 소진되면 조기 마감될 수 있어요.
+같은 보증서 번호로는 다시 신청할 수 없어요.
+
+────────────
+
+■ 의정부시 청년 전월세 대출이자
+
+· 대상 : 의정부시 거주 19~39세 무주택 청년
+
+· 주택 : 보증금 2억 5,000만 · 전용 85㎡ 이하
+
+· 소득 : 가구당 기준 중위소득 180% 이하
+
+· 지원 : 대출잔액 2% · 연 최대 200만 원 (2회 분할)
+
+· 인원 : 125명 · 접수 : 잡아바 어플라이
+
+2025년에는 3월 4~31일에 접수했어요.
+2027년 공고는 의정부시 누리집에서 확인해야 해요.
+
+────────────
+
+■ 준비할 서류
+
+· 주민등록등본 · 소득금액증명원 · 임대차계약서
+
+· 최근 3개월 월세 이체 내역 · 본인 명의 통장
+
+· 가족관계증명서 · 신분증
+
+서류는 공고일 이후 발급분이어야 하고,
+열람용 서류는 인정되지 않아요.
+
+🙋 내 조건 물어봐요
+
+나이와 가족 수, 월세·보증금 금액을 댓글로 남겨 주시면
+신청할 수 있는 사업을 함께 골라 드릴게요.
+
+청년월세와 대출이자 중 어느 쪽이 궁금하신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-14" data-n="14">
+        <div class="card-head">
+          <span class="num">14</span>
+          <span class="badge">🏙️ 청약·분양</span>
+          <label class="check"><input type="checkbox" data-check="14" aria-label="14번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 2027 의정부·양주 입주 6,418세대, 10개 단지</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="14">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="14">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_13.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_13.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027 의정부·양주 입주 6,418세대, 10개 단지"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_13.png" download="의정부쏙쏙-13-2027입주6418세대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">72줄 · 1036자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+2027년 의정부와 양주에는 새 아파트 10개 단지,
+모두 6,418세대가 입주를 준비하고 있어요.
+
+분양 6,337세대와 LH신혼부부 매입약정 임대 81세대를
+합친 숫자예요. 입주 시기는 공정에 따라 달라질 수 있어요.
+
+────────────
+
+■ 의정부 입주 예정
+
+· 4월 : 호원동 LH신혼부부아파트 81세대 (임대)
+
+· 10월 : 더샵 의정부역 링크시티 1,401세대
+
+· 11월 : 의정부 롯데캐슬 나리벡시티 671세대
+
+· 12월 : 의정부 푸르지오 클라시엘 656세대
+
+더샵 의정부역 링크시티는 의정부역과 가까운 대단지예요.
+푸르지오 클라시엘은 금오동, 나리벡시티도 금오동이에요.
+
+────────────
+
+■ 양주 입주 예정
+
+· 3월 : 더 플래티넘 센트럴포레 600세대
+
+· 6월 : 양주덕정역에피트 427세대
+
+· 10월 : 양주 백석 모아엘가 그랑데 929세대
+
+· 11월 : 양주 용암 영무 예다음 더퍼스트 285세대
+
+· 11월 : 양주 한양 아이클래스 644세대 (일정 변동 가능)
+
+· 12월 : 덕계역 한신더휴 포레스트 724세대
+
+양주는 2027년에만 3,609세대가 들어와요.
+한 해 적정 물량의 150% 수준이에요.
+
+────────────
+
+■ 2026년 12월에도 입주
+
+· 양주 회천중앙역 로제비앙 그랜드센텀 642세대
+
+12월 입주를 시작했으니, 새 전셋집을 찾는다면
+이 단지도 함께 비교해 볼 수 있어요.
+
+────────────
+
+■ 입주 전에 챙길 것
+
+· 입주 예정월은 청약홈과 한국부동산원 자료 기준
+
+· 실제 입주일은 사업주체 안내문을 확인
+
+· 전세 계약 전에는 전세보증금반환보증 가입 여부 확인
+
+· 양주는 2028년 2월 양주역·회천중앙역 단지도 입주
+
+2028년에는 양주역 푸르지오 센터파크 1,172세대와
+회천중앙역 파라곤 845세대가 입주를 준비해요.
+
+🙋 내 조건 물어봐요
+
+관심 있는 단지와 희망 입주 시기를 댓글로 남겨 주시면
+2027~2028년 일정을 함께 정리해 드릴게요.
+
+2027년 입주 단지 중 어디를 보고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-15" data-n="15">
+        <div class="card-head">
+          <span class="num">15</span>
+          <span class="badge">💬 후기·자유수다</span>
+          <label class="check"><input type="checkbox" data-check="15" aria-label="15번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 2027 경기북부 공공분양, 의정부우정·양주옥정·회천 2,938호</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="15">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="15">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_14.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_14.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 2027 경기북부 공공분양, 의정부우정·양주옥정·회천 2,938호"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_14.png" download="의정부쏙쏙-14-2027경기북부공공분양투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">67줄 · 915자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+정부가 2026년 8월에 내놓은 2027년 수도권 공공분양 계획에
+경기북부 공공택지 세 곳이 들어 있어요.
+
+의정부우정, 양주옥정, 양주회천이에요.
+오늘은 이 세 곳 중 어디를 노리고 있는지 물어볼게요.
+
+────────────
+
+■ 오늘의 투표 질문
+
+2027년 경기북부 공공분양, 어느 지역을 노리고 계신가요?
+
+· 1번 : 의정부우정 A3블록 640호 (하반기)
+
+· 2번 : 양주옥정 A22블록 1,126호 (하반기)
+
+· 3번 : 양주회천 A4·A23블록 1,172호 (하반기)
+
+· 4번 : 의정부법조타운 다음 블록·추가 공고
+
+· 5번 : 경기도 다른 지역 · 2028년 이후
+
+────────────
+
+■ 세 지역 숫자
+
+· 의정부우정 A3 : 640호
+
+· 양주옥정 A22 : 1,126호
+
+· 양주회천 A4·A23 : 1,172호
+
+· 세 곳 합계 : 2,938호
+
+2027년 상반기 계획에는 의정부·양주·포천이 없고,
+하반기에 세 곳이 몰려 있어요.
+
+────────────
+
+■ 지금까지 나온 경기북부 공공분양
+
+· 의정부법조타운 S1 354 · S3 544세대 (2026년 12월)
+
+· 의정부우정 A1 잔여세대 (2026년 12월)
+
+· 의정부법조타운 다음 순서 공고도 지켜봐야 해요
+
+계획은 정부 발표 시점의 예정 물량이라
+최종 세대수와 시기는 공고에서 달라질 수 있어요.
+
+────────────
+
+■ 투표 방법
+
+댓글에 번호와 한 줄 이유를 남겨 주세요.
+예를 들어 &quot;2번, 옥정 신도시 계속 보고 있어요&quot;처럼 적으면 돼요.
+
+결과는 2027년 1월 4일까지 모아서 정리해 드릴게요.
+
+🙋 내 조건 물어봐요
+
+가족 수와 청약통장 가입 기간을 댓글로 남겨 주시면
+공공분양 자격과 준비물을 함께 챙겨 드릴게요.
+
+내 집 마련, 공공분양으로 준비하고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-16" data-n="16">
+        <div class="card-head">
+          <span class="num">16</span>
+          <span class="badge">💬 후기·자유수다</span>
+          <label class="check"><input type="checkbox" data-check="16" aria-label="16번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 의정부·양주·포천에서 찾는 집은? 1~5번 댓글</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="16">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="16">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/uijeongbu/card_15.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/uijeongbu/card_15.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 의정부·양주·포천에서 찾는 집은? 1~5번 댓글"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/uijeongbu/card_15.png" download="의정부쏙쏙-15-찾는집투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">51줄 · 763자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+
+의정부·양주·포천에서 지금 찾고 있는 집은 어느 쪽인가요?
+이번 글은 투표예요. 번호와 한 줄 이유를 댓글로 남겨 주세요.
+
+────────────
+
+■ 오늘의 투표 질문
+
+의정부·양주·포천에서 지금 가장 찾고 있는 집은 무엇인가요?
+
+· 1번 : 의정부 국민·영구임대 (금오·장암·녹양)
+
+· 2번 : 의정부 행복주택 (고산·녹양·호원)
+
+· 3번 : 양주 행복·국민임대 (옥정·회천·덕정)
+
+· 4번 : 포천 국민임대 (소흘·신읍·신북)
+
+· 5번 : 청약·분양 (지웰엘리움·법조타운)
+
+────────────
+
+■ 참고할 숫자
+
+1번 의정부는 공공임대 단지가 48곳,
+2번 행복주택은 의정부에 5곳이 있어요.
+3번 양주는 27곳, 4번 포천은 국민임대 4곳이에요.
+
+5번 청약은 12월에 양주 덕계역 지웰 엘리움 2차 240세대,
+의정부법조타운 S1·S3 898세대가 나왔어요.
+
+────────────
+
+■ 투표 방법
+
+댓글에 번호와 한 줄 이유를 남겨 주세요.
+예를 들어 &quot;3번, 옥정 행복주택 기다려요&quot;처럼 적으면 돼요.
+
+동네와 가족 수를 함께 적어 주시면
+다음 글에서 더 맞는 단지를 골라 안내해 드릴게요.
+
+결과는 2027년 1월 4일까지 모아서 정리해 드릴게요.
+정답은 없으니 지금 사정에 맞는 번호를 편하게 남겨 주세요.
+
+🙋 내 조건 물어봐요
+
+사는 동과 가족 수, 찾는 임대 유형을 댓글로 남겨 주시면
+맞는 단지와 다음 공고를 함께 찾아 드릴게요.
+
+어느 동네에서 어떤 집을 찾고 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🗂️ 게시판 순서 · 상태 표시 메모 (올리기 전 확인)</summary>
+      <p><b>추천 게시판 순서</b> : 1 📢 공지사항 → 2 👋 가입인사 → 3 핵심 LH·청약(🏙️ 청약·분양 · 🏢 국민·영구임대 · 🏠 행복주택·신혼 · 🔑 전세·청년임대) → 4 보조·자유(🙋 내 조건 물어봐요 · 💬 후기·자유수다). 카페 게시판 이름이 다르면 가장 비슷한 게시판에 올려 주세요. 투표 글(15·16번)은 💬 후기·자유수다에 올리면 돼요.</p>
+      <p><b>접수 마감된 공고 5편</b> : 3번(법조타운 12/18 마감) · 5번(GH 청년 매입임대 12/11 마감) · 9번(송산3단지 9/30 마감) · 10번(회천 A25 10/16 마감) · 12번(GH 기존주택 매입임대 12/18 마감)은 접수가 끝난 공고라 본문 첫 줄에 <b>※ 현재 모집 마감 · 다음 공고 대비 저장용</b>을 붙였어요. <b>현재 접수 중</b>인 글은 2번(마감 12/30) · 4번(마감 12/31)이에요.</p>
+      <p><b>카페에 새 표준 게시판이 있다면</b> : 📌 전국 공통·제도 변화(11번 소득·자산 기준) · ⏰ 마감 임박 D-7 모음(2번 · 4번)에 올려도 좋아요.</p>
+    </details>
+    <footer>
+      2026-12-26(토) · 의정부·양주·포천 LH·청약·임대 쏙쏙 · 공지 1편 + 첫 글 15편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "uijeongbu", "cafe": "의정부·양주·포천 LH·청약·임대 쏙쏙", "date": "2026-12-26", "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 「의정부·양주·포천 LH·청약·임대 쏙쏙」에 오신 것을 환영합니다", "body": "안녕하세요. 의정부·양주·포천의 청약·임대 소식을\n숫자와 날짜로 정리해 드리는 공간이에요.\n\n이 카페는 LH·GH 국민임대, 행복주택, 영구임대, 전세임대,\n청년 매입임대, 신혼부부·청년 주거 지원과 분양 일정을\n누구나 편하게 물어보고 나눌 수 있는 동네 정보방이에요.\n\n────────────\n\n■ 이렇게 운영해요\n\n· 공고는 LH청약플러스, 마이홈포털, 청약홈, GH청약센터 기준으로 정리해요.\n\n· 금액과 일정은 공고마다 달라질 수 있으니 신청 전 원문을 꼭 확인해 주세요.\n\n· 영리 목적 글과 외부 링크는 올리지 않아요.\n\n· 댓글로 동네와 조건을 남기면 다음 글에서 함께 살펴볼게요.\n\n────────────\n\n■ 게시판 안내\n\n· 📢 공지사항 : 카페 소식과 꼭 지켜 주실 규칙\n\n· 👋 가입인사 : 사는 동과 찾는 임대 한 줄 인사\n\n· 🏙️ 청약·분양 : 공공분양·민영 분양 일정과 자격\n\n· 🏢 국민·영구임대 : 국민·영구·50년임대 단지와 예비입주자\n\n· 🏠 행복주택·신혼 : 행복주택·신혼·다자녀·청년 지원\n\n· 🔑 전세·청년임대 : 전세임대·청년 매입임대·보증료\n\n· 🙋 내 조건 물어봐요 : 동네와 조건을 남기면 맞춤 안내\n\n· 💬 후기·자유수다 : 신청 후기, 발표 결과, 동네 이야기\n\n────────────\n\n■ 이런 글을 환영해요\n\n· 내 조건과 비슷한 임대 단지 후기\n\n· 청약·임대 공고 놓치지 않는 팁\n\n· 이사·전세 계약 준비 경험\n\n· 🙋 내 조건 물어봐요 질문\n\n────────────\n\n처음 오신 분은 가입인사로 사는 동과 찾는 임대를\n한 줄만 남겨 주세요. 차근차근 안내해 드릴게요.\n\n오늘은 어느 동네에서 어떤 집을 찾고 계신가요?", "img": null, "imgName": null}, {"n": 2, "board": "🏙️ 청약·분양", "title": "[긴급공고] 양주 덕계역 지웰 엘리움 2차 240세대, 12월 28일 접수", "body": "※ 현재 접수 중 (마감: 12/30)\n\n양주 덕계동에 들어서는 지웰 엘리움 양주 덕계역 2회차가\n12월 28일 특별공급을 시작으로 청약 접수에 들어가요.\n\n1호선 덕계역과 323m 거리이고, 전체 1,595세대 중\n이번에 전용 49㎡ 240세대를 먼저 내놓았어요.\n\n────────────\n\n■ 단지 한눈에\n\n· 위치 : 양주시 덕계동 152번지 일원\n\n· 규모 : 지하 4층~지상 39층 · 10개동 · 1,595세대\n\n· 이번 공급 : 전용 49.99㎡ 240세대 (일반 108·특별 132)\n\n· 시공 : 대방산업개발 · 입주 2029년 4월 예정\n\n────────────\n\n■ 분양가와 특별공급\n\n· 분양가 : 최고 3억 5,100만 원 (3.3㎡당 1,704만 원)\n\n· 다자녀 24 · 신혼부부 36 · 생애최초 17세대\n\n· 신생아 24 · 노부모부양 7 · 기관추천 24세대\n\n특별공급이 132세대로 절반이 넘어요.\n남은 물량은 일반공급 108세대로 공급돼요.\n\n────────────\n\n■ 청약 일정\n\n특별공급은 12월 28일, 일반공급 1순위는 12월 29일,\n2순위는 12월 30일에 인터넷으로 접수해요.\n\n당첨자는 2027년 1월 6일에 발표하고,\n서류는 1월 15~16일, 계약은 1월 18~20일에 진행해요.\n\n────────────\n\n■ 자격과 조건\n\n· 청약통장 : 1순위 가입 12개월 이상 · 예치금 충족\n\n· 거주 : 양주시 또는 수도권 거주 · 양주시 우선\n\n· 세대주 요건 : 없음 (노부모부양만 세대주)\n\n· 전매제한 6개월 · 재당첨 제한 없음 · 거주의무 없음\n\n· 일반공급 : 49형은 가점 40% · 추첨 60%\n\n비규제지역이라 재당첨 제한이 없고,\n당첨되면 사용한 청약통장은 다시 쓸 수 없어요.\n\n────────────\n\n■ 신청 전 확인\n\n견본주택은 양주시 고읍동에 있으니 미리 다녀오면 좋아요.\n청약은 청약홈에서 인터넷으로만 받아요.\n\n12월 28일부터 사흘간 일정이고, 당첨자 발표일이 같은\n다른 단지와 중복 신청하면 모두 무효가 될 수 있어요.\n\n🙋 내 조건 물어봐요\n\n찾는 평형과 가족 수, 거주지를 댓글로 남겨 주시면\n지웰 엘리움 양주 덕계역 2차 조건을 함께 따져 드릴게요.\n\n양주에서 올해 마지막 청약, 준비하고 계신가요?", "img": "assets/uijeongbu/card_01.png", "imgName": "의정부쏙쏙-01-양주지웰엘리움2차.png"}, {"n": 3, "board": "🏙️ 청약·분양", "title": "[체크리스트] 의정부법조타운 공공분양 898세대, 당첨 1월 5~6일", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n\n의정부 고산동 의정부법조타운 공공분양 S1·S3블록 898세대가\n12월 18일 접수를 마치고 당첨 발표를 기다리고 있어요.\n\n청약한 분은 당첨 이후 일정을, 관심 있는 분은 다음 기회를\n미리 챙겨 볼 수 있도록 숫자부터 정리했어요.\n\n────────────\n\n■ 단지 한눈에\n\n· S1블록 : 고산동 698 일원 · 354세대 · 2030년 8월 입주\n\n· S3블록 : 고산동 536 일원 · 544세대 · 2030년 1월 입주\n\n· S1 구성 : 59㎡ 266 · 74㎡ 38 · 84㎡ 50세대\n\n· S3 구성 : 59㎡ 412 · 81㎡ 132세대 · 8개동 1~25층\n\n────────────\n\n■ 분양가\n\n· S1 59㎡ : 평균 4억 4,278만 · 최고 4억 4,807만 원\n\n· S1 74㎡ : 평균 5억 3,703만 · 최고 5억 4,283만 원\n\n· S1 84㎡ : 평균 6억 923만 · 최고 6억 1,581만 원\n\n· S3 59㎡ : 최고 4억 4,831만 원 (59A 기준)\n\n· S3 81㎡ : 최고 5억 9,352만 원 (81A 기준)\n\n분양가상한제가 적용된 공공택지 공공분양이라\n같은 시기 민간 단지보다 분양가가 낮게 잡혔어요.\n\n1층 마이너스옵션은 S3 59㎡ 기준 3억 8,000만 원대부터예요.\n발코니 확장비는 별도예요.\n\n────────────\n\n■ 일정과 계약\n\n· 공고 12월 4일 · 접수 12월 15~18일 (마감)\n\n· 당첨 발표 : S3 2027년 1월 5일 · S1 1월 6일\n\n· S3 계약 : 2027년 3월 25~31일\n\n· S1 입주 2030년 8월 · S3 입주 2030년 1월\n\nS3는 계약금 10%에 중도금 6회, 잔금은 입주 시에 내요.\n중도금 일정과 주택도시기금 융자금은 공고문에 적혀 있어요.\n\n────────────\n\n■ 청약 자격과 가점\n\n· 거주 : 수도권 거주 성년 무주택세대구성원\n\n· 우선 : 같은 순위 경쟁 시 의정부시 거주자 100% 우선\n\n· 1순위 통장 : 가입 12개월 · 12회 이상 납입\n\n· 특별공급 : 신혼·생애최초·신생아 등 유형별 별도 기준\n\n의정부시 거주자가 아니어도 수도권 거주면 신청할 수 있어요.\n다만 의정부시 거주자에게 먼저 공급하고 남은 물량이 나와요.\n\n────────────\n\n■ 당첨 뒤 할 일\n\n당첨되면 서류 발송과 계약 일정을 놓치지 않아야 해요.\n계약 전에는 무주택 요건이 계속 유지되는지도 봐야 해요.\n\n🙋 내 조건 물어봐요\n\n나이와 가족 수, 거주지를 댓글로 남겨 주시면\n다음 공고에서 맞는 유형을 함께 찾아 드릴게요.\n\n의정부법조타운 다음 공급도 기다리고 계신가요?", "img": "assets/uijeongbu/card_02.png", "imgName": "의정부쏙쏙-02-의정부법조타운공공분양.png"}, {"n": 4, "board": "🔑 전세·청년임대", "title": "[긴급공고] 의정부·양주·포천 LH 전세임대 4종, 12월 31일 마감", "body": "※ 현재 접수 중 (마감: 12/31)\n\nLH가 2026년 수시 공고로 진행한 전세임대 4종이\n12월 31일 18시를 끝으로 접수를 마감해요.\n\n청년·신혼·신생아Ⅰ·Ⅱ·다자녀가 대상이고,\n경기도 거주자는 수도권 한도가 적용돼요.\n\n────────────\n\n■ 수도권 지원 한도\n\n· 청년 1인 : 1억 2,000만 원 · 보증금 100만 원\n\n· 청년 셰어 : 2인 1억 5,000만 · 3인 2억 원\n\n· 신혼·신생아Ⅰ : 1억 4,500만 원 · 보증금 5%\n\n· 신혼·신생아Ⅱ : 2억 4,000만 원 · 보증금 20%\n\n· 다자녀 : 1억 5,500만 원 · 보증금 2%\n\n────────────\n\n■ 거주 기간과 월 임대료\n\n전세보증금에서 입주자 보증금을 뺀 금액에\n연 1.2~2.2%의 이자를 월 임대료로 내요.\n\n· 청년 : 최장 10년 (2년 단위 4회 재계약)\n\n· 신혼·신생아Ⅰ : 최장 20년 (2년 단위 9회 재계약)\n\n· 신혼·신생아Ⅱ : 최장 10년 · 유자녀는 14년\n\n· 다자녀 : 최장 20년\n\n전세금은 지원 한도의 250%까지 쓸 수 있지만\n넘는 금액은 입주자가 직접 부담해야 해요.\n\n────────────\n\n■ 신청 자격\n\n· 청년 : 19~39세 무주택 미혼 · 수급자·한부모·차상위\n\n· 신혼·신생아Ⅰ : 소득 70% 이하 (맞벌이 90%)\n\n· 신혼·신생아Ⅱ : 소득 130% 이하 (맞벌이 200%)\n\n· 다자녀 : 미성년 자녀 2명 이상 · 소득 70% 이하 등\n\n신혼부부는 혼인 7년 이내, 신생아 가구는\n2년 이내 출산한 자녀가 있으면 신청할 수 있어요.\n\n────────────\n\n■ 경기북부 대상 주택\n\n경기북부지역본부 전세임대 중 포천시 청년 1순위가 40호예요.\n대학생 20호, 취업준비생 10호, 청년 10호로 나뉘어요.\n\n신청은 경기도 단위로 하고, 거주할 집은 한도 안에서\n직접 구해 LH에 계약을 요청하는 방식이에요.\n\n────────────\n\n■ 접수 방법\n\nLH청약플러스와 모바일 앱에서 인터넷으로만 신청해요.\n서류는 신청일 기준 2주 이내 발급분을 올려야 해요.\n\n자격 확인은 보통 10주 정도 걸리고,\n공급 물량보다 신청이 많으면 일찍 닫힐 수 있어요.\n\n🙋 내 조건 물어봐요\n\n나이와 가족 수, 사는 지역을 댓글로 남겨 주시면\n나에게 맞는 전세임대 유형을 함께 정리해 드릴게요.\n\n12월 31일 전에 신청하실 분 계신가요?", "img": "assets/uijeongbu/card_03.png", "imgName": "의정부쏙쏙-03-LH전세임대4종.png"}, {"n": 5, "board": "🔑 전세·청년임대", "title": "[긴급공고] GH 청년 매입임대 의정부 신곡동 15호, 12월 29일 서류 발표", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n\n경기주택도시공사(GH)의 2026년 2차 청년 매입임대 공고에서\n의정부시 신곡동 신청 단위 15호가 함께 나왔어요.\n\n접수는 12월 11일 마감됐고, 12월 29일 서류제출 대상자가\n발표돼요. 신청한 분은 발표일을 꼭 기억해 주세요.\n\n────────────\n\n■ 공고 개요\n\n· 대상 : 무주택 미혼 청년 · 대학생·취업준비생·19~39세\n\n· 신청 단위 : 경기도 6개 동 · 모두 124호\n\n· 의정부 : 신곡동 15호\n\n· 다른 지역 : 고양 원흥 15·주교 10·김포 구래 24\n\n· 파주 금촌 50 · 남양주 다산 10\n\n· 임대조건 : 시중 전세가의 30% (3순위 50%)\n\n· 거주 기간 : 최장 10년 · 입주 후 혼인 시 최장 20년\n\n────────────\n\n■ 일정과 서류\n\n· 공고 : 2026년 11월 27일\n\n· 접수 : 12월 9~11일 (1순위 9일 · 2·3순위 10~11일)\n\n· 서류 제출 대상자 발표 : 12월 29일 17시 이후\n\n· 서류 제출 : 2027년 1월 5~7일\n\n· 예비입주자 순번 발표 : 2027년 3월 31일 17시 이후\n\n서류는 등기우편으로만 받아요.\n기한 안에 보내지 않으면 예비입주자 선정에서 빠져요.\n\n────────────\n\n■ 자격과 선정\n\n· 공통 : 공고일 현재 무주택 미혼 청년\n\n· 대학생 : 재학 중 또는 입학·복학 예정자\n\n· 취업준비생 : 졸업·중퇴 후 2년 이내 미취업자\n\n· 청년 : 19~39세\n\n· 출생일 : 1986년 12월 11일~2007년 12월 10일\n\n· 제외 : 기혼자·외국인·재외국민\n\n· 자격 심사 대상은 공급 호수의 2배수\n\n────────────\n\n■ 참고할 점\n\n이번 공고는 빈집이 생겼을 때 순번대로 입주하는\n예비입주자 공고예요. 당첨이 곧 입주는 아니에요.\n\nGH 북부매입임대주택센터는 의정부시 용민로에 있어요.\n서류 보내는 곳은 공고문에 적힌 주소를 확인해 주세요.\n\n────────────\n\n■ 다음 공고를 기다린다면\n\n청년 매입임대는 1년에 여러 차례 공고가 나와요.\n신청할 동을 미리 정해 두고 GH청약센터를 확인해 보세요.\n\n🙋 내 조건 물어봐요\n\n나이와 거주지, 재학·취업 상태를 댓글로 남겨 주시면\n청년 매입임대 순위를 함께 따져 드릴게요.\n\n의정부 신곡동 청년 매입임대 신청하셨나요?", "img": "assets/uijeongbu/card_04.png", "imgName": "의정부쏙쏙-04-GH청년매입임대신곡동.png"}, {"n": 6, "board": "🏢 국민·영구임대", "title": "[저장용] 의정부 공공임대 48곳, 금오그린빌 1,450·양지8 1,161", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n의정부시에는 아파트형 공공임대 단지가 48곳 있어요.\n국민임대·영구임대·행복주택·10년임대가 골고루 들어 있어요.\n\n매입·전세임대 건물까지 합치면 404곳, 17,325세대예요.\n큰 단지부터 살펴보면 내 조건에 맞는 곳을 찾기 쉬워요.\n\n────────────\n\n■ 가장 큰 국민임대 단지\n\n· 금오주공 그린빌9 : 1,450세대 · 월 9.1만~14.1만 원\n\n· 양지마을8 : 1,161세대 · 월 11.6만~29.1만 원\n\n· 용암마을13 : 996세대 · 월 17.7만~29.6만 원\n\n· 부용마을3 : 913세대 · 월 18.4만~31만 원\n\n· 녹양 휴먼시아1 : 858세대 · 월 21.2만~28.3만 원\n\n· 용암마을16 625 · 금오주공2 463 · 신곡주공3 322\n\n· 녹양 휴먼시아2 315 · 정음마을 고산2 300세대\n\n────────────\n\n■ 영구임대와 50년임대\n\n· 장암주공1단지 : 1,122세대 · 월 8.8만~13.4만 원\n\n· 의정부송산주공3단지 50년임대 : 390세대\n\n· 정음마을 고산2단지 : 영구임대 300세대 포함\n\n단독 영구임대 단지로는 장암주공1단지가 대표적이고,\n정음마을 고산2단지에도 영구임대 300세대가 함께 있어요.\n장암주공1단지는 보증금 636만 원부터라 월 부담이 낮아요.\n\n────────────\n\n■ 행복주택 5곳\n\n· 양지마을10단지 : 812세대 · 월 14.4만~25만 원\n\n· 정음마을 고산1단지 : 500세대 · 월 11.3만~24.7만 원\n\n· 녹양LH5단지 : 423세대 · 월 11.8만~26만 원\n\n· 고산 더 라피니엘 : 293세대 · 월 44.5만~45.5만 원\n\n· 의정부호원 : 166세대 · 월 13.5만~29.4만 원\n\n────────────\n\n■ 10년임대와 공공임대리츠\n\n· 의정부고산 S5BL : 1,215세대 · 월 45만 원부터\n\n· 한신 더휴 NHF : 635세대 · 월 42만 원부터\n\n· 의정부고산 S4BL : 617세대 · 월 45만 원부터\n\n· 라디언트캐슬 : 543세대 · 월 64만 원부터\n\n· 의정부민락2 B3BL 360 · 부용마을 285세대\n\n────────────\n\n■ 예비입주자 대기\n\n마이홈포털에 대기가 공개된 29개 단지에는 모두 1,595명이\n차례를 기다리고 있어요.\n\n· 대기 많은 곳 : 녹양LH5 149 · 금오 그린빌9 130명\n\n· 양지마을8 117 · 장암주공1 115 · 용암마을13 112명\n\n· 대기 적은 곳 : 수락리버시티1 · 브라운빌리지14 0명\n\n대기자는 수시로 바뀌기 때문에 신청 전에\n마이홈포털과 LH청약플러스에서 다시 확인해 주세요.\n\n🙋 내 조건 물어봐요\n\n거주 동과 가족 수, 찾는 유형을 댓글로 남겨 주시면\n의정부에서 조건에 맞는 단지를 함께 찾아 드릴게요.\n\n의정부 공공임대 중 어느 동네를 보고 계신가요?", "img": "assets/uijeongbu/card_05.png", "imgName": "의정부쏙쏙-05-의정부공공임대48곳.png"}, {"n": 7, "board": "🏢 국민·영구임대", "title": "[저장용] 양주 공공임대 27곳, 회천A25 1,474·옥정16 1,618", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n양주시에는 공공임대 단지가 27곳 있어요.\n옥정·회천 신도시와 덕정·고읍에 대단지가 모여 있어요.\n\n평균 보증금은 3,962만 원, 평균 월세는 23.4만 원으로\n전국 평균보다 월세가 6%가량 낮아요.\n\n────────────\n\n■ 옥정·회천 대단지\n\n· 옥정천년나무16 : 국민 1,384 + 영구 234 · 1,618세대\n\n· 양주옥정8 : 국민 1,206 + 영구 344 · 1,550세대\n\n· 양주옥정3단지 행복주택 : 1,500세대\n\n· 양주회천 A25BL : 국민 1,002 + 영구 472 · 1,474세대\n\n· 율정마을 국민임대 : 1,256세대\n\n· 양주옥정 A25BL 행복주택 : 1,215세대\n\n────────────\n\n■ 2026년 새로 들어온 회천 A25\n\n회천 A25BL은 2026년 9월 최초 입주를 시작한 신축이에요.\n덕계역까지 도보 14분 거리이고 1,474세대 대단지예요.\n\n· 국민임대 29~46㎡ : 보증금 1,628만~4,510만 원\n\n· 국민임대 월세 : 19.6만~35.6만 원\n\n· 영구임대 26.1㎡ : 보증금 1,952만·월 13.8만 원부터\n\n· 2026년 12월 22일 기준 예비입주자 대기 0명\n\n────────────\n\n■ 행복주택과 신혼희망타운\n\n· 양주회천 A15BL : 880세대 (2024년 준공)\n\n· 양주회천 A10(2)BL : 680세대 (2024년 준공)\n\n· 양주고읍 A14BL : 372세대\n\n· 양주회천 A17BL 신혼희망타운 : 254세대\n\n· 양주덕정1 : 280세대 · 월 7.4만 원부터\n\n· 양주고읍 LH13단지 : 508세대 · 월 8.9만 원부터\n\n양주회천 A17BL은 전용 55~56㎡ 쓰리룸으로\n신혼·한부모 가구가 노려 볼 만한 단지예요.\n\n────────────\n\n■ 고읍·덕정·백석 국민임대\n\n· 은빛마을 휴먼시아8 1,124 · 7단지 773세대\n\n· 은빛마을 휴먼시아5 531 · 6단지 503세대\n\n· 산내들마을 휴먼시아4 330 · 휴먼시아 324세대\n\n· 조은마을 덕정6단지 977 · 행복한마을 덕정8 550세대\n\n· 양주가납 주공아파트 : 390세대 · 월 7.7만 원부터\n\n· 양주회천 A14BL : 957세대\n\n────────────\n\n■ 10년임대 공공임대리츠\n\n· 양주옥정 A20(3) 901 · A20(2) 619세대\n\n· 양주옥정 A21(2) 501 · A21(1) 291세대\n\n전용 59~85㎡로 넓고, 보증금 5,277만 원부터예요.\n\n────────────\n\n■ 대기 현황\n\n대기 공개 27곳 가운데 양주는 전국보다 대기가 적은 편이에요.\n2026년 12월 22일 기준 대기자는 이래요.\n\n· 양주옥정 A25BL 30명 · 양주가납 11명\n\n· 양주옥정3단지 1명 · 양주회천 A25BL 0명\n\n· 양주고읍 A14BL 0명\n\n빈집이 나면 새 공고가 나는 단지도 있으니\nLH청약플러스를 자주 확인해 주세요.\n\n🙋 내 조건 물어봐요\n\n사는 동과 가족 수, 원하는 유형을 댓글로 남겨 주시면\n옥정·회천·덕정에서 맞는 단지를 함께 찾아 드릴게요.\n\n양주에서는 옥정과 회천 중 어디를 보고 계신가요?", "img": "assets/uijeongbu/card_06.png", "imgName": "의정부쏙쏙-06-양주공공임대27곳.png"}, {"n": 8, "board": "🏢 국민·영구임대", "title": "[저장용] 포천 국민임대 4곳, 대기 240명·고운마을 1,531", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n포천시에는 국민임대 단지가 4곳 있어요.\n소흘읍 2곳, 신읍동 1곳, 신북면 1곳으로 소흘읍에 큰 단지가 있어요.\n\n대기 공개 4곳의 대기자는 모두 240명으로,\n세대 100곳당 9.9명이 대기하는 셈이에요.\n\n────────────\n\n■ 단지별 현황\n\n· 고운마을 주공4단지 : 1,531세대 · 소흘읍 태봉로 124\n\n· 추산마을 주공5단지 : 466세대 · 소흘읍 태봉로 83\n\n· 포천신읍 휴먼시아 : 360세대 · 왕방로118번길 7\n\n· 산호아파트 : 59세대 · 신북면 호국로 1886번길 27\n\n────────────\n\n■ 임대 조건\n\n· 고운마을 36㎡ : 보증금 1,471만 · 월 14만 원\n\n· 고운마을 45㎡ : 보증금 1,833만 · 월 23.6만 원\n\n· 추산마을 51㎡ : 보증금 1,931만 · 월 23.2만 원\n\n· 추산마을 59㎡ : 보증금 2,247만 · 월 26.3만 원\n\n· 포천신읍 36㎡ : 보증금 1,234만 · 월 13.5만 원\n\n· 포천신읍 50㎡ : 보증금 2,165만 · 월 24.5만 원\n\n· 산호아파트 39㎡ : 보증금 997만 · 월 8.3만 원\n\n────────────\n\n■ 예비입주자 대기\n\n· 고운마을 주공4단지 : 166명\n\n· 포천신읍 휴먼시아 : 51명\n\n· 추산마을 주공5단지 : 21명\n\n· 산호아파트 : 2명\n\n도심보다 소흘읍 대단지에 대기가 몰려 있어요.\n대기가 적을수록 빈집이 나면 순번이 빨리 와요.\n\n────────────\n\n■ 최근 공고와 다음 기회\n\n포천송우4단지 국민임대 예비입주자 공고는\n2025년과 2026년 모두 7월에 올라왔어요.\n\n2026년 공고는 7월 6일에 나고 7월 21~22일 접수했어요.\n예비입주자 공고는 매년 반복되는 경우가 많아요.\n\n────────────\n\n■ 포천의 다른 공공임대\n\n포천에는 아파트형 공공임대가 8곳, 매입·전세임대 건물이\n214곳 있어요.\n\n국민임대 외에 GH 매입임대와 LH 전세임대도 함께 있어요.\n포천시 전월세 대출이자 지원도 따로 챙길 수 있어요.\n\n포천 대출이자는 신혼부부·다자녀·청년 가구가 대상이고,\n2026년 4~12월 매월 1~5일 읍면동에서 접수해요.\n\n🙋 내 조건 물어봐요\n\n사는 면·동과 가족 수를 댓글로 남겨 주시면\n포천 국민임대 조건과 다음 공고를 함께 찾아 드릴게요.\n\n포천 소흘읍과 신읍동 중 어디를 보고 계신가요?", "img": "assets/uijeongbu/card_07.png", "imgName": "의정부쏙쏙-07-포천국민임대4곳.png"}, {"n": 9, "board": "🏢 국민·영구임대", "title": "[예비입주자] 의정부송산3단지 50년임대 25세대, 당첨 1월 22일", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n\n의정부 민락동 송산주공3단지 50년 공공임대에서\n예비입주자 25세대를 뽑았고, 당첨 발표를 기다리고 있어요.\n\n공고일은 2026년 9월 10일이고, 접수는 9월 30일 하루였어요.\n당첨자는 2027년 1월 22일 16시 이후에 발표돼요.\n\n────────────\n\n■ 단지 개요\n\n· 위치 : 의정부시 효자로 38 (민락동, 송산주공3단지)\n\n· 규모 : 3개동 390세대 · 최고 20층 · 2003년 8월 준공\n\n· 주택형 : 전용 49.86㎡ 25세대\n\n· 임대 유형 : 50년 공공임대 (분양 전환 없음)\n\n· 주차 : 세대당 0.91대 (353대)\n\n────────────\n\n■ 임대 조건\n\n· 기본 보증금 : 3,216만 2,000원\n\n· 기본 월 임대료 : 12만 7,410원\n\n· 최대 전환 : 보증금 4,416만 2,000원 · 월 6만 7,410원\n\n· 전환 한도 : 보증금 증액 1,200만 · 감액 2,600만 원\n\n보증금을 올리면 월 임대료를 낮추고,\n보증금을 낮추면 월 임대료를 올리는 식으로 선택할 수 있어요.\n\n────────────\n\n■ 신청 자격과 선정\n\n· 거주 : 공고일 현재 의정부시 거주 · 성년 · 무주택세대\n\n· 1순위 : 청약통장 가입 1년 이상 · 12회 이상 납입\n\n· 소득·자산 기준 : 없음\n\n· 제한 : 최근 4년 이내 불법양도·전대 이력 없어야\n\n· 선정 : 동일순위 의정부시 거주자 우선 · 저축총액 순\n\n소득과 자산 기준이 없는 것이 50년 공공임대의 특징이에요.\n청약통장 조건만 맞으면 소득이 있어도 신청할 수 있어요.\n\n────────────\n\n■ 남은 일정\n\n· 당첨 발표 : 2027년 1월 22일 16시 이후\n\n· 계약 기간 : 2027년 1월 23일~12월 18일\n\n· 기존 예비입주자 : 5명 (2026년 9월 기준)\n\n이미 기다리는 예비자가 5명 있어서, 이번에 선정된 25명은\n그 뒤 순번으로 합류해요. 먼저 대기를 빠질수록 유리해요.\n\n────────────\n\n■ 놓친 분께\n\n예비입주자 공고는 빈집이 생길 때마다 다시 나와요.\n의정부시 내 다른 50년·국민임대 단지도 함께 확인해 보세요.\n\n🙋 내 조건 물어봐요\n\n거주 동과 가족 수, 청약통장 납입 횟수를 댓글로 남겨 주시면\n다음 예비입주자 공고를 함께 살펴 드릴게요.\n\n의정부송산3단지 공고 확인하셨나요?", "img": "assets/uijeongbu/card_08.png", "imgName": "의정부쏙쏙-08-의정부송산3단지50년임대.png"}, {"n": 10, "board": "🏢 국민·영구임대", "title": "[예비입주자] 양주회천 A25 영구임대 352호, 예비 620명 3월 발표", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n\n양주 덕계동 양주회천 A25BL 영구임대주택에서\n공가 352호와 예비입주자 620명을 함께 뽑은 공고가 있어요.\n\n2026년 9월 최초 입주를 시작한 신축 단지라\n다음 차례를 기다리는 분들에게 기회가 될 수 있어요.\n\n────────────\n\n■ 공고 개요\n\n· 위치 : 양주시 고덕로 92 (덕계동) · 1,474세대 단지\n\n· 영구임대 : 472세대 · 26.1㎡ · 3개동\n\n· 이번 공가 : 352호 (26A 291 · 26A1 주거약자 61)\n\n· 예비 대상 : 620명 (26A 500 · 주거약자 120)\n\n· 공고일 : 2026년 9월 21일\n\n────────────\n\n■ 임대 조건\n\n· 보증금 : 276만 4,000~1,952만 4,000원\n\n· 월 임대료 : 5만 5,040~13만 7,590원\n\n영구임대라 보증금과 월세 부담이 가장 낮은 편이에요.\n영구임대 해당 동은 2501·2505·2507동이에요.\n\n────────────\n\n■ 일정\n\n· 접수 : 2026년 10월 12~16일\n\n· 접수처 : 양주시 주소지 행정복지센터 (현장만)\n\n· 당첨 발표 : 2027년 3월 9일 17시 이후\n\n· 계약 : 2027년 3월 23~24일\n\n인터넷 신청은 받지 않고 현장 접수만 받았어요.\n공고일 기준 양주시 거주 성년자만 신청할 수 있어요.\n\n────────────\n\n■ 자격을 보는 방법\n\n영구임대 1순위는 생계·의료급여 수급자, 지원대상 한부모가족,\n65세 이상 수급권자·차상위계층, 국가유공자·장애인 등이에요.\n\n2순위는 월평균소득 50% 이하이면서\n총자산 2억 4,500만 원·자동차 4,542만 원 이하인 가구예요.\n1인 가구는 소득 70%, 2인 가구는 60%까지 올려 적용해요.\n\n────────────\n\n■ 예비 순번은 어떻게\n\n이번 예비자로 뽑히면 이미 기다리는 예비자 뒤에 붙어요.\n빈집이 생기면 순번대로 계약을 안내받아요.\n\n신축이라 당장 빈집이 없을 수도 있고,\n실제 입주까지 시간이 걸릴 수 있어요.\n\n🙋 내 조건 물어봐요\n\n가족 수와 소득, 거주 동을 댓글로 남겨 주시면\n영구임대 순위와 다음 공고를 함께 확인해 드릴게요.\n\n양주회천 A25 영구임대도 신청하셨나요?", "img": "assets/uijeongbu/card_09.png", "imgName": "의정부쏙쏙-09-양주회천A25영구임대.png"}, {"n": 11, "board": "🏠 행복주택·신혼", "title": "[체크리스트] 의정부·양주 행복주택 1인 457만·국민임대 343만", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n2027년 공고를 준비한다면 소득·자산 기준부터 맞춰 봐야 해요.\n2026년 공고에 쓰인 기준으로 두 유형을 정리했어요.\n\n────────────\n\n■ 행복주택 소득 기준\n\n· 1인 : 4,576,036원 이하 (도시근로자 120%)\n\n· 2인 : 6,452,897원 이하 (110%)\n\n· 3인 : 8,168,429원 이하 (100%)\n\n· 4인 : 8,802,202원 · 5인 9,326,985원 이하\n\n· 신혼 맞벌이 : 120% · 2인 맞벌이 130% (762만 원)\n\n· 자산 : 청년 2억 5,100만 · 자동차 4,542만 원 이하\n\n────────────\n\n■ 행복주택 대상 계층\n\n· 대학생·취업준비생 : 본인과 부모 소득 합계 100% 이하\n\n· 청년 : 19~39세 무주택 미혼 · 세대 소득 100% 이하\n\n· 신혼부부 : 혼인 7년 이내 · 소득 100% (맞벌이 120%)\n\n· 한부모가족 : 6세 이하 자녀 · 소득 100%\n\n· 고령자 : 만 65세 이상 무주택세대구성원\n\n· 주거급여수급자 : 소득·자산 기준 없음\n\n────────────\n\n■ 국민임대 소득 기준\n\n· 1인 : 3,432,027원 이하 (90%)\n\n· 2인 : 4,693,016원 이하 (80%)\n\n· 3인 : 5,717,900원 이하 (70%)\n\n· 4인 : 6,161,541원 · 5인 6,528,890원 이하\n\n· 50㎡ 미만 : 소득 50% 이하 가구에 우선 공급\n\n· 50~60㎡ : 70% 이하 · 60㎡ 초과 100% 이하\n\n국민임대는 전용면적에 따라 소득 기준이 달라져요.\n작은 집일수록 기준이 낮다는 점을 기억해 주세요.\n\n────────────\n\n■ 자산 기준\n\n· 국민임대 : 총자산 3억 4,500만 · 자동차 4,542만 원\n\n· 영구임대 : 총자산 2억 4,500만 · 자동차 4,542만 원\n\n· 자녀 1명(2023년 3월 28일 이후 출생) : 총자산 3억 7,900만\n\n· 자녀 2명 이상 : 총자산 4억 1,300만 · 자동차 5,451만\n\n· 행복주택 청년 : 총자산 2억 5,100만 · 자동차 4,542만 원\n\n조건을 맞췄다고 다 되는 것은 아니에요.\n전세보증금도 자산에 더해지고 대출은 빠져요.\n\n────────────\n\n■ 신청 전 확인\n\n· 소득은 세전 · 세대구성원 전원 합산\n\n· 2027년 공고부터 소득표와 공고문 기준이 우선\n\n· LH청약플러스 통합 공고와 마이홈포털에서 확인\n\n행복주택과 국민임대는 통합 정례 공고로 여러 단지를\n한 번에 공고하는 경우가 많아요. 공고 시기를 챙겨 보세요.\n\n🙋 내 조건 물어봐요\n\n가족 수와 월평균소득, 자동차 금액을 댓글로 남겨 주시면\n가능한 유형을 함께 계산해 드릴게요.\n\n행복주택과 국민임대 중 어느 쪽이 가까우신가요?", "img": "assets/uijeongbu/card_10.png", "imgName": "의정부쏙쏙-10-행복주택국민임대소득자산기준.png"}, {"n": 12, "board": "🔑 전세·청년임대", "title": "[저장용] GH 기존주택 매입임대 포천 140·양주 5, 4월 발표", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n\n경기주택도시공사(GH)가 2026년 2차 기존주택 매입임대\n예비입주자 1,370세대를 뽑는 공고를 내고 12월 18일 접수를 마쳤어요.\n\n경기 16개 시·군 중 포천시 140호, 양주시 5호가 포함됐어요.\n당첨 발표는 2027년 4월 중에 나올 예정이에요.\n\n────────────\n\n■ 지역별 규모\n\n· 포천시 : 1형 140호 (전용 50㎡ 이하 · 1인 가구)\n\n· 양주시 : 2형 5호 (전용 50~85㎡ · 2~4인 가구)\n\n· 전체 : 16개 시·군 1,370호 (1형 340 · 2형 1,030)\n\n· 의정부시 : 이번 차수 대상 아님\n\n이번 차수에는 포천이 1인 가구용 1형만,\n양주는 2~4인 가구용 2형만 나왔어요.\n\n────────────\n\n■ 임대 조건\n\n· 시중 전세가의 30% 수준\n\n· 계약 2년 · 재계약 14회 · 자격 유지 시 최장 30년\n\n· 보증금을 더 내면 월 임대료를 60%까지 낮출 수 있어요\n\n· 전환이율 연 7% (보증금 300만 원 더 내면 월 1.75만 원↓)\n\n금액은 집마다 달라서 예비입주자로 뽑힌 뒤\n계약 안내 때 개별로 알려 줘요.\n\n────────────\n\n■ 신청 자격\n\n· 공통 : 공고일 현재 해당 시·군 거주 무주택세대\n\n· 1순위 : 수급자 · 한부모 · 주거지원 시급가구\n\n· 1순위 : 저소득 고령자(65세 이상) · 장애인(소득 70%)\n\n· 2순위 : 월평균소득 50% 이하 (1인 2,669,354원)\n\n· 2순위 : 장애인(소득 100% 이하)\n\n· 자산 : 총자산 2억 4,500만 · 자동차 4,542만 원 이하\n\n────────────\n\n■ 일정과 준비물\n\n· 공고 : 2026년 11월 30일\n\n· 접수 : 12월 14~18일 · 주소지 행정복지센터 방문\n\n· 발표 : 2027년 4월 중 · GH 홈페이지\n\n· 서류 : 공고일 이후 발급분만 인정\n\n예비입주자로 뽑혀도 빈집이 생겨야 입주할 수 있어요.\n동·호수와 금액은 계약 안내 때 정해져요.\n\n🙋 내 조건 물어봐요\n\n거주 시·군과 가족 수를 댓글로 남겨 주시면\nGH 매입임대 순위와 다음 공고를 함께 볼게요.\n\n포천·양주 GH 매입임대 신청하셨나요?", "img": "assets/uijeongbu/card_11.png", "imgName": "의정부쏙쏙-11-GH기존주택매입임대.png"}, {"n": 13, "board": "🔑 전세·청년임대", "title": "[저장용] 의정부·양주·포천 청년·신혼 주거 지원 4가지", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n청년과 신혼부부가 의정부·양주·포천에서 챙길 수 있는\n주거 지원 사업을 네 가지로 정리했어요.\n\n기준과 신청 시기는 해마다 달라지니, 공고가 나오면\n접수 기간부터 확인하는 것이 좋아요.\n\n────────────\n\n■ 청년월세 지원 (전국 공통)\n\n· 대상 : 19~34세 부모와 별도 거주 무주택 청년\n\n· 지원 : 월 최대 20만 원 × 24개월 · 생애 1회\n\n· 소득 : 청년가구 중위 60% · 원가구 중위 100% 이하\n\n· 재산 : 청년가구 1억 2,200만 · 원가구 4억 7,000만\n\n· 2026년 접수 : 3월 30일~5월 29일 · 9월 선정 발표\n\n· 신청 : 복지로 · 주소지 행정복지센터\n\n2026년에는 신청 가능 출생연도가 1991~2007년생이었어요.\n공공임대 거주자와 2촌 이내 임차인은 빠져요.\n\n────────────\n\n■ 포천시 전월세 보증금 대출이자\n\n· 대상 : 신혼부부 · 다자녀 · 청년 단독 가구\n\n· 신혼 : 혼인 7년 이내 · 소득 중위 180% 이하\n\n· 다자녀 : 자녀 2명 이상(18세 미만 1명 이상) · 180%\n\n· 청년 : 19~39세 단독가구 · 소득 중위 150% 이하\n\n· 주택 : 포천 소재 전용 85㎡ 이하 · 대출잔액 2억 이하\n\n· 지원 : 대출잔액의 2% 이내 · 연 최대 200만 원\n\n· 기간 : 2026년 4~12월 · 매월 1~5일 접수\n\n· 신청 : 읍면동 행정복지센터 방문 (우편 불가)\n\n────────────\n\n■ 전세보증금 반환보증 보증료 (의정부·양주)\n\n· 대상 : 보증금 3억 원 이하 무주택 임차인\n\n· 보증 : HUG · HF · SGI 전세보증금반환보증 가입자\n\n· 소득 : 청년 5,000만 · 신혼 7,500만 · 청년 외 6,000만\n\n· 지원 : 청년·신혼 보증료 전액 · 청년 외 90%\n\n· 한도 : 최대 40만 원 · 2025년 3월 30일 전 가입은 30만 원\n\n· 신청 : 정부24 · HUG 안심전세포털 · 시청·행정복지센터\n\n상시 접수이고, 예산이 소진되면 조기 마감될 수 있어요.\n같은 보증서 번호로는 다시 신청할 수 없어요.\n\n────────────\n\n■ 의정부시 청년 전월세 대출이자\n\n· 대상 : 의정부시 거주 19~39세 무주택 청년\n\n· 주택 : 보증금 2억 5,000만 · 전용 85㎡ 이하\n\n· 소득 : 가구당 기준 중위소득 180% 이하\n\n· 지원 : 대출잔액 2% · 연 최대 200만 원 (2회 분할)\n\n· 인원 : 125명 · 접수 : 잡아바 어플라이\n\n2025년에는 3월 4~31일에 접수했어요.\n2027년 공고는 의정부시 누리집에서 확인해야 해요.\n\n────────────\n\n■ 준비할 서류\n\n· 주민등록등본 · 소득금액증명원 · 임대차계약서\n\n· 최근 3개월 월세 이체 내역 · 본인 명의 통장\n\n· 가족관계증명서 · 신분증\n\n서류는 공고일 이후 발급분이어야 하고,\n열람용 서류는 인정되지 않아요.\n\n🙋 내 조건 물어봐요\n\n나이와 가족 수, 월세·보증금 금액을 댓글로 남겨 주시면\n신청할 수 있는 사업을 함께 골라 드릴게요.\n\n청년월세와 대출이자 중 어느 쪽이 궁금하신가요?", "img": "assets/uijeongbu/card_12.png", "imgName": "의정부쏙쏙-12-청년신혼주거지원4가지.png"}, {"n": 14, "board": "🏙️ 청약·분양", "title": "[저장용] 2027 의정부·양주 입주 6,418세대, 10개 단지", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n2027년 의정부와 양주에는 새 아파트 10개 단지,\n모두 6,418세대가 입주를 준비하고 있어요.\n\n분양 6,337세대와 LH신혼부부 매입약정 임대 81세대를\n합친 숫자예요. 입주 시기는 공정에 따라 달라질 수 있어요.\n\n────────────\n\n■ 의정부 입주 예정\n\n· 4월 : 호원동 LH신혼부부아파트 81세대 (임대)\n\n· 10월 : 더샵 의정부역 링크시티 1,401세대\n\n· 11월 : 의정부 롯데캐슬 나리벡시티 671세대\n\n· 12월 : 의정부 푸르지오 클라시엘 656세대\n\n더샵 의정부역 링크시티는 의정부역과 가까운 대단지예요.\n푸르지오 클라시엘은 금오동, 나리벡시티도 금오동이에요.\n\n────────────\n\n■ 양주 입주 예정\n\n· 3월 : 더 플래티넘 센트럴포레 600세대\n\n· 6월 : 양주덕정역에피트 427세대\n\n· 10월 : 양주 백석 모아엘가 그랑데 929세대\n\n· 11월 : 양주 용암 영무 예다음 더퍼스트 285세대\n\n· 11월 : 양주 한양 아이클래스 644세대 (일정 변동 가능)\n\n· 12월 : 덕계역 한신더휴 포레스트 724세대\n\n양주는 2027년에만 3,609세대가 들어와요.\n한 해 적정 물량의 150% 수준이에요.\n\n────────────\n\n■ 2026년 12월에도 입주\n\n· 양주 회천중앙역 로제비앙 그랜드센텀 642세대\n\n12월 입주를 시작했으니, 새 전셋집을 찾는다면\n이 단지도 함께 비교해 볼 수 있어요.\n\n────────────\n\n■ 입주 전에 챙길 것\n\n· 입주 예정월은 청약홈과 한국부동산원 자료 기준\n\n· 실제 입주일은 사업주체 안내문을 확인\n\n· 전세 계약 전에는 전세보증금반환보증 가입 여부 확인\n\n· 양주는 2028년 2월 양주역·회천중앙역 단지도 입주\n\n2028년에는 양주역 푸르지오 센터파크 1,172세대와\n회천중앙역 파라곤 845세대가 입주를 준비해요.\n\n🙋 내 조건 물어봐요\n\n관심 있는 단지와 희망 입주 시기를 댓글로 남겨 주시면\n2027~2028년 일정을 함께 정리해 드릴게요.\n\n2027년 입주 단지 중 어디를 보고 계신가요?", "img": "assets/uijeongbu/card_13.png", "imgName": "의정부쏙쏙-13-2027입주6418세대.png"}, {"n": 15, "board": "💬 후기·자유수다", "title": "[투표] 2027 경기북부 공공분양, 의정부우정·양주옥정·회천 2,938호", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n정부가 2026년 8월에 내놓은 2027년 수도권 공공분양 계획에\n경기북부 공공택지 세 곳이 들어 있어요.\n\n의정부우정, 양주옥정, 양주회천이에요.\n오늘은 이 세 곳 중 어디를 노리고 있는지 물어볼게요.\n\n────────────\n\n■ 오늘의 투표 질문\n\n2027년 경기북부 공공분양, 어느 지역을 노리고 계신가요?\n\n· 1번 : 의정부우정 A3블록 640호 (하반기)\n\n· 2번 : 양주옥정 A22블록 1,126호 (하반기)\n\n· 3번 : 양주회천 A4·A23블록 1,172호 (하반기)\n\n· 4번 : 의정부법조타운 다음 블록·추가 공고\n\n· 5번 : 경기도 다른 지역 · 2028년 이후\n\n────────────\n\n■ 세 지역 숫자\n\n· 의정부우정 A3 : 640호\n\n· 양주옥정 A22 : 1,126호\n\n· 양주회천 A4·A23 : 1,172호\n\n· 세 곳 합계 : 2,938호\n\n2027년 상반기 계획에는 의정부·양주·포천이 없고,\n하반기에 세 곳이 몰려 있어요.\n\n────────────\n\n■ 지금까지 나온 경기북부 공공분양\n\n· 의정부법조타운 S1 354 · S3 544세대 (2026년 12월)\n\n· 의정부우정 A1 잔여세대 (2026년 12월)\n\n· 의정부법조타운 다음 순서 공고도 지켜봐야 해요\n\n계획은 정부 발표 시점의 예정 물량이라\n최종 세대수와 시기는 공고에서 달라질 수 있어요.\n\n────────────\n\n■ 투표 방법\n\n댓글에 번호와 한 줄 이유를 남겨 주세요.\n예를 들어 \"2번, 옥정 신도시 계속 보고 있어요\"처럼 적으면 돼요.\n\n결과는 2027년 1월 4일까지 모아서 정리해 드릴게요.\n\n🙋 내 조건 물어봐요\n\n가족 수와 청약통장 가입 기간을 댓글로 남겨 주시면\n공공분양 자격과 준비물을 함께 챙겨 드릴게요.\n\n내 집 마련, 공공분양으로 준비하고 계신가요?", "img": "assets/uijeongbu/card_14.png", "imgName": "의정부쏙쏙-14-2027경기북부공공분양투표.png"}, {"n": 16, "board": "💬 후기·자유수다", "title": "[투표] 의정부·양주·포천에서 찾는 집은? 1~5번 댓글", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n\n의정부·양주·포천에서 지금 찾고 있는 집은 어느 쪽인가요?\n이번 글은 투표예요. 번호와 한 줄 이유를 댓글로 남겨 주세요.\n\n────────────\n\n■ 오늘의 투표 질문\n\n의정부·양주·포천에서 지금 가장 찾고 있는 집은 무엇인가요?\n\n· 1번 : 의정부 국민·영구임대 (금오·장암·녹양)\n\n· 2번 : 의정부 행복주택 (고산·녹양·호원)\n\n· 3번 : 양주 행복·국민임대 (옥정·회천·덕정)\n\n· 4번 : 포천 국민임대 (소흘·신읍·신북)\n\n· 5번 : 청약·분양 (지웰엘리움·법조타운)\n\n────────────\n\n■ 참고할 숫자\n\n1번 의정부는 공공임대 단지가 48곳,\n2번 행복주택은 의정부에 5곳이 있어요.\n3번 양주는 27곳, 4번 포천은 국민임대 4곳이에요.\n\n5번 청약은 12월에 양주 덕계역 지웰 엘리움 2차 240세대,\n의정부법조타운 S1·S3 898세대가 나왔어요.\n\n────────────\n\n■ 투표 방법\n\n댓글에 번호와 한 줄 이유를 남겨 주세요.\n예를 들어 \"3번, 옥정 행복주택 기다려요\"처럼 적으면 돼요.\n\n동네와 가족 수를 함께 적어 주시면\n다음 글에서 더 맞는 단지를 골라 안내해 드릴게요.\n\n결과는 2027년 1월 4일까지 모아서 정리해 드릴게요.\n정답은 없으니 지금 사정에 맞는 번호를 편하게 남겨 주세요.\n\n🙋 내 조건 물어봐요\n\n사는 동과 가족 수, 찾는 임대 유형을 댓글로 남겨 주시면\n맞는 단지와 다음 공고를 함께 찾아 드릴게요.\n\n어느 동네에서 어떤 집을 찾고 계신가요?", "img": "assets/uijeongbu/card_15.png", "imgName": "의정부쏙쏙-15-찾는집투표.png"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = 'daangn-copy-' + DATA.slug + '-v1';
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
