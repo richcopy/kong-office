@@ -1,0 +1,2556 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="당근 카페 3번 계정 13곳 23편 (2026-12-27) — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 당근 카페 3번 계정 13곳 원고 복붙함 · 23편 · 2026-12-27</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #6d28d9;
+    --accent-dark: #5b21b6;
+    --accent-soft: #f5f3ff;
+    --accent-line: #ddd6fe;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chiplabel { margin: 10px 0 0; font-size: 11.5px; font-weight: 800; color: var(--sub); }
+  .cafe-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .cchip { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .cchip .cnum { font-size: 11px; font-weight: 800; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 6px; }
+  .cchip.core { border-color: #f0cf8a; background: #fffbeb; }
+  .cchip.done { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+  .cchip.done .cnum { color: var(--ok); background: #d1fae5; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .grp { margin-top: 18px; }
+  .grp-head { display: flex; align-items: baseline; gap: 8px; padding: 0 4px; }
+  .grp-title { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+  .grp-sub { margin-left: auto; font-size: 11.5px; font-weight: 800; color: var(--sub); }
+  .grp-core .grp-title { color: #b45309; }
+
+  .cafe-sec { margin-top: 10px; scroll-margin-top: 58px; }
+  .sec-head { padding: 12px 14px 11px; background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 14px; box-shadow: var(--shadow); }
+  .cafe-sec.core .sec-head { background: linear-gradient(135deg, #fff8e7, #fffdf8); border-color: #f1d28c; border-left-color: #d97706; }
+  .cafe-sec.flash .sec-head { outline: 3px solid var(--accent-line); outline-offset: 2px; }
+  .cafe-sec.core.flash .sec-head { outline-color: #f3d58b; }
+  .sec-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .core-pill { flex: 0 0 auto; font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a; border-radius: 999px; padding: 2px 8px; line-height: 1.5; }
+  .sec-title { margin: 0; flex: 1 1 auto; min-width: 0; font-size: 15.5px; font-weight: 800; line-height: 1.4; letter-spacing: -.01em; word-break: keep-all; }
+  .sec-count { flex: 0 0 auto; margin-left: auto; font-size: 12px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .cafe-sec.core .sec-count { color: #b45309; }
+  .sec-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .sec-chips .chip { width: 30px; height: 28px; font-size: 12px; }
+  .sec-note { margin-left: auto; font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 3번 계정 13곳 · 23편 · 2026-12-27</span>
+      <span class="topcount" id="topcount">0 / 23</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 3번 계정 13곳 · 23편 · 원클릭 복붙함</p>
+      <h1>당근 카페 3번 계정 13곳 원고 복붙함</h1>
+      <p class="meta">2026-12-27(일) 업로드용 · 카페 13곳 · 23편 · 게시판 배지 11종 · 편당 대표 카드 이미지 1장(1080×1080 PNG) 23장</p>
+      <ol class="howto">
+        <li>위의 <b>카페별 바로가기</b>로 올릴 카페를 찾고, <b>카페 글쓰기</b>에서 카드의 <b>추천 게시판</b> 배지와 같은 게시판(이모지·이름 그대로)을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>) · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li>23편 모두 <b>대표 카드 이미지 1장씩(1080×1080 PNG)</b>이 있어요. <b>⬇️ 이미지 저장</b> → 사진 첨부로 올리기 (버튼이 안 되면 사진을 <b>길게 눌러</b> 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 23편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="23" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <p class="chiplabel">👇 카페별 바로가기 (3번 계정 13곳)</p>
+      <div class="cafe-chips" id="cafeChips"><button type="button" class="cchip" data-jump-cafe="nowondobongga-1" aria-label="노원도봉강북성북 LH·SH 전세임대·청약 섹션으로 이동"><span class="cname">노원도봉강북성북 LH</span><span class="cnum">0/3</span></button><button type="button" class="cchip" data-jump-cafe="busan-4060-seum" aria-label="부산·울산·경남 파크골프 예약·구장·조인 섹션으로 이동"><span class="cname">부산·울산·경남 파크골프</span><span class="cnum">0/3</span></button><button type="button" class="cchip" data-jump-cafe="busan-dongne-ma" aria-label="연말정산·세금 환급 꿀팁 정보통 섹션으로 이동"><span class="cname">연말정산·세금 환급</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="sasang-gu-altte" aria-label="부산 자동차 수리비·견적·공임 쏙쏙 섹션으로 이동"><span class="cname">부산 자동차 수리비</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gangseobanghwa" aria-label="강서·양천·마포·은평 지원금·생활비 정보통 섹션으로 이동"><span class="cname">강서·양천·마포·은평 지원금</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gangseogu-hag-1" aria-label="서울 한강 러닝·마라톤 코스·대회·장비 섹션으로 이동"><span class="cname">서울 한강 러닝</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gangseogu-alt-1" aria-label="동작금천 LH·SH 전세임대·청약 섹션으로 이동"><span class="cname">동작금천 LH</span><span class="cnum">0/2</span></button><button type="button" class="cchip" data-jump-cafe="gangseoyangch-1" aria-label="강서마포은평 LH·SH 전세임대·청약 섹션으로 이동"><span class="cname">강서마포은평 LH</span><span class="cnum">0/2</span></button><button type="button" class="cchip" data-jump-cafe="dongdaemunjungn" aria-label="동대문중랑광진성동 LH·SH 전세임대·청약 섹션으로 이동"><span class="cname">동대문중랑광진성동 LH</span><span class="cnum">0/2</span></button><button type="button" class="cchip" data-jump-cafe="jongnojung-guyo" aria-label="종로중구용산서대문 LH·SH 전세임대·청약 섹션으로 이동"><span class="cname">종로중구용산서대문 LH</span><span class="cnum">0/2</span></button><button type="button" class="cchip" data-jump-cafe="busan-namgudong" aria-label="부산 남구·동구·중구 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">부산 남구·동구·중구 LH</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="jejuseogwipo-lh" aria-label="제주·서귀포 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">제주·서귀포 LH</span><span class="cnum">0/2</span></button><button type="button" class="cchip" data-jump-cafe="chungnam-cheona" aria-label="충남 천안·아산·당진 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">충남 천안·아산·당진 LH</span><span class="cnum">0/2</span></button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <div class="grp" id="grp-all">
+      <div class="grp-head">
+        <h2 class="grp-title">🥕 3번 계정 13곳 · 23편</h2>
+        <span class="grp-sub">카페 13곳 · 23편 · 게시판 11종 · 카드 23장</span>
+      </div>
+    <section class="cafe-sec" id="sec-nowondobongga-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 노원도봉강북성북 LH·SH 전세임대·청약</h3>
+          <span class="sec-count" data-cafe-count="nowondobongga-1">0 / 3편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><span class="sec-note">3편 · 카드 3장</span></div>
+      </div>
+      <article class="card" id="card-1" data-n="1" data-cafe="nowondobongga-1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">🏠 청년·신혼 매입임대</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 청년 매입임대 신청 5가지 | 19~39세·무주택·소득·자산</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 청년 매입임대 신청 5가지 | 19~39세·무주택·소득·자산"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_01.png" download="노원도봉강북성북LH-01-청년매입임대신청5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1304자</span></summary>
+            <pre class="bodytext">※ 현재 모집 마감 · 다음 공고 대비 저장용
+　
+청년 매입임대는 LH가 기존 주택을 사들여 만 19~39세 청년에게 시세의 40~50%로 빌려주는 공공임대예요.
+　
+순위에 따라 소득·자산을 보는 범위가 크게 달라서, 신청 전에 내가 어느 순위인지 확인하는 게 먼저예요.
+　
+노원·도봉·강북·성북에서 청년 매입임대를 준비하시는 분들을 위해 5가지로 정리했습니다.
+　
+────────────
+　
+■ 1. 대상은 만 19~39세 미혼 무주택 청년
+　
+· 공고일 현재 혼인 중이 아닌 무주택자여야 하고, 만 19세 이상 39세 이하가 기본이에요.
+　
+· 대학생(입학·복학 예정 포함)과 졸업·중퇴 2년 이내 취업준비생도 신청할 수 있어요.
+　
+· 부모가 주택을 소유해도 신청할 수 있고, 외국인은 신청할 수 없어요.
+　
+■ 2. 1·2·3순위는 누구 소득·자산을 보느냐로 갈려요
+　
+· 1순위는 생계·의료·주거급여 수급자 가구, 지원대상 한부모가족, 차상위계층 가구예요.
+　
+· 2순위는 본인과 부모의 월평균 소득이 도시근로자 가구원수별 100% 이하, 총자산 3억 4,500만·자동차 4,542만 원 이하예요.
+　
+· 3순위는 본인 소득이 1인 가구 월평균소득 100%(4,576,036원) 이하, 총자산 2억 5,100만·자동차 4,542만 원 이하예요.
+　
+■ 3. 임대료는 시세의 40~50%, 보증금은 100~200만 원
+　
+· 1순위는 시세의 40% 수준에 보증금 100만 원, 2·3순위는 시세의 50%에 보증금 200만 원이에요.
+　
+· 보증금을 10만 원 단위로 올려 월 임대료를 낮출 수 있고, 전환율은 연 6%예요.
+　
+· 월 임대료의 최대 60%까지 보증금으로 전환할 수 있어요.
+　
+■ 4. 거주기간은 2년 계약에 최장 10년
+　
+· 2년 단위로 계약하고 재계약을 4회까지 해 최장 10년 거주할 수 있어요.
+　
+· 입주한 뒤 혼인하면 재계약을 5회 더 연장해 최장 20년까지 살 수 있어요.
+　
+· 재계약 때마다 무주택 등 자격을 다시 확인하고 임대료가 오를 수 있어요.
+　
+■ 5. 신청은 LH청약플러스에서, 분기별 공급
+　
+· LH청약플러스 온라인 접수이고, 1인 1주택형만 신청할 수 있어요.
+　
+· 공고는 3·6·9·12월 분기별로 나오는 편이라 새 공고를 주기적으로 확인하세요.
+　
+· 공고문에 붙은 주택 목록에서 동네·전용면적·임대조건을 먼저 비교해 보세요.
+　
+────────────
+　
+노원·도봉·강북·성북에서 청년 매입임대를 알아보고 계신가요?
+　
+댓글로 나이와 사는 구를 남겨 주시면 내 순위에 맞는 공고를 함께 찾아드리겠습니다.
+　
+궁금한 점은 🏠 청년·신혼 매입임대 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2" data-cafe="nowondobongga-1">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 노원·도봉·강북·성북 12월 시세 5가지 | 실거래·전세가율</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 노원·도봉·강북·성북 12월 시세 5가지 | 실거래·전세가율"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_02.png" download="노원도봉강북성북LH-02-노원도봉강북성북12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">69줄 · 1919자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+노원·도봉·강북·성북 네 곳은 12월 셋째 주에도 매매가 소폭 오르며 동북권 상승을 이끌었어요.
+　
+집마다 온도 차가 커서, 한국부동산원 주간 지수와 국토교통부 실거래가를 나란히 봐야 합니다.
+　
+12월 24일 나온 주간 지수와 12월 26일 기준 실거래 자료로 다섯 가지를 추렸습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 도봉 +0.12%, 성북·노원·강북 모두 상승
+　
+· 한국부동산원이 12월 24일 발표한 「주간아파트가격동향」(12월 21일 조사) 기준이에요.
+　
+· 매매는 도봉 +0.12%, 성북 +0.07%, 노원 +0.06%, 강북 +0.06%로 네 곳 모두 올랐고, 동북권 전체는 +0.04%예요.
+　
+· 전세는 노원 +0.13%, 성북 +0.10%, 도봉 +0.09%, 강북 -0.01%로 갈렸어요. 동북권 전세는 +0.07%예요.
+　
+· 올해 누적은 성북 매매 +18.57%·전세 +17.62%, 노원 매매 +14.18%·전세 +16.85%로, 이미 오른 가격을 안고 있어요.
+　
+■ 2. 최근 3개월 실거래: ㎡당 매매 중위 노원 1,197만·성북 1,347만 원
+　
+· 국토교통부 실거래가 공개자료(12월 26일 갱신, 최근 3개월 계약분)를 기준으로 했어요.
+　
+· 노원은 매매 1,094건·전세 1,682건으로 거래가 많고, ㎡당 매매 중위 1,197만 원(84㎡ 환산 약 10억 562만 원)이에요.
+　
+· 성북은 매매 450건·전세 818건에 ㎡당 1,347만 원(84㎡ 약 11억 3,165만 원)이에요.
+　
+· 도봉은 매매 466건·전세 530건에 ㎡당 791만 원(84㎡ 약 6억 6,442만 원)이에요.
+　
+· 강북은 매매 232건·전세 291건, ㎡당 1,039만 원(84㎡ 약 8억 7,263만 원)으로 네 곳 가운데 거래가 가장 적어요.
+　
+■ 3. 전세가율: 도봉 60.0%·강북 58.7%·성북 56.1%·노원 55.1%
+　
+· 전세가율은 최근 3개월 계약분(국토교통부 실거래)으로 계산했어요.
+　
+· 전세 비중이 높은 도봉·강북은 전세를 끼고 매수할 때 자기자금이 상대적으로 덜 들어요.
+　
+· 빌라 전세가율은 도봉 70.5%, 강북 69.4%, 노원 57.1%, 성북 46.7%예요. 빌라는 시세와 공시가격을 꼭 대조하세요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 노원은 상계주공9(고층) 49㎡ 5억 9,000만 원(전세가율 44.5%), 한진한화그랑빌 84㎡ 10억 9,750만 원(52.6%)이에요.
+　
+· 중계그린1단지 49㎡는 6억 6,000만 원(45.5%)이에요.
+　
+· 도봉은 창동주공3단지(해등마을) 58㎡ 7억 1,900만 원(41.7%), 동아청솔 84㎡ 10억 4,450만 원(48.8%)이에요.
+　
+· 강북은 에스케이북한산시티 84㎡ 7억 4,800만 원(전세가율 61.0%)이에요.
+　
+· 성북은 롯데캐슬클라시아 84㎡ 18억 5,000만 원(45.4%), 래미안길음센터피스 59㎡ 14억 7,250만 원(40.3%)이에요.
+　
+· 성북은 고가 단지와 중소형 단지의 가격 차이가 커요.
+　
+■ 5. 계약 전에 꼭 확인할 세 가지
+　
+· 11월 26일 기준금리 3.25%에 따라 전월세 전환율 법정 상한은 연 5.25%예요. 보증금 1억 원의 월세 전환 상한은 43만 7,500원이에요.
+　
+· 주간 지수는 표본 아파트의 시세 변화여서 개별 단지 실제 거래가와 다를 수 있어요.
+　
+· 실거래는 신고가 늦게 들어오면 금액이 바뀔 수 있으니 계약 전 국토교통부 실거래가 공개자료에서 최신 거래를 다시 확인하세요.
+　
+────────────
+　
+노원·도봉·강북·성북에서 전세를 알아보고 계신가요?
+　
+댓글로 사는 구와 관심 단지를 알려 주시면 해당 단지의 최근 실거래와 전세가율을 정리해 드릴게요.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3" data-cafe="nowondobongga-1">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 노원·도봉 디딤돌 구입자금 5가지 | 한도 3억 2,000만·금리 2.85%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 노원·도봉 디딤돌 구입자금 5가지 | 한도 3억 2,000만·금리 2.85%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_03.png" download="노원도봉강북성북LH-03-디딤돌구입자금한도소득5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1288자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+노원·도봉에서 생애 첫 집을 알아보고 있다면, 디딤돌 구입자금 대출의 한도와 소득 기준부터 확인해야 해요.
+　
+2026년 12월 주택도시기금 안내 기준으로 다섯 가지만 골라 정리했습니다.
+　
+────────────
+　
+■ 1. 대상은 무주택 세대주, 소득과 순자산을 함께 봐요
+　
+· 내집마련 디딤돌대출은 무주택 세대주(예정자 포함)가 주택을 담보로 빌리는 구입자금 대출이에요.
+　
+· 부부합산 소득은 6,000만 원 이하이고, 생애최초·다자녀는 7,000만 원, 신혼부부는 8,500만 원까지 인정돼요.
+　
+· 부부합산 순자산은 2027년 1월 1일 접수분부터 5억 3,900만 원 이하이면 돼요.
+　
+· 12월 31일까지 접수하면 종전 기준 5억 1,100만 원이에요.
+　
+■ 2. 한도는 일반 2억·생애최초 2억 4,000만·신혼 3억 2,000만 원
+　
+· 일반은 2억 원, 생애최초는 2억 4,000만 원이에요.
+　
+· 신혼부부와 2자녀 이상 가구는 3억 2,000만 원까지 빌릴 수 있어요.
+　
+· 대상 주택은 전용 85㎡ 이하·평가액 5억 원 이하이고, 생애최초·신혼·다자녀는 6억 원 이하까지 대상이에요.
+　
+■ 3. LTV 70%·DTI 60%, 생애최초는 LTV 80%
+　
+· 일반 LTV는 70%이고, 생애최초는 80%까지 적용되지만 수도권·규제지역은 70%예요.
+　
+· DTI는 60% 이하예요.
+　
+· 노원·도봉은 수도권이라 지방 주택에 적용되는 0.2%p 금리 인하는 해당되지 않아요.
+　
+■ 4. 금리는 연 2.85~4.15%, 최종금리 하한 1.5%
+　
+· 주택도시기금 12월 23일 안내 기준 기본금리는 연 2.85~4.15%예요.
+　
+· 지방 주택은 0.2%p 낮아지지만 최종금리 하한은 1.5%예요.
+　
+· 부동산 전자계약 우대금리 0.1%p는 2026년 12월 31일 신규 접수분까지 안내돼 있어요.
+　
+■ 5. 신혼희망타운은 소득 130%·맞벌이 200%, 총자산 3억 6,200만 원
+　
+· 공공분양 신혼희망타운은 부부합산 월평균소득이 도시근로자 기준 130% 이하(맞벌이 200%)여야 해요.
+　
+· 총자산 3억 6,200만 원 이하 조건을 함께 봐요.
+　
+· 디딤돌과 신혼희망타운은 자격 기준이 다르니 소득·순자산·자녀 수를 먼저 정리해 두고 상담하세요.
+　
+────────────
+　
+노원·도봉에서 디딤돌이나 신혼희망타운을 준비 중이신가요?
+　
+댓글로 가구 소득과 자녀 수를 남겨 주시면 해당되는 한도와 우대 조건을 함께 정리해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-busan-4060-seum">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">⛳ 부산·울산·경남 파크골프 예약·구장·조인</h3>
+          <span class="sec-count" data-cafe-count="busan-4060-seum">0 / 3편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><span class="sec-note">3편 · 카드 3장</span></div>
+      </div>
+      <article class="card" id="card-4" data-n="4" data-cafe="busan-4060-seum">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">📖 규정·에티켓·입문</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[꿀팁] 무리 없는 시니어 스윙 5가지 | 준비운동·호흡·무릎 보호</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [꿀팁] 무리 없는 시니어 스윙 5가지 | 준비운동·호흡·무릎 보호"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_04.png" download="부산울산경남파크골프-04-시니어스윙5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1051자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+부산·울산·경남은 해안 바람까지 더해져 겨울 라운딩의 체력 소모가 생각보다 커요.
+　
+나이가 들수록 스윙은 힘보다 몸을 보호하는 방식으로 바꾸는 게 좋고, 준비운동과 스탠스, 호흡만 챙겨도 허리·무릎 부담이 크게 줄어요.
+　
+오래 즐겁게 라운딩하시도록 무리 없는 시니어 스윙 5가지를 정리해 드립니다.
+　
+────────────
+　
+■ 1. 라운딩 전 10분 준비운동은 필수예요
+　
+· 어깨 돌리기, 허리·무릎 스트레칭, 제자리 걷기로 몸을 먼저 데워요.
+　
+· 겨울에는 실내에서 몸이 풀릴 때까지 준비운동을 조금 더 길게 해요.
+　
+· 첫 홀은 스코어보다 몸이 적응하는 데 집중하세요.
+　
+■ 2. 무릎은 살짝 굽히고 좁은 스탠스로 서요
+　
+· 무릎을 깊게 굽히면 무릎 관절 부담이 커져요.
+　
+· 스탠스는 어깨너비보다 좁게, 발끝은 살짝 벌려 서요.
+　
+· 경사진 지형에서는 천천히 걸으며 균형을 잡으세요.
+　
+■ 3. 힘은 70%, 리듬과 몸통 회전에 집중하세요
+　
+· 어깨와 팔 힘을 빼고 몸통 회전으로 채를 움직여요.
+　
+· 백스윙을 크게 하기보다 일정한 리듬으로 부드럽게 스윙하세요.
+　
+· 힘을 70%만 써도 정타가 늘어 거리와 방향이 오히려 좋아져요.
+　
+■ 4. 스윙할 때 호흡을 잊지 마세요
+　
+· 백스윙에서 들이마시고 다운스윙에서 내쉬면 몸이 덜 굳어요.
+　
+· 샷 전에 깊게 한 번 숨을 쉬고 어깨 힘을 빼세요.
+　
+· 어지럽거나 가슴이 답답하면 즉시 멈추고 쉬어야 해요.
+　
+■ 5. 통증이 생기면 쉬면서 라운딩을 이어 가세요
+　
+· 물과 간식을 챙기고 9홀마다 5~10분 쉬어 가요.
+　
+· 허리·무릎 통증이 2~3일 이어지면 병원에서 확인해 보세요.
+　
+· 부산·울산·경남 구장은 해안 바람이 강한 날이 많으니 방풍 겉옷과 장갑을 함께 챙기면 좋아요.
+　
+────────────
+　
+부울경에서 라운딩하실 때 가장 불편한 곳은 어디세요?
+　
+댓글로 불편한 부위와 자주 가는 구장을 남겨 주시면 스윙 자세와 준비운동을 함께 짚어 드리겠습니다.
+　
+궁금한 점은 📖 규정·에티켓·입문 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5" data-cafe="busan-4060-seum">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">🎒 채·공·용품 팁</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[꿀팁] 초보 질문 Q&amp;A 5가지 | 채·공·티·마커·에티켓</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [꿀팁] 초보 질문 Q&amp;A 5가지 | 채·공·티·마커·에티켓"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_05.png" download="부산울산경남파크골프-05-초보질문QA5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1044자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+파크골프를 처음 시작하면 채·공·티·마커처럼 이름부터 낯설어요.
+　
+부산·울산·경남 구장을 찾기 전에 기본 용구 규정과 에티켓만 알아 두면 첫 라운딩이 훨씬 편해집니다.
+　
+입문하시는 분들이 가장 많이 묻는 질문 5가지를 정리해 드립니다.
+　
+────────────
+　
+■ 1. 채는 86cm·600g 이하, 초보는 짧고 가벼운 채
+　
+· 파크골프 채는 길이 86cm, 무게 600g 이하 규정이에요.
+　
+· 처음에는 짧고 가벼운 채가 헤드를 제어하기 쉬워요.
+　
+· 그립 굵기와 무게가 손에 맞는지 매장에서 잡아 보고 고르세요.
+　
+■ 2. 공은 80~95g, 협회 공인 용구를 확인하세요
+　
+· 파크골프 공은 무게 80~95g, 지름 6cm 안팎이 규정이에요.
+　
+· 구장마다 공인 용구 기준이 있으니 협회 공인 제품인지 확인하세요.
+　
+· 찍히거나 금이 간 공은 잘 깨지니 바로 교체하세요.
+　
+■ 3. 티와 마커는 규정·에티켓대로
+　
+· 티는 홀 시작 티샷에서 사용하고, 구장별 티 사용 규정을 확인하세요.
+　
+· 마커는 공 옆이나 뒤에 두고, 동반자 순서를 지켜요.
+　
+· 퍼팅할 때는 다른 사람의 퍼팅 라인을 밟지 않아요.
+　
+■ 4. 안전거리와 뒤 팀 배려를 지켜요
+　
+· 치기 전에 앞 팀이 충분히 멀어졌는지 확인하고 소리쳐 알려요.
+　
+· 뒤 팀이 따라오면 잠시 멈춰 먼저 보내는 배려가 필요해요.
+　
+· 잔디와 그린을 보호하고, 쓰레기는 되가져가요.
+　
+■ 5. 실수해도 괜찮아요, 벌타 규정만 알아 두세요
+　
+· 라운딩은 보통 4인 1조로 9홀 또는 18홀을 돌아요.
+　
+· 공이 OB나 해저드에 들어가면 벌타는 2타이고, 공을 놓는 정정은 2클럽 이내에서 해요.
+　
+· 부산·울산·경남 구장은 예약 방식과 이용료가 구장마다 다르니 방문 전에 구청 공지나 구장 안내문으로 확인하세요.
+　
+────────────
+　
+파크골프 처음 시작할 때 가장 궁금했던 게 뭔가요?
+　
+댓글로 질문을 남겨 주시면 다음 글에서 하나씩 답해 드리겠습니다.
+　
+궁금한 점은 🎒 채·공·용품 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6" data-cafe="busan-4060-seum">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">⛳ 전국 구장·예약 정보</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[소식] 부울경 2027 구장 개장·신설 5가지 | 지자체 공고 확인 방법</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [소식] 부울경 2027 구장 개장·신설 5가지 | 지자체 공고 확인 방법"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_06.png" download="부산울산경남파크골프-06-부울경2027구장개장신설5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1105자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+새해가 되면 부산·울산·경남 구장의 개장일과 운영 시간이 바뀌고, 새로 문을 여는 구장 소식도 나와요.
+　
+아직 확정되지 않은 2027년 개장·신설 일정은 공식 공고를 확인한 뒤에만 전해 드릴게요.
+　
+부울경에서 2027년 구장 소식을 직접 확인하는 방법 5가지를 정리해 드립니다.
+　
+────────────
+　
+■ 1. 공식 공지는 지자체와 협회에서 확인하세요
+　
+· 부산·울산·경남 각 시·군·구청 체육 부서와 파크골프협회, 구장 관리사무소 공지가 기준이에요.
+　
+· 개장일·이용료·예약 방식이 바뀌면 공식 공지가 먼저 올라와요.
+　
+· 확인되지 않은 소문은 개장·신설 일정으로 단정하지 않아요.
+　
+■ 2. 새 시즌 개장은 봄 3~4월이 일반적이에요
+　
+· 대부분 구장이 봄 시즌에 개장하고, 한겨울에는 휴장하거나 단축 운영해요.
+　
+· 2027년 개장일과 운영 시간은 구장별 공지에서 확인하세요.
+　
+· 개장 첫 주는 예약이 몰리니 미리 예약 일정을 확인해 두세요.
+　
+■ 3. 신설 구장은 부지 선정부터 준공까지 시간이 걸려요
+　
+· 부지 선정, 공사, 준공, 운영 주체 결정 순서로 진행돼요.
+　
+· 완공 전에는 개장일이 미뤄질 수 있어 지자체 공고를 계속 확인해야 해요.
+　
+· 준공이 확인되면 예약 방법과 이용료가 함께 공지돼요.
+　
+■ 4. 예약 시스템과 이용료 변경도 함께 확인하세요
+　
+· 새 해에 예약 시스템이 바뀌거나 절차가 달라질 수 있어요.
+　
+· 이용료와 65세 이상 감면 기준도 시즌마다 달라질 수 있어요.
+　
+· 구장 게시판에 안내문이 붙으면 사진으로 남겨 두세요.
+　
+■ 5. 확정된 소식만 이 게시판에 정리해 드려요
+　
+· 지자체 공고로 확인된 개장·신설 소식만 정리해서 올려 드릴게요.
+　
+· 회원님들이 본 부울경 공고가 있으면 댓글로 알려 주세요.
+　
+· 2027년 새 구장 소식이 나오는 대로 이 게시판에 업데이트하겠습니다.
+　
+────────────
+　
+부산·울산·경남에서 2027년에 새로 문을 여는 구장 소식을 들어 보셨나요?
+　
+댓글로 시·군과 구장 이름을 남겨 주시면 공식 공고를 확인해 정리해 드리겠습니다.
+　
+궁금한 점은 ⛳ 전국 구장·예약 정보 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-busan-dongne-ma">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🧾 연말정산·세금 환급 꿀팁 정보통</h3>
+          <span class="sec-count" data-cafe-count="busan-dongne-ma">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><span class="sec-note">1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-7" data-n="7" data-cafe="busan-dongne-ma">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">📋 연말정산·간소화</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 자녀·출산입양 세액공제 5가지 | 1명 25만·첫째 30만</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 자녀·출산입양 세액공제 5가지 | 1명 25만·첫째 30만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_07.png" download="연말정산세금환급-07-자녀출산입양세액공제5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1148자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+자녀가 있는 직장인이라면 연말정산에서 꼭 챙겨야 할 세액공제가 자녀세액공제예요.
+　
+2026년 귀속부터 자녀 나이 기준과 출산·입양 공제 금액이 달라져 헷갈리기 쉬워요.
+　
+2026년 귀속 기준으로 달라진 내용을 차분히 정리해 드립니다.
+　
+────────────
+　
+■ 1. 자녀세액공제는 9세 이상 자녀부터예요
+　
+· 2026년 귀속은 2016년 12월 31일 이전에 태어난 자녀가 대상이에요.
+　
+· 자녀가 1명이면 연 25만 원, 2명이면 55만 원, 3명 이상이면 55만 원에 1명당 40만 원을 더해요.
+　
+· 2027년부터는 대상 연령이 10세 이상으로 올라가요.
+　
+■ 2. 출산·입양 세액공제는 첫째 30만, 둘째 50만, 셋째 70만
+　
+· 해당 과세기간에 출산하거나 입양 신고한 자녀가 있으면 받을 수 있어요.
+　
+· 나이 순이 아니라 출산·입양 신고한 순서로 첫째·둘째·셋째를 정해요.
+　
+· 2025년 1월 1일 이후 출산·입양한 자녀부터 이 금액이 적용돼요.
+　
+■ 3. 공제 대상은 기본공제 대상 자녀와 손자녀
+　
+· 20세 이하이면서 연간 소득금액 100만 원 이하인 자녀가 기본공제 대상이에요.
+　
+· 입양자·위탁아동·손자녀도 포함되고, 장애인은 나이 제한을 받지 않아요.
+　
+· 맞벌이 부부는 자녀를 기본공제 받는 사람이 세액공제도 받아요.
+　
+■ 4. 회사에 출산·입양 증빙을 챙겨 제출하세요
+　
+· 간소화 서비스에서 자녀 정보와 출산·입양 여부가 조회되는지 먼저 확인해요.
+　
+· 조회되지 않으면 출생증명서·입양관계증명서 등을 회사에 제출해요.
+　
+· 중도 퇴사했거나 지난해 놓쳤다면 경정청구로 5년 안에 돌려받을 수 있어요.
+　
+■ 5. 2026년 혼인신고 50만 원도 잊지 마세요
+　
+· 2026년에 혼인신고를 한 거주자는 생애 1회 50만 원을 세액공제 받아요.
+　
+· 자녀세액공제·연금계좌 세액공제는 표준세액공제를 받아도 함께 받을 수 있어요.
+　
+· 출산·입양 공제는 자녀 수가 늘면 금액이 커지니 순서대로 계산해 보세요.
+　
+────────────
+　
+2026년에 출산·입양·혼인이 있으셨나요?
+　
+댓글로 자녀 수와 출산·입양 시기를 남겨 주시면 받을 수 있는 공제를 함께 계산해 드리겠습니다.
+　
+궁금한 점은 📋 연말정산·간소화 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-sasang-gu-altte">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🚗 부산 자동차 수리비·견적·공임 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="sasang-gu-altte">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><span class="sec-note">1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-8" data-n="8" data-cafe="sasang-gu-altte">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">📌 전국 공통·제도 변화</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크] 부산 자동차 정기검사 5가지 | 만료 90일 전·수수료 2.3만</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크] 부산 자동차 정기검사 5가지 | 만료 90일 전·수수료 2.3만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_08.png" download="부산자동차-08-부산자동차정기검사5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">61줄 · 1379자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+부산에서 차를 몰고 다니다 보면 검사 만료 안내를 받고도 미루기 쉬운 게 자동차 정기검사예요.
+　
+검사 가능 기간과 수수료, 과태료 기준을 미리 알아 두면 정비소에 갔다가 당황할 일이 줄어듭니다.
+　
+한국교통안전공단 안내 기준으로 다섯 가지만 정리했습니다.
+　
+────────────
+　
+■ 1. 비사업용 승용차는 2년마다, 신차 첫 검사는 5년
+　
+· 자동차관리법 시행규칙 별표 15의2 기준이에요.
+　
+· 비사업용 승용자동차의 정기검사 유효기간은 2년이고, 신조차는 최초 검사 유효기간이 5년이에요(2025년 1월 1일 이후 신규등록분).
+　
+· 사업용 승용차는 1년(신조차 최초 2년), 비사업용 승합·화물차는 차령에 따라 2년 또는 1년이에요.
+　
+■ 2. 검사는 만료일 90일 전부터 31일 후까지 받을 수 있어요
+　
+· 검사 유효기간 만료일 전 90일부터 후 31일까지가 검사 기간이에요. 만료일을 더하면 총 122일이에요.
+　
+· 이 기간에 적합 판정을 받으면 만료일에 검사받은 것으로 처리돼요.
+　
+· 만료일은 자동차등록증 검사유효기간란과 자동차365에서 차량번호로 확인할 수 있어요.
+　
+■ 3. 정기검사 수수료는 승용차 23,000원
+　
+· 한국교통안전공단 수수료(VAT 포함)는 경형 17,000원, 소형 23,000원, 중형 26,500원, 대형 29,000원이에요.
+　
+· 승용차와 10인 이하 승합차는 소형 기준 23,000원을 적용해요.
+　
+· 민간 지정정비사업자 검사소는 수수료가 다를 수 있으니 예약 전에 확인하세요.
+　
+· 종합검사는 부하 방식 소형 54,000원, 무부하 39,000원이고, 대상 차량인지는 자동차365에서 조회해요.
+　
+■ 4. 지각하면 과태료 4만 원부터, 115일 넘으면 60만 원
+　
+· 검사 기간이 끝난 다음 날부터 30일 이내는 4만 원이에요.
+　
+· 31일째부터 3일 초과할 때마다 2만 원씩 더해져요.
+　
+· 115일 이상이면 60만 원이고, 부과는 차량 등록지 지자체가 해요.
+　
+· 수급자·국가유공자 보철용·한부모·장애인·3자녀 이상 가구 차량은 수수료 감면 대상이니 접수할 때 확인하세요.
+　
+■ 5. 리콜 차량이면 검사 전에 무상 수리부터
+　
+· 국토교통부 자동차리콜센터나 자동차365에서 내 차의 리콜 여부를 조회할 수 있어요.
+　
+· 리콜 대상이면 제작사가 무상으로 수리해 주니 정기검사 전에 미리 처리하면 편해요.
+　
+· 검사에서 부적합을 받아도 재검사 기간 안에 다시 받으면 재검사 수수료는 면제돼요.
+　
+────────────
+　
+부산에서 정기검사 미루고 계신 차가 있으신가요?
+　
+댓글로 차종과 차령을 남겨 주시면 검사 주기와 준비할 것을 함께 확인해 드리겠습니다.
+　
+궁금한 점은 📌 전국 공통·제도 변화 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangseobanghwa">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">💰 강서·양천·마포·은평 지원금·생활비 정보통</h3>
+          <span class="sec-count" data-cafe-count="gangseobanghwa">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><span class="sec-note">1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-9" data-n="9" data-cafe="gangseobanghwa">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">💰 지원금소식</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 에너지바우처·등유바우처 5가지 | 대상·신청 기간·사용처</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 에너지바우처·등유바우처 5가지 | 대상·신청 기간·사용처"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_09.png" download="강서양천마포은평지원금-09-에너지바우처등유바우처5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">59줄 · 1302자</span></summary>
+            <pre class="bodytext">※ 현재 접수 중 (마감: 12/31)
+　
+에너지바우처는 취약계층의 냉난방비 부담을 덜어 주는 이용권이에요.
+　
+2026년 신청은 12월 31일 마감이고, 등유·LPG로 난방하는 가구에는 14만 7,000원이 더 붙어요.
+　
+강서·양천·마포·은평 이웃분들을 위해 대상·금액·사용처를 차분히 정리해 드립니다.
+　
+────────────
+　
+■ 1. 소득 기준과 세대원 특성 기준을 모두 충족해야 해요
+　
+· 생계·의료·주거·교육급여 중 하나 이상을 받는 가구가 소득 기준이에요.
+　
+· 세대원 중 65세 이상 노인, 7세 이하 미취학 아동, 장애인, 임산부가 있으면 특성 기준을 충족해요.
+　
+· 중증·희귀질환자, 한부모가족, 다자녀 가구도 특성 기준에 해당해요.
+　
+· 세대원 모두가 보장시설에서 급여를 받으면 지원 대상에서 빠져요.
+　
+■ 2. 신청은 12월 31일까지, 읍면동이나 복지로에서
+　
+· 2026년 신규 신청 기간은 6월 15일부터 12월 31일까지예요.
+　
+· 주민등록상 거주지 읍·면·동 행정복지센터를 방문하거나 복지로에서 신청해요.
+　
+· 작년에 받았어도 이사했거나 세대원 수가 바뀌면 다시 신청해야 해요.
+　
+■ 3. 가구원 수에 따라 29만~70만 원, 등유·LPG는 14.7만 원 더
+　
+· 1인 295,200원, 2인 407,500원, 3인 532,700원, 4인 이상 701,300원이에요.
+　
+· 등유·LPG를 주 난방으로 쓰는 가구는 14만 7,000원을 더 받아 4인 이상 84만 8,300원이 돼요.
+　
+· 연탄전환 에너지바우처는 576,000원에 14만 7,000원이 더해져 723,000원이에요.
+　
+■ 4. 사용처는 전기·도시가스·지역난방·등유·LPG·연탄
+　
+· 가상카드는 전기·도시가스·지역난방 중 한 가지 요금 고지서에서 차감돼요.
+　
+· 실물카드(국민행복카드)는 전기·도시가스·등유·LPG·연탄 결제에 쓸 수 있어요.
+　
+· 동절기 사용기간은 2026년 10월 1일부터 2027년 5월 31일까지예요.
+　
+■ 5. 다른 난방 지원과 중복되면 받을 수 없어요
+　
+· 긴급복지 동절기 연료비, 연탄쿠폰, 연탄전환 에너지바우처를 받으면 동절기 바우처는 중복 지원되지 않아요.
+　
+· 등유·LPG 추가 지원은 사용 이력으로 자동 선정되고, 확인이 어려우면 읍면동에서 신청해요.
+　
+· 사용기간이 지나면 남은 잔액은 소멸하니 미리 다 쓰세요.
+　
+────────────
+　
+강서·양천·마포·은평에서 에너지바우처 신청을 아직 못 하셨나요?
+　
+댓글로 가구원 수와 난방 연료를 남겨 주시면 받을 수 있는 금액을 함께 계산해 드리겠습니다.
+　
+궁금한 점은 💰 지원금소식 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangseogu-hag-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏃 서울 한강 러닝·마라톤 코스·대회·장비</h3>
+          <span class="sec-count" data-cafe-count="gangseogu-hag-1">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><span class="sec-note">1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-10" data-n="10" data-cafe="gangseogu-hag-1">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🥗 보급·부상예방·훈련 팁</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[꿀팁] 한강 겨울 러닝 부상 예방 5가지 | 워밍업·결빙·방한</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [꿀팁] 한강 겨울 러닝 부상 예방 5가지 | 워밍업·결빙·방한"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_10.png" download="서울한강러닝-10-한강겨울러닝부상예방5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1062자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+한강 바람이 불면 체감 기온이 뚝 떨어져 근육과 관절이 뻣뻣해지고, 그늘진 구간에는 얼음이 남아 있어요.
+　
+겨울 한강 러닝은 기록보다 안전하게 오래 뛰는 게 목표예요.
+　
+여의도·반포·올림픽공원·서울숲을 달리는 분들과 부상 없이 뛰는 5가지를 나눠 볼게요.
+　
+────────────
+　
+■ 1. 실내에서 5~10분 워밍업부터 하세요
+　
+· 집에서 걷기·스쿼트·어깨 돌리기로 몸을 데우고 나가요.
+　
+· 동적 스트레칭으로 관절을 풀고, 첫 1km는 천천히 뛰어요.
+　
+· 근육이 차가운 상태에서 갑자기 빠르게 뛰면 부상 위험이 커져요.
+　
+■ 2. 한강 그늘·교량 밑 결빙 구간은 피하세요
+　
+· 한강공원은 강변 바람이 강하고 교량 그늘·터널 출입구에 얼음이 남기 쉬워요.
+　
+· 보폭을 줄이고 발바닥 전체로 착지하면 미끄러짐을 줄일 수 있어요.
+　
+· 밑창 트레드가 남은 러닝화를 신고, 어두우면 반사 소재를 챙기세요.
+　
+■ 3. 발목·무릎 근력운동을 주 2회 하세요
+　
+· 발목·종아리·무릎 주변 근육을 강화하면 관절 부담이 줄어요.
+　
+· 스쿼트·카프레이즈·한 발 서기를 10~15회씩 2~3세트 해요.
+　
+· 통증이 있는 날은 근력운동 대신 휴식이나 가벼운 걷기로 바꾸세요.
+　
+■ 4. 장갑·귀마개·버프로 찬 바람을 막아요
+　
+· 손과 귀는 체온이 빨리 빠지는 부위라 장갑·귀마개를 꼭 챙겨요.
+　
+· 목까지 감싸는 버프나 마스크는 차가운 공기 흡입을 줄여요.
+　
+· 겹겹이 입어 땀이 많은 옷은 안쪽부터 갈아입기 쉽게 준비하세요.
+　
+■ 5. 뛰고 나면 바로 갈아입고 몸을 데우세요
+　
+· 땀에 젖은 옷을 10분 이상 입고 있으면 체온이 빠르게 떨어져요.
+　
+· 실내로 들어가기 전 겉옷을 입고, 도착하면 마른 옷으로 갈아입어요.
+　
+· 통증이 2~3일 계속되면 뛰지 말고 병원에서 확인하세요.
+　
+────────────
+　
+겨울 한강 러닝에서 가장 조심하는 게 있으신가요?
+　
+댓글로 자주 뛰는 코스와 시간대를 남겨 주시면 준비운동·복장을 함께 맞춰 드리겠습니다.
+　
+궁금한 점은 🥗 보급·부상예방·훈련 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangseogu-alt-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 동작금천 LH·SH 전세임대·청약</h3>
+          <span class="sec-count" data-cafe-count="gangseogu-alt-1">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button><button type="button" class="chip" data-jump="12" aria-label="12번 글로 이동">12</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-11" data-n="11" data-cafe="gangseogu-alt-1">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 동작·금천 12월 아파트 시세 5가지 | 매매·전세 주간 흐름</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_11.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_11.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 동작·금천 12월 아파트 시세 5가지 | 매매·전세 주간 흐름"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_11.png" download="동작금천LH-11-동작금천12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">65줄 · 1747자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+동작은 이번 주 매매와 전세가 함께 내렸고, 금천은 전세가 눈에 띄게 올랐어요.
+　
+같은 서남권이라도 구마다 방향이 달라서 실거래와 전세가율을 같이 봐야 합니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 동작 매매 -0.14%·전세 -0.17%, 금천 +0.05%·+0.19%
+　
+· 한국부동산원 「주간아파트가격동향」(12월 21일 조사·12월 24일 발표)에서 동작은 매매 -0.14%, 전세 -0.17%를 기록했어요.
+　
+· 동작 전세 하락폭은 서울 자치구 가운데 두 번째로 컸어요. 금천은 매매 +0.05%, 전세 +0.19%로 전세 상승폭이 서울에서 두 번째로 컸어요.
+　
+· 올해 누적은 동작 매매 +6.85%·전세 +6.93%, 금천 매매 +10.03%·전세 +12.69%예요.
+　
+■ 2. 최근 3개월 실거래: 동작 84㎡ 16억 3,976만·금천 7억 9,760만 원
+　
+· 국토교통부 실거래가 공개자료를 12월 26일 기준으로 집계한 최근 3개월 계약분이에요.
+　
+· 동작은 매매 214건·전세 940건이고, ㎡당 매매 중위 1,952만 원(84㎡ 환산 약 16억 3,976만 원), 전세 ㎡당 920만 원이에요.
+　
+· 금천은 매매 370건·전세 237건이고, ㎡당 매매 중위 950만 원(84㎡ 약 7억 9,760만 원), 전세 ㎡당 593만 원이에요.
+　
+■ 3. 전세가율은 동작 43.6%, 금천 60.4%로 차이가 커요
+　
+· 전세가율은 매매 ㎡당 중위가격 대비 전세 ㎡당 중위가격 비율이에요.
+　
+· 동작은 매매가 대비 전세 비중이 낮아 전세를 끼고 매수할 때 자기자금이 더 필요해요.
+　
+· 금천은 전세가율이 60%를 넘고, 빌라 전세가율은 71.8%까지 올라가요. 동작 빌라는 50.4%예요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 동작은 흑석자이 84㎡ 23억 7,000만 원(전세가율 42.2%), 흑석한강센트레빌 84㎡ 23억 8,500만 원(38.9%)이에요.
+　
+· 래미안상도3차 84㎡는 17억 원(42.9%)이에요.
+　
+· 동작 신동아리버파크 84㎡ 16억 2,000만 원(40.1%), 대림아파트 59㎡ 14억 7,000만 원(39.1%)도 함께 보세요.
+　
+· 금천은 금천롯데캐슬골드파크1차 84㎡ 12억 2,500만 원(55.6%), 3차 59㎡ 10억 5,000만 원(57.1%)이에요.
+　
+· 남서울힐스테이트 84㎡는 9억 4,500만 원(63.4%)이에요.
+　
+· 금천 관악산벽산타운5 84㎡는 5억 7,000만 원(71.9%), 한신 89㎡는 6억 7,900만 원(63.3%)이에요.
+　
+· 금천 안에서도 진입 부담이 상대적으로 낮은 단지들이에요.
+　
+■ 5. 계약 전 체크포인트
+　
+· 법정 전월세 전환율 상한은 기준금리 3.25%에 2%p를 더한 연 5.25%예요. 보증금 1억 원이면 월 43만 7,500원까지가 월세 상한이에요.
+　
+· 금천처럼 전세가율이 높은 곳은 보증금이 매매가에 가까운지 확인하고, 공시가격과 선순위 채권을 대조하세요.
+　
+· 주간 지수는 표본 단지의 시세 변동률이라 실제 거래가와 차이가 날 수 있어요.
+　
+────────────
+　
+동작·금천에서 전세를 구하거나 내 집을 알아보고 계신가요?
+　
+댓글로 동 이름과 예산을 알려 주시면 조건에 맞는 단지를 추려 드리겠습니다.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-12" data-n="12" data-cafe="gangseogu-alt-1">
+        <div class="card-head">
+          <span class="num">12</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="12" aria-label="12번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크] 동작·금천 전세 보증금 보호 5가지 | 전입신고 14일·확정일자</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="12">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="12">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_12.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_12.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크] 동작·금천 전세 보증금 보호 5가지 | 전입신고 14일·확정일자"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_12.png" download="동작금천LH-12-전세보증금보호5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">59줄 · 1273자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+동작은 전세 거래(최근 3개월 940건)가 매매(214건)보다 훨씬 많고, 금천은 빌라 전세가율이 71.8%까지 올라가요.
+　
+보증금을 지키는 절차는 계약 다음 날부터 시작됩니다.
+　
+동작·금천에서 전세 계약을 앞둔 분들이 꼭 챙겨야 할 5가지를 정리했습니다.
+　
+────────────
+　
+■ 1. 잔금 치른 날부터 14일 안에 전입신고
+　
+· 주택임대차보호법상 전입신고를 마친 다음 날 0시부터 대항력이 생겨요.
+　
+· 잔금일과 전입신고일이 떨어지면 그만큼 보증금 보호가 늦어져요.
+　
+· 주민등록법상 전입신고는 이사한 날부터 14일 안에 해야 하니, 잔금 당일 전입신고와 확정일자를 함께 처리하는 게 안전해요.
+　
+· 계약 전 등기부등본으로 근저당과 임차인 현황을 꼭 확인하세요.
+　
+■ 2. 확정일자는 대항력과 별개로 우선변제 순위를 정해요
+　
+· 확정일자를 받아야 임차인에게 우선변제권이 생겨요.
+　
+· 날짜가 빠른 담보권자·임차인보다 후순위가 될 수 있어 확정일자 받은 날짜가 중요해요.
+　
+· 주민센터 방문 외에 인터넷등기소에서도 확정일자를 받을 수 있어요.
+　
+■ 3. 보증금이 공시가격의 126%를 넘으면 보증보험 가입이 어려워요
+　
+· 전세보증금반환보증은 보증금이 공시가격의 126% 이내인지가 심사 기준이에요.
+　
+· 금천은 최근 3개월 실거래 전세가율이 60.4%·빌라 71.8%로 높아, 계약 전 공시가격과 선순위 채권 확인이 특히 중요해요.
+　
+· 보증보험은 기관마다 보증료와 가입 조건이 다르니 전입신고·확정일자를 마친 뒤 바로 알아보세요.
+　
+■ 4. 갱신 때는 계약갱신청구권과 5% 상한을 기억하세요
+　
+· 임차인은 계약 만료 6개월 전부터 2개월 전까지 갱신을 요구할 수 있어요.
+　
+· 임대인이 갱신을 거절하려면 실제 거주 등 법이 정한 사유가 있어야 해요.
+　
+· 갱신할 때 보증금·월세 인상은 5% 이내로 제한돼요.
+　
+■ 5. 보증금 1억 원의 월세 전환 상한은 월 43만 7,500원
+　
+· 11월 26일 기준금리 3.25% 인상으로 법정 전월세전환율 상한이 연 5.25%가 됐어요.
+　
+· 보증금 1억 원을 월세로 돌리면 월 43만 7,500원이 상한이에요.
+　
+· 반대로 월세 계약을 보증금이 높은 계약으로 바꿀 때도 같은 전환율로 계산하면 돼요.
+　
+────────────
+　
+동작·금천에서 전세 계약을 앞두고 계신가요?
+　
+댓글로 동 이름과 보증금을 남겨 주시면 계약 전에 확인할 서류를 함께 짚어 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangseoyangch-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 강서마포은평 LH·SH 전세임대·청약</h3>
+          <span class="sec-count" data-cafe-count="gangseoyangch-1">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="13" aria-label="13번 글로 이동">13</button><button type="button" class="chip" data-jump="14" aria-label="14번 글로 이동">14</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-13" data-n="13" data-cafe="gangseoyangch-1">
+        <div class="card-head">
+          <span class="num">13</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="13" aria-label="13번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 강서·마포·은평 12월 시세 5가지 | 실거래·전세가율·빌라</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="13">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="13">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_13.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_13.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 강서·마포·은평 12월 시세 5가지 | 실거래·전세가율·빌라"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_13.png" download="강서마포은평LH-13-강서마포은평12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">67줄 · 1732자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+강서는 실거래가 활발하고 은평은 전세가율이 높아, 같은 서북권에서도 집을 고르는 기준이 달라요.
+　
+마포는 고가 단지와 중소형 단지의 가격 차이가 큰 편입니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 은평 +0.02%, 강서 +0.01%, 마포 -0.05%
+　
+· 12월 24일 공개된 한국부동산원 주간아파트가격동향(12월 21일 조사) 수치예요.
+　
+· 매매는 은평 +0.02%, 강서 +0.01%, 마포 -0.05%로 서북권 전체는 보합(0.00%)이었어요.
+　
+· 전세는 마포 +0.09%, 은평 +0.08%, 강서 +0.02%로 세 곳 모두 올랐어요.
+　
+· 올해 누적은 강서 매매 +14.14%·전세 +8.72%, 마포 +9.75%·+9.39%, 은평 +10.12%·+8.06%예요.
+　
+■ 2. 최근 3개월 실거래: 강서 매매 656건, 마포 382건, 은평 528건
+　
+· 국토교통부 실거래가 공개자료에서 최근 3개월 계약분을 뽑았어요(12월 26일 갱신).
+　
+· 강서는 ㎡당 매매 중위 1,467만 원(84㎡ 환산 약 12억 3,268만 원), 전세 ㎡당 736만 원, 전세 거래 1,623건이에요.
+　
+· 마포는 ㎡당 1,664만 원(84㎡ 약 13억 9,774만 원), 전세 ㎡당 976만 원이에요.
+　
+· 은평은 ㎡당 1,139만 원(84㎡ 약 9억 5,704만 원), 전세 ㎡당 690만 원이에요.
+　
+■ 3. 전세가율: 강서 49.4%·마포 43.1%·은평 57.0%
+　
+· 세 구 모두 최근 3개월 계약분 기준 전세가율이에요.
+　
+· 은평은 전세가율이 57.0%로 세 곳 가운데 가장 높고, 마포는 43.1%로 가장 낮아요.
+　
+· 강서는 빌라 전세가율이 77.6%로 아파트(49.4%)보다 훨씬 높아요. 빌라 계약 전에는 공시가격과 보증보험 가능 여부를 꼭 확인하세요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 강서는 강서힐스테이트 84㎡ 15억 원(전세가율 53.3%), 우장산아이파크이편한세상 84㎡ 15억 5,000만 원(50.3%)이에요.
+　
+· 마곡엠밸리7단지 114㎡는 23억 3,500만 원(42.7%)이에요.
+　
+· 마포는 마포래미안푸르지오4단지 84㎡ 24억 8,500만 원(40.2%), 마포프레스티지자이 59㎡ 23억 원(39.6%)이에요.
+　
+· 상암월드컵파크9단지 84㎡는 10억 9,000만 원(45.9%)이에요.
+　
+· 은평은 녹번역e편한세상캐슬 59㎡ 12억 8,500만 원(47.4%), DMC파인시티자이 84㎡ 15억 3,000만 원(47.7%)이에요.
+　
+· 래미안베라힐즈 84㎡는 13억 4,500만 원(55.8%)이에요.
+　
+■ 5. 강서·마포·은평에서 계약 전에 볼 것
+　
+· 전월세 전환율 상한 5.25%는 보증금 1억 원을 월 43만 7,500원으로 바꾸는 기준이에요.
+　
+· 강서·은평처럼 전세 거래가 많거나 전세가율이 높은 곳은 같은 단지에서도 면적·층별 가격 차가 크니 최근 실거래를 여러 건 비교하세요.
+　
+· 주간 지수는 표본 조사 통계여서 단지별 호가·거래가와 다를 수 있어요.
+　
+────────────
+　
+강서·마포·은평에서 전세나 매매를 알아보고 계신가요?
+　
+댓글로 구와 관심 단지를 적어 주시면 해당 단지 거래와 전세 비중을 뽑아 드릴게요.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-14" data-n="14" data-cafe="gangseoyangch-1">
+        <div class="card-head">
+          <span class="num">14</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="14" aria-label="14번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급] 강서·마포·은평 전세대출 연내 접수 5가지 | 순자산 12/31</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="14">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="14">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_14.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_14.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 강서·마포·은평 전세대출 연내 접수 5가지 | 순자산 12/31"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_14.png" download="강서마포은평LH-14-연내접수마지막전세대출5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">59줄 · 1409자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+강서·마포·은평에서 전세대출을 알아보고 있다면, 12월 31일 접수분까지가 기준을 가르는 마지막 날이에요.
+　
+주택도시기금이 12월 15일 공지한 순자산 기준과 연내 접수 때 챙길 수 있는 우대 조건을 정리했습니다.
+　
+────────────
+　
+■ 1. 12월 31일 접수까지는 종전 순자산 기준
+　
+· 주택도시기금은 12월 15일 공지에서 2027년 1월 1일 신규 접수분부터 순자산 상한을 올린다고 밝혔어요.
+　
+· 전월세자금(버팀목 등)은 3억 4,500만 원에서 3억 7,400만 원으로 올라요.
+　
+· 구입자금(디딤돌 등)은 5억 1,100만 원에서 5억 3,900만 원으로 올라요.
+　
+· 순자산이 두 기준 사이라면 12월 31일까지 접수하면 부적격이지만, 1월 4일 이후 접수하면 대상이 될 수 있어요.
+　
+■ 2. 기준은 계약일이 아니라 접수일이에요
+　
+· 12월에 계약했어도 1월에 처음 접수하면 새 기준을 적용해요.
+　
+· 반대로 12월에 접수하면 심사 결과가 1월에 나와도 종전 기준이에요.
+　
+· 12월 31일은 목요일이고, 1월 1일 신정과 2~3일 주말을 지나 은행 첫 접수일은 1월 4일 월요일이에요.
+　
+■ 3. 부동산 전자계약 우대 0.1%p는 12월 31일 접수분까지
+　
+· 주택도시기금 안내 기준 부동산 전자계약 우대금리 0.1%p는 2026년 12월 31일 신규 접수분까지 안내돼 있어요.
+　
+· 2027년 접수분에 이어지는지는 아직 공지되지 않았어요.
+　
+· 연내 접수가 가능하면 우대금리와 종전 순자산 기준을 함께 챙길 수 있어요.
+　
+■ 4. 버팀목 한도와 금리 (2026년 10월 19일 고시)
+　
+· 수도권 일반 버팀목 한도는 1억 2,000만 원·보증금의 70%, 신혼·2자녀 이상은 2억 5,000만 원·보증금의 80%예요.
+　
+· 금리는 일반 연 2.5~3.5%, 신혼부부전용 1.9~3.3%, 청년전용 2.2~3.3%예요.
+　
+· 소득은 일반 부부합산 5,000만 원(신혼 7,500만 원·2자녀 이상 6,000만 원) 이하예요.
+　
+■ 5. 신청 전에 순자산 계산부터
+　
+· 순자산은 신청인과 배우자의 자산에서 부채를 뺀 금액이고, 1인 가구는 본인 것만 봐요.
+　
+· 부동산·자동차는 지방세법상 시가표준액, 전세보증금은 계약서상 보증금으로 잡아요.
+　
+· 입출금 통장은 조회기준일부터 과거 3개월 평균 잔액을 보고, 마이너스통장은 부채로 빠지지 않아요.
+　
+· 접수 직전에 예금을 옮기거나 대출을 갚아도 금융자산은 조회기준일 잔액으로 심사돼요.
+　
+────────────
+　
+강서·마포·은평에서 12월 안에 전세대출 접수를 고민하고 계신가요?
+　
+댓글로 순자산과 보증금을 남겨 주시면 종전·새 기준 중 어디에 해당하는지 함께 계산해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-dongdaemunjungn">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 동대문중랑광진성동 LH·SH 전세임대·청약</h3>
+          <span class="sec-count" data-cafe-count="dongdaemunjungn">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="15" aria-label="15번 글로 이동">15</button><button type="button" class="chip" data-jump="16" aria-label="16번 글로 이동">16</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-15" data-n="15" data-cafe="dongdaemunjungn">
+        <div class="card-head">
+          <span class="num">15</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="15" aria-label="15번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 동대문·중랑·광진·성동 12월 시세 5가지 | 실거래·전세가율</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="15">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="15">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_15.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_15.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 동대문·중랑·광진·성동 12월 시세 5가지 | 실거래·전세가율"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_15.png" download="동대문중랑광진성동LH-15-동대문중랑광진성동12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">75줄 · 1903자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+동대문과 중랑은 매매가 오르고, 광진과 성동은 한강벨트 약세로 내렸어요.
+　
+같은 동북권 안에서도 전세가율이 40% 안팎과 60% 가까이로 갈립니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 동대문 +0.06%·중랑 +0.05%, 광진 -0.07%·성동 -0.10%
+　
+· 한국부동산원이 12월 24일 내놓은 주간아파트가격동향(12월 21일 기준)을 봤어요.
+　
+· 매매는 동대문 +0.06%, 중랑 +0.05%, 광진 -0.07%, 성동 -0.10%로 동북권 전체는 +0.04%였어요.
+　
+· 전세는 중랑 +0.10%, 동대문 +0.05%, 광진 -0.03%, 성동 -0.03%로 갈렸어요.
+　
+· 올해 누적은 동대문 매매 +14.07%·전세 +11.24%, 중랑 +13.09%·+10.14%예요.
+　
+· 성동은 +7.90%·+11.62%, 광진은 +8.97%·+10.38%예요.
+　
+■ 2. 최근 3개월 실거래: 동대문 매매 782건으로 거래가 많아요
+　
+· 국토교통부가 12월 26일 갱신한 실거래가 공개자료의 최근 3개월 계약분이에요.
+　
+· 동대문은 매매 782건·전세 843건, ㎡당 매매 중위 1,464만 원(84㎡ 환산 약 12억 3,007만 원), 전세 ㎡당 805만 원이에요.
+　
+· 중랑은 매매 316건·전세 364건, ㎡당 1,028만 원(84㎡ 약 8억 6,383만 원), 전세 640만 원이에요.
+　
+· 광진은 매매 102건·전세 469건, ㎡당 2,143만 원(84㎡ 약 17억 9,977만 원)이에요.
+　
+· 성동은 매매 233건·전세 844건, ㎡당 2,154만 원(84㎡ 약 18억 978만 원)이에요.
+　
+■ 3. 전세가율: 중랑 58.9%·동대문 50.1% vs 광진 40.0%·성동 39.9%
+　
+· 전세가율은 최근 3개월 실거래 중위가격으로 계산했어요.
+　
+· 중랑·동대문은 전세가율이 50~60%로 전세 수요가 많은 편이에요.
+　
+· 성동·광진은 40% 안팎으로 낮아 전세를 끼고 매수할 때 자기자금 부담이 커요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 동대문은 래미안위브 84㎡ 16억 9,500만 원(전세가율 46.2%), 청량리역롯데캐슬Sky-L65 84㎡ 19억 1,850만 원(46.4%)이에요.
+　
+· 래미안크레시티 84㎡는 17억 3,850만 원(43.1%)이에요.
+　
+· 중랑은 사가정센트럴아이파크 84㎡ 14억 3,000만 원(52.4%), 신내데시앙포레 84㎡ 7억 8,800만 원(60.4%)이에요.
+　
+· 한신 84㎡는 9억 500만 원(55.9%)이에요.
+　
+· 광진은 구의현대2단지 84㎡ 21억 원(39.5%), 더샵스타시티 139㎡ 25억 3,875만 원(61.1%)이에요.
+　
+· 현대프라임 59㎡는 17억 원(36.5%)이에요.
+　
+· 성동은 센트라스 84㎡ 23억 6,500만 원(42.2%), 래미안옥수리버젠 59㎡ 22억 3,500만 원(36.7%)이에요.
+　
+· 대림e편한세상 84㎡는 17억 6,000만 원(40.9%)이에요.
+　
+■ 5. 계약 전에 확인할 것
+　
+· 기준금리 3.25% 기준 법정 전환율 상한은 연 5.25%이고, 보증금 1억 원당 월 43만 7,500원이 한도예요.
+　
+· 동대문은 최근 3개월 매매 782건으로 거래가 활발한 편이라, 같은 구 안에서도 동별 시세 차가 커요.
+　
+· 표본 조사인 주간 지수는 개별 단지 시세와 어긋날 수 있어요.
+　
+────────────
+　
+동대문·중랑·광진·성동에서 전세를 구하거나 내 집을 알아보고 계신가요?
+　
+댓글로 사는 동과 관심 단지를 알려 주시면 실거래와 전세가율을 정리해 드리겠습니다.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-16" data-n="16" data-cafe="dongdaemunjungn">
+        <div class="card-head">
+          <span class="num">16</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="16" aria-label="16번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 청년 버팀목 39세·4억 확대 5가지 | 한도 1억 5,000만·금리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="16">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="16">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_16.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_16.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 청년 버팀목 39세·4억 확대 5가지 | 한도 1억 5,000만·금리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_16.png" download="동대문중랑광진성동LH-16-청년버팀목39세4억확대5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">55줄 · 1232자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+동대문·중랑·광진·성동에서 첫 전세를 구하는 청년이라면, 내년부터 넓어지는 청년 버팀목 조건을 먼저 보세요.
+　
+12월 22일 국무회의에서 확정된 「3대 민생 프로젝트」에 담긴 내용을 기준으로 정리했습니다.
+　
+────────────
+　
+■ 1. 청년 버팀목 나이 만 19~39세로 확대
+　
+· 청년 버팀목전세자금 지원 연령 상한이 만 34세에서 만 39세로 올라가요.
+　
+· 시행일과 고시 개정 일정은 아직 공고 전이에요.
+　
+· 그 전까지 만 35~39세는 나이 제한이 없는 일반 버팀목을 이용할 수 있어요.
+　
+■ 2. 대상 주택 보증금 3억 → 4억 원
+　
+· 청년 버팀목 대상 주택 보증금 기준이 3억 원에서 4억 원 이하로 넓어져요.
+　
+· 대출 한도는 최대 1억 5,000만 원으로 그대로이고, 만 25세 미만 1인 가구는 1억 2,000만 원이에요.
+　
+· 보증금의 80%까지 빌릴 수 있고, 소득(부부합산 5,000만 원 이하)·순자산 요건은 종전과 같아요.
+　
+■ 3. 청년전용 버팀목 금리 연 2.2~3.3%
+　
+· 2026년 10월 19일 고시 기준 청년전용 버팀목 금리는 연 2.2~3.3%예요.
+　
+· 일반 버팀목(2.5~3.5%)보다 낮고, 시중은행 전세대출보다 통상 1~2%p 낮아요.
+　
+· 순자산 기준은 2027년 1월 1일 접수분부터 3억 4,500만 원에서 3억 7,400만 원으로 올라요.
+　
+■ 4. 청년 보증부 월세대출도 39세·보증금 1억
+　
+· 청년 보증부 월세대출 연령 상한도 만 34세에서 만 39세로 올라가요.
+　
+· 보증금 기준은 6,500만 원에서 1억 원 이하로 넓어지고, 월세 70만 원 이하 기준은 그대로예요.
+　
+· 대출 한도는 종전과 같아요.
+　
+■ 5. 동대문·중랑·광진·성동에서 준비할 것
+　
+· 12월 21일 주간 지수 기준 전세는 동대문 +0.05%, 중랑 +0.10%, 광진 -0.03%, 성동 -0.03%로 지역별로 달랐어요.
+　
+· 구청·주민센터와 수탁은행에서 내 소득·순자산·보증금이 기준에 맞는지 먼저 확인하세요.
+　
+· 청년 버팀목과 일반 버팀목 중 어느 쪽이 유리한지 한도·금리를 나란히 비교해 보세요.
+　
+────────────
+　
+동대문·중랑·광진·성동에서 청년 전세대출을 알아보고 계신가요?
+　
+댓글로 나이와 보증금을 남겨 주시면 청년 버팀목과 일반 버팀목 중 유리한 쪽을 함께 비교해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-jongnojung-guyo">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 종로중구용산서대문 LH·SH 전세임대·청약</h3>
+          <span class="sec-count" data-cafe-count="jongnojung-guyo">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="17" aria-label="17번 글로 이동">17</button><button type="button" class="chip" data-jump="18" aria-label="18번 글로 이동">18</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-17" data-n="17" data-cafe="jongnojung-guyo">
+        <div class="card-head">
+          <span class="num">17</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="17" aria-label="17번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 종로·중구·용산·서대문 12월 시세 5가지 | 실거래·전세가율</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="17">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="17">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_17.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_17.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 종로·중구·용산·서대문 12월 시세 5가지 | 실거래·전세가율"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_17.png" download="종로중구용산서대문LH-17-종로중구용산서대문12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">77줄 · 1981자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+도심권 네 곳은 거래 건수가 적고 단지별 가격 차가 커서 중위값과 실제 거래를 함께 봐야 해요.
+　
+용산은 매매·전세가 모두 내렸고, 서대문은 올해 상승률이 높았습니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 서대문 +0.04%·종로 +0.02%, 중구 -0.01%·용산 -0.09%
+　
+· 한국부동산원 주간아파트가격동향(12월 21일 조사, 12월 24일 발표)의 구별 수치예요.
+　
+· 매매는 서대문 +0.04%, 종로 +0.02%, 중구 -0.01%, 용산 -0.09%이고, 도심권 전체는 -0.04%였어요.
+　
+· 전세는 중구 +0.09%, 서대문 +0.03%, 종로 +0.01%, 용산 -0.08%예요.
+　
+· 올해 누적은 서대문 매매 +15.73%·전세 +10.17%, 중구 +12.37%·+8.52%예요.
+　
+· 종로는 +11.61%·+9.47%, 용산은 +3.79%·+5.83%예요.
+　
+■ 2. 최근 3개월 실거래: 서대문 384건·중구 105건·용산 115건·종로 56건
+　
+· 국토교통부 실거래가 공개자료(12월 26일 갱신)에서 최근 3개월 계약분을 정리했어요.
+　
+· 종로는 매매 56건·전세 132건으로 거래가 적어요.
+　
+· ㎡당 매매 중위는 1,282만 원(84㎡ 환산 약 10억 7,692만 원), 전세 ㎡당 880만 원이에요.
+　
+· 중구는 105건·260건, ㎡당 1,903만 원(84㎡ 약 15억 9,876만 원), 전세 966만 원이에요.
+　
+· 용산은 매매 115건·전세 509건, ㎡당 2,499만 원(84㎡ 약 20억 9,950만 원), 전세 ㎡당 1,025만 원이에요.
+　
+· 서대문은 384건·703건, ㎡당 1,622만 원(84㎡ 약 13억 6,244만 원), 전세 ㎡당 874만 원이에요.
+　
+■ 3. 전세가율: 서대문 51.8%·종로 51.0%·중구 46.1%·용산 39.2%
+　
+· 이 전세가율도 최근 3개월 실거래 기준이에요.
+　
+· 용산은 전세가율이 39.2%로 네 곳 가운데 가장 낮고, 빌라 전세가율은 34.0%예요.
+　
+· 종로는 빌라 전세가율이 67.4%로 아파트(51.0%)보다 높아 빌라 계약 시 주의가 필요해요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 종로는 경희궁자이2단지 84㎡ 26억 5,750만 원(전세가율 47.0%), 경희궁자이3단지 84㎡ 25억 4,000만 원(47.2%)이에요.
+　
+· 광화문스페이스본 94㎡는 17억 6,250만 원(53.0%)이에요.
+　
+· 중구는 서울역센트럴자이 84㎡ 22억 5,500만 원(40.4%), 남산타운 84㎡ 17억 1,800만 원(41.4%)이에요.
+　
+· 청구e편한세상 84㎡는 19억 5,000만 원(45.6%)이에요.
+　
+· 용산은 한가람 59㎡ 24억 4,000만 원(28.7%), 센트럴파크 114㎡ 38억 9,500만 원(49.5%)이에요.
+　
+· 강촌 84㎡는 27억 원(34.6%)이에요.
+　
+· 서대문은 힐스테이트신촌 84㎡ 19억 8,500만 원(41.8%), DMC파크뷰자이1단지 84㎡ 16억 500만 원(48.9%)이에요.
+　
+· 홍제역해링턴플레이스 84㎡는 16억 4,750만 원(47.3%)이에요.
+　
+■ 5. 도심권 계약 전 점검
+　
+· 전월세 전환율 법정 상한 연 5.25%를 적용하면 보증금 1억 원의 월세 상한은 43만 7,500원이에요.
+　
+· 종로·중구는 거래 건수가 적어 평균이 몇 건의 고가 거래에 흔들리기 쉬워요. 중위값과 최근 거래를 함께 보세요.
+　
+· 주간 지수는 표본 단지 조사값이라 실제 호가와 차이가 있을 수 있어요.
+　
+────────────
+　
+종로·중구·용산·서대문에서 전세나 매매를 알아보고 계신가요?
+　
+댓글로 동 이름과 관심 단지를 알려 주시면 실거래·전세가율을 함께 짚어 드리겠습니다.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-18" data-n="18" data-cafe="jongnojung-guyo">
+        <div class="card-head">
+          <span class="num">18</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="18" aria-label="18번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크] 도심권 이사·입주 5가지 | 전입신고 14일·관리비 정산</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="18">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="18">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_18.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_18.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크] 도심권 이사·입주 5가지 | 전입신고 14일·관리비 정산"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_18.png" download="종로중구용산서대문LH-18-도심권이사입주체크5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1154자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+종로·중구·용산·서대문은 오래된 다세대·빌라와 신축 단지가 섞여 있어, 이사 전에 확인할 것도 동네마다 달라요.
+　
+열쇠를 받는 날부터 전입신고·확정일자·관리비 정산까지 순서대로 챙기면 보증금을 지킬 수 있습니다.
+　
+도심권에서 이사·입주를 앞둔 분들을 위해 5가지로 정리했습니다.
+　
+────────────
+　
+■ 1. 잔금 당일 열쇠 받고 전입신고 일정부터 잡아요
+　
+· 전입신고는 이사한 날부터 14일 안에 해야 하고, 늦으면 과태료가 붙을 수 있어요.
+　
+· 전입신고를 마친 다음 날 0시부터 대항력이 생겨요.
+　
+· 확정일자를 같은 날 받으면 우선변제권도 함께 챙겨요.
+　
+■ 2. 입주 전 등기부등본과 관리비·공과금을 확인하세요
+　
+· 잔금 전 등기부등본을 다시 떼어 근저당·가압류가 새로 생기지 않았는지 확인해요.
+　
+· 전기·가스·수도 계량 수치를 사진으로 남기고, 관리사무소에서 미납 관리비가 없는지 확인해요.
+　
+· 단지마다 관리비 항목과 부과 기준이 달라서 관리규약을 먼저 보세요.
+　
+■ 3. 공공임대는 입주 지정기간 안에 입주해야 관리비가 안 붙어요
+　
+· SH 장기전세는 입주지정기간이 지나면 관리비가 임차인 부담으로 돌아가요.
+　
+· 입주지정기간 연장은 공사 승인이 필요할 수 있어 미리 상담하세요.
+　
+· 관리비 선수금은 퇴거일 기준으로 정산해 잔액을 돌려받아요.
+　
+■ 4. 장기수선충당금은 임차인이 낸 만큼 돌려받아요
+　
+· 공동주택관리법 시행령 제31조에 따라 임차인이 대납한 장기수선충당금은 소유자가 임차인에게 반환해야 해요.
+　
+· 퇴거 정산서에서 관리비·장기수선충당금 항목을 확인하세요.
+　
+· LH·SH 공공임대 특별수선충당금은 사업자가 적립하는 방식이에요.
+　
+■ 5. 이사 당일 체크리스트
+　
+· 이사 전날 엘리베이터 예약과 주차 자리를 관리사무소에 미리 알려요.
+　
+· 가스·전기·인터넷 해지와 이전 요청은 이사 2~3일 전에 해 두세요.
+　
+· 이사 당일 계량기 사진, 열쇠 개수, 하자 사진을 남기면 보증금 정산이 수월해요.
+　
+────────────
+　
+종로·중구·용산·서대문에서 이사를 앞두고 계신가요?
+　
+댓글로 이사 날짜와 주택 유형을 남겨 주시면 챙길 항목을 순서대로 정리해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-busan-namgudong">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 부산 남구·동구·중구 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="busan-namgudong">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="19" aria-label="19번 글로 이동">19</button><span class="sec-note">1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-19" data-n="19" data-cafe="busan-namgudong">
+        <div class="card-head">
+          <span class="num">19</span>
+          <span class="badge">🏙️ 청약·공공분양</span>
+          <label class="check"><input type="checkbox" data-check="19" aria-label="19번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 청약통장 1순위 조건 5가지 | 가입 6개월·6회·예치금</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="19">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="19">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_19.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_19.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 청약통장 1순위 조건 5가지 | 가입 6개월·6회·예치금"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_19.png" download="부산남구동구중구LH-19-부산청약통장1순위조건5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1293자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+부산에서 아파트 청약을 넣으려면 통장 가입 기간과 납입 횟수, 예치금부터 확인해야 해요.
+　
+수도권보다 조건이 짧은 대신, 예치금 기준은 서울과 같은 부산만의 기준이 따로 있습니다.
+　
+2026년 11월 24일 시행 「주택공급에 관한 규칙」 기준으로 다섯 가지를 정리했습니다.
+　
+────────────
+　
+■ 1. 부산은 수도권 외 지역: 가입 6개월·6회 납입이 1순위
+　
+· 국민주택(공공분양 등) 1순위는 수도권 외 지역에서 가입 6개월 경과·6회 이상 납입이면 되고, 부산이 여기에 해당해요.
+　
+· 수도권은 1년·12회 이상이에요.
+　
+· 투기과열지구·청약과열지역은 2년·24회 이상에 세대주여야 하고, 위축지역은 가입 1개월이면 1순위예요.
+　
+■ 2. 민영주택은 가입 기간과 예치금을 함께 봐요
+　
+· 수도권 외 지역은 가입 6개월 경과와 예치금 기준을 모두 충족해야 민영주택 1순위가 돼요.
+　
+· 예치금은 서울·부산 85㎡ 이하 300만 원, 102㎡ 이하 600만 원, 135㎡ 이하 1,000만 원, 모든 면적 1,500만 원이에요.
+　
+· 부산은 지방 광역시 가운데 서울과 같은 예치금 기준이 적용돼요.
+　
+■ 3. 매월 2만~50만 원, 저축 인정액은 월 25만 원까지
+　
+· 주택청약종합저축 월 납입금은 2만 원 이상 50만 원 이하여야 해요.
+　
+· 납입 횟수 계산과 저축총액 인정에서 월 납입금은 25만 원까지만 반영돼요.
+　
+· 선납은 24회분까지 월 납입으로 인정되니, 몰아서 넣는다고 횟수가 더 늘지는 않아요.
+　
+■ 4. 1순위 안에서 경쟁이 나면 무주택 기간·저축총액을 봐요
+　
+· 국민주택 1순위 경쟁에서는 무주택 기간과 저축총액 순서를 보고, 같은 조건이면 추첨으로 정해요.
+　
+· 무주택 기간은 30세가 되는 날(30세 전 혼인하면 혼인신고일)부터 계산해요.
+　
+· 납입 횟수가 더 중요해지는 경우도 있으니 입주자모집공고문의 공급 순차를 확인하세요.
+　
+■ 5. 남구·동구·중구 공고는 부산시·LH·부산도시공사에서 확인
+　
+· 남구·동구·중구의 공공분양·공공임대 공고는 LH청약플러스와 부산도시공사, 부산시 누리집에 올라와요.
+　
+· 공고문마다 해당 지역 거주자 우선 비율과 특별공급 물량이 달라요.
+　
+· 청약통장은 1인 1통장이 원칙이라 가족 통장을 합치거나 빌려 쓰지 마세요.
+　
+────────────
+　
+남구·동구·중구에서 청약을 준비하고 계신가요?
+　
+댓글로 가입 기간과 납입 횟수를 남겨 주시면 1순위 조건에 맞는지 함께 확인해 드리겠습니다.
+　
+궁금한 점은 🏙️ 청약·공공분양 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-jejuseogwipo-lh">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 제주·서귀포 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="jejuseogwipo-lh">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="20" aria-label="20번 글로 이동">20</button><button type="button" class="chip" data-jump="21" aria-label="21번 글로 이동">21</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-20" data-n="20" data-cafe="jejuseogwipo-lh">
+        <div class="card-head">
+          <span class="num">20</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="20" aria-label="20번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 제주·서귀포 12월 시세 5가지 | 주간 지수·전세가율 66~71%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="20">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="20">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_20.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_20.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 제주·서귀포 12월 시세 5가지 | 주간 지수·전세가율 66~71%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_20.png" download="제주서귀포LH-20-제주서귀포12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">65줄 · 1694자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+제주 부동산은 매매와 전세가 오랜 기간 약세를 이어 가고 있지만, 전세가율은 전국에서 높은 편이에요.
+　
+제주시와 서귀포시는 같은 섬이라도 거래 규모와 가격대가 달라 따로 봐야 합니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 제주시 -0.06%·서귀포시 -0.06%, 전세 하락은 장기화
+　
+· 한국부동산원이 12월 24일 발표한 주간아파트가격동향(12월 21일 조사) 기준이에요.
+　
+· 제주 전체는 매매 -0.06%, 전세 -0.03%예요.
+　
+· 제주시는 매매 -0.06%·전세 -0.03%, 서귀포시는 매매 -0.06%·전세 -0.04%예요.
+　
+· 전세가격은 제주시 156주, 서귀포시 126주 연속 하락 중이에요.
+　
+· 올해 누적은 제주시 매매 -2.23%·전세 -1.81%, 서귀포시 매매 -3.44%·전세 -2.68%예요.
+　
+■ 2. 최근 3개월 실거래: 제주시 84㎡ 3억 7,868만·서귀포시 3억 987만 원
+　
+· 국토교통부 실거래가 공개자료의 최근 3개월 계약분(12월 26일 갱신)이에요.
+　
+· 제주시는 매매 318건·전세 234건이고, ㎡당 매매 중위 451만 원(84㎡ 환산 약 3억 7,868만 원), 전세 ㎡당 312만 원이에요.
+　
+· 서귀포시는 매매 103건·전세 88건이고, ㎡당 매매 중위 369만 원(84㎡ 약 3억 987만 원), 전세 ㎡당 285만 원이에요.
+　
+■ 3. 전세가율: 제주시 65.9%·서귀포시 71.4%, 빌라는 70%대
+　
+· 전세가율은 최근 3개월 계약분으로 산출했어요.
+　
+· 서귀포시 전세가율이 71.4%로 제주시(65.9%)보다 높아요.
+　
+· 빌라 전세가율은 제주시 74.8%, 서귀포시 76.9%로 더 높아요. 전세보증금이 매매가에 가까운 집은 보증보험 가능 여부부터 확인하세요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 제주시는 아라아이파크 107㎡ 7억 8,000만 원(전세가율 64.1%), 대림이편한세상1차 84㎡ 7억 6,400만 원(64.1%)이에요.
+　
+· 아라스위첸 84㎡는 7억 1,850만 원(62.6%)이에요.
+　
+· 제주시 노형뜨란채 84㎡ 6억 1,250만 원(68.6%), 외도부영2차 84㎡ 4억 2,250만 원(68.6%)은 가격대가 낮은 편이에요.
+　
+· 서귀포시는 제주강정유승한내들퍼스트오션 84㎡ 5억 1,800만 원(68.5%), 서귀포강정지구3블럭중흥에스-클래스 84㎡ 5억 250만 원(73.1%)이에요.
+　
+· 주공5차(동홍5차) 49㎡는 1억 6,800만 원(71.4%)이에요.
+　
+■ 5. 제주 전세 계약 전에 볼 것
+　
+· 법정 전월세 전환율은 연 5.25%로, 보증금 1억 원을 월세로 돌릴 때 월 43만 7,500원을 넘길 수 없어요.
+　
+· 전세가율이 70%를 넘는 곳은 매매 시세가 조정될 때 보증금 반환이 어려워질 수 있어 공시가격·선순위 채권·보증보험을 함께 확인하세요.
+　
+· 표본 단지로 만든 주간 지수는 단지별 실제 거래와 다를 수 있어요.
+　
+────────────
+　
+제주·서귀포에서 전세를 구하거나 내 집을 알아보고 계신가요?
+　
+댓글로 읍·면·동 이름과 관심 단지를 남겨 주시면 제주 시세를 더 자세히 살펴드릴게요.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-21" data-n="21" data-cafe="jejuseogwipo-lh">
+        <div class="card-head">
+          <span class="num">21</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="21" aria-label="21번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 제주·서귀포 전세임대 한도 5가지 | 청년 1억 2,000만·이자 1.2%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="21">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="21">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_21.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_21.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 제주·서귀포 전세임대 한도 5가지 | 청년 1억 2,000만·이자 1.2%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_21.png" download="제주서귀포LH-21-제주전세임대한도이자5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">57줄 · 1386자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+제주·서귀포에서 전세를 구할 때 목돈 부담이 크다면 LH 전세임대와 정책대출 조건을 함께 비교해 보세요.
+　
+유형별 한도와 이자율, 연말 접수 일정까지 2026년 12월 기준으로 정리했습니다.
+　
+────────────
+　
+■ 1. 유형별 전세임대 한도 (2026년 공고 기준)
+　
+· 청년은 1억 2,000만 원(셰어하우스 1억 5,000만 원), 신혼·신생아Ⅰ은 1억 4,500만 원, 신혼·신생아Ⅱ는 2억 4,000만 원이에요.
+　
+· 다자녀는 1억 5,500만 원, 기존주택은 1억 3,000만 원이에요.
+　
+· 2027년에는 청년 1억 3,000만 원, 신혼·신생아Ⅰ 1억 5,500만 원, 다자녀 1억 6,500만 원으로 올라요.
+　
+· 세 유형 모두 1,000만 원씩 오르는 내용이고 시행일은 아직 공고 전이에요.
+　
+■ 2. 보증금 100~200만 원, 이자율 1.2~2.2%
+　
+· 전세임대는 LH가 집주인과 전세계약을 맺고 임차인에게 다시 빌려주는 방식이에요.
+　
+· 입주할 때 내는 보증금은 유형별 100~200만 원이고, 전세보증금 대출 이자는 연 1.2~2.2% 수준이에요.
+　
+· 빌릴 집은 신청자가 한도 안에서 직접 구해 와야 하고, 권리분석이 되는 집이어야 해요.
+　
+■ 3. 2026년 수시모집은 12월 31일 18시 마감
+　
+· 2026년 LH 전세임대 수시모집 접수는 12월 31일 오후 6시에 마감해요.
+　
+· 2027년 일정과 한도는 새 공고가 나오면 LH청약플러스에서 확인하세요.
+　
+· 제주·서귀포 공급 물량과 유형은 공고문에 붙은 지역별 표에서 확인해요.
+　
+■ 4. 전월세전환율 5.25%, 1억 원당 월 43만 7,500원
+　
+· 11월 26일 기준금리 3.25% 인상으로 법정 전월세전환율 상한이 연 5.25%로 올랐어요.
+　
+· 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이에요.
+　
+· 전세임대가 어려운 보증금이라면 월세 계약 전 이 상한으로 계산해 보세요.
+　
+■ 5. 신청 전 제주·서귀포 시세로 한도 안 주택 확인
+　
+· 12월 21일 기준 제주시 아파트 전세는 전주 대비 -0.03%, 서귀포시 -0.04%로 약세가 이어졌어요.
+　
+· 제주시 전세가율 65.9%, 서귀포시 71.4%(최근 3개월 실거래 기준)로 높은 편이라 공시가격과 보증보험 가능 여부를 꼭 확인하세요.
+　
+· 전세임대 가능 주택은 1억 2,000만~2억 4,000만 원 한도 안에서 고르고, 근저당·선순위 채권이 있는지 먼저 확인하세요.
+　
+────────────
+　
+제주·서귀포에서 전세임대를 알아보고 계신가요?
+　
+댓글로 가구 유형과 희망 지역을 남겨 주시면 맞는 한도와 준비 서류를 함께 정리해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-chungnam-cheona">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h3 class="sec-title">🏠 충남 천안·아산·당진 LH·청약·임대 쏙쏙</h3>
+          <span class="sec-count" data-cafe-count="chungnam-cheona">0 / 2편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="22" aria-label="22번 글로 이동">22</button><button type="button" class="chip" data-jump="23" aria-label="23번 글로 이동">23</button><span class="sec-note">2편 · 카드 2장</span></div>
+      </div>
+      <article class="card" id="card-22" data-n="22" data-cafe="chungnam-cheona">
+        <div class="card-head">
+          <span class="num">22</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="22" aria-label="22번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 천안·아산·당진 12월 시세 5가지 | 전세가율 80%대 주의</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="22">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="22">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_22.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_22.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 천안·아산·당진 12월 시세 5가지 | 전세가율 80%대 주의"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_22.png" download="충남천안아산당진LH-22-천안아산당진12월시세5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">79줄 · 2037자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)
+　
+천안·아산·당진은 매매가 약세인데 전세가율이 80%를 넘는 지역이 많아 계약 전 확인이 특히 중요해요.
+　
+당진만 매매·전세가 모두 오르며 다른 흐름을 보이고 있습니다.
+　
+한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.
+　
+────────────
+　
+■ 1. 주간 지수: 당진 +0.09%, 천안 서북 -0.07%·아산 -0.08%
+　
+· 한국부동산원 주간아파트가격동향(12월 21일 조사·12월 24일 발표) 기준이에요.
+　
+· 충남 전체는 매매 -0.04%, 전세 +0.06%예요.
+　
+· 천안 서북구 -0.07%, 천안 동남구 -0.01%, 아산 -0.08%로 세 곳은 내렸고, 당진은 +0.09%로 32주 연속 상승이에요.
+　
+· 전세는 천안 서북구 +0.13%, 동남구 +0.09%, 아산 +0.03%, 당진 +0.03%로 네 곳 모두 올랐어요.
+　
+· 매매는 서북구 26주, 동남구 35주, 아산 28주 연속 하락이에요.
+　
+■ 2. 최근 3개월 실거래: 아산 84㎡ 2억 6,153만·천안 서북 2억 6,807만 원
+　
+· 국토교통부 실거래가 공개자료(12월 26일 갱신)의 최근 3개월 계약분이에요.
+　
+· 아산은 매매 1,230건·전세 813건으로 거래가 가장 많아요.
+　
+· ㎡당 매매 중위는 311만 원(84㎡ 환산 약 2억 6,153만 원), 전세 ㎡당 286만 원이에요.
+　
+· 천안 서북구는 1,130건·742건, ㎡당 319만 원(84㎡ 약 2억 6,807만 원), 전세 ㎡당 287만 원이에요.
+　
+· 천안 동남구는 635건·348건, ㎡당 239만 원(84㎡ 약 2억 115만 원), 전세 ㎡당 264만 원이에요.
+　
+· 당진은 445건·210건, ㎡당 246만 원(84㎡ 약 2억 663만 원), 전세 224만 원이에요.
+　
+■ 3. 전세가율: 당진 82.8%·천안 동남 82.4%·서북 81.3%·아산 80.0%
+　
+· 이 전세가율은 최근 3개월 실거래로 구했어요.
+　
+· 네 지역 모두 전세가율이 80%를 넘거나 맞먹어요. 매매가 대비 전세가 높은 만큼 보증금 회수 위험을 먼저 따져야 해요.
+　
+· 천안 동남구 빌라 전세가율은 82.2%예요.
+　
+■ 4. 대표 단지 최근 1년 실거래 중위
+　
+· 천안 서북구는 두정역효성해링턴플레이스 59㎡ 3억 3,000만 원(전세가율 81.8%), 천안레이크타운2차푸르지오 84㎡ 4억 6,900만 원(74.6%)이에요.
+　
+· 지웰시티푸르지오1단지 99㎡는 9억 4,000만 원(63.7%)이에요.
+　
+· 천안 동남구는 천안한양수자인에코시티 84㎡ 2억 5,850만 원(60.9%), 천안역필하우스에듀시티1단지 84㎡ 4억 200만 원(70.5%)이에요.
+　
+· 호반써밋센트럴파크Ⅰ 99㎡는 5억 3,800만 원(64.1%)이에요.
+　
+· 아산은 요진와이시티 84㎡ 5억 8,000만 원(72.4%), 탕정삼성트라팰리스 84㎡ 3억 8,800만 원(83.5%)이에요.
+　
+· 신영한들물빛도시지웰시티센트럴푸르지오2단지 84㎡는 7억 1,500만 원(64.3%)이에요.
+　
+· 당진은 당진센트레빌르네블루2차 84㎡ 4억 3,500만 원(48.3%), 호반써밋시그니처Ⅰ 84㎡ 4억 3,000만 원(74.4%)이에요.
+　
+· 힐스테이트당진2차 84㎡는 2억 6,700만 원(82.4%)이에요.
+　
+■ 5. 충남 전세 계약 전 점검
+　
+· 11월 26일 기준금리 3.25%로 법정 전월세 전환율 상한이 연 5.25%, 보증금 1억 원당 월 43만 7,500원이에요.
+　
+· 전세가율이 80%를 넘으면 시세가 조금만 내려도 보증금이 매매가를 넘어설 수 있어요.
+　
+· 공시가격·선순위 채권·보증보험 가입 가능 여부를 반드시 확인하세요.
+　
+· 주간 지수는 표본 조사라 개별 단지의 실제 시세와 다를 수 있어요.
+　
+────────────
+　
+천안·아산·당진에서 전세나 매매를 알아보고 계신가요?
+　
+댓글로 지역과 관심 단지를 알려 주시면 실거래와 전세가율을 같이 확인해 드리겠습니다.
+　
+궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-23" data-n="23" data-cafe="chungnam-cheona">
+        <div class="card-head">
+          <span class="num">23</span>
+          <span class="badge">🏦 입주·이사·대출 팁</span>
+          <label class="check"><input type="checkbox" data-check="23" aria-label="23번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 천안·아산·당진 지방 전세대출 5가지 | 보증금 3억·0.2%p</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="23">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="23">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/account3-1227/card_23.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/account3-1227/card_23.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 천안·아산·당진 지방 전세대출 5가지 | 보증금 3억·0.2%p"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/account3-1227/card_23.png" download="충남천안아산당진LH-23-충남지방전세대출5가지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">55줄 · 1284자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+천안·아산·당진은 수도권이 아닌 지방 기준이 적용돼, 버팀목 보증금 상한과 금리에서 유리한 부분이 있어요.
+　
+12월 22일 「3대 민생 프로젝트」와 주택도시기금 10월 고시를 기준으로 다섯 가지를 정리했습니다.
+　
+────────────
+　
+■ 1. 지방 버팀목 보증금 2억 → 3억 원 (시행일 미공고)
+　
+· 일반 버팀목 대상 주택 보증금이 수도권 3억 → 4억 원, 지방 2억 → 3억 원으로 올라요.
+　
+· 천안·아산·당진은 지방 기준이라 보증금 3억 원 이하 집까지 대상이 넓어져요.
+　
+· 시행일과 고시 개정 일정은 아직 공고 전이에요.
+　
+■ 2. 버팀목 한도와 소득
+　
+· 일반 버팀목 한도는 수도권 외 8,000만 원·보증금의 70%이고, 신혼·2자녀 이상은 1억 6,000만 원·보증금의 80%예요.
+　
+· 소득은 부부합산 5,000만 원 이하(신혼 7,500만 원·2자녀 이상 6,000만 원)예요.
+　
+· 금리는 연 2.5~3.5%이고, 지방 주택은 0.2%p 인하돼요.
+　
+■ 3. 디딤돌도 지방 0.2%p 인하·최종금리 하한 1.5%
+　
+· 내집마련 디딤돌 금리는 연 2.85~4.15%이고 지방 주택은 0.2%p 인하돼요.
+　
+· 한도는 일반 2억 원, 생애최초 2억 4,000만 원, 신혼·2자녀 이상 3억 2,000만 원이에요.
+　
+· 최종금리 하한은 1.5%예요.
+　
+■ 4. 2027년 1월 1일 접수분부터 순자산 기준 인상
+　
+· 전월세자금 순자산 상한은 3억 4,500만 → 3억 7,400만 원, 구입자금은 5억 1,100만 → 5억 3,900만 원으로 올라요.
+　
+· 12월 31일까지 접수하면 종전 기준, 1월 4일 월요일이 은행 첫 접수일이에요.
+　
+· 천안·아산·당진에서 준비 중이라면 접수일을 기준으로 유불리를 계산해 보세요.
+　
+■ 5. 충남 시세로 내 보증금 점검
+　
+· 12월 21일 기준 아산 매매 -0.08%·천안 서북구 -0.07%, 당진 +0.09%로 지역별 흐름이 갈렸어요.
+　
+· 최근 3개월 실거래 전세가율은 천안 서북구 81.3%·동남구 82.4%·아산 80.0%·당진 82.8%로 높아요.
+　
+· 전세가율이 80%를 넘으면 깡통전세 위험이 있으니 매매 시세·공시가격·선순위 채권을 확인하고 보증보험 가입 가능 여부를 먼저 물어보세요.
+　
+────────────
+　
+천안·아산·당진에서 전세대출이나 디딤돌을 준비 중이신가요?
+　
+댓글로 지역과 보증금을 남겨 주시면 지방 우대 조건으로 함께 계산해 드리겠습니다.
+　
+궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    </div>
+    <details class="excluded">
+      <summary>ℹ️ 이 페이지 사용 안내 (추천 게시판 배지 · 카드 이미지 · 상태 표시)</summary>
+      <p><b>구성</b> : 2026-12-27(일) 업로드용 · 카페 <b>13곳</b> = <b>23편</b>. 노원도봉강북성북 3편 · 부산·울산·경남 파크골프 3편 · 나머지 11곳 각 1~2편이에요.</p>
+      <p><b>게시판 배지</b>는 실제 카페 게시판 이름과 한 글자·이모지까지 똑같아요 — <b>🏦 입주·이사·대출 팁</b> · <b>📊 실거래가·전월세 시세</b> · <b>⛳ 전국 구장·예약 정보</b> · <b>🎒 채·공·용품 팁</b> · <b>🏙️ 청약·공공분양</b> · <b>🏠 청년·신혼 매입임대</b> · <b>💰 지원금소식</b> · <b>📋 연말정산·간소화</b> · <b>📌 전국 공통·제도 변화</b> · <b>📖 규정·에티켓·입문</b> · <b>🥗 보급·부상예방·훈련 팁</b>. 카페 글쓰기에서 같은 이름의 게시판을 골라 주세요.</p>
+      <p><b>상태 표시</b> : 첫 줄이 <b>※</b>로 시작해요 — 시세 7편 <b>※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)</b> · 지원금 1편 <b>※ 현재 접수 중 (마감: 12/31)</b> · 노원 기존 1편 <b>※ 현재 모집 마감 · 다음 공고 대비 저장용</b> · 나머지 14편 <b>※ 상시 안내 · 제도 정리 (신청 일정 별도)</b>.</p>
+      <p><b>카드 이미지</b> : 23편 모두 <b>대표 카드 1장씩(1080×1080 PNG, 총 23장)</b>이 있어요. 카드에는 날짜 <b>2026. 12. 27 (일)</b>과 최신 카페명만 들어 있고 내부 계정명은 없어요.</p>
+      <p><b>빈 줄</b> : 본문 빈 줄은 당근 앱에서 뭉개지지 않도록 <b>전각 공백(　) 줄</b>로 들어 있어요. 복사 버튼을 누르면 그대로 복사돼요.</p>
+      <p><b>카페 순서</b> : 노원도봉강북성북 LH → 부산·울산·경남 파크골프 → 연말정산·세금 환급 → 부산 자동차 수리비 → 강서·양천·마포·은평 지원금 → 서울 한강 러닝 → 동작금천 LH → 강서마포은평 LH → 동대문중랑광진성동 LH → 종로중구용산서대문 LH → 부산 남구·동구·중구 LH → 제주·서귀포 LH → 충남 천안·아산·당진 LH.</p>
+      <p><b>출처</b> : 3콩이(@gnigni)가 2026-12-26 전달한 23편 JSON + 카드 23장 세트 원문 그대로예요.</p>
+    </details>
+
+    <footer>
+      2026-12-27(일) · 당근 카페 3번 계정 13곳 · 23편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "account3-1227", "title": "당근 카페 3번 계정 13곳 원고 복붙함", "date": "2026-12-27", "storageKey": "daangn-copy-account3-1227-v1", "cafes": [{"key": "nowondobongga-1", "name": "노원도봉강북성북 LH·SH 전세임대·청약", "short": "노원도봉강북성북 LH", "total": 3, "first": 1, "last": 3}, {"key": "busan-4060-seum", "name": "부산·울산·경남 파크골프 예약·구장·조인", "short": "부산·울산·경남 파크골프", "total": 3, "first": 4, "last": 6}, {"key": "busan-dongne-ma", "name": "연말정산·세금 환급 꿀팁 정보통", "short": "연말정산·세금 환급", "total": 1, "first": 7, "last": 7}, {"key": "sasang-gu-altte", "name": "부산 자동차 수리비·견적·공임 쏙쏙", "short": "부산 자동차 수리비", "total": 1, "first": 8, "last": 8}, {"key": "gangseobanghwa", "name": "강서·양천·마포·은평 지원금·생활비 정보통", "short": "강서·양천·마포·은평 지원금", "total": 1, "first": 9, "last": 9}, {"key": "gangseogu-hag-1", "name": "서울 한강 러닝·마라톤 코스·대회·장비", "short": "서울 한강 러닝", "total": 1, "first": 10, "last": 10}, {"key": "gangseogu-alt-1", "name": "동작금천 LH·SH 전세임대·청약", "short": "동작금천 LH", "total": 2, "first": 11, "last": 12}, {"key": "gangseoyangch-1", "name": "강서마포은평 LH·SH 전세임대·청약", "short": "강서마포은평 LH", "total": 2, "first": 13, "last": 14}, {"key": "dongdaemunjungn", "name": "동대문중랑광진성동 LH·SH 전세임대·청약", "short": "동대문중랑광진성동 LH", "total": 2, "first": 15, "last": 16}, {"key": "jongnojung-guyo", "name": "종로중구용산서대문 LH·SH 전세임대·청약", "short": "종로중구용산서대문 LH", "total": 2, "first": 17, "last": 18}, {"key": "busan-namgudong", "name": "부산 남구·동구·중구 LH·청약·임대 쏙쏙", "short": "부산 남구·동구·중구 LH", "total": 1, "first": 19, "last": 19}, {"key": "jejuseogwipo-lh", "name": "제주·서귀포 LH·청약·임대 쏙쏙", "short": "제주·서귀포 LH", "total": 2, "first": 20, "last": 21}, {"key": "chungnam-cheona", "name": "충남 천안·아산·당진 LH·청약·임대 쏙쏙", "short": "충남 천안·아산·당진 LH", "total": 2, "first": 22, "last": 23}], "items": [{"n": 1, "cafeKey": "nowondobongga-1", "cafe": "노원도봉강북성북 LH·SH 전세임대·청약", "board": "🏠 청년·신혼 매입임대", "title": "[저장용] 청년 매입임대 신청 5가지 | 19~39세·무주택·소득·자산", "body": "※ 현재 모집 마감 · 다음 공고 대비 저장용\n　\n청년 매입임대는 LH가 기존 주택을 사들여 만 19~39세 청년에게 시세의 40~50%로 빌려주는 공공임대예요.\n　\n순위에 따라 소득·자산을 보는 범위가 크게 달라서, 신청 전에 내가 어느 순위인지 확인하는 게 먼저예요.\n　\n노원·도봉·강북·성북에서 청년 매입임대를 준비하시는 분들을 위해 5가지로 정리했습니다.\n　\n────────────\n　\n■ 1. 대상은 만 19~39세 미혼 무주택 청년\n　\n· 공고일 현재 혼인 중이 아닌 무주택자여야 하고, 만 19세 이상 39세 이하가 기본이에요.\n　\n· 대학생(입학·복학 예정 포함)과 졸업·중퇴 2년 이내 취업준비생도 신청할 수 있어요.\n　\n· 부모가 주택을 소유해도 신청할 수 있고, 외국인은 신청할 수 없어요.\n　\n■ 2. 1·2·3순위는 누구 소득·자산을 보느냐로 갈려요\n　\n· 1순위는 생계·의료·주거급여 수급자 가구, 지원대상 한부모가족, 차상위계층 가구예요.\n　\n· 2순위는 본인과 부모의 월평균 소득이 도시근로자 가구원수별 100% 이하, 총자산 3억 4,500만·자동차 4,542만 원 이하예요.\n　\n· 3순위는 본인 소득이 1인 가구 월평균소득 100%(4,576,036원) 이하, 총자산 2억 5,100만·자동차 4,542만 원 이하예요.\n　\n■ 3. 임대료는 시세의 40~50%, 보증금은 100~200만 원\n　\n· 1순위는 시세의 40% 수준에 보증금 100만 원, 2·3순위는 시세의 50%에 보증금 200만 원이에요.\n　\n· 보증금을 10만 원 단위로 올려 월 임대료를 낮출 수 있고, 전환율은 연 6%예요.\n　\n· 월 임대료의 최대 60%까지 보증금으로 전환할 수 있어요.\n　\n■ 4. 거주기간은 2년 계약에 최장 10년\n　\n· 2년 단위로 계약하고 재계약을 4회까지 해 최장 10년 거주할 수 있어요.\n　\n· 입주한 뒤 혼인하면 재계약을 5회 더 연장해 최장 20년까지 살 수 있어요.\n　\n· 재계약 때마다 무주택 등 자격을 다시 확인하고 임대료가 오를 수 있어요.\n　\n■ 5. 신청은 LH청약플러스에서, 분기별 공급\n　\n· LH청약플러스 온라인 접수이고, 1인 1주택형만 신청할 수 있어요.\n　\n· 공고는 3·6·9·12월 분기별로 나오는 편이라 새 공고를 주기적으로 확인하세요.\n　\n· 공고문에 붙은 주택 목록에서 동네·전용면적·임대조건을 먼저 비교해 보세요.\n　\n────────────\n　\n노원·도봉·강북·성북에서 청년 매입임대를 알아보고 계신가요?\n　\n댓글로 나이와 사는 구를 남겨 주시면 내 순위에 맞는 공고를 함께 찾아드리겠습니다.\n　\n궁금한 점은 🏠 청년·신혼 매입임대 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_01.png", "imgName": "노원도봉강북성북LH-01-청년매입임대신청5가지.png", "src": "post_01.txt"}, {"n": 2, "cafeKey": "nowondobongga-1", "cafe": "노원도봉강북성북 LH·SH 전세임대·청약", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 노원·도봉·강북·성북 12월 시세 5가지 | 실거래·전세가율", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n노원·도봉·강북·성북 네 곳은 12월 셋째 주에도 매매가 소폭 오르며 동북권 상승을 이끌었어요.\n　\n집마다 온도 차가 커서, 한국부동산원 주간 지수와 국토교통부 실거래가를 나란히 봐야 합니다.\n　\n12월 24일 나온 주간 지수와 12월 26일 기준 실거래 자료로 다섯 가지를 추렸습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 도봉 +0.12%, 성북·노원·강북 모두 상승\n　\n· 한국부동산원이 12월 24일 발표한 「주간아파트가격동향」(12월 21일 조사) 기준이에요.\n　\n· 매매는 도봉 +0.12%, 성북 +0.07%, 노원 +0.06%, 강북 +0.06%로 네 곳 모두 올랐고, 동북권 전체는 +0.04%예요.\n　\n· 전세는 노원 +0.13%, 성북 +0.10%, 도봉 +0.09%, 강북 -0.01%로 갈렸어요. 동북권 전세는 +0.07%예요.\n　\n· 올해 누적은 성북 매매 +18.57%·전세 +17.62%, 노원 매매 +14.18%·전세 +16.85%로, 이미 오른 가격을 안고 있어요.\n　\n■ 2. 최근 3개월 실거래: ㎡당 매매 중위 노원 1,197만·성북 1,347만 원\n　\n· 국토교통부 실거래가 공개자료(12월 26일 갱신, 최근 3개월 계약분)를 기준으로 했어요.\n　\n· 노원은 매매 1,094건·전세 1,682건으로 거래가 많고, ㎡당 매매 중위 1,197만 원(84㎡ 환산 약 10억 562만 원)이에요.\n　\n· 성북은 매매 450건·전세 818건에 ㎡당 1,347만 원(84㎡ 약 11억 3,165만 원)이에요.\n　\n· 도봉은 매매 466건·전세 530건에 ㎡당 791만 원(84㎡ 약 6억 6,442만 원)이에요.\n　\n· 강북은 매매 232건·전세 291건, ㎡당 1,039만 원(84㎡ 약 8억 7,263만 원)으로 네 곳 가운데 거래가 가장 적어요.\n　\n■ 3. 전세가율: 도봉 60.0%·강북 58.7%·성북 56.1%·노원 55.1%\n　\n· 전세가율은 최근 3개월 계약분(국토교통부 실거래)으로 계산했어요.\n　\n· 전세 비중이 높은 도봉·강북은 전세를 끼고 매수할 때 자기자금이 상대적으로 덜 들어요.\n　\n· 빌라 전세가율은 도봉 70.5%, 강북 69.4%, 노원 57.1%, 성북 46.7%예요. 빌라는 시세와 공시가격을 꼭 대조하세요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 노원은 상계주공9(고층) 49㎡ 5억 9,000만 원(전세가율 44.5%), 한진한화그랑빌 84㎡ 10억 9,750만 원(52.6%)이에요.\n　\n· 중계그린1단지 49㎡는 6억 6,000만 원(45.5%)이에요.\n　\n· 도봉은 창동주공3단지(해등마을) 58㎡ 7억 1,900만 원(41.7%), 동아청솔 84㎡ 10억 4,450만 원(48.8%)이에요.\n　\n· 강북은 에스케이북한산시티 84㎡ 7억 4,800만 원(전세가율 61.0%)이에요.\n　\n· 성북은 롯데캐슬클라시아 84㎡ 18억 5,000만 원(45.4%), 래미안길음센터피스 59㎡ 14억 7,250만 원(40.3%)이에요.\n　\n· 성북은 고가 단지와 중소형 단지의 가격 차이가 커요.\n　\n■ 5. 계약 전에 꼭 확인할 세 가지\n　\n· 11월 26일 기준금리 3.25%에 따라 전월세 전환율 법정 상한은 연 5.25%예요. 보증금 1억 원의 월세 전환 상한은 43만 7,500원이에요.\n　\n· 주간 지수는 표본 아파트의 시세 변화여서 개별 단지 실제 거래가와 다를 수 있어요.\n　\n· 실거래는 신고가 늦게 들어오면 금액이 바뀔 수 있으니 계약 전 국토교통부 실거래가 공개자료에서 최신 거래를 다시 확인하세요.\n　\n────────────\n　\n노원·도봉·강북·성북에서 전세를 알아보고 계신가요?\n　\n댓글로 사는 구와 관심 단지를 알려 주시면 해당 단지의 최근 실거래와 전세가율을 정리해 드릴게요.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_02.png", "imgName": "노원도봉강북성북LH-02-노원도봉강북성북12월시세5가지.png", "src": "post_02.txt"}, {"n": 3, "cafeKey": "nowondobongga-1", "cafe": "노원도봉강북성북 LH·SH 전세임대·청약", "board": "🏦 입주·이사·대출 팁", "title": "[저장용] 노원·도봉 디딤돌 구입자금 5가지 | 한도 3억 2,000만·금리 2.85%", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n노원·도봉에서 생애 첫 집을 알아보고 있다면, 디딤돌 구입자금 대출의 한도와 소득 기준부터 확인해야 해요.\n　\n2026년 12월 주택도시기금 안내 기준으로 다섯 가지만 골라 정리했습니다.\n　\n────────────\n　\n■ 1. 대상은 무주택 세대주, 소득과 순자산을 함께 봐요\n　\n· 내집마련 디딤돌대출은 무주택 세대주(예정자 포함)가 주택을 담보로 빌리는 구입자금 대출이에요.\n　\n· 부부합산 소득은 6,000만 원 이하이고, 생애최초·다자녀는 7,000만 원, 신혼부부는 8,500만 원까지 인정돼요.\n　\n· 부부합산 순자산은 2027년 1월 1일 접수분부터 5억 3,900만 원 이하이면 돼요.\n　\n· 12월 31일까지 접수하면 종전 기준 5억 1,100만 원이에요.\n　\n■ 2. 한도는 일반 2억·생애최초 2억 4,000만·신혼 3억 2,000만 원\n　\n· 일반은 2억 원, 생애최초는 2억 4,000만 원이에요.\n　\n· 신혼부부와 2자녀 이상 가구는 3억 2,000만 원까지 빌릴 수 있어요.\n　\n· 대상 주택은 전용 85㎡ 이하·평가액 5억 원 이하이고, 생애최초·신혼·다자녀는 6억 원 이하까지 대상이에요.\n　\n■ 3. LTV 70%·DTI 60%, 생애최초는 LTV 80%\n　\n· 일반 LTV는 70%이고, 생애최초는 80%까지 적용되지만 수도권·규제지역은 70%예요.\n　\n· DTI는 60% 이하예요.\n　\n· 노원·도봉은 수도권이라 지방 주택에 적용되는 0.2%p 금리 인하는 해당되지 않아요.\n　\n■ 4. 금리는 연 2.85~4.15%, 최종금리 하한 1.5%\n　\n· 주택도시기금 12월 23일 안내 기준 기본금리는 연 2.85~4.15%예요.\n　\n· 지방 주택은 0.2%p 낮아지지만 최종금리 하한은 1.5%예요.\n　\n· 부동산 전자계약 우대금리 0.1%p는 2026년 12월 31일 신규 접수분까지 안내돼 있어요.\n　\n■ 5. 신혼희망타운은 소득 130%·맞벌이 200%, 총자산 3억 6,200만 원\n　\n· 공공분양 신혼희망타운은 부부합산 월평균소득이 도시근로자 기준 130% 이하(맞벌이 200%)여야 해요.\n　\n· 총자산 3억 6,200만 원 이하 조건을 함께 봐요.\n　\n· 디딤돌과 신혼희망타운은 자격 기준이 다르니 소득·순자산·자녀 수를 먼저 정리해 두고 상담하세요.\n　\n────────────\n　\n노원·도봉에서 디딤돌이나 신혼희망타운을 준비 중이신가요?\n　\n댓글로 가구 소득과 자녀 수를 남겨 주시면 해당되는 한도와 우대 조건을 함께 정리해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_03.png", "imgName": "노원도봉강북성북LH-03-디딤돌구입자금한도소득5가지.png", "src": "post_03.txt"}, {"n": 4, "cafeKey": "busan-4060-seum", "cafe": "부산·울산·경남 파크골프 예약·구장·조인", "board": "📖 규정·에티켓·입문", "title": "[꿀팁] 무리 없는 시니어 스윙 5가지 | 준비운동·호흡·무릎 보호", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n부산·울산·경남은 해안 바람까지 더해져 겨울 라운딩의 체력 소모가 생각보다 커요.\n　\n나이가 들수록 스윙은 힘보다 몸을 보호하는 방식으로 바꾸는 게 좋고, 준비운동과 스탠스, 호흡만 챙겨도 허리·무릎 부담이 크게 줄어요.\n　\n오래 즐겁게 라운딩하시도록 무리 없는 시니어 스윙 5가지를 정리해 드립니다.\n　\n────────────\n　\n■ 1. 라운딩 전 10분 준비운동은 필수예요\n　\n· 어깨 돌리기, 허리·무릎 스트레칭, 제자리 걷기로 몸을 먼저 데워요.\n　\n· 겨울에는 실내에서 몸이 풀릴 때까지 준비운동을 조금 더 길게 해요.\n　\n· 첫 홀은 스코어보다 몸이 적응하는 데 집중하세요.\n　\n■ 2. 무릎은 살짝 굽히고 좁은 스탠스로 서요\n　\n· 무릎을 깊게 굽히면 무릎 관절 부담이 커져요.\n　\n· 스탠스는 어깨너비보다 좁게, 발끝은 살짝 벌려 서요.\n　\n· 경사진 지형에서는 천천히 걸으며 균형을 잡으세요.\n　\n■ 3. 힘은 70%, 리듬과 몸통 회전에 집중하세요\n　\n· 어깨와 팔 힘을 빼고 몸통 회전으로 채를 움직여요.\n　\n· 백스윙을 크게 하기보다 일정한 리듬으로 부드럽게 스윙하세요.\n　\n· 힘을 70%만 써도 정타가 늘어 거리와 방향이 오히려 좋아져요.\n　\n■ 4. 스윙할 때 호흡을 잊지 마세요\n　\n· 백스윙에서 들이마시고 다운스윙에서 내쉬면 몸이 덜 굳어요.\n　\n· 샷 전에 깊게 한 번 숨을 쉬고 어깨 힘을 빼세요.\n　\n· 어지럽거나 가슴이 답답하면 즉시 멈추고 쉬어야 해요.\n　\n■ 5. 통증이 생기면 쉬면서 라운딩을 이어 가세요\n　\n· 물과 간식을 챙기고 9홀마다 5~10분 쉬어 가요.\n　\n· 허리·무릎 통증이 2~3일 이어지면 병원에서 확인해 보세요.\n　\n· 부산·울산·경남 구장은 해안 바람이 강한 날이 많으니 방풍 겉옷과 장갑을 함께 챙기면 좋아요.\n　\n────────────\n　\n부울경에서 라운딩하실 때 가장 불편한 곳은 어디세요?\n　\n댓글로 불편한 부위와 자주 가는 구장을 남겨 주시면 스윙 자세와 준비운동을 함께 짚어 드리겠습니다.\n　\n궁금한 점은 📖 규정·에티켓·입문 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_04.png", "imgName": "부산울산경남파크골프-04-시니어스윙5가지.png", "src": "post_04.txt"}, {"n": 5, "cafeKey": "busan-4060-seum", "cafe": "부산·울산·경남 파크골프 예약·구장·조인", "board": "🎒 채·공·용품 팁", "title": "[꿀팁] 초보 질문 Q\u0026A 5가지 | 채·공·티·마커·에티켓", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n파크골프를 처음 시작하면 채·공·티·마커처럼 이름부터 낯설어요.\n　\n부산·울산·경남 구장을 찾기 전에 기본 용구 규정과 에티켓만 알아 두면 첫 라운딩이 훨씬 편해집니다.\n　\n입문하시는 분들이 가장 많이 묻는 질문 5가지를 정리해 드립니다.\n　\n────────────\n　\n■ 1. 채는 86cm·600g 이하, 초보는 짧고 가벼운 채\n　\n· 파크골프 채는 길이 86cm, 무게 600g 이하 규정이에요.\n　\n· 처음에는 짧고 가벼운 채가 헤드를 제어하기 쉬워요.\n　\n· 그립 굵기와 무게가 손에 맞는지 매장에서 잡아 보고 고르세요.\n　\n■ 2. 공은 80~95g, 협회 공인 용구를 확인하세요\n　\n· 파크골프 공은 무게 80~95g, 지름 6cm 안팎이 규정이에요.\n　\n· 구장마다 공인 용구 기준이 있으니 협회 공인 제품인지 확인하세요.\n　\n· 찍히거나 금이 간 공은 잘 깨지니 바로 교체하세요.\n　\n■ 3. 티와 마커는 규정·에티켓대로\n　\n· 티는 홀 시작 티샷에서 사용하고, 구장별 티 사용 규정을 확인하세요.\n　\n· 마커는 공 옆이나 뒤에 두고, 동반자 순서를 지켜요.\n　\n· 퍼팅할 때는 다른 사람의 퍼팅 라인을 밟지 않아요.\n　\n■ 4. 안전거리와 뒤 팀 배려를 지켜요\n　\n· 치기 전에 앞 팀이 충분히 멀어졌는지 확인하고 소리쳐 알려요.\n　\n· 뒤 팀이 따라오면 잠시 멈춰 먼저 보내는 배려가 필요해요.\n　\n· 잔디와 그린을 보호하고, 쓰레기는 되가져가요.\n　\n■ 5. 실수해도 괜찮아요, 벌타 규정만 알아 두세요\n　\n· 라운딩은 보통 4인 1조로 9홀 또는 18홀을 돌아요.\n　\n· 공이 OB나 해저드에 들어가면 벌타는 2타이고, 공을 놓는 정정은 2클럽 이내에서 해요.\n　\n· 부산·울산·경남 구장은 예약 방식과 이용료가 구장마다 다르니 방문 전에 구청 공지나 구장 안내문으로 확인하세요.\n　\n────────────\n　\n파크골프 처음 시작할 때 가장 궁금했던 게 뭔가요?\n　\n댓글로 질문을 남겨 주시면 다음 글에서 하나씩 답해 드리겠습니다.\n　\n궁금한 점은 🎒 채·공·용품 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_05.png", "imgName": "부산울산경남파크골프-05-초보질문QA5가지.png", "src": "post_05.txt"}, {"n": 6, "cafeKey": "busan-4060-seum", "cafe": "부산·울산·경남 파크골프 예약·구장·조인", "board": "⛳ 전국 구장·예약 정보", "title": "[소식] 부울경 2027 구장 개장·신설 5가지 | 지자체 공고 확인 방법", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n새해가 되면 부산·울산·경남 구장의 개장일과 운영 시간이 바뀌고, 새로 문을 여는 구장 소식도 나와요.\n　\n아직 확정되지 않은 2027년 개장·신설 일정은 공식 공고를 확인한 뒤에만 전해 드릴게요.\n　\n부울경에서 2027년 구장 소식을 직접 확인하는 방법 5가지를 정리해 드립니다.\n　\n────────────\n　\n■ 1. 공식 공지는 지자체와 협회에서 확인하세요\n　\n· 부산·울산·경남 각 시·군·구청 체육 부서와 파크골프협회, 구장 관리사무소 공지가 기준이에요.\n　\n· 개장일·이용료·예약 방식이 바뀌면 공식 공지가 먼저 올라와요.\n　\n· 확인되지 않은 소문은 개장·신설 일정으로 단정하지 않아요.\n　\n■ 2. 새 시즌 개장은 봄 3~4월이 일반적이에요\n　\n· 대부분 구장이 봄 시즌에 개장하고, 한겨울에는 휴장하거나 단축 운영해요.\n　\n· 2027년 개장일과 운영 시간은 구장별 공지에서 확인하세요.\n　\n· 개장 첫 주는 예약이 몰리니 미리 예약 일정을 확인해 두세요.\n　\n■ 3. 신설 구장은 부지 선정부터 준공까지 시간이 걸려요\n　\n· 부지 선정, 공사, 준공, 운영 주체 결정 순서로 진행돼요.\n　\n· 완공 전에는 개장일이 미뤄질 수 있어 지자체 공고를 계속 확인해야 해요.\n　\n· 준공이 확인되면 예약 방법과 이용료가 함께 공지돼요.\n　\n■ 4. 예약 시스템과 이용료 변경도 함께 확인하세요\n　\n· 새 해에 예약 시스템이 바뀌거나 절차가 달라질 수 있어요.\n　\n· 이용료와 65세 이상 감면 기준도 시즌마다 달라질 수 있어요.\n　\n· 구장 게시판에 안내문이 붙으면 사진으로 남겨 두세요.\n　\n■ 5. 확정된 소식만 이 게시판에 정리해 드려요\n　\n· 지자체 공고로 확인된 개장·신설 소식만 정리해서 올려 드릴게요.\n　\n· 회원님들이 본 부울경 공고가 있으면 댓글로 알려 주세요.\n　\n· 2027년 새 구장 소식이 나오는 대로 이 게시판에 업데이트하겠습니다.\n　\n────────────\n　\n부산·울산·경남에서 2027년에 새로 문을 여는 구장 소식을 들어 보셨나요?\n　\n댓글로 시·군과 구장 이름을 남겨 주시면 공식 공고를 확인해 정리해 드리겠습니다.\n　\n궁금한 점은 ⛳ 전국 구장·예약 정보 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_06.png", "imgName": "부산울산경남파크골프-06-부울경2027구장개장신설5가지.png", "src": "post_06.txt"}, {"n": 7, "cafeKey": "busan-dongne-ma", "cafe": "연말정산·세금 환급 꿀팁 정보통", "board": "📋 연말정산·간소화", "title": "[저장용] 자녀·출산입양 세액공제 5가지 | 1명 25만·첫째 30만", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n자녀가 있는 직장인이라면 연말정산에서 꼭 챙겨야 할 세액공제가 자녀세액공제예요.\n　\n2026년 귀속부터 자녀 나이 기준과 출산·입양 공제 금액이 달라져 헷갈리기 쉬워요.\n　\n2026년 귀속 기준으로 달라진 내용을 차분히 정리해 드립니다.\n　\n────────────\n　\n■ 1. 자녀세액공제는 9세 이상 자녀부터예요\n　\n· 2026년 귀속은 2016년 12월 31일 이전에 태어난 자녀가 대상이에요.\n　\n· 자녀가 1명이면 연 25만 원, 2명이면 55만 원, 3명 이상이면 55만 원에 1명당 40만 원을 더해요.\n　\n· 2027년부터는 대상 연령이 10세 이상으로 올라가요.\n　\n■ 2. 출산·입양 세액공제는 첫째 30만, 둘째 50만, 셋째 70만\n　\n· 해당 과세기간에 출산하거나 입양 신고한 자녀가 있으면 받을 수 있어요.\n　\n· 나이 순이 아니라 출산·입양 신고한 순서로 첫째·둘째·셋째를 정해요.\n　\n· 2025년 1월 1일 이후 출산·입양한 자녀부터 이 금액이 적용돼요.\n　\n■ 3. 공제 대상은 기본공제 대상 자녀와 손자녀\n　\n· 20세 이하이면서 연간 소득금액 100만 원 이하인 자녀가 기본공제 대상이에요.\n　\n· 입양자·위탁아동·손자녀도 포함되고, 장애인은 나이 제한을 받지 않아요.\n　\n· 맞벌이 부부는 자녀를 기본공제 받는 사람이 세액공제도 받아요.\n　\n■ 4. 회사에 출산·입양 증빙을 챙겨 제출하세요\n　\n· 간소화 서비스에서 자녀 정보와 출산·입양 여부가 조회되는지 먼저 확인해요.\n　\n· 조회되지 않으면 출생증명서·입양관계증명서 등을 회사에 제출해요.\n　\n· 중도 퇴사했거나 지난해 놓쳤다면 경정청구로 5년 안에 돌려받을 수 있어요.\n　\n■ 5. 2026년 혼인신고 50만 원도 잊지 마세요\n　\n· 2026년에 혼인신고를 한 거주자는 생애 1회 50만 원을 세액공제 받아요.\n　\n· 자녀세액공제·연금계좌 세액공제는 표준세액공제를 받아도 함께 받을 수 있어요.\n　\n· 출산·입양 공제는 자녀 수가 늘면 금액이 커지니 순서대로 계산해 보세요.\n　\n────────────\n　\n2026년에 출산·입양·혼인이 있으셨나요?\n　\n댓글로 자녀 수와 출산·입양 시기를 남겨 주시면 받을 수 있는 공제를 함께 계산해 드리겠습니다.\n　\n궁금한 점은 📋 연말정산·간소화 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_07.png", "imgName": "연말정산세금환급-07-자녀출산입양세액공제5가지.png", "src": "post_07.txt"}, {"n": 8, "cafeKey": "sasang-gu-altte", "cafe": "부산 자동차 수리비·견적·공임 쏙쏙", "board": "📌 전국 공통·제도 변화", "title": "[체크] 부산 자동차 정기검사 5가지 | 만료 90일 전·수수료 2.3만", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n부산에서 차를 몰고 다니다 보면 검사 만료 안내를 받고도 미루기 쉬운 게 자동차 정기검사예요.\n　\n검사 가능 기간과 수수료, 과태료 기준을 미리 알아 두면 정비소에 갔다가 당황할 일이 줄어듭니다.\n　\n한국교통안전공단 안내 기준으로 다섯 가지만 정리했습니다.\n　\n────────────\n　\n■ 1. 비사업용 승용차는 2년마다, 신차 첫 검사는 5년\n　\n· 자동차관리법 시행규칙 별표 15의2 기준이에요.\n　\n· 비사업용 승용자동차의 정기검사 유효기간은 2년이고, 신조차는 최초 검사 유효기간이 5년이에요(2025년 1월 1일 이후 신규등록분).\n　\n· 사업용 승용차는 1년(신조차 최초 2년), 비사업용 승합·화물차는 차령에 따라 2년 또는 1년이에요.\n　\n■ 2. 검사는 만료일 90일 전부터 31일 후까지 받을 수 있어요\n　\n· 검사 유효기간 만료일 전 90일부터 후 31일까지가 검사 기간이에요. 만료일을 더하면 총 122일이에요.\n　\n· 이 기간에 적합 판정을 받으면 만료일에 검사받은 것으로 처리돼요.\n　\n· 만료일은 자동차등록증 검사유효기간란과 자동차365에서 차량번호로 확인할 수 있어요.\n　\n■ 3. 정기검사 수수료는 승용차 23,000원\n　\n· 한국교통안전공단 수수료(VAT 포함)는 경형 17,000원, 소형 23,000원, 중형 26,500원, 대형 29,000원이에요.\n　\n· 승용차와 10인 이하 승합차는 소형 기준 23,000원을 적용해요.\n　\n· 민간 지정정비사업자 검사소는 수수료가 다를 수 있으니 예약 전에 확인하세요.\n　\n· 종합검사는 부하 방식 소형 54,000원, 무부하 39,000원이고, 대상 차량인지는 자동차365에서 조회해요.\n　\n■ 4. 지각하면 과태료 4만 원부터, 115일 넘으면 60만 원\n　\n· 검사 기간이 끝난 다음 날부터 30일 이내는 4만 원이에요.\n　\n· 31일째부터 3일 초과할 때마다 2만 원씩 더해져요.\n　\n· 115일 이상이면 60만 원이고, 부과는 차량 등록지 지자체가 해요.\n　\n· 수급자·국가유공자 보철용·한부모·장애인·3자녀 이상 가구 차량은 수수료 감면 대상이니 접수할 때 확인하세요.\n　\n■ 5. 리콜 차량이면 검사 전에 무상 수리부터\n　\n· 국토교통부 자동차리콜센터나 자동차365에서 내 차의 리콜 여부를 조회할 수 있어요.\n　\n· 리콜 대상이면 제작사가 무상으로 수리해 주니 정기검사 전에 미리 처리하면 편해요.\n　\n· 검사에서 부적합을 받아도 재검사 기간 안에 다시 받으면 재검사 수수료는 면제돼요.\n　\n────────────\n　\n부산에서 정기검사 미루고 계신 차가 있으신가요?\n　\n댓글로 차종과 차령을 남겨 주시면 검사 주기와 준비할 것을 함께 확인해 드리겠습니다.\n　\n궁금한 점은 📌 전국 공통·제도 변화 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_08.png", "imgName": "부산자동차-08-부산자동차정기검사5가지.png", "src": "post_08.txt"}, {"n": 9, "cafeKey": "gangseobanghwa", "cafe": "강서·양천·마포·은평 지원금·생활비 정보통", "board": "💰 지원금소식", "title": "[저장용] 에너지바우처·등유바우처 5가지 | 대상·신청 기간·사용처", "body": "※ 현재 접수 중 (마감: 12/31)\n　\n에너지바우처는 취약계층의 냉난방비 부담을 덜어 주는 이용권이에요.\n　\n2026년 신청은 12월 31일 마감이고, 등유·LPG로 난방하는 가구에는 14만 7,000원이 더 붙어요.\n　\n강서·양천·마포·은평 이웃분들을 위해 대상·금액·사용처를 차분히 정리해 드립니다.\n　\n────────────\n　\n■ 1. 소득 기준과 세대원 특성 기준을 모두 충족해야 해요\n　\n· 생계·의료·주거·교육급여 중 하나 이상을 받는 가구가 소득 기준이에요.\n　\n· 세대원 중 65세 이상 노인, 7세 이하 미취학 아동, 장애인, 임산부가 있으면 특성 기준을 충족해요.\n　\n· 중증·희귀질환자, 한부모가족, 다자녀 가구도 특성 기준에 해당해요.\n　\n· 세대원 모두가 보장시설에서 급여를 받으면 지원 대상에서 빠져요.\n　\n■ 2. 신청은 12월 31일까지, 읍면동이나 복지로에서\n　\n· 2026년 신규 신청 기간은 6월 15일부터 12월 31일까지예요.\n　\n· 주민등록상 거주지 읍·면·동 행정복지센터를 방문하거나 복지로에서 신청해요.\n　\n· 작년에 받았어도 이사했거나 세대원 수가 바뀌면 다시 신청해야 해요.\n　\n■ 3. 가구원 수에 따라 29만~70만 원, 등유·LPG는 14.7만 원 더\n　\n· 1인 295,200원, 2인 407,500원, 3인 532,700원, 4인 이상 701,300원이에요.\n　\n· 등유·LPG를 주 난방으로 쓰는 가구는 14만 7,000원을 더 받아 4인 이상 84만 8,300원이 돼요.\n　\n· 연탄전환 에너지바우처는 576,000원에 14만 7,000원이 더해져 723,000원이에요.\n　\n■ 4. 사용처는 전기·도시가스·지역난방·등유·LPG·연탄\n　\n· 가상카드는 전기·도시가스·지역난방 중 한 가지 요금 고지서에서 차감돼요.\n　\n· 실물카드(국민행복카드)는 전기·도시가스·등유·LPG·연탄 결제에 쓸 수 있어요.\n　\n· 동절기 사용기간은 2026년 10월 1일부터 2027년 5월 31일까지예요.\n　\n■ 5. 다른 난방 지원과 중복되면 받을 수 없어요\n　\n· 긴급복지 동절기 연료비, 연탄쿠폰, 연탄전환 에너지바우처를 받으면 동절기 바우처는 중복 지원되지 않아요.\n　\n· 등유·LPG 추가 지원은 사용 이력으로 자동 선정되고, 확인이 어려우면 읍면동에서 신청해요.\n　\n· 사용기간이 지나면 남은 잔액은 소멸하니 미리 다 쓰세요.\n　\n────────────\n　\n강서·양천·마포·은평에서 에너지바우처 신청을 아직 못 하셨나요?\n　\n댓글로 가구원 수와 난방 연료를 남겨 주시면 받을 수 있는 금액을 함께 계산해 드리겠습니다.\n　\n궁금한 점은 💰 지원금소식 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_09.png", "imgName": "강서양천마포은평지원금-09-에너지바우처등유바우처5가지.png", "src": "post_09.txt"}, {"n": 10, "cafeKey": "gangseogu-hag-1", "cafe": "서울 한강 러닝·마라톤 코스·대회·장비", "board": "🥗 보급·부상예방·훈련 팁", "title": "[꿀팁] 한강 겨울 러닝 부상 예방 5가지 | 워밍업·결빙·방한", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n한강 바람이 불면 체감 기온이 뚝 떨어져 근육과 관절이 뻣뻣해지고, 그늘진 구간에는 얼음이 남아 있어요.\n　\n겨울 한강 러닝은 기록보다 안전하게 오래 뛰는 게 목표예요.\n　\n여의도·반포·올림픽공원·서울숲을 달리는 분들과 부상 없이 뛰는 5가지를 나눠 볼게요.\n　\n────────────\n　\n■ 1. 실내에서 5~10분 워밍업부터 하세요\n　\n· 집에서 걷기·스쿼트·어깨 돌리기로 몸을 데우고 나가요.\n　\n· 동적 스트레칭으로 관절을 풀고, 첫 1km는 천천히 뛰어요.\n　\n· 근육이 차가운 상태에서 갑자기 빠르게 뛰면 부상 위험이 커져요.\n　\n■ 2. 한강 그늘·교량 밑 결빙 구간은 피하세요\n　\n· 한강공원은 강변 바람이 강하고 교량 그늘·터널 출입구에 얼음이 남기 쉬워요.\n　\n· 보폭을 줄이고 발바닥 전체로 착지하면 미끄러짐을 줄일 수 있어요.\n　\n· 밑창 트레드가 남은 러닝화를 신고, 어두우면 반사 소재를 챙기세요.\n　\n■ 3. 발목·무릎 근력운동을 주 2회 하세요\n　\n· 발목·종아리·무릎 주변 근육을 강화하면 관절 부담이 줄어요.\n　\n· 스쿼트·카프레이즈·한 발 서기를 10~15회씩 2~3세트 해요.\n　\n· 통증이 있는 날은 근력운동 대신 휴식이나 가벼운 걷기로 바꾸세요.\n　\n■ 4. 장갑·귀마개·버프로 찬 바람을 막아요\n　\n· 손과 귀는 체온이 빨리 빠지는 부위라 장갑·귀마개를 꼭 챙겨요.\n　\n· 목까지 감싸는 버프나 마스크는 차가운 공기 흡입을 줄여요.\n　\n· 겹겹이 입어 땀이 많은 옷은 안쪽부터 갈아입기 쉽게 준비하세요.\n　\n■ 5. 뛰고 나면 바로 갈아입고 몸을 데우세요\n　\n· 땀에 젖은 옷을 10분 이상 입고 있으면 체온이 빠르게 떨어져요.\n　\n· 실내로 들어가기 전 겉옷을 입고, 도착하면 마른 옷으로 갈아입어요.\n　\n· 통증이 2~3일 계속되면 뛰지 말고 병원에서 확인하세요.\n　\n────────────\n　\n겨울 한강 러닝에서 가장 조심하는 게 있으신가요?\n　\n댓글로 자주 뛰는 코스와 시간대를 남겨 주시면 준비운동·복장을 함께 맞춰 드리겠습니다.\n　\n궁금한 점은 🥗 보급·부상예방·훈련 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_10.png", "imgName": "서울한강러닝-10-한강겨울러닝부상예방5가지.png", "src": "post_10.txt"}, {"n": 11, "cafeKey": "gangseogu-alt-1", "cafe": "동작금천 LH·SH 전세임대·청약", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 동작·금천 12월 아파트 시세 5가지 | 매매·전세 주간 흐름", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n동작은 이번 주 매매와 전세가 함께 내렸고, 금천은 전세가 눈에 띄게 올랐어요.\n　\n같은 서남권이라도 구마다 방향이 달라서 실거래와 전세가율을 같이 봐야 합니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 동작 매매 -0.14%·전세 -0.17%, 금천 +0.05%·+0.19%\n　\n· 한국부동산원 「주간아파트가격동향」(12월 21일 조사·12월 24일 발표)에서 동작은 매매 -0.14%, 전세 -0.17%를 기록했어요.\n　\n· 동작 전세 하락폭은 서울 자치구 가운데 두 번째로 컸어요. 금천은 매매 +0.05%, 전세 +0.19%로 전세 상승폭이 서울에서 두 번째로 컸어요.\n　\n· 올해 누적은 동작 매매 +6.85%·전세 +6.93%, 금천 매매 +10.03%·전세 +12.69%예요.\n　\n■ 2. 최근 3개월 실거래: 동작 84㎡ 16억 3,976만·금천 7억 9,760만 원\n　\n· 국토교통부 실거래가 공개자료를 12월 26일 기준으로 집계한 최근 3개월 계약분이에요.\n　\n· 동작은 매매 214건·전세 940건이고, ㎡당 매매 중위 1,952만 원(84㎡ 환산 약 16억 3,976만 원), 전세 ㎡당 920만 원이에요.\n　\n· 금천은 매매 370건·전세 237건이고, ㎡당 매매 중위 950만 원(84㎡ 약 7억 9,760만 원), 전세 ㎡당 593만 원이에요.\n　\n■ 3. 전세가율은 동작 43.6%, 금천 60.4%로 차이가 커요\n　\n· 전세가율은 매매 ㎡당 중위가격 대비 전세 ㎡당 중위가격 비율이에요.\n　\n· 동작은 매매가 대비 전세 비중이 낮아 전세를 끼고 매수할 때 자기자금이 더 필요해요.\n　\n· 금천은 전세가율이 60%를 넘고, 빌라 전세가율은 71.8%까지 올라가요. 동작 빌라는 50.4%예요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 동작은 흑석자이 84㎡ 23억 7,000만 원(전세가율 42.2%), 흑석한강센트레빌 84㎡ 23억 8,500만 원(38.9%)이에요.\n　\n· 래미안상도3차 84㎡는 17억 원(42.9%)이에요.\n　\n· 동작 신동아리버파크 84㎡ 16억 2,000만 원(40.1%), 대림아파트 59㎡ 14억 7,000만 원(39.1%)도 함께 보세요.\n　\n· 금천은 금천롯데캐슬골드파크1차 84㎡ 12억 2,500만 원(55.6%), 3차 59㎡ 10억 5,000만 원(57.1%)이에요.\n　\n· 남서울힐스테이트 84㎡는 9억 4,500만 원(63.4%)이에요.\n　\n· 금천 관악산벽산타운5 84㎡는 5억 7,000만 원(71.9%), 한신 89㎡는 6억 7,900만 원(63.3%)이에요.\n　\n· 금천 안에서도 진입 부담이 상대적으로 낮은 단지들이에요.\n　\n■ 5. 계약 전 체크포인트\n　\n· 법정 전월세 전환율 상한은 기준금리 3.25%에 2%p를 더한 연 5.25%예요. 보증금 1억 원이면 월 43만 7,500원까지가 월세 상한이에요.\n　\n· 금천처럼 전세가율이 높은 곳은 보증금이 매매가에 가까운지 확인하고, 공시가격과 선순위 채권을 대조하세요.\n　\n· 주간 지수는 표본 단지의 시세 변동률이라 실제 거래가와 차이가 날 수 있어요.\n　\n────────────\n　\n동작·금천에서 전세를 구하거나 내 집을 알아보고 계신가요?\n　\n댓글로 동 이름과 예산을 알려 주시면 조건에 맞는 단지를 추려 드리겠습니다.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_11.png", "imgName": "동작금천LH-11-동작금천12월시세5가지.png", "src": "post_11.txt"}, {"n": 12, "cafeKey": "gangseogu-alt-1", "cafe": "동작금천 LH·SH 전세임대·청약", "board": "🏦 입주·이사·대출 팁", "title": "[체크] 동작·금천 전세 보증금 보호 5가지 | 전입신고 14일·확정일자", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n동작은 전세 거래(최근 3개월 940건)가 매매(214건)보다 훨씬 많고, 금천은 빌라 전세가율이 71.8%까지 올라가요.\n　\n보증금을 지키는 절차는 계약 다음 날부터 시작됩니다.\n　\n동작·금천에서 전세 계약을 앞둔 분들이 꼭 챙겨야 할 5가지를 정리했습니다.\n　\n────────────\n　\n■ 1. 잔금 치른 날부터 14일 안에 전입신고\n　\n· 주택임대차보호법상 전입신고를 마친 다음 날 0시부터 대항력이 생겨요.\n　\n· 잔금일과 전입신고일이 떨어지면 그만큼 보증금 보호가 늦어져요.\n　\n· 주민등록법상 전입신고는 이사한 날부터 14일 안에 해야 하니, 잔금 당일 전입신고와 확정일자를 함께 처리하는 게 안전해요.\n　\n· 계약 전 등기부등본으로 근저당과 임차인 현황을 꼭 확인하세요.\n　\n■ 2. 확정일자는 대항력과 별개로 우선변제 순위를 정해요\n　\n· 확정일자를 받아야 임차인에게 우선변제권이 생겨요.\n　\n· 날짜가 빠른 담보권자·임차인보다 후순위가 될 수 있어 확정일자 받은 날짜가 중요해요.\n　\n· 주민센터 방문 외에 인터넷등기소에서도 확정일자를 받을 수 있어요.\n　\n■ 3. 보증금이 공시가격의 126%를 넘으면 보증보험 가입이 어려워요\n　\n· 전세보증금반환보증은 보증금이 공시가격의 126% 이내인지가 심사 기준이에요.\n　\n· 금천은 최근 3개월 실거래 전세가율이 60.4%·빌라 71.8%로 높아, 계약 전 공시가격과 선순위 채권 확인이 특히 중요해요.\n　\n· 보증보험은 기관마다 보증료와 가입 조건이 다르니 전입신고·확정일자를 마친 뒤 바로 알아보세요.\n　\n■ 4. 갱신 때는 계약갱신청구권과 5% 상한을 기억하세요\n　\n· 임차인은 계약 만료 6개월 전부터 2개월 전까지 갱신을 요구할 수 있어요.\n　\n· 임대인이 갱신을 거절하려면 실제 거주 등 법이 정한 사유가 있어야 해요.\n　\n· 갱신할 때 보증금·월세 인상은 5% 이내로 제한돼요.\n　\n■ 5. 보증금 1억 원의 월세 전환 상한은 월 43만 7,500원\n　\n· 11월 26일 기준금리 3.25% 인상으로 법정 전월세전환율 상한이 연 5.25%가 됐어요.\n　\n· 보증금 1억 원을 월세로 돌리면 월 43만 7,500원이 상한이에요.\n　\n· 반대로 월세 계약을 보증금이 높은 계약으로 바꿀 때도 같은 전환율로 계산하면 돼요.\n　\n────────────\n　\n동작·금천에서 전세 계약을 앞두고 계신가요?\n　\n댓글로 동 이름과 보증금을 남겨 주시면 계약 전에 확인할 서류를 함께 짚어 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_12.png", "imgName": "동작금천LH-12-전세보증금보호5가지.png", "src": "post_12.txt"}, {"n": 13, "cafeKey": "gangseoyangch-1", "cafe": "강서마포은평 LH·SH 전세임대·청약", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 강서·마포·은평 12월 시세 5가지 | 실거래·전세가율·빌라", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n강서는 실거래가 활발하고 은평은 전세가율이 높아, 같은 서북권에서도 집을 고르는 기준이 달라요.\n　\n마포는 고가 단지와 중소형 단지의 가격 차이가 큰 편입니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 은평 +0.02%, 강서 +0.01%, 마포 -0.05%\n　\n· 12월 24일 공개된 한국부동산원 주간아파트가격동향(12월 21일 조사) 수치예요.\n　\n· 매매는 은평 +0.02%, 강서 +0.01%, 마포 -0.05%로 서북권 전체는 보합(0.00%)이었어요.\n　\n· 전세는 마포 +0.09%, 은평 +0.08%, 강서 +0.02%로 세 곳 모두 올랐어요.\n　\n· 올해 누적은 강서 매매 +14.14%·전세 +8.72%, 마포 +9.75%·+9.39%, 은평 +10.12%·+8.06%예요.\n　\n■ 2. 최근 3개월 실거래: 강서 매매 656건, 마포 382건, 은평 528건\n　\n· 국토교통부 실거래가 공개자료에서 최근 3개월 계약분을 뽑았어요(12월 26일 갱신).\n　\n· 강서는 ㎡당 매매 중위 1,467만 원(84㎡ 환산 약 12억 3,268만 원), 전세 ㎡당 736만 원, 전세 거래 1,623건이에요.\n　\n· 마포는 ㎡당 1,664만 원(84㎡ 약 13억 9,774만 원), 전세 ㎡당 976만 원이에요.\n　\n· 은평은 ㎡당 1,139만 원(84㎡ 약 9억 5,704만 원), 전세 ㎡당 690만 원이에요.\n　\n■ 3. 전세가율: 강서 49.4%·마포 43.1%·은평 57.0%\n　\n· 세 구 모두 최근 3개월 계약분 기준 전세가율이에요.\n　\n· 은평은 전세가율이 57.0%로 세 곳 가운데 가장 높고, 마포는 43.1%로 가장 낮아요.\n　\n· 강서는 빌라 전세가율이 77.6%로 아파트(49.4%)보다 훨씬 높아요. 빌라 계약 전에는 공시가격과 보증보험 가능 여부를 꼭 확인하세요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 강서는 강서힐스테이트 84㎡ 15억 원(전세가율 53.3%), 우장산아이파크이편한세상 84㎡ 15억 5,000만 원(50.3%)이에요.\n　\n· 마곡엠밸리7단지 114㎡는 23억 3,500만 원(42.7%)이에요.\n　\n· 마포는 마포래미안푸르지오4단지 84㎡ 24억 8,500만 원(40.2%), 마포프레스티지자이 59㎡ 23억 원(39.6%)이에요.\n　\n· 상암월드컵파크9단지 84㎡는 10억 9,000만 원(45.9%)이에요.\n　\n· 은평은 녹번역e편한세상캐슬 59㎡ 12억 8,500만 원(47.4%), DMC파인시티자이 84㎡ 15억 3,000만 원(47.7%)이에요.\n　\n· 래미안베라힐즈 84㎡는 13억 4,500만 원(55.8%)이에요.\n　\n■ 5. 강서·마포·은평에서 계약 전에 볼 것\n　\n· 전월세 전환율 상한 5.25%는 보증금 1억 원을 월 43만 7,500원으로 바꾸는 기준이에요.\n　\n· 강서·은평처럼 전세 거래가 많거나 전세가율이 높은 곳은 같은 단지에서도 면적·층별 가격 차가 크니 최근 실거래를 여러 건 비교하세요.\n　\n· 주간 지수는 표본 조사 통계여서 단지별 호가·거래가와 다를 수 있어요.\n　\n────────────\n　\n강서·마포·은평에서 전세나 매매를 알아보고 계신가요?\n　\n댓글로 구와 관심 단지를 적어 주시면 해당 단지 거래와 전세 비중을 뽑아 드릴게요.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_13.png", "imgName": "강서마포은평LH-13-강서마포은평12월시세5가지.png", "src": "post_13.txt"}, {"n": 14, "cafeKey": "gangseoyangch-1", "cafe": "강서마포은평 LH·SH 전세임대·청약", "board": "🏦 입주·이사·대출 팁", "title": "[긴급] 강서·마포·은평 전세대출 연내 접수 5가지 | 순자산 12/31", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n강서·마포·은평에서 전세대출을 알아보고 있다면, 12월 31일 접수분까지가 기준을 가르는 마지막 날이에요.\n　\n주택도시기금이 12월 15일 공지한 순자산 기준과 연내 접수 때 챙길 수 있는 우대 조건을 정리했습니다.\n　\n────────────\n　\n■ 1. 12월 31일 접수까지는 종전 순자산 기준\n　\n· 주택도시기금은 12월 15일 공지에서 2027년 1월 1일 신규 접수분부터 순자산 상한을 올린다고 밝혔어요.\n　\n· 전월세자금(버팀목 등)은 3억 4,500만 원에서 3억 7,400만 원으로 올라요.\n　\n· 구입자금(디딤돌 등)은 5억 1,100만 원에서 5억 3,900만 원으로 올라요.\n　\n· 순자산이 두 기준 사이라면 12월 31일까지 접수하면 부적격이지만, 1월 4일 이후 접수하면 대상이 될 수 있어요.\n　\n■ 2. 기준은 계약일이 아니라 접수일이에요\n　\n· 12월에 계약했어도 1월에 처음 접수하면 새 기준을 적용해요.\n　\n· 반대로 12월에 접수하면 심사 결과가 1월에 나와도 종전 기준이에요.\n　\n· 12월 31일은 목요일이고, 1월 1일 신정과 2~3일 주말을 지나 은행 첫 접수일은 1월 4일 월요일이에요.\n　\n■ 3. 부동산 전자계약 우대 0.1%p는 12월 31일 접수분까지\n　\n· 주택도시기금 안내 기준 부동산 전자계약 우대금리 0.1%p는 2026년 12월 31일 신규 접수분까지 안내돼 있어요.\n　\n· 2027년 접수분에 이어지는지는 아직 공지되지 않았어요.\n　\n· 연내 접수가 가능하면 우대금리와 종전 순자산 기준을 함께 챙길 수 있어요.\n　\n■ 4. 버팀목 한도와 금리 (2026년 10월 19일 고시)\n　\n· 수도권 일반 버팀목 한도는 1억 2,000만 원·보증금의 70%, 신혼·2자녀 이상은 2억 5,000만 원·보증금의 80%예요.\n　\n· 금리는 일반 연 2.5~3.5%, 신혼부부전용 1.9~3.3%, 청년전용 2.2~3.3%예요.\n　\n· 소득은 일반 부부합산 5,000만 원(신혼 7,500만 원·2자녀 이상 6,000만 원) 이하예요.\n　\n■ 5. 신청 전에 순자산 계산부터\n　\n· 순자산은 신청인과 배우자의 자산에서 부채를 뺀 금액이고, 1인 가구는 본인 것만 봐요.\n　\n· 부동산·자동차는 지방세법상 시가표준액, 전세보증금은 계약서상 보증금으로 잡아요.\n　\n· 입출금 통장은 조회기준일부터 과거 3개월 평균 잔액을 보고, 마이너스통장은 부채로 빠지지 않아요.\n　\n· 접수 직전에 예금을 옮기거나 대출을 갚아도 금융자산은 조회기준일 잔액으로 심사돼요.\n　\n────────────\n　\n강서·마포·은평에서 12월 안에 전세대출 접수를 고민하고 계신가요?\n　\n댓글로 순자산과 보증금을 남겨 주시면 종전·새 기준 중 어디에 해당하는지 함께 계산해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_14.png", "imgName": "강서마포은평LH-14-연내접수마지막전세대출5가지.png", "src": "post_14.txt"}, {"n": 15, "cafeKey": "dongdaemunjungn", "cafe": "동대문중랑광진성동 LH·SH 전세임대·청약", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 동대문·중랑·광진·성동 12월 시세 5가지 | 실거래·전세가율", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n동대문과 중랑은 매매가 오르고, 광진과 성동은 한강벨트 약세로 내렸어요.\n　\n같은 동북권 안에서도 전세가율이 40% 안팎과 60% 가까이로 갈립니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 동대문 +0.06%·중랑 +0.05%, 광진 -0.07%·성동 -0.10%\n　\n· 한국부동산원이 12월 24일 내놓은 주간아파트가격동향(12월 21일 기준)을 봤어요.\n　\n· 매매는 동대문 +0.06%, 중랑 +0.05%, 광진 -0.07%, 성동 -0.10%로 동북권 전체는 +0.04%였어요.\n　\n· 전세는 중랑 +0.10%, 동대문 +0.05%, 광진 -0.03%, 성동 -0.03%로 갈렸어요.\n　\n· 올해 누적은 동대문 매매 +14.07%·전세 +11.24%, 중랑 +13.09%·+10.14%예요.\n　\n· 성동은 +7.90%·+11.62%, 광진은 +8.97%·+10.38%예요.\n　\n■ 2. 최근 3개월 실거래: 동대문 매매 782건으로 거래가 많아요\n　\n· 국토교통부가 12월 26일 갱신한 실거래가 공개자료의 최근 3개월 계약분이에요.\n　\n· 동대문은 매매 782건·전세 843건, ㎡당 매매 중위 1,464만 원(84㎡ 환산 약 12억 3,007만 원), 전세 ㎡당 805만 원이에요.\n　\n· 중랑은 매매 316건·전세 364건, ㎡당 1,028만 원(84㎡ 약 8억 6,383만 원), 전세 640만 원이에요.\n　\n· 광진은 매매 102건·전세 469건, ㎡당 2,143만 원(84㎡ 약 17억 9,977만 원)이에요.\n　\n· 성동은 매매 233건·전세 844건, ㎡당 2,154만 원(84㎡ 약 18억 978만 원)이에요.\n　\n■ 3. 전세가율: 중랑 58.9%·동대문 50.1% vs 광진 40.0%·성동 39.9%\n　\n· 전세가율은 최근 3개월 실거래 중위가격으로 계산했어요.\n　\n· 중랑·동대문은 전세가율이 50~60%로 전세 수요가 많은 편이에요.\n　\n· 성동·광진은 40% 안팎으로 낮아 전세를 끼고 매수할 때 자기자금 부담이 커요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 동대문은 래미안위브 84㎡ 16억 9,500만 원(전세가율 46.2%), 청량리역롯데캐슬Sky-L65 84㎡ 19억 1,850만 원(46.4%)이에요.\n　\n· 래미안크레시티 84㎡는 17억 3,850만 원(43.1%)이에요.\n　\n· 중랑은 사가정센트럴아이파크 84㎡ 14억 3,000만 원(52.4%), 신내데시앙포레 84㎡ 7억 8,800만 원(60.4%)이에요.\n　\n· 한신 84㎡는 9억 500만 원(55.9%)이에요.\n　\n· 광진은 구의현대2단지 84㎡ 21억 원(39.5%), 더샵스타시티 139㎡ 25억 3,875만 원(61.1%)이에요.\n　\n· 현대프라임 59㎡는 17억 원(36.5%)이에요.\n　\n· 성동은 센트라스 84㎡ 23억 6,500만 원(42.2%), 래미안옥수리버젠 59㎡ 22억 3,500만 원(36.7%)이에요.\n　\n· 대림e편한세상 84㎡는 17억 6,000만 원(40.9%)이에요.\n　\n■ 5. 계약 전에 확인할 것\n　\n· 기준금리 3.25% 기준 법정 전환율 상한은 연 5.25%이고, 보증금 1억 원당 월 43만 7,500원이 한도예요.\n　\n· 동대문은 최근 3개월 매매 782건으로 거래가 활발한 편이라, 같은 구 안에서도 동별 시세 차가 커요.\n　\n· 표본 조사인 주간 지수는 개별 단지 시세와 어긋날 수 있어요.\n　\n────────────\n　\n동대문·중랑·광진·성동에서 전세를 구하거나 내 집을 알아보고 계신가요?\n　\n댓글로 사는 동과 관심 단지를 알려 주시면 실거래와 전세가율을 정리해 드리겠습니다.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_15.png", "imgName": "동대문중랑광진성동LH-15-동대문중랑광진성동12월시세5가지.png", "src": "post_15.txt"}, {"n": 16, "cafeKey": "dongdaemunjungn", "cafe": "동대문중랑광진성동 LH·SH 전세임대·청약", "board": "🏦 입주·이사·대출 팁", "title": "[저장용] 청년 버팀목 39세·4억 확대 5가지 | 한도 1억 5,000만·금리", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n동대문·중랑·광진·성동에서 첫 전세를 구하는 청년이라면, 내년부터 넓어지는 청년 버팀목 조건을 먼저 보세요.\n　\n12월 22일 국무회의에서 확정된 「3대 민생 프로젝트」에 담긴 내용을 기준으로 정리했습니다.\n　\n────────────\n　\n■ 1. 청년 버팀목 나이 만 19~39세로 확대\n　\n· 청년 버팀목전세자금 지원 연령 상한이 만 34세에서 만 39세로 올라가요.\n　\n· 시행일과 고시 개정 일정은 아직 공고 전이에요.\n　\n· 그 전까지 만 35~39세는 나이 제한이 없는 일반 버팀목을 이용할 수 있어요.\n　\n■ 2. 대상 주택 보증금 3억 → 4억 원\n　\n· 청년 버팀목 대상 주택 보증금 기준이 3억 원에서 4억 원 이하로 넓어져요.\n　\n· 대출 한도는 최대 1억 5,000만 원으로 그대로이고, 만 25세 미만 1인 가구는 1억 2,000만 원이에요.\n　\n· 보증금의 80%까지 빌릴 수 있고, 소득(부부합산 5,000만 원 이하)·순자산 요건은 종전과 같아요.\n　\n■ 3. 청년전용 버팀목 금리 연 2.2~3.3%\n　\n· 2026년 10월 19일 고시 기준 청년전용 버팀목 금리는 연 2.2~3.3%예요.\n　\n· 일반 버팀목(2.5~3.5%)보다 낮고, 시중은행 전세대출보다 통상 1~2%p 낮아요.\n　\n· 순자산 기준은 2027년 1월 1일 접수분부터 3억 4,500만 원에서 3억 7,400만 원으로 올라요.\n　\n■ 4. 청년 보증부 월세대출도 39세·보증금 1억\n　\n· 청년 보증부 월세대출 연령 상한도 만 34세에서 만 39세로 올라가요.\n　\n· 보증금 기준은 6,500만 원에서 1억 원 이하로 넓어지고, 월세 70만 원 이하 기준은 그대로예요.\n　\n· 대출 한도는 종전과 같아요.\n　\n■ 5. 동대문·중랑·광진·성동에서 준비할 것\n　\n· 12월 21일 주간 지수 기준 전세는 동대문 +0.05%, 중랑 +0.10%, 광진 -0.03%, 성동 -0.03%로 지역별로 달랐어요.\n　\n· 구청·주민센터와 수탁은행에서 내 소득·순자산·보증금이 기준에 맞는지 먼저 확인하세요.\n　\n· 청년 버팀목과 일반 버팀목 중 어느 쪽이 유리한지 한도·금리를 나란히 비교해 보세요.\n　\n────────────\n　\n동대문·중랑·광진·성동에서 청년 전세대출을 알아보고 계신가요?\n　\n댓글로 나이와 보증금을 남겨 주시면 청년 버팀목과 일반 버팀목 중 유리한 쪽을 함께 비교해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_16.png", "imgName": "동대문중랑광진성동LH-16-청년버팀목39세4억확대5가지.png", "src": "post_16.txt"}, {"n": 17, "cafeKey": "jongnojung-guyo", "cafe": "종로중구용산서대문 LH·SH 전세임대·청약", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 종로·중구·용산·서대문 12월 시세 5가지 | 실거래·전세가율", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n도심권 네 곳은 거래 건수가 적고 단지별 가격 차가 커서 중위값과 실제 거래를 함께 봐야 해요.\n　\n용산은 매매·전세가 모두 내렸고, 서대문은 올해 상승률이 높았습니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 서대문 +0.04%·종로 +0.02%, 중구 -0.01%·용산 -0.09%\n　\n· 한국부동산원 주간아파트가격동향(12월 21일 조사, 12월 24일 발표)의 구별 수치예요.\n　\n· 매매는 서대문 +0.04%, 종로 +0.02%, 중구 -0.01%, 용산 -0.09%이고, 도심권 전체는 -0.04%였어요.\n　\n· 전세는 중구 +0.09%, 서대문 +0.03%, 종로 +0.01%, 용산 -0.08%예요.\n　\n· 올해 누적은 서대문 매매 +15.73%·전세 +10.17%, 중구 +12.37%·+8.52%예요.\n　\n· 종로는 +11.61%·+9.47%, 용산은 +3.79%·+5.83%예요.\n　\n■ 2. 최근 3개월 실거래: 서대문 384건·중구 105건·용산 115건·종로 56건\n　\n· 국토교통부 실거래가 공개자료(12월 26일 갱신)에서 최근 3개월 계약분을 정리했어요.\n　\n· 종로는 매매 56건·전세 132건으로 거래가 적어요.\n　\n· ㎡당 매매 중위는 1,282만 원(84㎡ 환산 약 10억 7,692만 원), 전세 ㎡당 880만 원이에요.\n　\n· 중구는 105건·260건, ㎡당 1,903만 원(84㎡ 약 15억 9,876만 원), 전세 966만 원이에요.\n　\n· 용산은 매매 115건·전세 509건, ㎡당 2,499만 원(84㎡ 약 20억 9,950만 원), 전세 ㎡당 1,025만 원이에요.\n　\n· 서대문은 384건·703건, ㎡당 1,622만 원(84㎡ 약 13억 6,244만 원), 전세 ㎡당 874만 원이에요.\n　\n■ 3. 전세가율: 서대문 51.8%·종로 51.0%·중구 46.1%·용산 39.2%\n　\n· 이 전세가율도 최근 3개월 실거래 기준이에요.\n　\n· 용산은 전세가율이 39.2%로 네 곳 가운데 가장 낮고, 빌라 전세가율은 34.0%예요.\n　\n· 종로는 빌라 전세가율이 67.4%로 아파트(51.0%)보다 높아 빌라 계약 시 주의가 필요해요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 종로는 경희궁자이2단지 84㎡ 26억 5,750만 원(전세가율 47.0%), 경희궁자이3단지 84㎡ 25억 4,000만 원(47.2%)이에요.\n　\n· 광화문스페이스본 94㎡는 17억 6,250만 원(53.0%)이에요.\n　\n· 중구는 서울역센트럴자이 84㎡ 22억 5,500만 원(40.4%), 남산타운 84㎡ 17억 1,800만 원(41.4%)이에요.\n　\n· 청구e편한세상 84㎡는 19억 5,000만 원(45.6%)이에요.\n　\n· 용산은 한가람 59㎡ 24억 4,000만 원(28.7%), 센트럴파크 114㎡ 38억 9,500만 원(49.5%)이에요.\n　\n· 강촌 84㎡는 27억 원(34.6%)이에요.\n　\n· 서대문은 힐스테이트신촌 84㎡ 19억 8,500만 원(41.8%), DMC파크뷰자이1단지 84㎡ 16억 500만 원(48.9%)이에요.\n　\n· 홍제역해링턴플레이스 84㎡는 16억 4,750만 원(47.3%)이에요.\n　\n■ 5. 도심권 계약 전 점검\n　\n· 전월세 전환율 법정 상한 연 5.25%를 적용하면 보증금 1억 원의 월세 상한은 43만 7,500원이에요.\n　\n· 종로·중구는 거래 건수가 적어 평균이 몇 건의 고가 거래에 흔들리기 쉬워요. 중위값과 최근 거래를 함께 보세요.\n　\n· 주간 지수는 표본 단지 조사값이라 실제 호가와 차이가 있을 수 있어요.\n　\n────────────\n　\n종로·중구·용산·서대문에서 전세나 매매를 알아보고 계신가요?\n　\n댓글로 동 이름과 관심 단지를 알려 주시면 실거래·전세가율을 함께 짚어 드리겠습니다.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_17.png", "imgName": "종로중구용산서대문LH-17-종로중구용산서대문12월시세5가지.png", "src": "post_17.txt"}, {"n": 18, "cafeKey": "jongnojung-guyo", "cafe": "종로중구용산서대문 LH·SH 전세임대·청약", "board": "🏦 입주·이사·대출 팁", "title": "[체크] 도심권 이사·입주 5가지 | 전입신고 14일·관리비 정산", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n종로·중구·용산·서대문은 오래된 다세대·빌라와 신축 단지가 섞여 있어, 이사 전에 확인할 것도 동네마다 달라요.\n　\n열쇠를 받는 날부터 전입신고·확정일자·관리비 정산까지 순서대로 챙기면 보증금을 지킬 수 있습니다.\n　\n도심권에서 이사·입주를 앞둔 분들을 위해 5가지로 정리했습니다.\n　\n────────────\n　\n■ 1. 잔금 당일 열쇠 받고 전입신고 일정부터 잡아요\n　\n· 전입신고는 이사한 날부터 14일 안에 해야 하고, 늦으면 과태료가 붙을 수 있어요.\n　\n· 전입신고를 마친 다음 날 0시부터 대항력이 생겨요.\n　\n· 확정일자를 같은 날 받으면 우선변제권도 함께 챙겨요.\n　\n■ 2. 입주 전 등기부등본과 관리비·공과금을 확인하세요\n　\n· 잔금 전 등기부등본을 다시 떼어 근저당·가압류가 새로 생기지 않았는지 확인해요.\n　\n· 전기·가스·수도 계량 수치를 사진으로 남기고, 관리사무소에서 미납 관리비가 없는지 확인해요.\n　\n· 단지마다 관리비 항목과 부과 기준이 달라서 관리규약을 먼저 보세요.\n　\n■ 3. 공공임대는 입주 지정기간 안에 입주해야 관리비가 안 붙어요\n　\n· SH 장기전세는 입주지정기간이 지나면 관리비가 임차인 부담으로 돌아가요.\n　\n· 입주지정기간 연장은 공사 승인이 필요할 수 있어 미리 상담하세요.\n　\n· 관리비 선수금은 퇴거일 기준으로 정산해 잔액을 돌려받아요.\n　\n■ 4. 장기수선충당금은 임차인이 낸 만큼 돌려받아요\n　\n· 공동주택관리법 시행령 제31조에 따라 임차인이 대납한 장기수선충당금은 소유자가 임차인에게 반환해야 해요.\n　\n· 퇴거 정산서에서 관리비·장기수선충당금 항목을 확인하세요.\n　\n· LH·SH 공공임대 특별수선충당금은 사업자가 적립하는 방식이에요.\n　\n■ 5. 이사 당일 체크리스트\n　\n· 이사 전날 엘리베이터 예약과 주차 자리를 관리사무소에 미리 알려요.\n　\n· 가스·전기·인터넷 해지와 이전 요청은 이사 2~3일 전에 해 두세요.\n　\n· 이사 당일 계량기 사진, 열쇠 개수, 하자 사진을 남기면 보증금 정산이 수월해요.\n　\n────────────\n　\n종로·중구·용산·서대문에서 이사를 앞두고 계신가요?\n　\n댓글로 이사 날짜와 주택 유형을 남겨 주시면 챙길 항목을 순서대로 정리해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_18.png", "imgName": "종로중구용산서대문LH-18-도심권이사입주체크5가지.png", "src": "post_18.txt"}, {"n": 19, "cafeKey": "busan-namgudong", "cafe": "부산 남구·동구·중구 LH·청약·임대 쏙쏙", "board": "🏙️ 청약·공공분양", "title": "[저장용] 부산 청약통장 1순위 조건 5가지 | 가입 6개월·6회·예치금", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n부산에서 아파트 청약을 넣으려면 통장 가입 기간과 납입 횟수, 예치금부터 확인해야 해요.\n　\n수도권보다 조건이 짧은 대신, 예치금 기준은 서울과 같은 부산만의 기준이 따로 있습니다.\n　\n2026년 11월 24일 시행 「주택공급에 관한 규칙」 기준으로 다섯 가지를 정리했습니다.\n　\n────────────\n　\n■ 1. 부산은 수도권 외 지역: 가입 6개월·6회 납입이 1순위\n　\n· 국민주택(공공분양 등) 1순위는 수도권 외 지역에서 가입 6개월 경과·6회 이상 납입이면 되고, 부산이 여기에 해당해요.\n　\n· 수도권은 1년·12회 이상이에요.\n　\n· 투기과열지구·청약과열지역은 2년·24회 이상에 세대주여야 하고, 위축지역은 가입 1개월이면 1순위예요.\n　\n■ 2. 민영주택은 가입 기간과 예치금을 함께 봐요\n　\n· 수도권 외 지역은 가입 6개월 경과와 예치금 기준을 모두 충족해야 민영주택 1순위가 돼요.\n　\n· 예치금은 서울·부산 85㎡ 이하 300만 원, 102㎡ 이하 600만 원, 135㎡ 이하 1,000만 원, 모든 면적 1,500만 원이에요.\n　\n· 부산은 지방 광역시 가운데 서울과 같은 예치금 기준이 적용돼요.\n　\n■ 3. 매월 2만~50만 원, 저축 인정액은 월 25만 원까지\n　\n· 주택청약종합저축 월 납입금은 2만 원 이상 50만 원 이하여야 해요.\n　\n· 납입 횟수 계산과 저축총액 인정에서 월 납입금은 25만 원까지만 반영돼요.\n　\n· 선납은 24회분까지 월 납입으로 인정되니, 몰아서 넣는다고 횟수가 더 늘지는 않아요.\n　\n■ 4. 1순위 안에서 경쟁이 나면 무주택 기간·저축총액을 봐요\n　\n· 국민주택 1순위 경쟁에서는 무주택 기간과 저축총액 순서를 보고, 같은 조건이면 추첨으로 정해요.\n　\n· 무주택 기간은 30세가 되는 날(30세 전 혼인하면 혼인신고일)부터 계산해요.\n　\n· 납입 횟수가 더 중요해지는 경우도 있으니 입주자모집공고문의 공급 순차를 확인하세요.\n　\n■ 5. 남구·동구·중구 공고는 부산시·LH·부산도시공사에서 확인\n　\n· 남구·동구·중구의 공공분양·공공임대 공고는 LH청약플러스와 부산도시공사, 부산시 누리집에 올라와요.\n　\n· 공고문마다 해당 지역 거주자 우선 비율과 특별공급 물량이 달라요.\n　\n· 청약통장은 1인 1통장이 원칙이라 가족 통장을 합치거나 빌려 쓰지 마세요.\n　\n────────────\n　\n남구·동구·중구에서 청약을 준비하고 계신가요?\n　\n댓글로 가입 기간과 납입 횟수를 남겨 주시면 1순위 조건에 맞는지 함께 확인해 드리겠습니다.\n　\n궁금한 점은 🏙️ 청약·공공분양 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_19.png", "imgName": "부산남구동구중구LH-19-부산청약통장1순위조건5가지.png", "src": "post_19.txt"}, {"n": 20, "cafeKey": "jejuseogwipo-lh", "cafe": "제주·서귀포 LH·청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 제주·서귀포 12월 시세 5가지 | 주간 지수·전세가율 66~71%", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n제주 부동산은 매매와 전세가 오랜 기간 약세를 이어 가고 있지만, 전세가율은 전국에서 높은 편이에요.\n　\n제주시와 서귀포시는 같은 섬이라도 거래 규모와 가격대가 달라 따로 봐야 합니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 제주시 -0.06%·서귀포시 -0.06%, 전세 하락은 장기화\n　\n· 한국부동산원이 12월 24일 발표한 주간아파트가격동향(12월 21일 조사) 기준이에요.\n　\n· 제주 전체는 매매 -0.06%, 전세 -0.03%예요.\n　\n· 제주시는 매매 -0.06%·전세 -0.03%, 서귀포시는 매매 -0.06%·전세 -0.04%예요.\n　\n· 전세가격은 제주시 156주, 서귀포시 126주 연속 하락 중이에요.\n　\n· 올해 누적은 제주시 매매 -2.23%·전세 -1.81%, 서귀포시 매매 -3.44%·전세 -2.68%예요.\n　\n■ 2. 최근 3개월 실거래: 제주시 84㎡ 3억 7,868만·서귀포시 3억 987만 원\n　\n· 국토교통부 실거래가 공개자료의 최근 3개월 계약분(12월 26일 갱신)이에요.\n　\n· 제주시는 매매 318건·전세 234건이고, ㎡당 매매 중위 451만 원(84㎡ 환산 약 3억 7,868만 원), 전세 ㎡당 312만 원이에요.\n　\n· 서귀포시는 매매 103건·전세 88건이고, ㎡당 매매 중위 369만 원(84㎡ 약 3억 987만 원), 전세 ㎡당 285만 원이에요.\n　\n■ 3. 전세가율: 제주시 65.9%·서귀포시 71.4%, 빌라는 70%대\n　\n· 전세가율은 최근 3개월 계약분으로 산출했어요.\n　\n· 서귀포시 전세가율이 71.4%로 제주시(65.9%)보다 높아요.\n　\n· 빌라 전세가율은 제주시 74.8%, 서귀포시 76.9%로 더 높아요. 전세보증금이 매매가에 가까운 집은 보증보험 가능 여부부터 확인하세요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 제주시는 아라아이파크 107㎡ 7억 8,000만 원(전세가율 64.1%), 대림이편한세상1차 84㎡ 7억 6,400만 원(64.1%)이에요.\n　\n· 아라스위첸 84㎡는 7억 1,850만 원(62.6%)이에요.\n　\n· 제주시 노형뜨란채 84㎡ 6억 1,250만 원(68.6%), 외도부영2차 84㎡ 4억 2,250만 원(68.6%)은 가격대가 낮은 편이에요.\n　\n· 서귀포시는 제주강정유승한내들퍼스트오션 84㎡ 5억 1,800만 원(68.5%), 서귀포강정지구3블럭중흥에스-클래스 84㎡ 5억 250만 원(73.1%)이에요.\n　\n· 주공5차(동홍5차) 49㎡는 1억 6,800만 원(71.4%)이에요.\n　\n■ 5. 제주 전세 계약 전에 볼 것\n　\n· 법정 전월세 전환율은 연 5.25%로, 보증금 1억 원을 월세로 돌릴 때 월 43만 7,500원을 넘길 수 없어요.\n　\n· 전세가율이 70%를 넘는 곳은 매매 시세가 조정될 때 보증금 반환이 어려워질 수 있어 공시가격·선순위 채권·보증보험을 함께 확인하세요.\n　\n· 표본 단지로 만든 주간 지수는 단지별 실제 거래와 다를 수 있어요.\n　\n────────────\n　\n제주·서귀포에서 전세를 구하거나 내 집을 알아보고 계신가요?\n　\n댓글로 읍·면·동 이름과 관심 단지를 남겨 주시면 제주 시세를 더 자세히 살펴드릴게요.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_20.png", "imgName": "제주서귀포LH-20-제주서귀포12월시세5가지.png", "src": "post_20.txt"}, {"n": 21, "cafeKey": "jejuseogwipo-lh", "cafe": "제주·서귀포 LH·청약·임대 쏙쏙", "board": "🏦 입주·이사·대출 팁", "title": "[저장용] 제주·서귀포 전세임대 한도 5가지 | 청년 1억 2,000만·이자 1.2%", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n제주·서귀포에서 전세를 구할 때 목돈 부담이 크다면 LH 전세임대와 정책대출 조건을 함께 비교해 보세요.\n　\n유형별 한도와 이자율, 연말 접수 일정까지 2026년 12월 기준으로 정리했습니다.\n　\n────────────\n　\n■ 1. 유형별 전세임대 한도 (2026년 공고 기준)\n　\n· 청년은 1억 2,000만 원(셰어하우스 1억 5,000만 원), 신혼·신생아Ⅰ은 1억 4,500만 원, 신혼·신생아Ⅱ는 2억 4,000만 원이에요.\n　\n· 다자녀는 1억 5,500만 원, 기존주택은 1억 3,000만 원이에요.\n　\n· 2027년에는 청년 1억 3,000만 원, 신혼·신생아Ⅰ 1억 5,500만 원, 다자녀 1억 6,500만 원으로 올라요.\n　\n· 세 유형 모두 1,000만 원씩 오르는 내용이고 시행일은 아직 공고 전이에요.\n　\n■ 2. 보증금 100~200만 원, 이자율 1.2~2.2%\n　\n· 전세임대는 LH가 집주인과 전세계약을 맺고 임차인에게 다시 빌려주는 방식이에요.\n　\n· 입주할 때 내는 보증금은 유형별 100~200만 원이고, 전세보증금 대출 이자는 연 1.2~2.2% 수준이에요.\n　\n· 빌릴 집은 신청자가 한도 안에서 직접 구해 와야 하고, 권리분석이 되는 집이어야 해요.\n　\n■ 3. 2026년 수시모집은 12월 31일 18시 마감\n　\n· 2026년 LH 전세임대 수시모집 접수는 12월 31일 오후 6시에 마감해요.\n　\n· 2027년 일정과 한도는 새 공고가 나오면 LH청약플러스에서 확인하세요.\n　\n· 제주·서귀포 공급 물량과 유형은 공고문에 붙은 지역별 표에서 확인해요.\n　\n■ 4. 전월세전환율 5.25%, 1억 원당 월 43만 7,500원\n　\n· 11월 26일 기준금리 3.25% 인상으로 법정 전월세전환율 상한이 연 5.25%로 올랐어요.\n　\n· 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이에요.\n　\n· 전세임대가 어려운 보증금이라면 월세 계약 전 이 상한으로 계산해 보세요.\n　\n■ 5. 신청 전 제주·서귀포 시세로 한도 안 주택 확인\n　\n· 12월 21일 기준 제주시 아파트 전세는 전주 대비 -0.03%, 서귀포시 -0.04%로 약세가 이어졌어요.\n　\n· 제주시 전세가율 65.9%, 서귀포시 71.4%(최근 3개월 실거래 기준)로 높은 편이라 공시가격과 보증보험 가능 여부를 꼭 확인하세요.\n　\n· 전세임대 가능 주택은 1억 2,000만~2억 4,000만 원 한도 안에서 고르고, 근저당·선순위 채권이 있는지 먼저 확인하세요.\n　\n────────────\n　\n제주·서귀포에서 전세임대를 알아보고 계신가요?\n　\n댓글로 가구 유형과 희망 지역을 남겨 주시면 맞는 한도와 준비 서류를 함께 정리해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_21.png", "imgName": "제주서귀포LH-21-제주전세임대한도이자5가지.png", "src": "post_21.txt"}, {"n": 22, "cafeKey": "chungnam-cheona", "cafe": "충남 천안·아산·당진 LH·청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[저장용] 천안·아산·당진 12월 시세 5가지 | 전세가율 80%대 주의", "body": "※ 상시 안내 · 시세 정리 (2026년 12월 26일 조회)\n　\n천안·아산·당진은 매매가 약세인데 전세가율이 80%를 넘는 지역이 많아 계약 전 확인이 특히 중요해요.\n　\n당진만 매매·전세가 모두 오르며 다른 흐름을 보이고 있습니다.\n　\n한국부동산원 주간 지수(12월 21일 조사)와 국토교통부 실거래가(12월 26일 갱신)로 정리했습니다.\n　\n────────────\n　\n■ 1. 주간 지수: 당진 +0.09%, 천안 서북 -0.07%·아산 -0.08%\n　\n· 한국부동산원 주간아파트가격동향(12월 21일 조사·12월 24일 발표) 기준이에요.\n　\n· 충남 전체는 매매 -0.04%, 전세 +0.06%예요.\n　\n· 천안 서북구 -0.07%, 천안 동남구 -0.01%, 아산 -0.08%로 세 곳은 내렸고, 당진은 +0.09%로 32주 연속 상승이에요.\n　\n· 전세는 천안 서북구 +0.13%, 동남구 +0.09%, 아산 +0.03%, 당진 +0.03%로 네 곳 모두 올랐어요.\n　\n· 매매는 서북구 26주, 동남구 35주, 아산 28주 연속 하락이에요.\n　\n■ 2. 최근 3개월 실거래: 아산 84㎡ 2억 6,153만·천안 서북 2억 6,807만 원\n　\n· 국토교통부 실거래가 공개자료(12월 26일 갱신)의 최근 3개월 계약분이에요.\n　\n· 아산은 매매 1,230건·전세 813건으로 거래가 가장 많아요.\n　\n· ㎡당 매매 중위는 311만 원(84㎡ 환산 약 2억 6,153만 원), 전세 ㎡당 286만 원이에요.\n　\n· 천안 서북구는 1,130건·742건, ㎡당 319만 원(84㎡ 약 2억 6,807만 원), 전세 ㎡당 287만 원이에요.\n　\n· 천안 동남구는 635건·348건, ㎡당 239만 원(84㎡ 약 2억 115만 원), 전세 ㎡당 264만 원이에요.\n　\n· 당진은 445건·210건, ㎡당 246만 원(84㎡ 약 2억 663만 원), 전세 224만 원이에요.\n　\n■ 3. 전세가율: 당진 82.8%·천안 동남 82.4%·서북 81.3%·아산 80.0%\n　\n· 이 전세가율은 최근 3개월 실거래로 구했어요.\n　\n· 네 지역 모두 전세가율이 80%를 넘거나 맞먹어요. 매매가 대비 전세가 높은 만큼 보증금 회수 위험을 먼저 따져야 해요.\n　\n· 천안 동남구 빌라 전세가율은 82.2%예요.\n　\n■ 4. 대표 단지 최근 1년 실거래 중위\n　\n· 천안 서북구는 두정역효성해링턴플레이스 59㎡ 3억 3,000만 원(전세가율 81.8%), 천안레이크타운2차푸르지오 84㎡ 4억 6,900만 원(74.6%)이에요.\n　\n· 지웰시티푸르지오1단지 99㎡는 9억 4,000만 원(63.7%)이에요.\n　\n· 천안 동남구는 천안한양수자인에코시티 84㎡ 2억 5,850만 원(60.9%), 천안역필하우스에듀시티1단지 84㎡ 4억 200만 원(70.5%)이에요.\n　\n· 호반써밋센트럴파크Ⅰ 99㎡는 5억 3,800만 원(64.1%)이에요.\n　\n· 아산은 요진와이시티 84㎡ 5억 8,000만 원(72.4%), 탕정삼성트라팰리스 84㎡ 3억 8,800만 원(83.5%)이에요.\n　\n· 신영한들물빛도시지웰시티센트럴푸르지오2단지 84㎡는 7억 1,500만 원(64.3%)이에요.\n　\n· 당진은 당진센트레빌르네블루2차 84㎡ 4억 3,500만 원(48.3%), 호반써밋시그니처Ⅰ 84㎡ 4억 3,000만 원(74.4%)이에요.\n　\n· 힐스테이트당진2차 84㎡는 2억 6,700만 원(82.4%)이에요.\n　\n■ 5. 충남 전세 계약 전 점검\n　\n· 11월 26일 기준금리 3.25%로 법정 전월세 전환율 상한이 연 5.25%, 보증금 1억 원당 월 43만 7,500원이에요.\n　\n· 전세가율이 80%를 넘으면 시세가 조금만 내려도 보증금이 매매가를 넘어설 수 있어요.\n　\n· 공시가격·선순위 채권·보증보험 가입 가능 여부를 반드시 확인하세요.\n　\n· 주간 지수는 표본 조사라 개별 단지의 실제 시세와 다를 수 있어요.\n　\n────────────\n　\n천안·아산·당진에서 전세나 매매를 알아보고 계신가요?\n　\n댓글로 지역과 관심 단지를 알려 주시면 실거래와 전세가율을 같이 확인해 드리겠습니다.\n　\n궁금한 점은 📊 실거래가·전월세 시세 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_22.png", "imgName": "충남천안아산당진LH-22-천안아산당진12월시세5가지.png", "src": "post_22.txt"}, {"n": 23, "cafeKey": "chungnam-cheona", "cafe": "충남 천안·아산·당진 LH·청약·임대 쏙쏙", "board": "🏦 입주·이사·대출 팁", "title": "[저장용] 천안·아산·당진 지방 전세대출 5가지 | 보증금 3억·0.2%p", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n천안·아산·당진은 수도권이 아닌 지방 기준이 적용돼, 버팀목 보증금 상한과 금리에서 유리한 부분이 있어요.\n　\n12월 22일 「3대 민생 프로젝트」와 주택도시기금 10월 고시를 기준으로 다섯 가지를 정리했습니다.\n　\n────────────\n　\n■ 1. 지방 버팀목 보증금 2억 → 3억 원 (시행일 미공고)\n　\n· 일반 버팀목 대상 주택 보증금이 수도권 3억 → 4억 원, 지방 2억 → 3억 원으로 올라요.\n　\n· 천안·아산·당진은 지방 기준이라 보증금 3억 원 이하 집까지 대상이 넓어져요.\n　\n· 시행일과 고시 개정 일정은 아직 공고 전이에요.\n　\n■ 2. 버팀목 한도와 소득\n　\n· 일반 버팀목 한도는 수도권 외 8,000만 원·보증금의 70%이고, 신혼·2자녀 이상은 1억 6,000만 원·보증금의 80%예요.\n　\n· 소득은 부부합산 5,000만 원 이하(신혼 7,500만 원·2자녀 이상 6,000만 원)예요.\n　\n· 금리는 연 2.5~3.5%이고, 지방 주택은 0.2%p 인하돼요.\n　\n■ 3. 디딤돌도 지방 0.2%p 인하·최종금리 하한 1.5%\n　\n· 내집마련 디딤돌 금리는 연 2.85~4.15%이고 지방 주택은 0.2%p 인하돼요.\n　\n· 한도는 일반 2억 원, 생애최초 2억 4,000만 원, 신혼·2자녀 이상 3억 2,000만 원이에요.\n　\n· 최종금리 하한은 1.5%예요.\n　\n■ 4. 2027년 1월 1일 접수분부터 순자산 기준 인상\n　\n· 전월세자금 순자산 상한은 3억 4,500만 → 3억 7,400만 원, 구입자금은 5억 1,100만 → 5억 3,900만 원으로 올라요.\n　\n· 12월 31일까지 접수하면 종전 기준, 1월 4일 월요일이 은행 첫 접수일이에요.\n　\n· 천안·아산·당진에서 준비 중이라면 접수일을 기준으로 유불리를 계산해 보세요.\n　\n■ 5. 충남 시세로 내 보증금 점검\n　\n· 12월 21일 기준 아산 매매 -0.08%·천안 서북구 -0.07%, 당진 +0.09%로 지역별 흐름이 갈렸어요.\n　\n· 최근 3개월 실거래 전세가율은 천안 서북구 81.3%·동남구 82.4%·아산 80.0%·당진 82.8%로 높아요.\n　\n· 전세가율이 80%를 넘으면 깡통전세 위험이 있으니 매매 시세·공시가격·선순위 채권을 확인하고 보증보험 가입 가능 여부를 먼저 물어보세요.\n　\n────────────\n　\n천안·아산·당진에서 전세대출이나 디딤돌을 준비 중이신가요?\n　\n댓글로 지역과 보증금을 남겨 주시면 지방 우대 조건으로 함께 계산해 드리겠습니다.\n　\n궁금한 점은 🏦 입주·이사·대출 팁 게시판에 남겨 주세요.", "img": "assets/account3-1227/card_23.png", "imgName": "충남천안아산당진LH-23-충남지방전세대출5가지.png", "src": "post_23.txt"}]}</script>
+<script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var CAFES = DATA.cafes || [];
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      var byCafe = {};
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) { cnt++; byCafe[a.cafeKey] = (byCafe[a.cafeKey] || 0) + 1; }
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      CAFES.forEach(function (c) {
+        var d = byCafe[c.key] || 0;
+        var full = d === c.total && c.total > 0;
+        var cchip = document.querySelector('button[data-jump-cafe="' + c.key + '"]');
+        if (cchip) {
+          cchip.classList.toggle('done', full);
+          var num = cchip.querySelector('.cnum');
+          if (num) num.textContent = (full ? '✓ ' : '') + d + '/' + c.total;
+        }
+        var cc = document.querySelector('[data-cafe-count="' + c.key + '"]');
+        if (cc) cc.textContent = (full ? '✅ ' : '') + d + ' / ' + c.total + '편';
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var cchip = e.target.closest('button[data-jump-cafe]');
+      if (cchip) {
+        var sec = document.getElementById('sec-' + cchip.getAttribute('data-jump-cafe'));
+        if (sec) {
+          sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          sec.classList.add('flash');
+          setTimeout(function () { sec.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
