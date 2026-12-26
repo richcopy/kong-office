@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="2026년 12월 26일 (토) 네이버 카페 피클 초대장 · AI 비서 나눔방(pickleinvite) 발행용 2편 — 제목·본문(서식 그대로)·대표 카드 이미지를 PC·모바일에서 원클릭으로 복사·저장해 붙여넣는 페이지">
+<title>📋 네이버 카페 원클릭 복붙 · 12월 26일 (토) · pickleinvite 피클 초대장 나눔방 2편</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 56px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 5px 0 0; font-size: 13px; color: var(--text-sub); }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 0; padding-left: 19px; }
+  .howto li { margin: 1px 0; }
+
+  .art {
+    margin-top: 14px; padding: 18px 18px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .art-head .num {
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 12px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head .cafe { font-size: 15.5px; font-weight: 800; color: var(--cafe); letter-spacing: -0.01em; }
+  .art-head .host {
+    font-size: 12px; color: var(--text-sub); background: var(--card-muted);
+    padding: 1px 8px; border-radius: 999px;
+  }
+  .board-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 11px; padding: 9px 12px;
+    background: var(--cafe-soft); border: 1px solid var(--cafe-line); border-radius: 11px;
+  }
+  .board-label {
+    font-size: 11px; font-weight: 800; color: #92400e; background: #fde68a;
+    border-radius: 6px; padding: 1px 7px; white-space: nowrap;
+  }
+  .board-name { font-size: 14px; font-weight: 800; color: #78350f; word-break: keep-all; }
+  .board-row .vis { font-size: 12px; font-weight: 700; color: #92400e; }
+
+  .title-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .title-text {
+    flex: 1 1 420px; margin: 0; padding: 10px 12px;
+    font-size: 16.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em;
+    word-break: keep-all; background: #f9fafb; border: 1px dashed var(--border); border-radius: 10px;
+    user-select: text;
+  }
+
+  .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { color: #fff; filter: brightness(1.06); }
+  .btn-big { padding: 13px 20px; font-size: 15px; border-radius: 12px; box-shadow: 0 6px 16px -10px rgba(37, 99, 235, .8); }
+  .btn.done, .btn-primary.done {
+    background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none;
+  }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 12px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+
+  .hint { margin: 9px 0 0; font-size: 12px; color: var(--text-sub); line-height: 1.65; }
+  .hint strong { font-weight: 800; }
+  kbd {
+    display: inline-block; padding: 1px 5px; border: 1px solid #d1d5db; border-bottom-width: 2px;
+    border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151;
+  }
+
+  .tags-row { display: flex; gap: 8px; margin-top: 10px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .tags-label {
+    flex: 0 0 auto; align-self: flex-start; font-size: 11px; font-weight: 800; color: #4b5563;
+    background: var(--card-muted); border-radius: 6px; padding: 1px 7px; margin-top: 1px;
+  }
+  .tags-text { user-select: text; word-break: keep-all; }
+
+  details.preview { margin-top: 12px; border-top: 1px solid var(--border); }
+  details.preview summary {
+    cursor: pointer; padding: 11px 2px 9px; font-size: 13px; font-weight: 700; color: #374151;
+    list-style: none;
+  }
+  details.preview summary::-webkit-details-marker { display: none; }
+  details.preview summary::before { content: "▸ "; color: var(--text-sub); }
+  details.preview[open] summary::before { content: "▾ "; }
+  .pv-body {
+    max-width: 700px; margin: 0 0 8px; padding: 20px 22px;
+    border: 1px solid var(--border); border-radius: 12px; background: #fff;
+    font-size: 19px; line-height: 1.7; color: #141414;
+    overflow-wrap: anywhere;
+  }
+  .pv-body p { margin: 0; }
+
+  .rich-src {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 720px;
+    font-size: 19px;
+  }
+
+  footer {
+    margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-sub); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 26px;
+    transform: translate(-50%, 14px);
+    background: #1f2937; color: #f9fafb;
+    font-size: 13px; font-weight: 700;
+    padding: 10px 17px; border-radius: 999px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45);
+    max-width: 90vw; text-align: center;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media print {
+    .topbar, .btn, #toast { display: none !important; }
+  }
+
+  .jumpnav { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0 2px; }
+  .jumpnav a {
+    display:inline-flex; align-items:center; gap:5px; padding:8px 12px;
+    border-radius:999px; border:1px solid var(--border); background:var(--card);
+    font-size:12.5px; font-weight:700; color:#374151; text-decoration:none;
+    box-shadow:var(--shadow);
+  }
+  .jumpnav a:hover { border-color:var(--accent); color:var(--accent); }
+  .jumpnav a b { color:var(--accent); }
+</style>
+</head>
+
+
+
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 홈</a>
+      <span class="cbtitle">📋 네이버 카페 원클릭 복붙 · 2026년 12월 26일 (토) · 피클 초대장 · AI 비서 나눔방 2편</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>📋 네이버 카페 원클릭 복붙 <span style="font-size:14px;font-weight:700;color:#6b7280">2026년 12월 26일 (토) · 피클 초대장 · AI 비서 나눔방(pickleinvite) 2편</span></h1>
+      <p class="sub">새로 연 3번째 카페 <b>피클 초대장 · AI 비서 나눔방</b>(카페 <b>pickleinvite</b>) 전용 2편이에요. 버튼 한 번으로 제목과 본문(서식 그대로)을 복사하고, 대표 카드 이미지도 바로 저장하세요.</p>
+      <div class="howto">
+        <ol>
+          <li><b>카페 글쓰기</b>를 열고 게시판을 고릅니다. (1번 → 피클 초대장 · AI 비서 나눔방 · <b>🎁 초대장 나눔</b>(없으면 자유게시판) / 2번 → 피클 초대장 · AI 비서 나눔방 · <b>📢 공지사항</b>)</li>
+          <li><b>📋 제목 복사</b> → 제목 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (모바일은 길게 눌러 붙여넣기)</li>
+          <li><b>📋 서식 포함 본문 복사</b> → 본문 칸에 <kbd>Ctrl</kbd>+<kbd>V</kbd> (본문 19px · 소제목 24px · 딥 네이비/오렌지 포인트 · 빈 줄 1줄까지 그대로)</li>
+          <li><b>⬇️ 이미지 저장</b> → 새 탭 없이 PNG로 받아져요(안 되면 길게 눌러 저장). 카페 글쓰기에서 <b>사진 첨부</b>로 올리세요.</li>
+          <li>두 글 모두 아래쪽에 <b style="color:#dc2626">[여기에 최신 초대 링크 붙여넣기]</b> 자리가 있어요. 붙여넣은 뒤 최신 초대 링크 한 줄로 바꿔 올리시면 돼요.</li>
+        </ol>
+      </div>
+      <nav class="jumpnav" aria-label="글 바로가기">
+        <a href="#art-pickleinvite-fact-1226"><b>①</b> 피클 AI 믿고 써도 될까? 팩트 정리</a>
+        <a href="#art-pickleinvite-hub-1226"><b>②</b> 초대장·초대 링크 공유방 공지</a>
+      </nav>
+    </div>
+
+  <section class="art" id="art-pickleinvite-fact-1226" aria-labelledby="ttl-pickleinvite-fact-1226">
+    <div class="art-head">
+      <span class="num">1</span>
+      <span class="cafe">피클 초대장 · AI 비서 나눔방</span>
+      <span class="host">cafe.naver.com/pickleinvite</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">추천 게시판</span>
+      <strong class="board-name">🎁 초대장 나눔</strong>
+      <span class="vis">12/26(토) 발행용</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-pickleinvite-fact-1226">피클(Pickle) AI 믿고 써도 될까? 박채근 대표·회사·이용자 150만 핵심 팩트 정리 (초대 링크)</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="pickleinvite-fact-1226">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="pickleinvite-fact-1226">📋 서식 포함 본문 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/pickleinvite/card-1.png" target="_blank" rel="noopener" title="대표 카드 이미지 원본 보기">
+        <img src="assets/pickleinvite/card-1.png" alt="대표 카드 이미지 — 피클(Pickle) AI, 믿고 써도 될까? 초대 전 핵심 팩트 5" width="1200" height="800" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1200×800 PNG</p>
+        <p class="cover-name">card-1.png</p>
+        <a class="btn btn-img btn-big" href="assets/pickleinvite/card-1.png" download="피클초대장나눔방-피클AI핵심팩트-대표-2026-12-26.png" data-save-img="pickleinvite-fact-1226">⬇️ 이미지 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px 진한 회색(#1f2937)</strong> · <strong>소제목 24px 굵게 딥 네이비(#14213d)+오렌지 포인트</strong> · <strong style="color:#e8590c">핵심 오렌지 굵게</strong> · <strong style="color:#dc2626">주의 빨강(#dc2626) 굵게</strong> · 요약 박스·인용구·문단 사이 빈 줄 1줄까지 그대로 복사돼요. 안 되는 브라우저에서는 자동으로 선택 복사 방식으로 넘어가요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클AI #피클 #Pickle #박채근 #피클코리아 #피클초대장 #피클초대링크 #AI비서 #AI에이전트 #피클플러스</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 초대 링크를 찾다 보면, “어디서 만든 앱이지?” “믿고 써도 되나?” 하는 질문이 가장 먼저 나옵니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">2026년 12월 16일까지 공개된 언론 보도를 기준으로, 자주 나오는 질문 6개에 </span><span style="font-size:19px;color:#e8590c;"><b>확인된 팩트만</b></span><span style="font-size:19px;color:#1f2937;"> 정리했습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;"><tbody><tr><td style="padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;"><p><span style="font-size:19px;color:#e8590c;"><b>📌 30초 팩트 체크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 회사: </span><span style="font-size:19px;color:#e8590c;"><b>Pickle, Inc.</b></span><span style="font-size:19px;color:#1f2937;"> · 2024년 9월 실리콘밸리 창업 · 대표 </span><span style="font-size:19px;color:#e8590c;"><b>박채근(Daniel Park)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 규모: 12월 15일 일간 이용자 </span><span style="font-size:19px;color:#e8590c;"><b>150만 4,543명</b></span><span style="font-size:19px;color:#1f2937;"> (와이즈앱·리테일 집계 인용 보도)</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 국내: 2026년 4분기 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 코리아’ 사업자 등록</b></span><span style="font-size:19px;color:#1f2937;"> · 전체 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>90% 이상이 국내 이용자</b></span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q1. 어느 나라 회사이고, 누가 만들었나요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 미국 캘리포니아 실리콘밸리에서 </span><span style="font-size:19px;color:#e8590c;"><b>2024년 9월 창업한 Pickle, Inc.(피클)</b></span><span style="font-size:19px;color:#1f2937;">입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 대표: </span><span style="font-size:19px;color:#e8590c;"><b>박채근(Daniel Park)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 창업팀: </span><span style="font-size:19px;color:#e8590c;"><b>한국인 6명</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 투자: 와이콤비네이터(YC) 등 </span><span style="font-size:19px;color:#e8590c;"><b>시드 투자 유치</b></span><span style="font-size:19px;color:#1f2937;"> · 2026년 12월 기준 </span><span style="font-size:19px;color:#e8590c;"><b>시리즈A 투자 진행 중</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 팀 운영: 소수 정예로 출발해 </span><span style="font-size:19px;color:#e8590c;"><b>한국 인재 채용 확대</b></span><span style="font-size:19px;color:#1f2937;"> 예고</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q2. 한국에서도 제대로 된 회사인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 피클은 2026년 4분기에 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 코리아’ 국내 사업자 등록</b></span><span style="font-size:19px;color:#1f2937;">을 마쳤습니다. (12월 15일 보도 기준)</span></p>
+<p><br></p>
+<blockquote style="border-left:4px solid #e8590c;margin:0;padding:4px 0 4px 14px;background-color:#fff7ec;"><p><span style="font-size:19px;color:#1f2937;">박채근 대표는 한국을 “피클의 메인이자 본질적으로 가장 중요한 시장”으로 꼽으며 </span><span style="font-size:19px;color:#14213d;"><b>‘국민 AI 비서’</b></span><span style="font-size:19px;color:#1f2937;">를 목표로 내세웠습니다.</span></p></blockquote>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">실제로 전체 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>90% 이상이 국내 이용자</b></span><span style="font-size:19px;color:#1f2937;">일 만큼, 한국 시장의 반응이 가장 빠릅니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q3. 하루 150만 명이 쓴다는 게 사실인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 12월 15일 와이즈앱·리테일 집계를 인용한 보도 기준, 일간 활성 이용자(DAU)가 </span><span style="font-size:19px;color:#e8590c;"><b>150만 4,543명</b></span><span style="font-size:19px;color:#1f2937;">입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 10월 14일: </span><span style="font-size:19px;color:#e8590c;"><b>국내 시범 서비스가 문을 열었습니다</b></span><span style="font-size:19px;color:#1f2937;">.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 12월 10일: 월간 활성 이용자(MAU)가 </span><span style="font-size:19px;color:#e8590c;"><b>100만 명을 넘었습니다</b></span><span style="font-size:19px;color:#1f2937;">. 서비스 오픈 57일 만입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 같은 날 비교: 메타 “뮤즈” DAU </span><span style="font-size:19px;color:#14213d;"><b>57만 6,829명</b></span><span style="font-size:19px;color:#1f2937;"> · 앤트로픽 “클로드 듀엣” </span><span style="font-size:19px;color:#14213d;"><b>13만 5,024명</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">11월 초 6만 명대였던 DAU가 약 6주 만에 </span><span style="font-size:19px;color:#e8590c;"><b>25배 가까이</b></span><span style="font-size:19px;color:#1f2937;"> 커졌습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q4. 12월에 새로 생긴 기능은 뭔가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· PC 버전 (12월 10일): </span><span style="font-size:19px;color:#e8590c;"><b>윈도우·맥 설치형 앱 지원</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 12월 10일: </span><span style="font-size:19px;color:#e8590c;"><b>영상·음악 생성 기능</b></span><span style="font-size:19px;color:#1f2937;">이 더해지고, 대리 통화 반응도 함께 좋아졌습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 미니앱 (12월 2일 공개): 말로 만드는 미니앱, 공개 약 24시간 만에 </span><span style="font-size:19px;color:#e8590c;"><b>10만 개 이상</b></span><span style="font-size:19px;color:#1f2937;"> 제작 보도</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q5. 요금은 언제부터 유료인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 유료 구독 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 플러스(Pickle Plus)’</b></span><span style="font-size:19px;color:#1f2937;">가 </span><span style="font-size:19px;color:#e8590c;"><b>2027년 상반기</b></span><span style="font-size:19px;color:#1f2937;"> 출시 목표로 예고됐습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#dc2626;"><b>기존 무료 서비스는 그대로 유지</b></span><span style="font-size:19px;color:#1f2937;">된다고 안내됐습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 최신 요금과 정책은 </span><span style="font-size:19px;color:#e8590c;"><b>피클 앱 내 공지</b></span><span style="font-size:19px;color:#1f2937;">를 확인해 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q6. 지금 가입하면 바로 쓸 수 있나요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 현재는 기존 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>초대 링크</b></span><span style="font-size:19px;color:#1f2937;">로 가입하는 방식입니다. 아래 남아 있는 링크로 바로 시작하실 수 있어요.</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;"><tbody><tr><td style="padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;"><p><span style="font-size:19px;color:#e8590c;"><b>🎁 피클(Pickle) 최신 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 최신 초대 링크 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 이 초대 링크로 가입하면 초대한 분·가입한 분 모두 </span><span style="font-size:19px;color:#e8590c;"><b>‘전체 초기화 티켓’</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 링크가 마감됐다면 댓글로 알려 주세요. 새 링크가 열리는 대로 바로 교체해 둘게요.</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 꼭 확인해 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 참고: 이 글의 회사 정보·이용자 수·투자 내용은 2026년 12월 16일까지 공개된 보도를 바탕으로 정리했으며, 집계 기관과 시점에 따라 숫자가 달라질 수 있습니다. 최신 요금·정책은 피클 앱 안내를 확인해 주세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 마지막 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">처음 시작하시는 분도 막히는 부분이 있으면 댓글로 편하게 물어보세요. 함께 정리해 나가요!</span></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-pickleinvite-fact-1226" aria-hidden="true"><p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 초대 링크를 찾다 보면, “어디서 만든 앱이지?” “믿고 써도 되나?” 하는 질문이 가장 먼저 나옵니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">2026년 12월 16일까지 공개된 언론 보도를 기준으로, 자주 나오는 질문 6개에 </span><span style="font-size:19px;color:#e8590c;"><b>확인된 팩트만</b></span><span style="font-size:19px;color:#1f2937;"> 정리했습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;"><tbody><tr><td style="padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;"><p><span style="font-size:19px;color:#e8590c;"><b>📌 30초 팩트 체크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 회사: </span><span style="font-size:19px;color:#e8590c;"><b>Pickle, Inc.</b></span><span style="font-size:19px;color:#1f2937;"> · 2024년 9월 실리콘밸리 창업 · 대표 </span><span style="font-size:19px;color:#e8590c;"><b>박채근(Daniel Park)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 규모: 12월 15일 일간 이용자 </span><span style="font-size:19px;color:#e8590c;"><b>150만 4,543명</b></span><span style="font-size:19px;color:#1f2937;"> (와이즈앱·리테일 집계 인용 보도)</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 국내: 2026년 4분기 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 코리아’ 사업자 등록</b></span><span style="font-size:19px;color:#1f2937;"> · 전체 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>90% 이상이 국내 이용자</b></span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q1. 어느 나라 회사이고, 누가 만들었나요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 미국 캘리포니아 실리콘밸리에서 </span><span style="font-size:19px;color:#e8590c;"><b>2024년 9월 창업한 Pickle, Inc.(피클)</b></span><span style="font-size:19px;color:#1f2937;">입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 대표: </span><span style="font-size:19px;color:#e8590c;"><b>박채근(Daniel Park)</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 창업팀: </span><span style="font-size:19px;color:#e8590c;"><b>한국인 6명</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 투자: 와이콤비네이터(YC) 등 </span><span style="font-size:19px;color:#e8590c;"><b>시드 투자 유치</b></span><span style="font-size:19px;color:#1f2937;"> · 2026년 12월 기준 </span><span style="font-size:19px;color:#e8590c;"><b>시리즈A 투자 진행 중</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 팀 운영: 소수 정예로 출발해 </span><span style="font-size:19px;color:#e8590c;"><b>한국 인재 채용 확대</b></span><span style="font-size:19px;color:#1f2937;"> 예고</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q2. 한국에서도 제대로 된 회사인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 피클은 2026년 4분기에 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 코리아’ 국내 사업자 등록</b></span><span style="font-size:19px;color:#1f2937;">을 마쳤습니다. (12월 15일 보도 기준)</span></p>
+<p><br></p>
+<blockquote style="border-left:4px solid #e8590c;margin:0;padding:4px 0 4px 14px;background-color:#fff7ec;"><p><span style="font-size:19px;color:#1f2937;">박채근 대표는 한국을 “피클의 메인이자 본질적으로 가장 중요한 시장”으로 꼽으며 </span><span style="font-size:19px;color:#14213d;"><b>‘국민 AI 비서’</b></span><span style="font-size:19px;color:#1f2937;">를 목표로 내세웠습니다.</span></p></blockquote>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">실제로 전체 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>90% 이상이 국내 이용자</b></span><span style="font-size:19px;color:#1f2937;">일 만큼, 한국 시장의 반응이 가장 빠릅니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q3. 하루 150만 명이 쓴다는 게 사실인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 12월 15일 와이즈앱·리테일 집계를 인용한 보도 기준, 일간 활성 이용자(DAU)가 </span><span style="font-size:19px;color:#e8590c;"><b>150만 4,543명</b></span><span style="font-size:19px;color:#1f2937;">입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 10월 14일: </span><span style="font-size:19px;color:#e8590c;"><b>국내 시범 서비스가 문을 열었습니다</b></span><span style="font-size:19px;color:#1f2937;">.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 12월 10일: 월간 활성 이용자(MAU)가 </span><span style="font-size:19px;color:#e8590c;"><b>100만 명을 넘었습니다</b></span><span style="font-size:19px;color:#1f2937;">. 서비스 오픈 57일 만입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 같은 날 비교: 메타 “뮤즈” DAU </span><span style="font-size:19px;color:#14213d;"><b>57만 6,829명</b></span><span style="font-size:19px;color:#1f2937;"> · 앤트로픽 “클로드 듀엣” </span><span style="font-size:19px;color:#14213d;"><b>13만 5,024명</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">11월 초 6만 명대였던 DAU가 약 6주 만에 </span><span style="font-size:19px;color:#e8590c;"><b>25배 가까이</b></span><span style="font-size:19px;color:#1f2937;"> 커졌습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q4. 12월에 새로 생긴 기능은 뭔가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· PC 버전 (12월 10일): </span><span style="font-size:19px;color:#e8590c;"><b>윈도우·맥 설치형 앱 지원</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 12월 10일: </span><span style="font-size:19px;color:#e8590c;"><b>영상·음악 생성 기능</b></span><span style="font-size:19px;color:#1f2937;">이 더해지고, 대리 통화 반응도 함께 좋아졌습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 미니앱 (12월 2일 공개): 말로 만드는 미니앱, 공개 약 24시간 만에 </span><span style="font-size:19px;color:#e8590c;"><b>10만 개 이상</b></span><span style="font-size:19px;color:#1f2937;"> 제작 보도</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q5. 요금은 언제부터 유료인가요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 유료 구독 </span><span style="font-size:19px;color:#e8590c;"><b>‘피클 플러스(Pickle Plus)’</b></span><span style="font-size:19px;color:#1f2937;">가 </span><span style="font-size:19px;color:#e8590c;"><b>2027년 상반기</b></span><span style="font-size:19px;color:#1f2937;"> 출시 목표로 예고됐습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#dc2626;"><b>기존 무료 서비스는 그대로 유지</b></span><span style="font-size:19px;color:#1f2937;">된다고 안내됐습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 최신 요금과 정책은 </span><span style="font-size:19px;color:#e8590c;"><b>피클 앱 내 공지</b></span><span style="font-size:19px;color:#1f2937;">를 확인해 주세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> Q6. 지금 가입하면 바로 쓸 수 있나요?</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">A. 현재는 기존 이용자의 </span><span style="font-size:19px;color:#e8590c;"><b>초대 링크</b></span><span style="font-size:19px;color:#1f2937;">로 가입하는 방식입니다. 아래 남아 있는 링크로 바로 시작하실 수 있어요.</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;"><tbody><tr><td style="padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;"><p><span style="font-size:19px;color:#e8590c;"><b>🎁 피클(Pickle) 최신 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 최신 초대 링크 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 이 초대 링크로 가입하면 초대한 분·가입한 분 모두 </span><span style="font-size:19px;color:#e8590c;"><b>‘전체 초기화 티켓’</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 링크가 마감됐다면 댓글로 알려 주세요. 새 링크가 열리는 대로 바로 교체해 둘게요.</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 꼭 확인해 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 참고: 이 글의 회사 정보·이용자 수·투자 내용은 2026년 12월 16일까지 공개된 보도를 바탕으로 정리했으며, 집계 기관과 시점에 따라 숫자가 달라질 수 있습니다. 최신 요금·정책은 피클 앱 안내를 확인해 주세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 마지막 한 줄</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">처음 시작하시는 분도 막히는 부분이 있으면 댓글로 편하게 물어보세요. 함께 정리해 나가요!</span></p>
+<p><br></p></div>
+  </section>
+  <section class="art" id="art-pickleinvite-hub-1226" aria-labelledby="ttl-pickleinvite-hub-1226">
+    <div class="art-head">
+      <span class="num">2</span>
+      <span class="cafe">피클 초대장 · AI 비서 나눔방</span>
+      <span class="host">cafe.naver.com/pickleinvite</span>
+    </div>
+
+    <div class="board-row">
+      <span class="board-label">추천 게시판</span>
+      <strong class="board-name">📢 공지사항</strong>
+      <span class="vis">12/26(토) 발행용</span>
+    </div>
+
+    <div class="title-row">
+      <p class="title-text" id="ttl-pickleinvite-hub-1226">[나눔] 피클(Pickle) AI 비서 초대장·초대 링크 공유방 (가입 방법·사용법)</p>
+      <button class="btn btn-copy" type="button" data-copy="title" data-art="pickleinvite-hub-1226">📋 제목 복사</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary btn-big" type="button" data-copy="body" data-art="pickleinvite-hub-1226">📋 서식 포함 본문 복사</button>
+    </div>
+
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/pickleinvite/card-2.png" target="_blank" rel="noopener" title="대표 카드 이미지 원본 보기">
+        <img src="assets/pickleinvite/card-2.png" alt="대표 카드 이미지 — 피클 초대장 · AI 비서 나눔방 (초대 링크 나눔 · 가입 3단계 · 사용법·꿀팁)" width="1200" height="800" loading="lazy" decoding="async" />
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 카드 이미지 · 1200×800 PNG</p>
+        <p class="cover-name">card-2.png</p>
+        <a class="btn btn-img btn-big" href="assets/pickleinvite/card-2.png" download="피클초대장나눔방-초대장공유방공지-대표-2026-12-26.png" data-save-img="pickleinvite-hub-1226">⬇️ 이미지 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 사진 첨부로 올려 주세요.</p>
+      </div>
+    </div>
+
+    <p class="hint">본문 버튼을 누르면 <strong>본문 19px 진한 회색(#1f2937)</strong> · <strong>소제목 24px 굵게 딥 네이비(#14213d)+오렌지 포인트</strong> · <strong style="color:#e8590c">핵심 오렌지 굵게</strong> · <strong style="color:#dc2626">주의 빨강(#dc2626) 굵게</strong> · 요약 박스·인용구·문단 사이 빈 줄 1줄까지 그대로 복사돼요. 안 되는 브라우저에서는 자동으로 선택 복사 방식으로 넘어가요.</p>
+
+    <div class="tags-row">
+      <span class="tags-label">🔎 참고 키워드</span>
+      <span class="tags-text">#피클초대장 #피클초대링크 #피클AI비서 #초대장나눔 #피클가입방법 #AI비서사용법 #무료나눔 #피클 #Pickle #AI에이전트</span>
+    </div>
+
+    <details class="preview">
+      <summary>👁 본문 미리보기 (서식 그대로 보기)</summary>
+      <div class="pv-body"><p><span style="font-size:19px;color:#1f2937;">안녕하세요, 피클 초대장 · AI 비서 나눔방 지기입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 비서 초대장과 가입 방법·사용법을 함께 나누는 공간입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">예약·전화·자료 정리까지 대신해 주는 AI 비서 ‘피클’을 써 보고 싶어 초대 링크를 찾는 분들이 정말 많습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클은 </span><span style="font-size:19px;color:#e8590c;"><b>초대 링크로 가입하는 방식</b></span><span style="font-size:19px;color:#1f2937;">이라, 남아 있는 초대 링크를 이 글에서 계속 바꿔 안내해 드립니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;"><tbody><tr><td style="padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;"><p><span style="font-size:19px;color:#e8590c;"><b>🎁 현재 나눔 중인 피클 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 최신 초대 링크 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 초대 링크로 가입하면 초대한 분·가입한 분 모두 </span><span style="font-size:19px;color:#e8590c;"><b>‘전체 초기화 티켓’</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 링크가 마감되면 댓글로 ‘마감’ 한 줄만 남겨 주세요. 새 링크가 열리는 대로 이 글을 바로 교체할게요.</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이 카페에서 나누는 것</b></span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;"><tbody><tr><td style="padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;"><p><span style="font-size:19px;color:#e8590c;"><b>🎟️ 초대 링크 나눔</b></span><span style="font-size:19px;color:#1f2937;"> — 새 링크가 풀리면 공지 글부터 바로 업데이트</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e8590c;"><b>📱 가입 방법</b></span><span style="font-size:19px;color:#1f2937;"> — 링크 누르기 → 앱 설치 → 휴대폰 인증, 3단계 정리</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e8590c;"><b>💡 사용법·꿀팁</b></span><span style="font-size:19px;color:#1f2937;"> — 실제로 써 보고 편했던 부탁 문장과 활용법</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 처음 오신 분, 가입은 이렇게</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>1. 위 초대 링크를 눌러 피클 앱 안내로 이동합니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>2. 앱을 설치하고 휴대폰 인증을 마치면 내 AI 비서가 만들어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>3. “오늘 일정 정리해 줘”처럼 말이나 채팅으로 가볍게 시작해 보세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이런 댓글도 환영합니다</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“링크가 마감됐어요”</b></span><span style="font-size:19px;color:#1f2937;"> → 알려 주시면 새 링크가 열릴 때 답글로 챙겨 드려요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“이건 어떻게 시키나요?”</b></span><span style="font-size:19px;color:#1f2937;"> → 막히는 부분이나 궁금한 점은 댓글로 편하게 물어보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“뭐부터 시켜야 할지 모르겠어요”</b></span><span style="font-size:19px;color:#1f2937;"> → 실제로 써 보고 편했던 꿀팁을 하나씩 정리해 올릴게요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이용 전 꼭 확인해 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 초대 링크는 수량이 한정돼 있어 선착순으로 마감될 수 있습니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 결제·예약·전화는 마지막에 승인 화면이 나오니 직접 확인하고 승인해 주세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 계정 비밀번호와 인증번호는 채팅에 적지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 무료 나눔만 진행합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점은 댓글로 편하게 물어보세요. 함께 알차게 써 봐요!</span></p>
+<p><br></p></div>
+    </details>
+
+    <div class="rich-src" id="richsrc-pickleinvite-hub-1226" aria-hidden="true"><p><span style="font-size:19px;color:#1f2937;">안녕하세요, 피클 초대장 · AI 비서 나눔방 지기입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클(Pickle) AI 비서 초대장과 가입 방법·사용법을 함께 나누는 공간입니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">예약·전화·자료 정리까지 대신해 주는 AI 비서 ‘피클’을 써 보고 싶어 초대 링크를 찾는 분들이 정말 많습니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">피클은 </span><span style="font-size:19px;color:#e8590c;"><b>초대 링크로 가입하는 방식</b></span><span style="font-size:19px;color:#1f2937;">이라, 남아 있는 초대 링크를 이 글에서 계속 바꿔 안내해 드립니다.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;"><tbody><tr><td style="padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;"><p><span style="font-size:19px;color:#e8590c;"><b>🎁 현재 나눔 중인 피클 초대 링크</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>[여기에 최신 초대 링크 붙여넣기]</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 초대 링크로 가입하면 초대한 분·가입한 분 모두 </span><span style="font-size:19px;color:#e8590c;"><b>‘전체 초기화 티켓’</b></span><span style="font-size:19px;color:#1f2937;">을 받아요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· 링크가 마감되면 댓글로 ‘마감’ 한 줄만 남겨 주세요. 새 링크가 열리는 대로 이 글을 바로 교체할게요.</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이 카페에서 나누는 것</b></span></p>
+<p><br></p>
+<table style="border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;"><tbody><tr><td style="padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;"><p><span style="font-size:19px;color:#e8590c;"><b>🎟️ 초대 링크 나눔</b></span><span style="font-size:19px;color:#1f2937;"> — 새 링크가 풀리면 공지 글부터 바로 업데이트</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e8590c;"><b>📱 가입 방법</b></span><span style="font-size:19px;color:#1f2937;"> — 링크 누르기 → 앱 설치 → 휴대폰 인증, 3단계 정리</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#e8590c;"><b>💡 사용법·꿀팁</b></span><span style="font-size:19px;color:#1f2937;"> — 실제로 써 보고 편했던 부탁 문장과 활용법</span></p></td></tr></tbody></table>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 처음 오신 분, 가입은 이렇게</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>1. 위 초대 링크를 눌러 피클 앱 안내로 이동합니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>2. 앱을 설치하고 휴대폰 인증을 마치면 내 AI 비서가 만들어집니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#14213d;"><b>3. “오늘 일정 정리해 줘”처럼 말이나 채팅으로 가볍게 시작해 보세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이런 댓글도 환영합니다</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“링크가 마감됐어요”</b></span><span style="font-size:19px;color:#1f2937;"> → 알려 주시면 새 링크가 열릴 때 답글로 챙겨 드려요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“이건 어떻게 시키나요?”</b></span><span style="font-size:19px;color:#1f2937;"> → 막히는 부분이나 궁금한 점은 댓글로 편하게 물어보세요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">· </span><span style="font-size:19px;color:#e8590c;"><b>“뭐부터 시켜야 할지 모르겠어요”</b></span><span style="font-size:19px;color:#1f2937;"> → 실제로 써 보고 편했던 꿀팁을 하나씩 정리해 올릴게요.</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:24px;color:#e8590c;"><b>■</b></span><span style="font-size:24px;color:#14213d;"><b> 이용 전 꼭 확인해 주세요</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 초대 링크는 수량이 한정돼 있어 선착순으로 마감될 수 있습니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 결제·예약·전화는 마지막에 승인 화면이 나오니 직접 확인하고 승인해 주세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 계정 비밀번호와 인증번호는 채팅에 적지 마세요.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#dc2626;"><b>※ 무료 나눔만 진행합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.</b></span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#9ca3af;">────────────</span></p>
+<p><br></p>
+<p><span style="font-size:19px;color:#1f2937;">궁금한 점은 댓글로 편하게 물어보세요. 함께 알차게 써 봐요!</span></p>
+<p><br></p></div>
+  </section>
+<footer>
+      2026-12-26 (토) 피클 초대장 · AI 비서 나눔방(pickleinvite) 전용 2편 페이지 · <a href="../">홈</a> · <a href="../naver.html">📝 네이버 복붙함</a>
+    </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"date": "2026-12-26", "slot": "pickleinvite", "articles": [{"id": "pickleinvite-fact-1226", "n": "1", "cafe": "피클 초대장 · AI 비서 나눔방", "cafeHost": "cafe.naver.com/pickleinvite", "cafeUrl": "https://cafe.naver.com/pickleinvite", "board": "🎁 초대장 나눔", "visibility": "12/26(토) 발행용", "title": "피클(Pickle) AI 믿고 써도 될까? 박채근 대표·회사·이용자 150만 핵심 팩트 정리 (초대 링크)", "tags": "#피클AI #피클 #Pickle #박채근 #피클코리아 #피클초대장 #피클초대링크 #AI비서 #AI에이전트 #피클플러스", "img": "assets/pickleinvite/card-1.png", "imgName": "피클초대장나눔방-피클AI핵심팩트-대표-2026-12-26.png", "imgAlt": "대표 카드 이미지 — 피클(Pickle) AI, 믿고 써도 될까? 초대 전 핵심 팩트 5", "html": "<p><span style=\"font-size:19px;color:#1f2937;\">피클(Pickle) AI 초대 링크를 찾다 보면, “어디서 만든 앱이지?” “믿고 써도 되나?” 하는 질문이 가장 먼저 나옵니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">2026년 12월 16일까지 공개된 언론 보도를 기준으로, 자주 나오는 질문 6개에 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>확인된 팩트만<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 정리했습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<table style=\"border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;\"><tbody><tr><td style=\"padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;\"><p><span style=\"font-size:19px;color:#e8590c;\"><b>📌 30초 팩트 체크<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 회사: <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>Pickle, Inc.<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · 2024년 9월 실리콘밸리 창업 · 대표 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>박채근(Daniel Park)<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 규모: 12월 15일 일간 이용자 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>150만 4,543명<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> (와이즈앱·리테일 집계 인용 보도)<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 국내: 2026년 4분기 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>‘피클 코리아’ 사업자 등록<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · 전체 이용자의 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>90% 이상이 국내 이용자<\/b><\/span><\/p><\/td><\/tr><\/tbody><\/table>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q1. 어느 나라 회사이고, 누가 만들었나요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">A. 미국 캘리포니아 실리콘밸리에서 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>2024년 9월 창업한 Pickle, Inc.(피클)<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">입니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 대표: <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>박채근(Daniel Park)<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 창업팀: <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>한국인 6명<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 투자: 와이콤비네이터(YC) 등 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>시드 투자 유치<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · 2026년 12월 기준 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>시리즈A 투자 진행 중<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 팀 운영: 소수 정예로 출발해 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>한국 인재 채용 확대<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 예고<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q2. 한국에서도 제대로 된 회사인가요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">A. 피클은 2026년 4분기에 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>‘피클 코리아’ 국내 사업자 등록<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">을 마쳤습니다. (12월 15일 보도 기준)<\/span><\/p>\n<p><br><\/p>\n<blockquote style=\"border-left:4px solid #e8590c;margin:0;padding:4px 0 4px 14px;background-color:#fff7ec;\"><p><span style=\"font-size:19px;color:#1f2937;\">박채근 대표는 한국을 “피클의 메인이자 본질적으로 가장 중요한 시장”으로 꼽으며 <\/span><span style=\"font-size:19px;color:#14213d;\"><b>‘국민 AI 비서’<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">를 목표로 내세웠습니다.<\/span><\/p><\/blockquote>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">실제로 전체 이용자의 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>90% 이상이 국내 이용자<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">일 만큼, 한국 시장의 반응이 가장 빠릅니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q3. 하루 150만 명이 쓴다는 게 사실인가요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">A. 12월 15일 와이즈앱·리테일 집계를 인용한 보도 기준, 일간 활성 이용자(DAU)가 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>150만 4,543명<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">입니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 10월 14일: <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>국내 시범 서비스가 문을 열었습니다<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 12월 10일: 월간 활성 이용자(MAU)가 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>100만 명을 넘었습니다<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">. 서비스 오픈 57일 만입니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 같은 날 비교: 메타 “뮤즈” DAU <\/span><span style=\"font-size:19px;color:#14213d;\"><b>57만 6,829명<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> · 앤트로픽 “클로드 듀엣” <\/span><span style=\"font-size:19px;color:#14213d;\"><b>13만 5,024명<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">11월 초 6만 명대였던 DAU가 약 6주 만에 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>25배 가까이<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 커졌습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q4. 12월에 새로 생긴 기능은 뭔가요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· PC 버전 (12월 10일): <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>윈도우·맥 설치형 앱 지원<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 12월 10일: <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>영상·음악 생성 기능<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">이 더해지고, 대리 통화 반응도 함께 좋아졌습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 미니앱 (12월 2일 공개): 말로 만드는 미니앱, 공개 약 24시간 만에 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>10만 개 이상<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 제작 보도<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q5. 요금은 언제부터 유료인가요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">A. 유료 구독 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>‘피클 플러스(Pickle Plus)’<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">가 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>2027년 상반기<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> 출시 목표로 예고됐습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#dc2626;\"><b>기존 무료 서비스는 그대로 유지<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">된다고 안내됐습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 최신 요금과 정책은 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>피클 앱 내 공지<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">를 확인해 주세요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> Q6. 지금 가입하면 바로 쓸 수 있나요?<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">A. 현재는 기존 이용자의 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>초대 링크<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">로 가입하는 방식입니다. 아래 남아 있는 링크로 바로 시작하실 수 있어요.<\/span><\/p>\n<p><br><\/p>\n<table style=\"border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;\"><tbody><tr><td style=\"padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;\"><p><span style=\"font-size:19px;color:#e8590c;\"><b>🎁 피클(Pickle) 최신 초대 링크<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>[여기에 최신 초대 링크 붙여넣기]<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 이 초대 링크로 가입하면 초대한 분·가입한 분 모두 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>‘전체 초기화 티켓’<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">을 받아요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 링크가 마감됐다면 댓글로 알려 주세요. 새 링크가 열리는 대로 바로 교체해 둘게요.<\/span><\/p><\/td><\/tr><\/tbody><\/table>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 꼭 확인해 주세요<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 참고: 이 글의 회사 정보·이용자 수·투자 내용은 2026년 12월 16일까지 공개된 보도를 바탕으로 정리했으며, 집계 기관과 시점에 따라 숫자가 달라질 수 있습니다. 최신 요금·정책은 피클 앱 안내를 확인해 주세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 마지막 한 줄<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">처음 시작하시는 분도 막히는 부분이 있으면 댓글로 편하게 물어보세요. 함께 정리해 나가요!<\/span><\/p>\n<p><br><\/p>", "plain": "피클(Pickle) AI 초대 링크를 찾다 보면, “어디서 만든 앱이지?” “믿고 써도 되나?” 하는 질문이 가장 먼저 나옵니다.\n\n2026년 12월 16일까지 공개된 언론 보도를 기준으로, 자주 나오는 질문 6개에 확인된 팩트만 정리했습니다.\n\n────────────\n\n📌 30초 팩트 체크\n\n· 회사: Pickle, Inc. · 2024년 9월 실리콘밸리 창업 · 대표 박채근(Daniel Park)\n\n· 규모: 12월 15일 일간 이용자 150만 4,543명 (와이즈앱·리테일 집계 인용 보도)\n\n· 국내: 2026년 4분기 ‘피클 코리아’ 사업자 등록 · 전체 이용자의 90% 이상이 국내 이용자\n\n────────────\n\n■ Q1. 어느 나라 회사이고, 누가 만들었나요?\n\nA. 미국 캘리포니아 실리콘밸리에서 2024년 9월 창업한 Pickle, Inc.(피클)입니다.\n\n· 대표: 박채근(Daniel Park)\n\n· 창업팀: 한국인 6명\n\n· 투자: 와이콤비네이터(YC) 등 시드 투자 유치 · 2026년 12월 기준 시리즈A 투자 진행 중\n\n· 팀 운영: 소수 정예로 출발해 한국 인재 채용 확대 예고\n\n────────────\n\n■ Q2. 한국에서도 제대로 된 회사인가요?\n\nA. 피클은 2026년 4분기에 ‘피클 코리아’ 국내 사업자 등록을 마쳤습니다. (12월 15일 보도 기준)\n\n박채근 대표는 한국을 “피클의 메인이자 본질적으로 가장 중요한 시장”으로 꼽으며 ‘국민 AI 비서’를 목표로 내세웠습니다.\n\n실제로 전체 이용자의 90% 이상이 국내 이용자일 만큼, 한국 시장의 반응이 가장 빠릅니다.\n\n────────────\n\n■ Q3. 하루 150만 명이 쓴다는 게 사실인가요?\n\nA. 12월 15일 와이즈앱·리테일 집계를 인용한 보도 기준, 일간 활성 이용자(DAU)가 150만 4,543명입니다.\n\n· 10월 14일: 국내 시범 서비스가 문을 열었습니다.\n\n· 12월 10일: 월간 활성 이용자(MAU)가 100만 명을 넘었습니다. 서비스 오픈 57일 만입니다.\n\n· 같은 날 비교: 메타 “뮤즈” DAU 57만 6,829명 · 앤트로픽 “클로드 듀엣” 13만 5,024명\n\n11월 초 6만 명대였던 DAU가 약 6주 만에 25배 가까이 커졌습니다.\n\n────────────\n\n■ Q4. 12월에 새로 생긴 기능은 뭔가요?\n\n· PC 버전 (12월 10일): 윈도우·맥 설치형 앱 지원\n\n· 12월 10일: 영상·음악 생성 기능이 더해지고, 대리 통화 반응도 함께 좋아졌습니다.\n\n· 미니앱 (12월 2일 공개): 말로 만드는 미니앱, 공개 약 24시간 만에 10만 개 이상 제작 보도\n\n────────────\n\n■ Q5. 요금은 언제부터 유료인가요?\n\nA. 유료 구독 ‘피클 플러스(Pickle Plus)’가 2027년 상반기 출시 목표로 예고됐습니다.\n\n· 기존 무료 서비스는 그대로 유지된다고 안내됐습니다.\n\n· 최신 요금과 정책은 피클 앱 내 공지를 확인해 주세요.\n\n────────────\n\n■ Q6. 지금 가입하면 바로 쓸 수 있나요?\n\nA. 현재는 기존 이용자의 초대 링크로 가입하는 방식입니다. 아래 남아 있는 링크로 바로 시작하실 수 있어요.\n\n🎁 피클(Pickle) 최신 초대 링크\n\n[여기에 최신 초대 링크 붙여넣기]\n\n· 이 초대 링크로 가입하면 초대한 분·가입한 분 모두 ‘전체 초기화 티켓’을 받아요.\n\n· 링크가 마감됐다면 댓글로 알려 주세요. 새 링크가 열리는 대로 바로 교체해 둘게요.\n\n────────────\n\n■ 꼭 확인해 주세요\n\n※ 참고: 이 글의 회사 정보·이용자 수·투자 내용은 2026년 12월 16일까지 공개된 보도를 바탕으로 정리했으며, 집계 기관과 시점에 따라 숫자가 달라질 수 있습니다. 최신 요금·정책은 피클 앱 안내를 확인해 주세요.\n\n────────────\n\n■ 마지막 한 줄\n\n처음 시작하시는 분도 막히는 부분이 있으면 댓글로 편하게 물어보세요. 함께 정리해 나가요!"}, {"id": "pickleinvite-hub-1226", "n": "2", "cafe": "피클 초대장 · AI 비서 나눔방", "cafeHost": "cafe.naver.com/pickleinvite", "cafeUrl": "https://cafe.naver.com/pickleinvite", "board": "📢 공지사항", "visibility": "12/26(토) 발행용", "title": "[나눔] 피클(Pickle) AI 비서 초대장·초대 링크 공유방 (가입 방법·사용법)", "tags": "#피클초대장 #피클초대링크 #피클AI비서 #초대장나눔 #피클가입방법 #AI비서사용법 #무료나눔 #피클 #Pickle #AI에이전트", "img": "assets/pickleinvite/card-2.png", "imgName": "피클초대장나눔방-초대장공유방공지-대표-2026-12-26.png", "imgAlt": "대표 카드 이미지 — 피클 초대장 · AI 비서 나눔방 (초대 링크 나눔 · 가입 3단계 · 사용법·꿀팁)", "html": "<p><span style=\"font-size:19px;color:#1f2937;\">안녕하세요, 피클 초대장 · AI 비서 나눔방 지기입니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">피클(Pickle) AI 비서 초대장과 가입 방법·사용법을 함께 나누는 공간입니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">예약·전화·자료 정리까지 대신해 주는 AI 비서 ‘피클’을 써 보고 싶어 초대 링크를 찾는 분들이 정말 많습니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">피클은 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>초대 링크로 가입하는 방식<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">이라, 남아 있는 초대 링크를 이 글에서 계속 바꿔 안내해 드립니다.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<table style=\"border-collapse:collapse;width:100%;background-color:#fff4e6;border:1px dashed #e8590c;\"><tbody><tr><td style=\"padding:12px 15px;background-color:#fff4e6;border:1px dashed #e8590c;\"><p><span style=\"font-size:19px;color:#e8590c;\"><b>🎁 현재 나눔 중인 피클 초대 링크<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>[여기에 최신 초대 링크 붙여넣기]<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 초대 링크로 가입하면 초대한 분·가입한 분 모두 <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>‘전체 초기화 티켓’<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\">을 받아요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· 링크가 마감되면 댓글로 ‘마감’ 한 줄만 남겨 주세요. 새 링크가 열리는 대로 이 글을 바로 교체할게요.<\/span><\/p><\/td><\/tr><\/tbody><\/table>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 이 카페에서 나누는 것<\/b><\/span><\/p>\n<p><br><\/p>\n<table style=\"border-collapse:collapse;width:100%;background-color:#fff7ec;border:1px solid #f0b26b;\"><tbody><tr><td style=\"padding:12px 15px;background-color:#fff7ec;border:1px solid #f0b26b;\"><p><span style=\"font-size:19px;color:#e8590c;\"><b>🎟️ 초대 링크 나눔<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — 새 링크가 풀리면 공지 글부터 바로 업데이트<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#e8590c;\"><b>📱 가입 방법<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — 링크 누르기 → 앱 설치 → 휴대폰 인증, 3단계 정리<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#e8590c;\"><b>💡 사용법·꿀팁<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> — 실제로 써 보고 편했던 부탁 문장과 활용법<\/span><\/p><\/td><\/tr><\/tbody><\/table>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 처음 오신 분, 가입은 이렇게<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#14213d;\"><b>1. 위 초대 링크를 눌러 피클 앱 안내로 이동합니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#14213d;\"><b>2. 앱을 설치하고 휴대폰 인증을 마치면 내 AI 비서가 만들어집니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#14213d;\"><b>3. “오늘 일정 정리해 줘”처럼 말이나 채팅으로 가볍게 시작해 보세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 이런 댓글도 환영합니다<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>“링크가 마감됐어요”<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> → 알려 주시면 새 링크가 열릴 때 답글로 챙겨 드려요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>“이건 어떻게 시키나요?”<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> → 막히는 부분이나 궁금한 점은 댓글로 편하게 물어보세요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">· <\/span><span style=\"font-size:19px;color:#e8590c;\"><b>“뭐부터 시켜야 할지 모르겠어요”<\/b><\/span><span style=\"font-size:19px;color:#1f2937;\"> → 실제로 써 보고 편했던 꿀팁을 하나씩 정리해 올릴게요.<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:24px;color:#e8590c;\"><b>■<\/b><\/span><span style=\"font-size:24px;color:#14213d;\"><b> 이용 전 꼭 확인해 주세요<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 초대 링크는 수량이 한정돼 있어 선착순으로 마감될 수 있습니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 결제·예약·전화는 마지막에 승인 화면이 나오니 직접 확인하고 승인해 주세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 계정 비밀번호와 인증번호는 채팅에 적지 마세요.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#dc2626;\"><b>※ 무료 나눔만 진행합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.<\/b><\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#9ca3af;\">────────────<\/span><\/p>\n<p><br><\/p>\n<p><span style=\"font-size:19px;color:#1f2937;\">궁금한 점은 댓글로 편하게 물어보세요. 함께 알차게 써 봐요!<\/span><\/p>\n<p><br><\/p>", "plain": "안녕하세요, 피클 초대장 · AI 비서 나눔방 지기입니다.\n\n피클(Pickle) AI 비서 초대장과 가입 방법·사용법을 함께 나누는 공간입니다.\n\n예약·전화·자료 정리까지 대신해 주는 AI 비서 ‘피클’을 써 보고 싶어 초대 링크를 찾는 분들이 정말 많습니다.\n\n피클은 초대 링크로 가입하는 방식이라, 남아 있는 초대 링크를 이 글에서 계속 바꿔 안내해 드립니다.\n\n────────────\n\n🎁 현재 나눔 중인 피클 초대 링크\n\n[여기에 최신 초대 링크 붙여넣기]\n\n· 초대 링크로 가입하면 초대한 분·가입한 분 모두 ‘전체 초기화 티켓’을 받아요.\n\n· 링크가 마감되면 댓글로 ‘마감’ 한 줄만 남겨 주세요. 새 링크가 열리는 대로 이 글을 바로 교체할게요.\n\n────────────\n\n■ 이 카페에서 나누는 것\n\n🎟️ 초대 링크 나눔 — 새 링크가 풀리면 공지 글부터 바로 업데이트\n\n📱 가입 방법 — 링크 누르기 → 앱 설치 → 휴대폰 인증, 3단계 정리\n\n💡 사용법·꿀팁 — 실제로 써 보고 편했던 부탁 문장과 활용법\n\n────────────\n\n■ 처음 오신 분, 가입은 이렇게\n\n1. 위 초대 링크를 눌러 피클 앱 안내로 이동합니다.\n\n2. 앱을 설치하고 휴대폰 인증을 마치면 내 AI 비서가 만들어집니다.\n\n3. “오늘 일정 정리해 줘”처럼 말이나 채팅으로 가볍게 시작해 보세요.\n\n────────────\n\n■ 이런 댓글도 환영합니다\n\n· “링크가 마감됐어요” → 알려 주시면 새 링크가 열릴 때 답글로 챙겨 드려요.\n\n· “이건 어떻게 시키나요?” → 막히는 부분이나 궁금한 점은 댓글로 편하게 물어보세요.\n\n· “뭐부터 시켜야 할지 모르겠어요” → 실제로 써 보고 편했던 꿀팁을 하나씩 정리해 올릴게요.\n\n────────────\n\n■ 이용 전 꼭 확인해 주세요\n\n※ 초대 링크는 수량이 한정돼 있어 선착순으로 마감될 수 있습니다.\n\n※ 결제·예약·전화는 마지막에 승인 화면이 나오니 직접 확인하고 승인해 주세요.\n\n※ 계정 비밀번호와 인증번호는 채팅에 적지 마세요.\n\n※ 무료 나눔만 진행합니다. 금전 거래·판매·재판매는 받지 않으며 확인 시 삭제됩니다.\n\n────────────\n\n궁금한 점은 댓글로 편하게 물어보세요. 함께 알차게 써 봐요!"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ART = {};
+    DATA.articles.forEach(function (a) { ART[a.id] = a; });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
+    function copyRich(a, btn) {
+      var html = a.html, plain = a.plain;
+      function ok() {
+        flash(btn);
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var src = document.getElementById('richsrc-' + a.id);
+        var done = false;
+        if (src) {
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(src);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            done = document.execCommand('copy');
+            sel.removeAllRanges();
+          } catch (e) { done = false; }
+        }
+        if (done) ok();
+        else toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 아래 폴백으로 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = ART[btn.getAttribute('data-art')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      if (kind === 'body') { copyRich(a, btn); return; }
+      var text = kind === 'title' ? a.title : a.tags;
+      copyText(text).then(function () {
+        flash(btn);
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 Ctrl+V 하세요' : '🏷️ 태그 복사 완료');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
