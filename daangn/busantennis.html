@@ -1,0 +1,1266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="부산 테니스 코트예약·레슨·조인 정보통 리뉴얼 초기 글 11편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 부산 테니스 코트예약·레슨·조인 정보통 원클릭 복붙함 · 2026-12-26</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #0284c7;
+    --accent-dark: #075985;
+    --accent-soft: #f0f9ff;
+    --accent-line: #bae6fd;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+  details.setup { margin-top: 12px; background: var(--card); border: 1px solid var(--accent-line); border-radius: 16px; box-shadow: var(--shadow); }
+  details.setup > summary { cursor: pointer; padding: 14px 14px; font-size: 14px; font-weight: 800; color: var(--accent-dark); list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.setup > summary::-webkit-details-marker { display: none; }
+  details.setup > summary::before { content: "▸"; color: var(--sub); }
+  details.setup[open] > summary::before { content: "▾"; }
+  .setup-body { padding: 0 14px 14px; }
+  .setup-body h3 { margin: 14px 0 0; font-size: 13.5px; font-weight: 800; color: #374151; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .setup-body h3 span { font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .setup-body .actions { margin-top: 8px; }
+  .setup-body pre.bodytext { max-height: 42vh; }
+  .profile-box { margin-top: 12px; padding: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .profile-box .imgrow { margin-top: 0; }
+  .profile-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 800; color: var(--accent-dark); }
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 부산 테니스 코트예약·레슨·조인 정보통 복붙함</span>
+      <span class="topcount" id="topcount">0 / 11</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 리뉴얼 첫 글 · 원클릭 복붙함</p>
+      <h1>부산 테니스 코트예약·레슨·조인 정보통</h1>
+      <p class="meta">2026-12-26(토) 리뉴얼 · 2번 계정(부산·스포츠) · 부산광역시 · 공지 1편 + 글 10편 = 11편 · 카드 10장 + 프로필 1장 · 게시판 9개 기준</p>
+      <ol class="howto">
+        <li><b>카페 세팅</b>은 맨 위 <b>🏗️ 카페 세팅</b> 블록을 펼쳐 카페명·운영자 닉네임·소개글·가입인사 질문·게시판 순서를 복사해 넣어요.</li>
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>) · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <details class="setup" id="cafe-setup">
+      <summary>🏗️ 카페 세팅 — 카페명·운영자 닉네임·소개글·게시판 순서<span class="pv-meta">눌러서 펼치기</span></summary>
+      <div class="setup-body">
+        <h3>① 카페명<span>공백 포함 21자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="name">📋 카페명 복사</button></div>
+        <pre class="bodytext">부산 테니스 코트예약·레슨·조인 정보통</pre>
+        <h3>② 카페 소개글<span>500자 이내 · 486자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="intro">📋 소개글 복사</button></div>
+        <pre class="bodytext">부산 테니스 코트예약·레슨·조인 정보통이에요.
+
+사직·스포원·을숙도 실내 코트부터
+해운대수목원·삼락·화명 야외 코트까지,
+부산 공공 테니스장 예약 오픈 시각과 요금을 숫자로 정리해 드려요.
+
+────────────
+
+■ 이런 이야기를 나눠요
+
+· 코트 예약·요금 : 오픈 시각, 취소표 루틴, 시설별 요금
+
+· 레슨·아카데미 : 그룹·개인 비용 구조와 후기
+
+· 동호회·조인·게스트 : NTRP·구력 매칭, 매너
+
+· 라켓·스트링·장비 : 교체 주기, 공임비, 입문 장비
+
+· 실내·스크린 테니스 : 층고·주차·볼머신 비교
+
+────────────
+
+주말 인기 시간대는 오픈 직후 빠르게 마감돼요.
+먼저 오신 분들이 남긴 오픈 시각과 후기가 이곳에 쌓여 있어요.
+사는 구와 원하는 요일을 남겨 주시면
+다음 예약 일정에 맞춰 함께 챙겨 드려요.
+
+────────────
+
+요즘 가장 가보고 싶은 부산 테니스 코트는 어디인가요?
+댓글로 사는 구와 코트 이름을 남겨 주세요!</pre>
+        <h3>③ 가입인사 질문<span>1줄 · 22자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="greeting">📋 가입인사 질문 복사</button></div>
+        <pre class="bodytext">사는 구와 주로 치는 코트는 어디인가요?</pre>
+        <h3>④ 게시판 순서<span>4단계 고정 · 9개 게시판</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="boards">📋 게시판 순서 복사</button></div>
+        <pre class="bodytext">📋 게시판 구성 (4단계 순서 고정 · 9개)
+
+1. 📢 공지사항 — 카페 안내·이용 규칙·고정 공지
+
+2. 👋 가입인사 — 첫 인사, 가입인사 질문(&quot;사는 구와 주로 치는 코트는 어디인가요?&quot;)에 답글
+
+3. 핵심 주제 게시판
+   · 🎾 코트 예약·요금 — 부산 공공·민간 코트 예약 오픈 시각·요금 비교·취소표 루틴·우천 대안
+   · 🎓 레슨·아카데미 — 그룹·개인 레슨 비용 구조, 아카데미 후기와 비용 정보
+   · 🤝 동호회·조인·게스트 — NTRP·구력 매칭, 조인·게스트 모집, 매너, 참여형 투표
+   · 🏷️ 라켓·스트링·장비 — 스트링 교체 주기·공임비, 테니스볼 가성비, 입문 라켓·테니스화
+
+4. 보조·교차·보관 게시판
+   · 🏟️ 실내·스크린 테니스 — 실내·스크린 테니스장, 층고·주차·볼머신 비교
+   · 💬 자유수다·질문 — 코트 후기, 질문과 답변, 사는 이야기
+   · 📦 예전 글 보관 — 리뉴얼 전 기존 글·댓글 삭제 0건 보관용
+
+※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요.
+※ 리뉴얼 카페의 기존 글과 댓글은 삭제하지 않고 맨 아래 📦 예전 글 보관 게시판으로 옮겨 보관합니다(삭제 0건).
+※ 🎾 코트 예약·요금 게시판에서는 예약 코트 양도·양수·교환 글은 받지 않고, 취소표·예약 팁·후기 중심으로 안내합니다.</pre>
+        <h3>⑤ 운영자 닉네임<span>스포츠 카페 표준 · 8자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="nickname">📋 운영자 닉네임 복사</button></div>
+        <pre class="bodytext">부산테니스메이트</pre>
+      </div>
+    </details>
+
+    <section class="profile-box" aria-label="카페 프로필 이미지">
+      <p class="profile-title">👤 카페 프로필 이미지 — 카페 개설 화면에서 올려요</p>
+      <div class="imgrow">
+        <a class="thumb" href="assets/busantennis/profile.png" target="_blank" rel="noopener" title="프로필 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/profile.png" width="1080" height="1080" loading="lazy" decoding="async" alt="부산 테니스 코트예약·레슨·조인 정보통 카페 프로필 이미지"></a>
+        <div class="imginfo">
+          <p class="imglabel">🖼️ 카페 프로필 · 1080×1080 PNG</p>
+          <a class="btn btn-img" href="assets/busantennis/profile.png" download="부산테니스-프로필.png" data-save-img="1">⬇️ 프로필 저장</a>
+          <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+        </div>
+      </div>
+    </section>
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 11편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 부산 테니스 코트예약·레슨·조인 정보통에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">44줄 · 694자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 카페 안내 (시설 일정은 각 시설 공지 확인)
+
+부산 테니스 코트예약·레슨·조인 정보통이에요.
+부산에서 테니스를 처음 시작하거나 주말마다 코트를 찾는 분들을 위한 공간이에요.
+
+부산은 사직·스포원 같은 실내 코트부터 해운대수목원·삼락·화명 같은 야외 코트까지,
+예약 창구와 오픈 시각이 시설마다 달라 처음 시작할 때 가장 헷갈리죠.
+그 빈칸을 정리해 드려요.
+
+────────────
+
+■ 이런 글을 환영해요
+
+· 부산 코트 예약 성공 팁과 다녀온 후기
+
+· 레슨·아카데미 비용과 강사 후기
+
+· 동호회·조인·게스트 모집과 매너 이야기
+
+· 라켓·스트링·테니스화 장비 질문
+
+────────────
+
+■ 꼭 지켜 주세요
+
+· 특정 시설·아카데미 관계자의 홍보 글과 상업적 판매 글은 받지 않아요.
+
+· 서로의 실력과 장비를 비방하지 말고 입문자의 질문을 반겨 주세요.
+
+· 외부 주소와 외부 대화방 유도 글은 올리지 않아요.
+
+· 예약 코트 양도·양수 글은 받지 않아요. 취소표·예약 팁으로 나눠 주세요.
+
+────────────
+
+■ 이렇게 운영해요
+
+· 요금·오픈 시각은 부산시 통합예약, 구청·시설 공식 안내를 기준으로 정리해요.
+
+· 요금과 일정은 바뀔 수 있으니 방문 전 시설 공지를 꼭 확인해 주세요.
+
+· 첫 인사로 사는 구와 주로 치는 코트 하나만 남겨 주세요.
+
+이번 주말에 어느 코트에서 치실 계획인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🎾 코트 예약·요금</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 공공 테니스장 예약 캘린더 — 오픈 시각 총정리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 공공 테니스장 예약 캘린더 — 오픈 시각 총정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_01.png" download="부산테니스-01-예약오픈캘린더.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">50줄 · 1084자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 예약 캘린더 (오픈 시각은 시설 공지 확인)
+
+부산 공공 테니스장은 예약 창구가 세 갈래예요.
+부산시 통합예약, 구청·구 시설관리공단 예약, 부산환경공단·스포원파크 같은 운영처 예약이에요.
+
+────────────
+
+■ 1. 부산시 통합예약 — 대관·대여에서 찾기
+
+· 통합회원으로 로그인해야 신청·확인·취소가 모두 되고, 소셜 로그인으로는 신청이 안 돼요.
+
+· 유료 시설은 결제까지 마쳐야 예약이 확정돼요.
+
+· 해운대수목원 테니스장 : 이용일 14일 전 오전 9시부터 하루 전까지, 실외 인조잔디 8면.
+
+· 구덕운동장 테니스장 : 사용일 14일 전 0시부터 하루 전 24시까지, 온라인만 받고 1인 2시간 이하.
+
+· 삼락·화명생태공원 : 쓰려는 달의 전달 1일부터 전날까지 선착순, 결제해야 확정.
+
+· 화명 9~12번 코트는 조명 공사 뒤 12월 30일부터 다시 열고, 1월 31일까지 이용분은 12월 28일 10시에 열려요.
+
+· 화명 2월 이용분은 1월 1일 0시부터예요.
+
+■ 2. 운영처·구청 예약 — 시설마다 시각이 달라요
+
+· 부산종합실내테니스장(사직) : 매일 00:05 예약 개시, 아이디당 하루 2시간까지.
+
+· 스포원파크 테니스장 : 운영처 온라인예약, 이용 전날 24시까지 취소하면 환불돼요.
+
+· 을숙도 테니스장 : 매월 1일 10시~15일 18시에 다음 달 추첨, 남은 코트는 22일 10시부터 선착순.
+
+· 을숙도 5·6번 코트는 추첨 때 사하구민만 신청할 수 있어요.
+
+· 백운포체육공원 테니스장 : 매월 1일 다음 달 접수, 남구민 클럽 추첨 뒤 개인 추첨과 선착순.
+
+· 해운대구 테니스장(좌동·송정·센텀·반송)은 해운대구 자체 예약에서 받아요.
+
+────────────
+
+■ 3. 예약 전에 꼭 확인할 3가지
+
+· 그 시간대가 실제 운영 시간인지 (동절기에는 오전 8시부터 여는 야외 코트가 많아요)
+
+· 조명 사용료가 붙는 시간대인지 (1시간 10,000원인 곳이 많아요)
+
+· 취소·환불 기한이 며칠 전까지인지
+
+요금과 일정은 2026년 12월 26일 확인한 내용이라 바뀔 수 있으니 방문 전 시설 공지를 한 번 더 확인해 주세요.
+
+이번 달에 노려 볼 코트는 어디인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🎾 코트 예약·요금</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 테니스 코트 5곳 비교 — 사직·스포원·을숙도·수목원·삼락</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 테니스 코트 5곳 비교 — 사직·스포원·을숙도·수목원·삼락"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_02.png" download="부산테니스-02-코트5곳비교.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">60줄 · 1366자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 코트 비교 (요금·운영시간은 시설 공지 확인)
+
+부산에서 테니스 코트를 고를 때는 실내인지 야외인지, 예약이 어떤 방식인지부터 보면 빨라요.
+2026년 12월 26일 확인한 공식 안내 기준으로 대표 다섯 곳을 정리했어요.
+
+────────────
+
+■ 1. 부산종합실내테니스장 — 사직, 실내 10면
+
+· 동래구 종합운동장로 35-6, 인조잔디 10면에 개폐형 지붕이 있어 비가 와도 이용할 수 있어요.
+
+· 1코트 2시간 기준 주중 조조 20,000원, 주중 주간 40,000원, 주중 야간 50,000원이에요.
+
+· 주말·공휴일 주간은 50,000원, 야간은 60,000원이고 아침 시간대(06~09시)는 50% 할인이에요.
+
+· 탈의실·샤워실·휴게실이 있고, 회원은 3시간 무료 주차예요.
+
+■ 2. 스포원파크 테니스장 — 금정, 실내 6면·실외 11면
+
+· 금정구 체육공원로399번길 324, 실내는 하드코트 6면, 실외는 11면과 센터코트 1면이에요.
+
+· 실외 1면 2시간 8,000원, 실내는 평일 주간 40,000원·야간 50,000원, 주말 주간 50,000원이에요.
+
+· 주차 무료, 06시~22시 운영, 신정 휴장이에요.
+
+■ 3. 을숙도 테니스장 — 사하, 실내 인조잔디
+
+· 사하구 하단동 을숙도 안 실내 인조잔디 코트로, 비와 관계없이 이용해요.
+
+· 2시간 기준 평일 일반 24,000원·사하구민 22,000원, 주말·공휴일 일반 29,000원·구민 26,000원이에요.
+
+· 06시~22시, 1인 1일 2시간까지, 매주 월요일과 명절 연휴에는 쉬어요.
+
+■ 4. 해운대수목원 테니스장 — 해운대, 실외 8면
+
+· 해운대구 석대동, 실외 인조잔디 8면으로 1면 2시간 평일 8,000원, 주말·공휴일 12,000원이에요.
+
+· 동절기(11월~2월)는 08시~22시 운영하고, 1월 1일과 설·추석 당일은 쉬어요.
+
+· 주차장 655면이 무료라 차로 가기 편해요.
+
+■ 5. 삼락생태공원 테니스장 — 사상, 실외 15면
+
+· 사상구 삼락동 낙동강변, 클레이 12면과 하드 3면으로 부산에서 손꼽히게 면수가 많아요.
+
+· 1면 2시간 평일 6,000원, 주말·공휴일 9,000원, 조명은 1시간 10,000원이에요.
+
+· 동절기(10월~3월)는 08시~22시, 주차는 공원 주차장이 무료예요.
+
+────────────
+
+■ 고를 때 이렇게 보세요
+
+· 비 오는 날·한겨울에도 치려면 사직·스포원·을숙도, 가성비와 면수는 삼락이에요.
+
+· 바다 바람을 맞으며 치고 싶으면 해운대수목원, 주차 편한 곳을 찾으면 수목원·스포원이에요.
+
+요금과 운영시간은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 예약 전 시설 공지를 확인해 주세요.
+
+다섯 곳 중 가장 먼저 가 보고 싶은 코트는 어디인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">🎾 코트 예약·요금</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 부산 테니스 취소표 잡는 루틴 &amp; 비 오는 날 실내 대안</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부산 테니스 취소표 잡는 루틴 &amp; 비 오는 날 실내 대안"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_03.png" download="부산테니스-03-취소표루틴우천대안.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">50줄 · 1035자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 취소표·우천 대안 (취소 규정은 시설 공지 확인)
+
+부산 인기 코트는 주말 오전이 제일 빨리 차요.
+예약에 실패했을 때 다시 노려 볼 시간과, 비 오는 날 갈 실내 코트를 정리했어요.
+
+────────────
+
+■ 1. 취소·환불 기한부터 외워 두기
+
+· 해운대수목원 : 3일 전까지 전액, 2일 전 90%, 하루 전 80% 환불, 당일은 환불이 안 돼요.
+
+· 삼락·화명생태공원 : 3일 전까지 전액, 2일 전 90%, 하루 전 80% 환불이에요.
+
+· 을숙도 : 사용 하루 전까지 취소하면 10%를 빼고 돌려받고, 당일부터는 환불이 안 돼요.
+
+· 스포원파크 : 이용 전날 24시 전까지 취소할 수 있고, 비·천재지변으로 못 쓰면 전액 환불이에요.
+
+· 구덕운동장 : 사용일 하루 전까지는 온라인에서 취소하고, 우천 당일은 관제실로 알려요.
+
+■ 2. 취소표가 풀리는 타이밍 노리기
+
+· 환불 비율이 떨어지는 전날과 당일 오전에 빈자리가 가장 많이 풀려요.
+
+· 인기 시간대는 전날 저녁과 당일 아침에 한 번씩 예약 화면을 다시 확인해 보세요.
+
+· 주말 오전이 꽉 찼다면 평일 아침 시간대를 노려 보세요. 사직은 조조 요금이 50% 할인이에요.
+
+· 을숙도는 매월 22일 10시부터 남은 코트를 선착순으로 풀어요.
+
+■ 3. 비 오는 날 실내 대안
+
+· 사직 부산종합실내테니스장 : 개폐형 지붕 10면, 주중 주간 2시간 40,000원.
+
+· 스포원파크 실내 : 하드코트 6면, 평일 주간 2시간 40,000원.
+
+· 을숙도 테니스장 : 실내 인조잔디, 2시간 평일 24,000원.
+
+· 우천 취소는 시설마다 방식이 달라요. 예약 화면의 안내를 먼저 읽고 움직여 주세요.
+
+────────────
+
+■ 비 오는 날 예약 전 체크
+
+· 야외 코트가 비로 쉬는 날은 실내 코트 취소표도 함께 풀려요.
+
+· 서리나 결빙이 있으면 안전을 위해 야외 이용을 미루는 편이 좋아요.
+
+요금과 규정은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 시설 공지를 꼭 확인해 주세요.
+
+비 오는 날 주로 이용하는 실내 코트가 있으신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">🎓 레슨·아카데미</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 테니스 레슨·아카데미 비용 구조 — 그룹 vs 개인</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 테니스 레슨·아카데미 비용 구조 — 그룹 vs 개인"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_04.png" download="부산테니스-04-레슨아카데미비용구조.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 1090자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 레슨 비용 정리 (요금은 시설 공지 확인)
+
+부산 테니스 레슨은 보통 20~30분 레슨에 볼머신 연습을 붙인 월 단위 회원제로 운영돼요.
+2026년 12월 공개된 가격표 기준으로 형태별 비용을 정리했어요.
+
+────────────
+
+■ 1. 실내 아카데미 월 회원제
+
+· 인더마스터 스포원 : 평일 개인 주1회 150,000원, 주2회 290,000원 (레슨 20분+볼머신 20분).
+
+· 인더마스터 3인 그룹은 1인 주1회 80,000원, 주2회 150,000원이에요. 부가세는 별도예요.
+
+· JP테니스 남포동·사상 : 평일 개인 주1회 165,000원, 주2회 253,000원, 2인 1인당 132,000원이에요.
+
+· JP테니스 주말 개인은 주1회 198,000원, 주2회 308,000원이에요.
+
+· 테니스핏 해운대 좌동 : 1:1 주1회 60분 220,000원, 주2회 30분 220,000원, 1:2는 1인 150,000원이에요.
+
+· 빅투아테니스 전포 : 개인 월수금 30분 200,000원, 화목 40분 300,000원, 2인 1인 150,000원이에요.
+
+· 테니스탑 기장 정관 : 평일 개인 주1회 154,000원, 주2회 253,000원, 2:1 듀엣 주1회 132,000원이에요.
+
+· 테니스탑은 쿠폰 1:1 4회 176,000원, 8회 286,000원이고 첫 체험 수업 안내도 해요.
+
+■ 2. 그룹·듀엣으로 비용 낮추기
+
+· 2인·3인 그룹은 1인당 80,000~150,000원대로 개인 레슨보다 30~50% 저렴해요.
+
+· 어린이·청소년 그룹은 테니스탑 최대 8명 주1회 110,000원이에요.
+
+· 취미로 배우면 1회 4만~7만원, 2~4인 그룹은 1회 2만 5천~4만원대 시세도 있어요.
+
+■ 3. 등록 전 챙길 것
+
+· 레슨 20~30분 뒤 볼머신 연습이 포함인지, 코트 대관이 따로인지 확인해요.
+
+· 주말·공휴일은 레슨이 빠지고 횟수가 이월되는지 미리 물어 봐요.
+
+· 쿠폰 레슨은 사용 기한이 정해져 있는 곳이 많아요.
+
+────────────
+
+요금은 2026년 12월 공개 가격표 기준이라 바뀔 수 있으니 등록 전 시설 공지를 확인해 주세요.
+
+레슨은 개인이 좋으세요, 그룹이 좋으세요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">🏷️ 라켓·스트링·장비</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 부산 테니스 스트링 교체 주기·공임비·공 가성비</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부산 테니스 스트링 교체 주기·공임비·공 가성비"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_05.png" download="부산테니스-05-스트링교체공임비공가성비.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">40줄 · 824자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 장비 가이드 (가격은 판매처별 상이)
+
+겨울에도 야외 코트를 찾는 분이 많아 스트링과 공 관리가 중요해요.
+교체 시기와 공임비, 공 가격을 숫자로 정리했어요.
+
+────────────
+
+■ 1. 스트링 교체 주기
+
+· 주1회 치면 6~12개월, 주2~3회면 3~5개월, 주4회 이상이면 1~2개월이에요.
+
+· 장력이 평소보다 15%가량 빠졌다고 느껴지면 교체 시기예요.
+
+· 겨울에는 장력을 평소보다 2~3파운드 낮게 매면 덜 뻣뻣해요.
+
+■ 2. 공임비와 스트링 값
+
+· 동네 스포츠용품점 공임은 8,000~15,000원대, 전문샵은 10,000~15,000원대가 보통이에요.
+
+· 피팅이 들어간 프리미엄 작업은 25,000~40,000원대이고, 직접 사 간 줄의 장착비는 12,000원 안팎이에요.
+
+· 스트링 값은 윌슨 센세이션 11,500원, 요넥스 폴리투어 프로 13,560원, 바볼랏 RPM 블라스트 14,000원대예요.
+
+· 부산에서는 강서 스매시365에 스트링머신 2대와 용품샵이 있어 교체까지 한자리에서 돼요.
+
+■ 3. 테니스볼 가성비
+
+· 요넥스 챔피언십 3볼 6,500원, 윌슨 챔피언십 엑스트라 듀티 7,560~7,860원대예요.
+
+· 12캔 36구짜리 묶음을 사면 73,550원으로 개당 2,043원까지 내려가요.
+
+· 공은 2~4회 쓰고 새 공으로 바꾸는 게 좋고, 압력이 빠진 공은 벽치기·볼머신용으로 쓰세요.
+
+· 오버그립은 10~15시간, 테니스화는 45~60시간이면 바꿀 때가 돼요.
+
+────────────
+
+가격은 2026년 12월 국내 판매 기준이라 판매처마다 다를 수 있어요.
+
+주로 어디서 스트링을 교체하시나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">🏟️ 실내·스크린 테니스</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 부산 실내·스크린 테니스장 고르는 법 — 층고·주차·볼머신</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부산 실내·스크린 테니스장 고르는 법 — 층고·주차·볼머신"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_06.png" download="부산테니스-06-실내스크린테니스장고르는법.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">40줄 · 866자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 실내 코트 정리 (요금·일정은 시설 공지 확인)
+
+비 오는 날과 한겨울에는 실내 코트가 정답이에요.
+부산 실내·스크린 테니스장을 층고, 주차, 볼머신, 레슨 포함 여부로 비교해 봤어요.
+
+────────────
+
+■ 1. 공공 실내 코트 — 가격이 가장 착해요
+
+· 부산종합실내테니스장 사직 : 인조잔디 10면, 개폐형 지붕, 주중 주간 2시간 40,000원.
+
+· 스포원파크 실내 : 하드코트 6면, 평일 주간 2시간 40,000원, 주차 무료.
+
+· 을숙도 : 실내 인조잔디, 2시간 평일 24,000원, 매주 월요일 휴관.
+
+■ 2. 사설 실내·스크린 — 접근성과 시설이 강점
+
+· 스매시365 강서 : 실내 풀코트와 층고 6m 무인 연습장 3곳, 냉난방, 스트링머신 2대, 샤워실.
+
+· 테니스핏 해운대 좌동 : 해운대 실내 코트, 장비 무료 대여, 볼머신, 샤워실, 주차 가능.
+
+· 맨투맨테니스 광안·범일 : 스크린 테니스 30분 15,000원, 60분 25,000원, 레슨 25분+스크린 25분.
+
+· JP테니스 남포동·사상 : 도심 지하 실내 코트로 평일 06시 30분부터 열어요.
+
+■ 3. 고를 때 체크리스트
+
+· 층고 : 서브와 로브 연습까지 하려면 천장 높이를 확인해요.
+
+· 주차 : 스포원·수목원은 무료, 사직은 회원 3시간 무료, 을숙도는 공영주차장 유료예요.
+
+· 실내화 : 흙 묻은 신발은 실내 코트에서 못 신는 곳이 있어요.
+
+· 볼머신 : 혼자 연습할 거면 볼머신이 있는지, 이용료가 따로인지 확인해요.
+
+────────────
+
+시설과 요금은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 방문 전 시설 공지를 확인해 주세요.
+
+실내 코트와 야외 코트 중 어느 쪽을 더 자주 가시나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">🏷️ 라켓·스트링·장비</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 부산 테니스 입문 첫 라켓·테니스화 고르기 — 무게·헤드</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부산 테니스 입문 첫 라켓·테니스화 고르기 — 무게·헤드"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_07.png" download="부산테니스-07-입문첫라켓테니스화.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">44줄 · 770자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 입문 장비 가이드 (가격은 판매처별 상이)
+
+처음 라켓을 살 때는 브랜드보다 숫자 세 개만 보면 돼요.
+헤드 크기, 무게, 스트링 패턴이에요.
+
+────────────
+
+■ 1. 입문 라켓 숫자 읽기
+
+· 헤드 크기 : 100~105제곱인치가 입문자에게 관대해요.
+
+· 무게 : 260~290g이 편하고, 줄을 매면 15~20g이 더해져요.
+
+· 스트링 패턴 : 16x19가 가장 흔하고 공을 띄우기 쉬워요.
+
+· 그립 : G1~G3 중 손에 맞는 걸 고르고, 검지가 들어갈 틈이 남는지 확인해요.
+
+· 강성 : RA 65 이하가 손목이 덜 부담스러워요.
+
+■ 2. 입문자에게 무난한 숫자 조합
+
+· 여성·입문 : 100제곱인치·255g 모델이 부담이 적어요.
+
+· 남성·입문 : 100제곱인치·270~295g 모델이 무난해요.
+
+· 상급자 : 98제곱인치·310g 모델처럼 무거운 라켓을 씁니다.
+
+· 중고를 살 때는 그립 마모, 프레임 크랙, 스트링 장력을 꼭 확인해요.
+
+■ 3. 테니스화 고르기
+
+· 하드코트용은 앞코 보강과 쿠셔닝이 좋고, 클레이용은 헤링본 패턴이에요.
+
+· 발끝에 1~1.5cm 여유를 두고, 올코트용은 실내·야외 겸용으로 무난해요.
+
+· 이미 신는 러닝화는 옆 지지가 약해 발목이 흔들려요.
+
+· 부산은 야외 인조잔디 코트가 많아 미끄럼이 적은 하드코트화가 무난해요.
+
+────────────
+
+수치는 2026년 12월 기준 일반적인 입문 가이드라 브랜드마다 조금씩 달라요.
+
+첫 라켓은 새것과 중고 중 어느 쪽으로 시작하셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🤝 동호회·조인·게스트</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 부산 테니스 조인·게스트 매너 &amp; NTRP 구력 체크</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 부산 테니스 조인·게스트 매너 &amp; NTRP 구력 체크"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_08.png" download="부산테니스-08-조인게스트매너NTRP.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">44줄 · 809자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 조인·게스트 가이드 (모임 일정 별도)
+
+부산 동호회는 평일 저녁과 주말 오전에 모여 치는 곳이 많아요.
+조인 글이나 게스트로 처음 나갈 때 실력과 매너를 어떻게 맞추면 좋을지 정리했어요.
+
+────────────
+
+■ 1. NTRP 숫자 감각 잡기
+
+· NTRP는 1.0~7.0까지 0.5 단위로 나뉘고, 동호인 대부분은 3.5~4.0 사이에 있어요.
+
+· 2.5 : 기본 스트로크와 랠리가 어느 정도 되는 입문 단계예요.
+
+· 3.0 : 방향과 깊이를 조절하기 시작하고, 복식에서 자리를 잡아요.
+
+· 3.5 : 서브와 발리를 꾸준히 쓰고, 주말 동호회에서 가장 흔한 수준이에요.
+
+· 4.0 : 구력이 길고 경기 운영이 되는 수준으로, 대회 출전자가 많아요.
+
+■ 2. 조인 글에 꼭 넣을 3가지
+
+· NTRP나 구력, 주당 치는 횟수를 적어요.
+
+· 가능한 요일과 시간대, 원하는 코트(예: 삼락·수목원·사직)를 적어요.
+
+· 게스트비가 있는지, 라켓 대여가 되는지도 함께 적어요.
+
+■ 3. 게스트 첫 방문 매너
+
+· 시작 10분 전에 도착해 인사하고, 처음에는 &quot;오늘 처음 왔어요&quot; 한마디를 먼저 해요.
+
+· 실력은 솔직하게 말하고, 점수는 소리 내어 불러요.
+
+· 라인 콜은 정직하게, 서브 순서는 양보하는 쪽을 택해요.
+
+· 코트에 들어갈 때는 물만 챙기고, 음식과 술은 코트 밖에서 해요.
+
+· 일정 변경이나 취소는 최소 하루 전에 알려 주세요.
+
+────────────
+
+예약한 공공 코트를 다른 사람에게 넘기는 양도·양수 글은 받지 않아요.
+
+조인 글이나 게스트 모집에서 가장 중요하게 보시는 건 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🏟️ 실내·스크린 테니스</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 부산 겨울 야외 코트 테니스 워밍업·방한 복장</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부산 겨울 야외 코트 테니스 워밍업·방한 복장"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_09.png" download="부산테니스-09-겨울야외코트워밍업방한.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">44줄 · 786자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 겨울 시즌 가이드 (기상·시설 공지 확인)
+
+1월을 앞둔 부산은 낮에도 체감이 몇 도씩 오가고, 바닷바람이 부는 날이 있어요.
+겨울 야외 코트에서 다치지 않고 즐기는 준비를 정리했어요.
+
+────────────
+
+■ 1. 워밍업 10~15분
+
+· 조깅 3~5분으로 몸을 데운 뒤, 동적 스트레칭을 10~15분 해요.
+
+· 어깨·팔꿈치·손목을 먼저 풀고, 사이드 스텝과 런지로 다리를 깨워요.
+
+· 30~40분마다 물을 마시고 손을 주무르며 휴식해요.
+
+■ 2. 방한 복장 3겹
+
+· 기능성 이너 + 긴팔 + 바람막이 순으로 입고, 땀이 나면 한 겹 벗어요.
+
+· 귀·머리는 비니, 손엔 얇은 장갑, 양말은 2겹으로 챙겨요.
+
+· 핫팩은 주머니에 넣고, 그립은 미끄럽지 않은 것으로 바꿔요.
+
+· 텀블러에 따뜻한 물을 담아 가고, 수건을 하나 더 챙겨요.
+
+■ 3. 공·스트링·코트 상태
+
+· 공은 주머니에 넣어 따뜻하게 데우고, 압력이 빠지면 프레셔볼을 써요.
+
+· 스트링 장력은 평소보다 2~3파운드 낮게 매요.
+
+· 서리나 결로가 있으면 미끄러우니 첫 10분은 몸만 풀고 들어가요.
+
+■ 4. 부산 겨울 코트 이용 시간
+
+· 삼락·화명·해운대수목원은 동절기 08시에 열고, 조명은 1시간 10,000원이에요.
+
+· 비·눈·바람이 심한 날은 실내 대안(사직 10면·스포원 6면·을숙도)을 함께 봐 두세요.
+
+────────────
+
+날씨와 운영 시간은 2026년 12월 26일 기준이라 바뀔 수 있으니 시설 공지를 확인해 주세요.
+
+겨울 야외 코트에서 꼭 챙기는 한 가지는 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">🤝 동호회·조인·게스트</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 이번 주말 부산 테니스, 어느 권역 코트로 가실래요? 1~3번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/busantennis/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/busantennis/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 이번 주말 부산 테니스, 어느 권역 코트로 가실래요? 1~3번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/busantennis/card_10.png" download="부산테니스-10-주말권역코트투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 792자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 참여형 투표 (정기 일정 별도)
+
+부산 테니스 코트는 해운대·동래·사하 권역마다 시설 성격이 달라요.
+우리 권역에서 가장 먼저 챙겨 드릴 코트·조인 소식을 골라 주세요.
+
+────────────
+
+■ 1번 : 해운대·수영·기장
+
+· 해운대수목원 실외 8면, 좌동·송정·센텀·반송 테니스장, 테니스핏 좌동 실내 코트.
+
+· 기장 정관 테니스탑과 부산환경공단 기장·정관 테니스장도 이 권역이에요.
+
+· 바다 바람과 함께 야외 코트를 즐기기 좋은 동부 생활권이에요.
+
+■ 2번 : 동래·연제·금정·북구
+
+· 사직 부산종합실내테니스장 10면과 스포원파크 실내 6·실외 11면.
+
+· 화명생태공원 테니스장, 무료인 수영환경공원 테니스장, 금정구테니스장.
+
+· 퇴근 후 실내 코트로 꾸준히 치기 좋은 도심 생활권이에요.
+
+■ 3번 : 사하·강서·서구·남구·영도
+
+· 을숙도 실내 테니스장, 신평레포츠공원 클레이 5면, 구덕운동장 3면, 백운포 8면.
+
+· 강서 스매시365 실내 풀코트와 강서체육공원 4면도 이 권역이에요.
+
+· 낙동강 서부와 원도심, 바다 쪽 코트를 함께 담은 권역이에요.
+
+────────────
+
+■ 댓글에 남겨 주세요
+
+· 번호 하나와 사는 구, 그리고 주로 가능한 시간대.
+
+· 테니스가 처음인지, 이미 치고 있는지도 적어 주시면 맞춰서 안내해 드려요.
+
+예시 : &quot;2번, 동래구, 평일 저녁 7시 이후, 완전 처음이에요.&quot;
+
+가장 먼저 챙겨 드릴 권역을 정해 다음 글에서 코트·조인 일정을 정리해 드릴게요.
+
+1번 / 2번 / 3번 중 어디에 사시나요?
+
+댓글로 번호 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🗂️ 게시판 순서 · 상태 표시 · 발행 순서 메모 (올리기 전 확인)</summary>
+      <p><b>게시판 순서(4단계 고정 · 9개)</b> : 1 📢 공지사항 → 2 👋 가입인사 → 3 핵심 주제 게시판(🎾 코트 예약·요금 · 🎓 레슨·아카데미 · 🤝 동호회·조인·게스트 · 🏷️ 라켓·스트링·장비) → 4 보조·교차·보관 게시판(🏟️ 실내·스크린 테니스 · 💬 자유수다·질문 · 📦 예전 글 보관). 카페명·운영자 닉네임·소개글·가입인사 질문·게시판 순서는 맨 위 <b>🏗️ 카페 세팅</b> 블록에서 복사해요.</p>
+      <p><b>운영자 닉네임</b> : <b>부산테니스메이트</b> — 스포츠·취미 카페 표준({지역}{종목}메이트)이에요. 세팅 문서의 예전 추천 닉네임 5개 대신 이 이름을 써요.</p>
+      <p><b>12/26(토) 리뉴얼 첫날 3편</b> : 1번(공지 고정) → <b>2번</b>(예약 오픈 캘린더) → <b>3번</b>(주요 코트 5곳 비교) → <b>4번</b>(취소표 루틴 · 비 오는 날 실내 대안).</p>
+      <p><b>이어 올리기</b> : 12/27(일) <b>5번</b>(레슨·아카데미 비용 구조) → <b>7번</b>(실내·스크린 테니스장 고르는 법) → <b>8번</b>(첫 라켓·테니스화) / 12/28(월) <b>6번</b>(스트링 교체 주기·공임비·공 가성비) → <b>9번</b>(조인·게스트 매너 &amp; NTRP) / 12/29(화) <b>10번</b>(겨울 워밍업·방한 복장) → <b>11번</b>(권역별 주말 코트 투표). 발행 시각은 정각에 붙이지 말고 ±10~15분씩 흔들어 주세요.</p>
+      <p><b>상태 표시</b> : 2~10번은 ※ 상시 안내, 11번은 ※ 상시 안내 · 참여형 투표(댓글 번호 1번 / 2번 / 3번)예요.</p>
+      <p><b>고정글 추천 3개</b> : ① 1번 공지글 ② 2번(예약 오픈 캘린더) ③ 3번(주요 코트 5곳 비교)</p>
+      <p><b>리뉴얼 안내</b> : 기존 글과 댓글은 삭제하지 않고 맨 아래 <b>📦 예전 글 보관</b> 게시판으로 옮겨 보관해요(삭제 0건).</p>
+      <p><b>지역 안내</b> : 부산 16개 구·군 전역(해운대·수영·기장·동래·연제·금정·북구·사하·강서·서구·남구·영도 등)을 다뤄요.</p>
+      <p><b>카드 안 날짜</b> : 카드 10장 모두 2026년 12월 26일 기준으로 적혀 있어요.</p>
+    </details>
+    <footer>
+      2026-12-26(토) · 부산 테니스 코트예약·레슨·조인 정보통 · 리뉴얼 초기 글 10편 + 카드 10장 + 공지 1편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "busantennis", "cafe": "부산 테니스 코트예약·레슨·조인 정보통", "date": "2026-12-26", "storageKey": "daangn-copy-busantennis-20261226-v1", "setup": {"name": "부산 테니스 코트예약·레슨·조인 정보통", "nickname": "부산테니스메이트", "intro": "부산 테니스 코트예약·레슨·조인 정보통이에요.\n\n사직·스포원·을숙도 실내 코트부터\n해운대수목원·삼락·화명 야외 코트까지,\n부산 공공 테니스장 예약 오픈 시각과 요금을 숫자로 정리해 드려요.\n\n────────────\n\n■ 이런 이야기를 나눠요\n\n· 코트 예약·요금 : 오픈 시각, 취소표 루틴, 시설별 요금\n\n· 레슨·아카데미 : 그룹·개인 비용 구조와 후기\n\n· 동호회·조인·게스트 : NTRP·구력 매칭, 매너\n\n· 라켓·스트링·장비 : 교체 주기, 공임비, 입문 장비\n\n· 실내·스크린 테니스 : 층고·주차·볼머신 비교\n\n────────────\n\n주말 인기 시간대는 오픈 직후 빠르게 마감돼요.\n먼저 오신 분들이 남긴 오픈 시각과 후기가 이곳에 쌓여 있어요.\n사는 구와 원하는 요일을 남겨 주시면\n다음 예약 일정에 맞춰 함께 챙겨 드려요.\n\n────────────\n\n요즘 가장 가보고 싶은 부산 테니스 코트는 어디인가요?\n댓글로 사는 구와 코트 이름을 남겨 주세요!", "greeting": "사는 구와 주로 치는 코트는 어디인가요?", "boards": "📋 게시판 구성 (4단계 순서 고정 · 9개)\n\n1. 📢 공지사항 — 카페 안내·이용 규칙·고정 공지\n\n2. 👋 가입인사 — 첫 인사, 가입인사 질문(\"사는 구와 주로 치는 코트는 어디인가요?\")에 답글\n\n3. 핵심 주제 게시판\n   · 🎾 코트 예약·요금 — 부산 공공·민간 코트 예약 오픈 시각·요금 비교·취소표 루틴·우천 대안\n   · 🎓 레슨·아카데미 — 그룹·개인 레슨 비용 구조, 아카데미 후기와 비용 정보\n   · 🤝 동호회·조인·게스트 — NTRP·구력 매칭, 조인·게스트 모집, 매너, 참여형 투표\n   · 🏷️ 라켓·스트링·장비 — 스트링 교체 주기·공임비, 테니스볼 가성비, 입문 라켓·테니스화\n\n4. 보조·교차·보관 게시판\n   · 🏟️ 실내·스크린 테니스 — 실내·스크린 테니스장, 층고·주차·볼머신 비교\n   · 💬 자유수다·질문 — 코트 후기, 질문과 답변, 사는 이야기\n   · 📦 예전 글 보관 — 리뉴얼 전 기존 글·댓글 삭제 0건 보관용\n\n※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요.\n※ 리뉴얼 카페의 기존 글과 댓글은 삭제하지 않고 맨 아래 📦 예전 글 보관 게시판으로 옮겨 보관합니다(삭제 0건).\n※ 🎾 코트 예약·요금 게시판에서는 예약 코트 양도·양수·교환 글은 받지 않고, 취소표·예약 팁·후기 중심으로 안내합니다."}, "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 부산 테니스 코트예약·레슨·조인 정보통에 오신 것을 환영합니다", "body": "※ 상시 안내 · 카페 안내 (시설 일정은 각 시설 공지 확인)\n\n부산 테니스 코트예약·레슨·조인 정보통이에요.\n부산에서 테니스를 처음 시작하거나 주말마다 코트를 찾는 분들을 위한 공간이에요.\n\n부산은 사직·스포원 같은 실내 코트부터 해운대수목원·삼락·화명 같은 야외 코트까지,\n예약 창구와 오픈 시각이 시설마다 달라 처음 시작할 때 가장 헷갈리죠.\n그 빈칸을 정리해 드려요.\n\n────────────\n\n■ 이런 글을 환영해요\n\n· 부산 코트 예약 성공 팁과 다녀온 후기\n\n· 레슨·아카데미 비용과 강사 후기\n\n· 동호회·조인·게스트 모집과 매너 이야기\n\n· 라켓·스트링·테니스화 장비 질문\n\n────────────\n\n■ 꼭 지켜 주세요\n\n· 특정 시설·아카데미 관계자의 홍보 글과 상업적 판매 글은 받지 않아요.\n\n· 서로의 실력과 장비를 비방하지 말고 입문자의 질문을 반겨 주세요.\n\n· 외부 주소와 외부 대화방 유도 글은 올리지 않아요.\n\n· 예약 코트 양도·양수 글은 받지 않아요. 취소표·예약 팁으로 나눠 주세요.\n\n────────────\n\n■ 이렇게 운영해요\n\n· 요금·오픈 시각은 부산시 통합예약, 구청·시설 공식 안내를 기준으로 정리해요.\n\n· 요금과 일정은 바뀔 수 있으니 방문 전 시설 공지를 꼭 확인해 주세요.\n\n· 첫 인사로 사는 구와 주로 치는 코트 하나만 남겨 주세요.\n\n이번 주말에 어느 코트에서 치실 계획인가요?", "img": null, "imgName": null}, {"n": 2, "board": "🎾 코트 예약·요금", "title": "[저장용] 부산 공공 테니스장 예약 캘린더 — 오픈 시각 총정리", "body": "※ 상시 안내 · 예약 캘린더 (오픈 시각은 시설 공지 확인)\n\n부산 공공 테니스장은 예약 창구가 세 갈래예요.\n부산시 통합예약, 구청·구 시설관리공단 예약, 부산환경공단·스포원파크 같은 운영처 예약이에요.\n\n────────────\n\n■ 1. 부산시 통합예약 — 대관·대여에서 찾기\n\n· 통합회원으로 로그인해야 신청·확인·취소가 모두 되고, 소셜 로그인으로는 신청이 안 돼요.\n\n· 유료 시설은 결제까지 마쳐야 예약이 확정돼요.\n\n· 해운대수목원 테니스장 : 이용일 14일 전 오전 9시부터 하루 전까지, 실외 인조잔디 8면.\n\n· 구덕운동장 테니스장 : 사용일 14일 전 0시부터 하루 전 24시까지, 온라인만 받고 1인 2시간 이하.\n\n· 삼락·화명생태공원 : 쓰려는 달의 전달 1일부터 전날까지 선착순, 결제해야 확정.\n\n· 화명 9~12번 코트는 조명 공사 뒤 12월 30일부터 다시 열고, 1월 31일까지 이용분은 12월 28일 10시에 열려요.\n\n· 화명 2월 이용분은 1월 1일 0시부터예요.\n\n■ 2. 운영처·구청 예약 — 시설마다 시각이 달라요\n\n· 부산종합실내테니스장(사직) : 매일 00:05 예약 개시, 아이디당 하루 2시간까지.\n\n· 스포원파크 테니스장 : 운영처 온라인예약, 이용 전날 24시까지 취소하면 환불돼요.\n\n· 을숙도 테니스장 : 매월 1일 10시~15일 18시에 다음 달 추첨, 남은 코트는 22일 10시부터 선착순.\n\n· 을숙도 5·6번 코트는 추첨 때 사하구민만 신청할 수 있어요.\n\n· 백운포체육공원 테니스장 : 매월 1일 다음 달 접수, 남구민 클럽 추첨 뒤 개인 추첨과 선착순.\n\n· 해운대구 테니스장(좌동·송정·센텀·반송)은 해운대구 자체 예약에서 받아요.\n\n────────────\n\n■ 3. 예약 전에 꼭 확인할 3가지\n\n· 그 시간대가 실제 운영 시간인지 (동절기에는 오전 8시부터 여는 야외 코트가 많아요)\n\n· 조명 사용료가 붙는 시간대인지 (1시간 10,000원인 곳이 많아요)\n\n· 취소·환불 기한이 며칠 전까지인지\n\n요금과 일정은 2026년 12월 26일 확인한 내용이라 바뀔 수 있으니 방문 전 시설 공지를 한 번 더 확인해 주세요.\n\n이번 달에 노려 볼 코트는 어디인가요?", "img": "assets/busantennis/card_01.png", "imgName": "부산테니스-01-예약오픈캘린더.png"}, {"n": 3, "board": "🎾 코트 예약·요금", "title": "[저장용] 부산 테니스 코트 5곳 비교 — 사직·스포원·을숙도·수목원·삼락", "body": "※ 상시 안내 · 코트 비교 (요금·운영시간은 시설 공지 확인)\n\n부산에서 테니스 코트를 고를 때는 실내인지 야외인지, 예약이 어떤 방식인지부터 보면 빨라요.\n2026년 12월 26일 확인한 공식 안내 기준으로 대표 다섯 곳을 정리했어요.\n\n────────────\n\n■ 1. 부산종합실내테니스장 — 사직, 실내 10면\n\n· 동래구 종합운동장로 35-6, 인조잔디 10면에 개폐형 지붕이 있어 비가 와도 이용할 수 있어요.\n\n· 1코트 2시간 기준 주중 조조 20,000원, 주중 주간 40,000원, 주중 야간 50,000원이에요.\n\n· 주말·공휴일 주간은 50,000원, 야간은 60,000원이고 아침 시간대(06~09시)는 50% 할인이에요.\n\n· 탈의실·샤워실·휴게실이 있고, 회원은 3시간 무료 주차예요.\n\n■ 2. 스포원파크 테니스장 — 금정, 실내 6면·실외 11면\n\n· 금정구 체육공원로399번길 324, 실내는 하드코트 6면, 실외는 11면과 센터코트 1면이에요.\n\n· 실외 1면 2시간 8,000원, 실내는 평일 주간 40,000원·야간 50,000원, 주말 주간 50,000원이에요.\n\n· 주차 무료, 06시~22시 운영, 신정 휴장이에요.\n\n■ 3. 을숙도 테니스장 — 사하, 실내 인조잔디\n\n· 사하구 하단동 을숙도 안 실내 인조잔디 코트로, 비와 관계없이 이용해요.\n\n· 2시간 기준 평일 일반 24,000원·사하구민 22,000원, 주말·공휴일 일반 29,000원·구민 26,000원이에요.\n\n· 06시~22시, 1인 1일 2시간까지, 매주 월요일과 명절 연휴에는 쉬어요.\n\n■ 4. 해운대수목원 테니스장 — 해운대, 실외 8면\n\n· 해운대구 석대동, 실외 인조잔디 8면으로 1면 2시간 평일 8,000원, 주말·공휴일 12,000원이에요.\n\n· 동절기(11월~2월)는 08시~22시 운영하고, 1월 1일과 설·추석 당일은 쉬어요.\n\n· 주차장 655면이 무료라 차로 가기 편해요.\n\n■ 5. 삼락생태공원 테니스장 — 사상, 실외 15면\n\n· 사상구 삼락동 낙동강변, 클레이 12면과 하드 3면으로 부산에서 손꼽히게 면수가 많아요.\n\n· 1면 2시간 평일 6,000원, 주말·공휴일 9,000원, 조명은 1시간 10,000원이에요.\n\n· 동절기(10월~3월)는 08시~22시, 주차는 공원 주차장이 무료예요.\n\n────────────\n\n■ 고를 때 이렇게 보세요\n\n· 비 오는 날·한겨울에도 치려면 사직·스포원·을숙도, 가성비와 면수는 삼락이에요.\n\n· 바다 바람을 맞으며 치고 싶으면 해운대수목원, 주차 편한 곳을 찾으면 수목원·스포원이에요.\n\n요금과 운영시간은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 예약 전 시설 공지를 확인해 주세요.\n\n다섯 곳 중 가장 먼저 가 보고 싶은 코트는 어디인가요?", "img": "assets/busantennis/card_02.png", "imgName": "부산테니스-02-코트5곳비교.png"}, {"n": 4, "board": "🎾 코트 예약·요금", "title": "[체크리스트] 부산 테니스 취소표 잡는 루틴 \u0026 비 오는 날 실내 대안", "body": "※ 상시 안내 · 취소표·우천 대안 (취소 규정은 시설 공지 확인)\n\n부산 인기 코트는 주말 오전이 제일 빨리 차요.\n예약에 실패했을 때 다시 노려 볼 시간과, 비 오는 날 갈 실내 코트를 정리했어요.\n\n────────────\n\n■ 1. 취소·환불 기한부터 외워 두기\n\n· 해운대수목원 : 3일 전까지 전액, 2일 전 90%, 하루 전 80% 환불, 당일은 환불이 안 돼요.\n\n· 삼락·화명생태공원 : 3일 전까지 전액, 2일 전 90%, 하루 전 80% 환불이에요.\n\n· 을숙도 : 사용 하루 전까지 취소하면 10%를 빼고 돌려받고, 당일부터는 환불이 안 돼요.\n\n· 스포원파크 : 이용 전날 24시 전까지 취소할 수 있고, 비·천재지변으로 못 쓰면 전액 환불이에요.\n\n· 구덕운동장 : 사용일 하루 전까지는 온라인에서 취소하고, 우천 당일은 관제실로 알려요.\n\n■ 2. 취소표가 풀리는 타이밍 노리기\n\n· 환불 비율이 떨어지는 전날과 당일 오전에 빈자리가 가장 많이 풀려요.\n\n· 인기 시간대는 전날 저녁과 당일 아침에 한 번씩 예약 화면을 다시 확인해 보세요.\n\n· 주말 오전이 꽉 찼다면 평일 아침 시간대를 노려 보세요. 사직은 조조 요금이 50% 할인이에요.\n\n· 을숙도는 매월 22일 10시부터 남은 코트를 선착순으로 풀어요.\n\n■ 3. 비 오는 날 실내 대안\n\n· 사직 부산종합실내테니스장 : 개폐형 지붕 10면, 주중 주간 2시간 40,000원.\n\n· 스포원파크 실내 : 하드코트 6면, 평일 주간 2시간 40,000원.\n\n· 을숙도 테니스장 : 실내 인조잔디, 2시간 평일 24,000원.\n\n· 우천 취소는 시설마다 방식이 달라요. 예약 화면의 안내를 먼저 읽고 움직여 주세요.\n\n────────────\n\n■ 비 오는 날 예약 전 체크\n\n· 야외 코트가 비로 쉬는 날은 실내 코트 취소표도 함께 풀려요.\n\n· 서리나 결빙이 있으면 안전을 위해 야외 이용을 미루는 편이 좋아요.\n\n요금과 규정은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 시설 공지를 꼭 확인해 주세요.\n\n비 오는 날 주로 이용하는 실내 코트가 있으신가요?", "img": "assets/busantennis/card_03.png", "imgName": "부산테니스-03-취소표루틴우천대안.png"}, {"n": 5, "board": "🎓 레슨·아카데미", "title": "[저장용] 부산 테니스 레슨·아카데미 비용 구조 — 그룹 vs 개인", "body": "※ 상시 안내 · 레슨 비용 정리 (요금은 시설 공지 확인)\n\n부산 테니스 레슨은 보통 20~30분 레슨에 볼머신 연습을 붙인 월 단위 회원제로 운영돼요.\n2026년 12월 공개된 가격표 기준으로 형태별 비용을 정리했어요.\n\n────────────\n\n■ 1. 실내 아카데미 월 회원제\n\n· 인더마스터 스포원 : 평일 개인 주1회 150,000원, 주2회 290,000원 (레슨 20분+볼머신 20분).\n\n· 인더마스터 3인 그룹은 1인 주1회 80,000원, 주2회 150,000원이에요. 부가세는 별도예요.\n\n· JP테니스 남포동·사상 : 평일 개인 주1회 165,000원, 주2회 253,000원, 2인 1인당 132,000원이에요.\n\n· JP테니스 주말 개인은 주1회 198,000원, 주2회 308,000원이에요.\n\n· 테니스핏 해운대 좌동 : 1:1 주1회 60분 220,000원, 주2회 30분 220,000원, 1:2는 1인 150,000원이에요.\n\n· 빅투아테니스 전포 : 개인 월수금 30분 200,000원, 화목 40분 300,000원, 2인 1인 150,000원이에요.\n\n· 테니스탑 기장 정관 : 평일 개인 주1회 154,000원, 주2회 253,000원, 2:1 듀엣 주1회 132,000원이에요.\n\n· 테니스탑은 쿠폰 1:1 4회 176,000원, 8회 286,000원이고 첫 체험 수업 안내도 해요.\n\n■ 2. 그룹·듀엣으로 비용 낮추기\n\n· 2인·3인 그룹은 1인당 80,000~150,000원대로 개인 레슨보다 30~50% 저렴해요.\n\n· 어린이·청소년 그룹은 테니스탑 최대 8명 주1회 110,000원이에요.\n\n· 취미로 배우면 1회 4만~7만원, 2~4인 그룹은 1회 2만 5천~4만원대 시세도 있어요.\n\n■ 3. 등록 전 챙길 것\n\n· 레슨 20~30분 뒤 볼머신 연습이 포함인지, 코트 대관이 따로인지 확인해요.\n\n· 주말·공휴일은 레슨이 빠지고 횟수가 이월되는지 미리 물어 봐요.\n\n· 쿠폰 레슨은 사용 기한이 정해져 있는 곳이 많아요.\n\n────────────\n\n요금은 2026년 12월 공개 가격표 기준이라 바뀔 수 있으니 등록 전 시설 공지를 확인해 주세요.\n\n레슨은 개인이 좋으세요, 그룹이 좋으세요?", "img": "assets/busantennis/card_04.png", "imgName": "부산테니스-04-레슨아카데미비용구조.png"}, {"n": 6, "board": "🏷️ 라켓·스트링·장비", "title": "[체크리스트] 부산 테니스 스트링 교체 주기·공임비·공 가성비", "body": "※ 상시 안내 · 장비 가이드 (가격은 판매처별 상이)\n\n겨울에도 야외 코트를 찾는 분이 많아 스트링과 공 관리가 중요해요.\n교체 시기와 공임비, 공 가격을 숫자로 정리했어요.\n\n────────────\n\n■ 1. 스트링 교체 주기\n\n· 주1회 치면 6~12개월, 주2~3회면 3~5개월, 주4회 이상이면 1~2개월이에요.\n\n· 장력이 평소보다 15%가량 빠졌다고 느껴지면 교체 시기예요.\n\n· 겨울에는 장력을 평소보다 2~3파운드 낮게 매면 덜 뻣뻣해요.\n\n■ 2. 공임비와 스트링 값\n\n· 동네 스포츠용품점 공임은 8,000~15,000원대, 전문샵은 10,000~15,000원대가 보통이에요.\n\n· 피팅이 들어간 프리미엄 작업은 25,000~40,000원대이고, 직접 사 간 줄의 장착비는 12,000원 안팎이에요.\n\n· 스트링 값은 윌슨 센세이션 11,500원, 요넥스 폴리투어 프로 13,560원, 바볼랏 RPM 블라스트 14,000원대예요.\n\n· 부산에서는 강서 스매시365에 스트링머신 2대와 용품샵이 있어 교체까지 한자리에서 돼요.\n\n■ 3. 테니스볼 가성비\n\n· 요넥스 챔피언십 3볼 6,500원, 윌슨 챔피언십 엑스트라 듀티 7,560~7,860원대예요.\n\n· 12캔 36구짜리 묶음을 사면 73,550원으로 개당 2,043원까지 내려가요.\n\n· 공은 2~4회 쓰고 새 공으로 바꾸는 게 좋고, 압력이 빠진 공은 벽치기·볼머신용으로 쓰세요.\n\n· 오버그립은 10~15시간, 테니스화는 45~60시간이면 바꿀 때가 돼요.\n\n────────────\n\n가격은 2026년 12월 국내 판매 기준이라 판매처마다 다를 수 있어요.\n\n주로 어디서 스트링을 교체하시나요?", "img": "assets/busantennis/card_05.png", "imgName": "부산테니스-05-스트링교체공임비공가성비.png"}, {"n": 7, "board": "🏟️ 실내·스크린 테니스", "title": "[체크리스트] 부산 실내·스크린 테니스장 고르는 법 — 층고·주차·볼머신", "body": "※ 상시 안내 · 실내 코트 정리 (요금·일정은 시설 공지 확인)\n\n비 오는 날과 한겨울에는 실내 코트가 정답이에요.\n부산 실내·스크린 테니스장을 층고, 주차, 볼머신, 레슨 포함 여부로 비교해 봤어요.\n\n────────────\n\n■ 1. 공공 실내 코트 — 가격이 가장 착해요\n\n· 부산종합실내테니스장 사직 : 인조잔디 10면, 개폐형 지붕, 주중 주간 2시간 40,000원.\n\n· 스포원파크 실내 : 하드코트 6면, 평일 주간 2시간 40,000원, 주차 무료.\n\n· 을숙도 : 실내 인조잔디, 2시간 평일 24,000원, 매주 월요일 휴관.\n\n■ 2. 사설 실내·스크린 — 접근성과 시설이 강점\n\n· 스매시365 강서 : 실내 풀코트와 층고 6m 무인 연습장 3곳, 냉난방, 스트링머신 2대, 샤워실.\n\n· 테니스핏 해운대 좌동 : 해운대 실내 코트, 장비 무료 대여, 볼머신, 샤워실, 주차 가능.\n\n· 맨투맨테니스 광안·범일 : 스크린 테니스 30분 15,000원, 60분 25,000원, 레슨 25분+스크린 25분.\n\n· JP테니스 남포동·사상 : 도심 지하 실내 코트로 평일 06시 30분부터 열어요.\n\n■ 3. 고를 때 체크리스트\n\n· 층고 : 서브와 로브 연습까지 하려면 천장 높이를 확인해요.\n\n· 주차 : 스포원·수목원은 무료, 사직은 회원 3시간 무료, 을숙도는 공영주차장 유료예요.\n\n· 실내화 : 흙 묻은 신발은 실내 코트에서 못 신는 곳이 있어요.\n\n· 볼머신 : 혼자 연습할 거면 볼머신이 있는지, 이용료가 따로인지 확인해요.\n\n────────────\n\n시설과 요금은 2026년 12월 26일 확인 기준이라 바뀔 수 있으니 방문 전 시설 공지를 확인해 주세요.\n\n실내 코트와 야외 코트 중 어느 쪽을 더 자주 가시나요?", "img": "assets/busantennis/card_06.png", "imgName": "부산테니스-06-실내스크린테니스장고르는법.png"}, {"n": 8, "board": "🏷️ 라켓·스트링·장비", "title": "[체크리스트] 부산 테니스 입문 첫 라켓·테니스화 고르기 — 무게·헤드", "body": "※ 상시 안내 · 입문 장비 가이드 (가격은 판매처별 상이)\n\n처음 라켓을 살 때는 브랜드보다 숫자 세 개만 보면 돼요.\n헤드 크기, 무게, 스트링 패턴이에요.\n\n────────────\n\n■ 1. 입문 라켓 숫자 읽기\n\n· 헤드 크기 : 100~105제곱인치가 입문자에게 관대해요.\n\n· 무게 : 260~290g이 편하고, 줄을 매면 15~20g이 더해져요.\n\n· 스트링 패턴 : 16x19가 가장 흔하고 공을 띄우기 쉬워요.\n\n· 그립 : G1~G3 중 손에 맞는 걸 고르고, 검지가 들어갈 틈이 남는지 확인해요.\n\n· 강성 : RA 65 이하가 손목이 덜 부담스러워요.\n\n■ 2. 입문자에게 무난한 숫자 조합\n\n· 여성·입문 : 100제곱인치·255g 모델이 부담이 적어요.\n\n· 남성·입문 : 100제곱인치·270~295g 모델이 무난해요.\n\n· 상급자 : 98제곱인치·310g 모델처럼 무거운 라켓을 씁니다.\n\n· 중고를 살 때는 그립 마모, 프레임 크랙, 스트링 장력을 꼭 확인해요.\n\n■ 3. 테니스화 고르기\n\n· 하드코트용은 앞코 보강과 쿠셔닝이 좋고, 클레이용은 헤링본 패턴이에요.\n\n· 발끝에 1~1.5cm 여유를 두고, 올코트용은 실내·야외 겸용으로 무난해요.\n\n· 이미 신는 러닝화는 옆 지지가 약해 발목이 흔들려요.\n\n· 부산은 야외 인조잔디 코트가 많아 미끄럼이 적은 하드코트화가 무난해요.\n\n────────────\n\n수치는 2026년 12월 기준 일반적인 입문 가이드라 브랜드마다 조금씩 달라요.\n\n첫 라켓은 새것과 중고 중 어느 쪽으로 시작하셨나요?", "img": "assets/busantennis/card_07.png", "imgName": "부산테니스-07-입문첫라켓테니스화.png"}, {"n": 9, "board": "🤝 동호회·조인·게스트", "title": "[저장용] 부산 테니스 조인·게스트 매너 \u0026 NTRP 구력 체크", "body": "※ 상시 안내 · 조인·게스트 가이드 (모임 일정 별도)\n\n부산 동호회는 평일 저녁과 주말 오전에 모여 치는 곳이 많아요.\n조인 글이나 게스트로 처음 나갈 때 실력과 매너를 어떻게 맞추면 좋을지 정리했어요.\n\n────────────\n\n■ 1. NTRP 숫자 감각 잡기\n\n· NTRP는 1.0~7.0까지 0.5 단위로 나뉘고, 동호인 대부분은 3.5~4.0 사이에 있어요.\n\n· 2.5 : 기본 스트로크와 랠리가 어느 정도 되는 입문 단계예요.\n\n· 3.0 : 방향과 깊이를 조절하기 시작하고, 복식에서 자리를 잡아요.\n\n· 3.5 : 서브와 발리를 꾸준히 쓰고, 주말 동호회에서 가장 흔한 수준이에요.\n\n· 4.0 : 구력이 길고 경기 운영이 되는 수준으로, 대회 출전자가 많아요.\n\n■ 2. 조인 글에 꼭 넣을 3가지\n\n· NTRP나 구력, 주당 치는 횟수를 적어요.\n\n· 가능한 요일과 시간대, 원하는 코트(예: 삼락·수목원·사직)를 적어요.\n\n· 게스트비가 있는지, 라켓 대여가 되는지도 함께 적어요.\n\n■ 3. 게스트 첫 방문 매너\n\n· 시작 10분 전에 도착해 인사하고, 처음에는 \"오늘 처음 왔어요\" 한마디를 먼저 해요.\n\n· 실력은 솔직하게 말하고, 점수는 소리 내어 불러요.\n\n· 라인 콜은 정직하게, 서브 순서는 양보하는 쪽을 택해요.\n\n· 코트에 들어갈 때는 물만 챙기고, 음식과 술은 코트 밖에서 해요.\n\n· 일정 변경이나 취소는 최소 하루 전에 알려 주세요.\n\n────────────\n\n예약한 공공 코트를 다른 사람에게 넘기는 양도·양수 글은 받지 않아요.\n\n조인 글이나 게스트 모집에서 가장 중요하게 보시는 건 무엇인가요?", "img": "assets/busantennis/card_08.png", "imgName": "부산테니스-08-조인게스트매너NTRP.png"}, {"n": 10, "board": "🏟️ 실내·스크린 테니스", "title": "[체크리스트] 부산 겨울 야외 코트 테니스 워밍업·방한 복장", "body": "※ 상시 안내 · 겨울 시즌 가이드 (기상·시설 공지 확인)\n\n1월을 앞둔 부산은 낮에도 체감이 몇 도씩 오가고, 바닷바람이 부는 날이 있어요.\n겨울 야외 코트에서 다치지 않고 즐기는 준비를 정리했어요.\n\n────────────\n\n■ 1. 워밍업 10~15분\n\n· 조깅 3~5분으로 몸을 데운 뒤, 동적 스트레칭을 10~15분 해요.\n\n· 어깨·팔꿈치·손목을 먼저 풀고, 사이드 스텝과 런지로 다리를 깨워요.\n\n· 30~40분마다 물을 마시고 손을 주무르며 휴식해요.\n\n■ 2. 방한 복장 3겹\n\n· 기능성 이너 + 긴팔 + 바람막이 순으로 입고, 땀이 나면 한 겹 벗어요.\n\n· 귀·머리는 비니, 손엔 얇은 장갑, 양말은 2겹으로 챙겨요.\n\n· 핫팩은 주머니에 넣고, 그립은 미끄럽지 않은 것으로 바꿔요.\n\n· 텀블러에 따뜻한 물을 담아 가고, 수건을 하나 더 챙겨요.\n\n■ 3. 공·스트링·코트 상태\n\n· 공은 주머니에 넣어 따뜻하게 데우고, 압력이 빠지면 프레셔볼을 써요.\n\n· 스트링 장력은 평소보다 2~3파운드 낮게 매요.\n\n· 서리나 결로가 있으면 미끄러우니 첫 10분은 몸만 풀고 들어가요.\n\n■ 4. 부산 겨울 코트 이용 시간\n\n· 삼락·화명·해운대수목원은 동절기 08시에 열고, 조명은 1시간 10,000원이에요.\n\n· 비·눈·바람이 심한 날은 실내 대안(사직 10면·스포원 6면·을숙도)을 함께 봐 두세요.\n\n────────────\n\n날씨와 운영 시간은 2026년 12월 26일 기준이라 바뀔 수 있으니 시설 공지를 확인해 주세요.\n\n겨울 야외 코트에서 꼭 챙기는 한 가지는 무엇인가요?", "img": "assets/busantennis/card_09.png", "imgName": "부산테니스-09-겨울야외코트워밍업방한.png"}, {"n": 11, "board": "🤝 동호회·조인·게스트", "title": "[투표] 이번 주말 부산 테니스, 어느 권역 코트로 가실래요? 1~3번", "body": "※ 상시 안내 · 참여형 투표 (정기 일정 별도)\n\n부산 테니스 코트는 해운대·동래·사하 권역마다 시설 성격이 달라요.\n우리 권역에서 가장 먼저 챙겨 드릴 코트·조인 소식을 골라 주세요.\n\n────────────\n\n■ 1번 : 해운대·수영·기장\n\n· 해운대수목원 실외 8면, 좌동·송정·센텀·반송 테니스장, 테니스핏 좌동 실내 코트.\n\n· 기장 정관 테니스탑과 부산환경공단 기장·정관 테니스장도 이 권역이에요.\n\n· 바다 바람과 함께 야외 코트를 즐기기 좋은 동부 생활권이에요.\n\n■ 2번 : 동래·연제·금정·북구\n\n· 사직 부산종합실내테니스장 10면과 스포원파크 실내 6·실외 11면.\n\n· 화명생태공원 테니스장, 무료인 수영환경공원 테니스장, 금정구테니스장.\n\n· 퇴근 후 실내 코트로 꾸준히 치기 좋은 도심 생활권이에요.\n\n■ 3번 : 사하·강서·서구·남구·영도\n\n· 을숙도 실내 테니스장, 신평레포츠공원 클레이 5면, 구덕운동장 3면, 백운포 8면.\n\n· 강서 스매시365 실내 풀코트와 강서체육공원 4면도 이 권역이에요.\n\n· 낙동강 서부와 원도심, 바다 쪽 코트를 함께 담은 권역이에요.\n\n────────────\n\n■ 댓글에 남겨 주세요\n\n· 번호 하나와 사는 구, 그리고 주로 가능한 시간대.\n\n· 테니스가 처음인지, 이미 치고 있는지도 적어 주시면 맞춰서 안내해 드려요.\n\n예시 : \"2번, 동래구, 평일 저녁 7시 이후, 완전 처음이에요.\"\n\n가장 먼저 챙겨 드릴 권역을 정해 다음 글에서 코트·조인 일정을 정리해 드릴게요.\n\n1번 / 2번 / 3번 중 어디에 사시나요?\n\n댓글로 번호 남겨 주세요!", "img": "assets/busantennis/card_10.png", "imgName": "부산테니스-10-주말권역코트투표.png"}]}</script>
+<script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var sbtn = e.target.closest('button[data-copy-setup]');
+      if (sbtn) {
+        var sk = sbtn.getAttribute('data-copy-setup');
+        var stext = (DATA.setup && DATA.setup[sk]) || '';
+        copyText(keepBlank(stext)).then(function () {
+          flash(sbtn, '복사됨! ✅');
+          toast('📋 복사 완료 — 카페 설정 칸에 길게 눌러 붙여넣기');
+        }).catch(function () {
+          toast('복사가 막혔어요. 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+        });
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
