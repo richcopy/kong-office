@@ -1,0 +1,1296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="전국 디지털온누리·온누리상품권 할인 정보통 신규 당근 카페 첫 글 11편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 전국 디지털온누리·온누리상품권 할인 정보통 원클릭 복붙함 · 2026-12-27</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #b45309;
+    --accent-dark: #92400e;
+    --accent-soft: #fffbeb;
+    --accent-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+  details.setup { margin-top: 12px; background: var(--card); border: 1px solid var(--accent-line); border-radius: 16px; box-shadow: var(--shadow); }
+  details.setup > summary { cursor: pointer; padding: 14px 14px; font-size: 14px; font-weight: 800; color: var(--accent-dark); list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.setup > summary::-webkit-details-marker { display: none; }
+  details.setup > summary::before { content: "▸"; color: var(--sub); }
+  details.setup[open] > summary::before { content: "▾"; }
+  .setup-body { padding: 0 14px 14px; }
+  .setup-body h3 { margin: 14px 0 0; font-size: 13.5px; font-weight: 800; color: #374151; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .setup-body h3 span { font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .setup-body .actions { margin-top: 8px; }
+  .setup-body pre.bodytext { max-height: 42vh; }
+  .profile-box { margin-top: 12px; padding: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .profile-box .imgrow { margin-top: 0; }
+  .profile-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 800; color: var(--accent-dark); }
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 전국 디지털온누리·온누리상품권 할인 정보통 복붙함</span>
+      <span class="topcount" id="topcount">0 / 11</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 신규 개설 · 원클릭 복붙함</p>
+      <h1>전국 디지털온누리·온누리상품권 할인 정보통</h1>
+      <p class="meta">2026-12-27(일) 10:00 개설 예정 · 3번 계정(전국) · 전국 공통 · 공지 1편 + 글 10편 = 11편 · 카드 10장 + 프로필 1장</p>
+      <ol class="howto">
+        <li><b>카페 세팅</b>은 맨 위 <b>🏗️ 카페 세팅</b> 블록을 펼쳐 카페명·소개글·가입인사 질문·게시판 순서를 복사해 넣어요.</li>
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>) · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <details class="setup" id="cafe-setup">
+      <summary>🏗️ 카페 세팅 — 카페명·소개글·게시판 순서<span class="pv-meta">눌러서 펼치기</span></summary>
+      <div class="setup-body">
+        <h3>① 카페명<span>공백 포함 23자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="name">📋 카페명 복사</button></div>
+        <pre class="bodytext">전국 디지털온누리·온누리상품권 할인 정보통</pre>
+        <h3>② 카페 소개글<span>500자 이내 · 429자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="intro">📋 소개글 복사</button></div>
+        <pre class="bodytext">전국 디지털온누리·온누리상품권 할인 정보통에 오신 걸 환영해요.
+　
+디지털온누리 앱과 온누리상품권의 할인·환급·가맹점·소득공제 정보를
+전국 어디서나 한눈에 정리하는 공간이에요.
+　
+────────────
+　
+■ 이런 이야기를 나눠요
+　
+· 디지털온누리 앱 등록·충전·결제·환불 방법
+· 할인 판매와 2027년 사용처별 환급 소식
+· 온라인 전통시장관 제휴몰과 골목형상점가 가맹점
+· 전통시장 소득공제 40% 연말정산 팁
+　
+────────────
+　
+■ 꼭 지켜 주세요
+　
+· 할인율과 한도는 예산에 따라 바뀌니 결제 전 앱 공지를 확인해 주세요.
+· 상품권 재판매·현금화 유도 글과 외부 주소 글은 받지 않아요.
+　
+────────────
+　
+처음 오신 분은 사는 동네와 주로 가는 시장을 댓글로 남겨 주세요.
+　
+올해 온누리상품권, 어디에 가장 많이 쓰셨나요? 댓글로 알려 주세요!</pre>
+        <h3>③ 가입인사 질문<span>1줄 · 17자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="greeting">📋 가입인사 질문 복사</button></div>
+        <pre class="bodytext">사는 지역과 자주 가는 시장은?</pre>
+        <h3>④ 게시판 순서<span>4단계 고정 · 9개 게시판</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="boards">📋 게시판 순서 복사</button></div>
+        <pre class="bodytext">📋 게시판 구성 (4단계 순서 고정 · 9개)
+　
+1. 📢 공지사항 — 카페 안내, 꼭 지킬 규칙, 운영 원칙, 첫 인사 요청
+　
+2. 👋 가입인사 — 사는 지역·자주 가는 시장·상품권 사용 경험 첫 인사
+　
+3. 핵심 주제 게시판
+   · 🎫 할인·환급 소식 — 10%·7% 할인 판매 종료 속보, 2027년 1월 1일 5% 선할인·사용처별 환급, 지류 비할인 전환·카드구매 제한
+   · 📱 디지털온누리 앱 가이드 — 가입·충전계좌·결제카드 등록, 충전, QR·카드 결제, 충전 취소·환불
+   · 🛒 온라인 전통시장관·제휴몰 — 쇼핑몰 22곳·배달앱 9곳 사용법, 결제 순서, 환급 제외 주의
+   · 🏘️ 골목형상점가·가맹점 — 가맹점 찾기, 골목형상점가 지정 기준, 내 주변 사용처
+   · 🧾 전통시장 소득공제 — 연말정산 40% 공제 문턱·한도, 현금영수증, 제외 대상
+　
+4. 보조·자유 게시판
+   · 💬 자유수다·질문 — 사용 후기, 궁금증, 동네 시장 추천, 연말 쇼핑 이야기
+   · 🗂️ 지역별 자료실 — 시·도별 시장·상점가 정보, 보관용 자료
+　
+※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요.</pre>
+      </div>
+    </details>
+
+    <section class="profile-box" aria-label="카페 프로필 이미지">
+      <p class="profile-title">👤 카페 프로필 이미지 — 카페 개설 화면에서 올려요</p>
+      <div class="imgrow">
+        <a class="thumb" href="assets/digitalonnuri/profile.png" target="_blank" rel="noopener" title="프로필 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/profile.png" width="1080" height="1080" loading="lazy" decoding="async" alt="전국 디지털온누리·온누리상품권 할인 정보통 카페 프로필 이미지"></a>
+        <div class="imginfo">
+          <p class="imglabel">🖼️ 카페 프로필 · 1080×1080 PNG</p>
+          <a class="btn btn-img" href="assets/digitalonnuri/profile.png" download="디지털온누리-프로필.png" data-save-img="1">⬇️ 프로필 저장</a>
+          <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+        </div>
+      </div>
+    </section>
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 11편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 전국 디지털온누리·온누리상품권 할인 정보통에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 791자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 카페 이용 안내 (일정 별도)
+　
+전국 디지털온누리·온누리상품권 할인 정보통이에요.
+　
+디지털온누리 앱과 온누리상품권의 할인·환급·가맹점·소득공제 정보를
+전국 어디서나 한눈에 정리해 드리는 공간이에요.
+　
+────────────
+　
+■ 이렇게 운영해요
+　
+· 할인율·한도·환급률은 중소벤처기업부와 소상공인시장진흥공단 공식 발표를 확인해 정리해요.
+　
+· 발표 내용이 바뀌면 기준일을 적어 다시 안내해 드려요.
+　
+· 상품권을 사고파는 글과 외부 주소, 영리 목적 글은 올리지 않아요.
+　
+· 댓글로 사는 지역과 궁금한 점을 남기면 가까운 가맹점과 사용 팁을 함께 찾아 드려요.
+　
+────────────
+　
+■ 이런 글을 환영해요
+　
+· 디지털온누리 앱 등록·충전·결제·환불 방법
+　
+· 온라인 전통시장관 제휴몰과 골목형상점가 이용 팁
+　
+· 전통시장 소득공제 40% 연말정산 챙기기
+　
+· 2027년 온누리상품권 개편안과 지역별 소식
+　
+· 💬 자유수다·질문
+　
+────────────
+　
+■ 꼭 지켜 주세요
+　
+· 상품권 할인율과 한도는 예산에 따라 바뀔 수 있어 결제 전 앱 공지를 꼭 확인해 주세요.
+　
+· 서로의 정보를 비방하지 않고, 처음 오신 분의 질문을 반겨 주세요.
+　
+· 외부 주소와 외부 대화방으로 보내는 글은 올리지 않아요.
+　
+────────────
+　
+■ 처음 오신 분께
+　
+첫 인사로 사는 동네와 주로 장을 보는 시장 이름 하나만 남겨 주세요.
+　
+예를 들면 &quot;수원에 살고 주말마다 곡반정시장 가요&quot;처럼요.
+　
+올해 온누리상품권 할인으로 가장 아쉬웠던 점은 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🎫 할인·환급 소식</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[긴급] 디지털온누리 10% 특별할인 조기 종료 — 12/31 기다리지 마세요</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 디지털온누리 10% 특별할인 조기 종료 — 12/31 기다리지 마세요"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_01.png" download="디지털온누리-01-10특별할인조기종료.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">48줄 · 1191자</span></summary>
+            <pre class="bodytext">※ 긴급 속보 · 할인판매 종료 안내 (2026년 12월 26일 기준)
+　
+&quot;12월 31일까지 10% 특별할인&quot;이라고 알고 기다리신 분이 많아요.
+그런데 그 10% 특별할인은 예정일보다 훨씬 먼저 끝났어요.
+　
+────────────
+　
+■ 무슨 일이 있었나요
+　
+· 중소벤처기업부는 12월 10일 0시 30분부터 12월 31일 23시 30분까지 디지털 온누리상품권 할인율을 7%에서 10%로 올리겠다고 발표했어요.
+　
+· 특별할인 한도는 1인당 누적 100만원이었고, 12월 일반할인 한도 100만원과 따로 운영됐어요.
+　
+· 두 한도를 다 채우면 200만원어치를 183만원에 사서 최대 17만원을 아낄 수 있다는 계산이었어요.
+　
+· 그런데 특별할인 예산이 먼저 바닥나 12월 14일 오전 10시께 끝났어요. 당초 예정보다 17일 빠른 종료예요.
+　
+· 이때 팔린 금액은 3,900억원으로, 예상 판매 규모 4,500억원의 86.7%였어요.
+　
+────────────
+　
+■ 7% 일반할인도 끝났어요
+　
+· 10% 특별할인이 끝난 뒤에는 남은 한도에 7% 일반할인이 붙을 예정이었어요.
+　
+· 하지만 12월 24일 오후 3시께 2026년 예산이 바닥나면서 7% 일반할인 판매도 종료됐어요.
+　
+· 온누리상품권 공식 안내에도 2026년 온누리상품권 할인판매 예산 소진에 따라 디지털 상품권은 12월 24일 할인판매 종료, 지류 상품권은 12월 28일부터 비할인 판매라고 올라와 있어요.
+　
+· 지금 디지털온누리 앱에서 충전하면 할인 없이 액면가 그대로 결제돼요. 10만원어치면 10만원이 빠져나가요.
+　
+────────────
+　
+■ 지금 어떻게 해야 하나요
+　
+· 지금 2026년 안에 사 두려고 서두를 이유가 없어요. 할인도 환급도 없어요.
+　
+· 상품권 구매 자체가 막힌 것은 아니에요. 할인 없이 액면가로 살 수는 있어요.
+　
+· 온누리상품권 누리집과 디지털온누리 앱 공지에서 재개 안내가 나오는지 확인해 주세요.
+　
+· 다음 할인은 2027년 1월 1일부터 시작돼요. 5% 선할인에 사용처별 환급이 더해지는 방식이라, 다음 글에서 자세히 정리해 드릴게요.
+　
+· 2026년에 산 상품권은 2027년에 써도 새 환급 대상에서는 빠지니, 지금 꼭 쓸 만큼만 쓰는 편이 좋아요.
+　
+2026년 할인은 예산이 떨어지면 기간이 남아도 끝난다는 점, 이번에 확실히 확인했어요.
+　
+12월에 10% 특별할인 사 보신 분 계신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🎫 할인·환급 소식</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[D-4] 12/31 전에 꼭 확인 — 2027년 1월 1일 온누리상품권 개편</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [D-4] 12/31 전에 꼭 확인 — 2027년 1월 1일 온누리상품권 개편"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_02.png" download="디지털온누리-02-2027년개편D-4.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 1318자</span></summary>
+            <pre class="bodytext">※ 마감 임박 · 12월 31일 전 확인 (2027년 1월 1일 시행)
+　
+12월 31일이 다가오지만, 이제 12월 31일은 할인 마감일이 아니에요.
+대신 2027년 1월 1일부터 온누리상품권 구조가 크게 바뀌어요.
+　
+────────────
+　
+■ 2027년 1월 1일부터 이렇게 바뀌어요
+　
+· 디지털 온누리상품권을 살 때 5% 선할인을 받아요. 100만원어치를 95만원에 사는 방식이에요.
+　
+· 여기에 사용처에 따라 결제금액의 2~5%를 추가로 환급받아요.
+　
+· 전통시장에서 쓰면 5%를 더 돌려받아 합계 10% 혜택이에요.
+　
+· 비수도권 골목상권은 3%를 더 돌려받아 합계 8%, 수도권 골목상권은 2%를 더 돌려받아 합계 7%예요.
+　
+· 설·추석 명절에는 전통시장 환급률이 10%로 올라가 구매할인까지 합쳐 최대 15%가 돼요.
+　
+────────────
+　
+■ 환급은 이렇게 받아요
+　
+· 환급금은 따로 신청하지 않아도 결제 직후 디지털 온누리상품권으로 앱에 자동 지급돼요.
+　
+· 결제 전에 디지털온누리 앱이나 온누리상품권 누리집에서 가맹점 구분을 조회하면 환급률을 미리 볼 수 있어요.
+　
+· 결제를 취소하면 이미 지급된 환급금은 바로 회수돼요. 환급금을 다 쓴 뒤 취소하면 돌려받는 상품권에서 환급금만큼 차감돼요.
+　
+· 환급률은 예산 집행 상황에 따라 조정될 수 있고, 설·추석 행사기간과 세부 기준은 추후 따로 안내된다고 해요.
+　
+────────────
+　
+■ 12월 31일 전에 꼭 챙길 것
+　
+· 12월 31일까지 예정됐던 10% 특별할인은 12월 14일 조기 종료됐고, 7% 일반할인도 12월 24일 끝났어요. 지금은 할인 없이 액면가예요.
+　
+· 2026년에 구매·충전한 디지털 상품권은 2027년에 사용해도 환급 대상에서 빠져요. 환급을 노린다면 1월 1일 이후에 충전하세요.
+　
+· 지류 온누리상품권은 12월 28일부터 할인 없이 액면가로만 팔아요. 2026년 지류 할인을 받으려면 12월 27일까지가 마지막이에요.
+　
+· 2027년 1월 4일부터는 지류 온누리상품권을 살 때 카드 결제가 막혀요. 개인과 법인 모두 현금이나 계좌이체로만 살 수 있어요.
+　
+· 개인 할인 구매 한도는 지류 월 50만원, 디지털 월 100만원이고 디지털 보유 한도는 200만원이에요.
+　
+· 2027년 1월부터 가맹점별 연간 환전한도가 30억원으로 정해져요.
+　
+· 지류 상품권, 온라인 전통시장관 결제, 기업이 선물한 상품권, 상생페이백 등으로 받은 상품권은 환급 대상이 아니에요.
+　
+2027년은 많이 쓰는 곳이 아니라 어디에 쓰느냐가 혜택을 가르는 한 해예요.
+　
+2027년에는 전통시장과 골목상권 중 어디에 더 쓰고 싶으세요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">📱 디지털온누리 앱 가이드</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 디지털온누리 앱 등록·충전·카드·QR 결제 5단계</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 디지털온누리 앱 등록·충전·카드·QR 결제 5단계"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_03.png" download="디지털온누리-03-앱등록충전결제5단계.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 1182자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 앱 이용 방법 (할인율·한도는 앱 공지 확인)
+　
+디지털 온누리상품권은 카드형과 모바일형을 하나로 합친 통합 앱이에요.
+2025년 3월 한국조폐공사가 내놓은 디지털온누리 앱 하나로 충전부터 결제·잔액 조회까지 할 수 있어요.
+　
+────────────
+　
+■ 준비물
+　
+· 본인 명의 휴대전화와 본인 명의 은행 계좌 하나가 있으면 시작할 수 있어요.
+　
+· 본인 명의 신용·체크카드가 있으면 카드 결제도 함께 쓸 수 있어요.
+　
+· 앱은 구글 플레이와 앱스토어에서 이름이 디지털온누리이고 개발자가 한국조폐공사인지 확인하고 받으세요.
+　
+────────────
+　
+■ 5단계로 끝내요
+　
+· 1단계 앱 가입 : 약관에 동의하고 휴대전화 본인인증을 마친 뒤 간편비밀번호를 정해요.
+　
+· 2단계 충전계좌 등록 : 충전계좌 관리에서 본인 명의 계좌를 넣고 계좌 인증을 해요. 최대 10개까지 등록할 수 있어요.
+　
+· 3단계 결제카드 등록 : 결제카드 관리에서 본인 명의 카드를 등록해요. BC·KB국민·신한·삼성·현대·하나·롯데·우리·NH농협 9개 카드사가 안내돼 있고 최대 10개까지 등록돼요.
+　
+· 4단계 충전 : 홈의 충전하기에서 금액과 계좌를 고르고, 화면에 표시되는 할인율과 실제 출금액을 확인한 뒤 인증해요.
+　
+· 5단계 결제 : 가맹점에서 등록한 카드로 결제하면 잔액에서 먼저 빠져요. 앱의 QR 결제로 매장 QR을 스캔해 결제할 수도 있어요.
+　
+────────────
+　
+■ 꼭 기억할 5가지
+　
+· 카드는 상품권을 사는 수단이 아니에요. 충전은 계좌에서 빠져나가고, 카드는 충전 잔액을 쓰는 도구예요.
+　
+· 잔액이 결제금액보다 적으면 카드로 전액 결제돼요. 잔액 1만원으로 1만1,000원을 결제하면 1만원 잔액도 쓰이지 않고 카드로 1만1,000원이 나가요.
+　
+· 그래서 잔액이 모자라면 계산 전에 나눠 결제를 요청하거나 충전을 해 두세요.
+　
+· 계좌 등록·충전·충전 취소는 연말연시를 포함해 매일 밤 11시 30분부터 0시 30분까지 은행 점검으로 막힐 수 있어요.
+　
+· 카드를 재발급받거나 분실·유효기간 갱신이 되면 새 카드를 다시 등록해야 할 수 있고, 법인카드·가족카드·기프트카드 등은 카드사별로 등록이 제한될 수 있어요.
+　
+결제 전에는 앱 가맹점 찾기에서 그 가게가 카드결제와 QR결제를 모두 받는지 확인해 두세요.
+　
+디지털온누리 앱, 이미 써 보셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">📱 디지털온누리 앱 가이드</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 디지털온누리 충전 취소·환불 기준 — 7일과 60%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 디지털온누리 충전 취소·환불 기준 — 7일과 60%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_04.png" download="디지털온누리-04-충전취소환불7일60.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">48줄 · 993자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 충전 취소·환불 기준 (앱 화면 기준)
+　
+실수로 많이 충전했거나 갑자기 쓸 일이 없어졌을 때, 상품권을 되돌리는 기준을 정리해 왔어요.
+핵심은 7일 안에 안 썼으면 충전 취소, 그 뒤에는 60%를 쓴 뒤 잔액 환불이에요.
+　
+────────────
+　
+■ 상황별로 이렇게 달라요
+　
+· 충전 후 7일 이내이고 한 번도 안 썼다면 앱에서 충전을 취소할 수 있어요.
+　
+· 충전 후 7일이 지났거나 조금이라도 썼다면 충전 금액의 60% 이상을 쓴 뒤 남은 잔액을 환불받을 수 있어요.
+　
+· 10만원을 충전했다면 6만원 이상 쓰고 남은 4만원 이하를 환불 신청하는 구조예요.
+　
+· 가게에서 산 물건을 반품하는 것은 상품권 환불이 아니라 그 매장에서 결제 취소를 하는 거예요.
+　
+· 종이 지류 상품권은 구매 당일 산 금융기관에서 본인만 환불할 수 있어요.
+　
+────────────
+　
+■ 환불 금액은 표시금액과 달라요
+　
+· 할인을 받아 충전했다면 실제로 낸 구매액을 돌려받아요.
+　
+· 예를 들어 7% 할인으로 10만원어치를 9만3,000원에 충전했고 아직 안 썼다면, 충전 취소 때 돌려받는 금액은 9만3,000원이에요.
+　
+· 7일이 지나 남은 잔액을 환불할 때도 할인지원금을 빼고 지급하는 것이 원칙이에요.
+　
+· 무상으로 지급받은 금액은 환불 대상에서 빠져요.
+　
+· 실제 환불액은 앱의 충전취소·환불 화면에 표시되는 금액이 기준이에요.
+　
+────────────
+　
+■ 신청 순서
+　
+· 앱의 이용내역에서 그 충전 건의 충전일과 사용액을 먼저 확인해요.
+　
+· 7일 이내 미사용이면 충전 취소를, 아니면 잔액 환불을 선택해요.
+　
+· 화면에 표시되는 환불 대상 잔액과 빠지는 할인지원금, 최종 입금액을 확인하고 신청해요.
+　
+· 표시 금액이 예상과 다르면 신청 전에 디지털온누리 고객센터에 해당 충전일과 금액을 알려 주고 확인해요.
+　
+충전할 때는 쓸 금액만 나눠 충전하는 습관이 가장 안전해요.
+　
+충전 취소나 환불을 해 보신 적 있으신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">🛒 온라인 전통시장관·제휴몰</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 온라인 전통시장관 제휴몰 사용법 — 쇼핑 22곳·배달 9곳</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 온라인 전통시장관 제휴몰 사용법 — 쇼핑 22곳·배달 9곳"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_05.png" download="디지털온누리-05-온라인전통시장관제휴몰.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 1324자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 온라인 제휴몰 이용 (목록은 수시 변경)
+　
+집에서 장을 봐도 온누리상품권을 쓸 수 있어요.
+단, 온누리상품권 누리집의 온라인 전통시장관에 올라 있는 쇼핑몰과 배달앱에서만 되고, 지류 상품권은 안 돼요.
+　
+────────────
+　
+■ 어디에서 쓸 수 있나요
+　
+· 2026년 10월 기준 온라인 전통시장관에는 쇼핑몰 22곳과 배달앱 9곳이 올라와 있어요.
+　
+· 대형몰 전용관 : 11번가 온누리마켓, 롯데ON 온누리상생스토어, 현대홈쇼핑 온누리샵, 공영쇼핑 전국팔도온누리장터, 우체국쇼핑 전통시장관, 사이소, 인어교주해적단.
+　
+· 온누리 쇼핑몰 : 온누리시장, 온누리전통시장, 온누리마켓, 온누리쇼핑, 온누리굿데이, 온누리팔도시장, 온누리5일장, 온누리핫딜, 온누리 찬스, 온누리공공몰, 인더마켓온누리몰, 지니어스몰, 온누리 놀장, 시장을 방으로 등.
+　
+· 배달앱 : 땡겨요, 먹깨비, 배달특급, 배달의 명수, 대구로, 전주맛배달, 머먹지, 휘파람, 온누리 권율로.
+　
+· 이름이 비슷한 쇼핑몰이 많으니 검색으로 찾지 말고 온누리상품권 누리집의 온라인 전통시장관에서 들어가세요.
+　
+· 목록은 수시로 바뀌니 주문 전에 누리집에서 다시 확인해요.
+　
+────────────
+　
+■ 결제 순서는 이래요
+　
+· 1. 디지털온누리 앱에서 충전해요. 2026년 12월 26일 현재는 할인 없이 액면가 충전이에요.
+　
+· 2. 온누리상품권 누리집의 온라인 전통시장관에서 쇼핑몰이나 배달앱을 골라 들어가요.
+　
+· 3. 상품에 디지털온누리 상품권 표시가 있는지 확인해요.
+　
+· 4. 주문서의 결제수단에서 디지털온누리를 선택하고 앱 인증을 마쳐요.
+　
+· 5. 앱의 이용내역과 쇼핑몰 주문내역에서 결제 완료와 차감 내역을 함께 확인해요.
+　
+────────────
+　
+■ 놓치기 쉬운 주의사항
+　
+· 11번가·롯데ON·현대홈쇼핑 같은 대형몰은 전용관이나 승인 판매자, 대상 상품에서만 결제돼요. 아무 상품이나 결제되지 않아요.
+　
+· 온라인 결제에서 평소 쓰던 카드 결제를 고르면 상품권 잔액이 아니라 카드로 나가요. 결제수단 이름을 꼭 보세요.
+　
+· 잔액이 부족하면 결제가 진행되지 않거나 부족분이 자동충전될 수 있으니 주문 전에 잔액과 자동충전 설정을 확인해요.
+　
+· 온라인 전통시장관 결제는 2027년 1월부터 시행되는 사용처별 환급 대상에서 빠져요.
+　
+· 2027년 1월부터는 온라인 전통시장관에서 사치성 상품과 해외여행상품 판매가 제한되고, 상품별 판매가격 상한이 200만원으로 정해져요.
+　
+· 쇼핑몰에 따라 부분취소나 반품이 안 되는 곳이 있으니 주문 전에 안내를 확인해요.
+　
+집에서 장보면서 온누리상품권을 써 보신 적 있으신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">🏘️ 골목형상점가·가맹점</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 골목형상점가 온누리상품권 가맹점 찾는 법</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 골목형상점가 온누리상품권 가맹점 찾는 법"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_06.png" download="디지털온누리-06-골목형상점가가맹점찾기.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">56줄 · 1247자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 가맹점 찾기 (지정 현황은 지자체 공지 확인)
+　
+전통시장이 아닌 동네 골목에서도 온누리상품권을 쓸 수 있어요.
+그런 곳을 골목형상점가라고 불러요.
+　
+────────────
+　
+■ 골목형상점가가 뭐예요
+　
+· 전통시장 및 상점가 육성을 위한 특별법에 따라 시장·군수·구청장이 조례로 지정한 상권이에요.
+　
+· 소상공인 가게가 일정 구역 안에 밀집해 있는 곳이 대상이에요.
+　
+· 골목형상점가로 지정되면 그 구역의 가게가 온누리상품권 가맹점으로 등록할 수 있어요.
+　
+· 다만 지정됐다고 그 구역의 모든 가게가 가맹점은 아니에요. 실제로는 가맹 등록을 마친 가게에서만 결제돼요.
+　
+────────────
+　
+■ 가맹점 찾는 4가지 방법
+　
+· 디지털온누리 앱 : 메인 화면의 가맹점 찾기에서 가맹점·시장·지역·내 주변을 골라 찾아요. 내 주변은 지도에서 가까운 가맹점을 보여 줘요.
+　
+· 온누리상품권 누리집 : 사용처의 가맹점 찾기에서 시·도와 시·군·구를 고르고 구역별(전체·전통시장·상점가), 결제 방식, 업종별로 좁혀서 찾아요.
+　
+· 전통시장 통통 : 전통시장과 상점가, 골목형상점가 현황을 함께 볼 수 있어요.
+　
+· 매장 출입문에 붙은 온누리상품권 가맹점 스티커를 확인해요.
+　
+────────────
+　
+■ 2027년 지정 기준이 달라져요
+　
+· 지금은 2,000제곱미터 이내에 소상공인 점포가 15개 이상(인구감소지역 10개 이상) 밀집해야 해요.
+　
+· 2027년부터는 기초지자체 재정자립도에 따라 상위 25%는 30개 이상, 중위 50%는 20개 이상, 하위 25%는 15개 이상으로 나뉘어요.
+　
+· 전통시장 반경 1km 이내 상권과 인구감소지역은 재정자립도와 관계없이 15개 이상이면 돼요.
+　
+· 지자체 조례로 기준을 더 낮추던 것은 폐지되고, 인위적으로 상권을 쪼개는 것도 제한돼요.
+　
+· 이 기준은 시행규칙 입법예고를 거쳐 2027년 1월부터 시행될 예정이에요.
+　
+────────────
+　
+■ 방문 전 체크리스트
+　
+· 그 가게가 카드결제를 받는지 QR결제만 되는지 확인해요.
+　
+· 골목형상점가에서 쓴 금액은 전통시장 사용분이 아니라서 소득공제 40%가 적용되지 않아요.
+　
+· 가게 이름이 바뀌거나 가맹이 끝난 곳이 있으니 방문 직전에 앱에서 한 번 더 확인해요.
+　
+· 서울시는 2025년 말 99곳이던 골목형상점가를 2026년에 100곳 새로 지정하고 2029년까지 600곳으로 늘린다고 밝혔어요.
+　
+자주 가는 동네 골목에서 온누리상품권 가맹점을 본 적 있으신가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">🧾 전통시장 소득공제</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 전통시장 소득공제 40% 챙기기 — 문턱·한도·제외</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 전통시장 소득공제 40% 챙기기 — 문턱·한도·제외"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_07.png" download="디지털온누리-07-전통시장소득공제40.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 1164자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 연말정산 제도 정리 (개인 조건 별도)
+　
+온누리상품권을 전통시장에서 쓰면 연말정산 소득공제를 40%까지 받을 수 있어요.
+신용카드 15%, 체크카드·현금영수증 30%보다 높은 공제율이에요.
+　
+────────────
+　
+■ 40%가 붙는 조건
+　
+· 근로소득이 있는 거주자(일용근로자는 제외)가 회사에 다니는 기간에 쓴 금액이 대상이에요.
+　
+· 한 해 신용카드 등 사용액 합계가 총급여의 25%를 넘어야 공제가 시작돼요. 총급여 4,000만원이면 1,000만원을 넘는 부분부터예요.
+　
+· 전통시장 구역 안의 사업자에게 쓴 금액만 40%예요. 상품권 가맹점이라도 전통시장 구역 밖이면 결제 수단에 따라 15%나 30%만 붙어요.
+　
+· 준대규모점포와 시장 안팎 매출이 구분되지 않는 사업자는 전통시장 사용분에서 빠져요.
+　
+· 상품권을 산 금액은 공제 대상이 아니에요. 상품권으로 물건을 산 사용액이 기준이에요.
+　
+────────────
+　
+■ 한도와 문턱
+　
+· 기본 한도는 총급여 7,000만원 이하이면 연 300만원, 초과하면 연 250만원이에요.
+　
+· 자녀가 있으면 2026년 사용분부터 1명에 50만원, 2명 이상이면 100만원까지 늘어나요. 7,000만원 초과자는 1명 25만원, 최대 50만원이에요.
+　
+· 기본 한도를 넘으면 전통시장·대중교통 사용분에 추가 한도가 붙어요. 총급여 7,000만원 이하이면 연 300만원, 초과하면 연 200만원이고 전통시장 단독 추가 한도는 연 200만원이에요.
+　
+· 12월에 사서 1월에 쓰면 쓴 해의 공제로 잡혀요. 연도를 가르는 기준은 결제일이에요.
+　
+────────────
+　
+■ 상품권 종류별로 확인할 점
+　
+· 디지털온누리 앱에서 연말정산 개인정보 수집·이용에 동의해 두면 사용 내역이 연말정산 자료에 반영된다는 안내가 있어요. 마이페이지의 약관동의내역에서 미리 확인해 두세요.
+　
+· 지류 상품권은 가게에 현금영수증을 따로 요청해야 기록이 남아요.
+　
+· 현금영수증을 못 받았다면 거래일부터 3년 안에 홈택스에서 미발급 신고로 발급을 요청할 수 있어요.
+　
+· 어느 가게가 전통시장 구역 안인지는 홈택스의 전통시장 정보 조회에서 확인할 수 있어요.
+　
+· 최종 반영 여부는 2026년 연말정산 간소화 자료의 전통시장 사용분에서 꼭 확인해요.
+　
+올해 전통시장에서 온누리상품권 얼마나 쓰셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🎫 할인·환급 소식</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[정리] 2026년 온누리상품권 6.1조 역대 최대 — 할인 변천 한눈에</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [정리] 2026년 온누리상품권 6.1조 역대 최대 — 할인 변천 한눈에"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_08.png" download="디지털온누리-08-2026년판매결산.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">58줄 · 1207자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 판매 결산 (12월 14일 기준)
+　
+2026년은 온누리상품권에 가장 많은 돈이 몰린 해가 됐어요.
+판매액과 할인 제도가 어떻게 흘러왔는지 한눈에 정리해 드려요.
+　
+────────────
+　
+■ 숫자로 보는 2026년
+　
+· 2026년 판매액은 12월 14일 기준 6조 1,000억원으로 2009년 발행 이래 역대 최대예요.
+　
+· 연도별 판매액은 2023년 2조 9,000억원, 2024년 4조 3,000억원, 2025년 3조 8,000억원이었어요.
+　
+· 발행 목표 5조 5,000억원은 11월에 이미 조기 달성했어요.
+　
+· 연말 10% 특별할인 닷새 동안 3,900억원어치가 팔렸고, 첫날 0시 30분부터 오후 1시까지 1,496억원어치가 나갔어요.
+　
+────────────
+　
+■ 2026년 할인은 이렇게 흘렀어요
+　
+· 평시 : 디지털 온누리상품권은 7% 선할인, 월 100만원 한도였어요. 지류 상품권은 5%, 월 50만원 한도였어요.
+　
+· 5월 동행축제 : 짧은 기간 10% 할인에 한도 30만원을 따로 얹었어요.
+　
+· 12월 10일 : 연말 소비 진작을 위해 디지털 할인율을 10%로 올리고 1인당 100만원 한도를 따로 줬어요.
+　
+· 12월 14일 : 10% 특별할인이 예산 소진으로 조기 종료됐어요.
+　
+· 12월 24일 : 7% 일반할인까지 예산 소진으로 종료됐어요.
+　
+· 12월 28일 : 지류 상품권도 비할인 판매로 전환돼요.
+　
+────────────
+　
+■ 2027년에는 다시 달라져요
+　
+· 2027년 1월 1일부터 디지털 상품권은 5% 선할인에 사용처별 환급 2~5%가 더해져요.
+　
+· 전통시장은 합계 10%(설·추석 15%), 비수도권 골목상권은 8%, 수도권 골목상권은 7%예요.
+　
+· 지류 상품권 할인율은 5% 그대로 유지돼요.
+　
+· 2027년 1월 4일부터는 지류 상품권의 카드 결제가 막혀요.
+　
+· 환급률은 예산 집행 상황에 따라 조정될 수 있어요.
+　
+────────────
+　
+■ 이렇게 챙기세요
+　
+· 12월 26일 현재 앱에서는 할인 없이 액면가로 충전돼요. 2026년 안에 미리 사 둘 이유가 없어요.
+　
+· 환급을 받으려면 2027년 1월 1일 이후에 충전하세요. 2026년 충전분은 환급 대상이 아니에요.
+　
+· 보유 한도는 200만원이에요. 잔액이 가득하면 일부를 쓴 뒤에야 더 충전할 수 있어요.
+　
+2026년 할인 중 가장 아쉬웠던 순간은 언제였나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">📱 디지털온누리 앱 가이드</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[체크리스트] 연말연시 온누리상품권 쓰기 전 잔액·자동충전 확인</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 연말연시 온누리상품권 쓰기 전 잔액·자동충전 확인"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_09.png" download="디지털온누리-09-연말연시결제체크리스트.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 903자</span></summary>
+            <pre class="bodytext">※ 체크리스트 · 연말연시 사용 전 확인 (기준일 12월 26일)
+　
+연말에 상품권을 쓸 일이 많아지는 시기예요.
+결제가 안 되거나 카드로 빠져나가는 일을 막으려면 이 6가지만 확인해요.
+　
+────────────
+　
+■ 결제 전 6가지
+　
+· 1. 잔액과 결제금액을 먼저 비교해요. 잔액이 모자라면 등록한 카드로 전액 결제될 수 있어요.
+　
+· 2. 모자라면 매장에 나눠 결제를 부탁하거나 앱에서 충전해요. 충전은 밤 11시 30분부터 0시 30분까지 막힐 수 있어요.
+　
+· 3. 자동충전을 켜 뒀다면 설정 금액이 맞는지 확인해요. QR 결제와 온라인 결제는 화면에 표시되는 자동충전 안내를 먼저 봐요.
+　
+· 4. 앱 가맹점 찾기에서 그 가게가 카드결제와 QR결제 중 무엇을 받는지 확인해요.
+　
+· 5. 결제 후 앱의 이용내역에서 잔액 차감을 확인해요.
+　
+· 6. 2027년 1월 1일 이후에는 결제 전에 가맹점 구분과 환급률을 조회해요.
+　
+────────────
+　
+■ 환불·취소가 필요할 때
+　
+· 충전 후 7일 이내이고 안 썼다면 앱에서 충전을 취소할 수 있어요.
+　
+· 7일이 지났거나 썼다면 충전 금액의 60% 이상 쓴 뒤 잔액 환불을 신청해요.
+　
+· 가게 결제를 취소하면 그 결제로 받은 환급금은 바로 회수돼요.
+　
+────────────
+　
+■ 2027년 1월 1일 전후로 꼭 기억해요
+　
+· 2026년 충전분은 2027년에 써도 환급이 없어요.
+　
+· 2027년 1월 4일부터 지류 상품권은 현금·계좌이체로만 살 수 있어요.
+　
+· 지류 상품권은 12월 28일부터 비할인 판매예요.
+　
+· 보유 한도 200만원, 디지털 월 할인 구매 한도 100만원은 2027년에도 그대로예요.
+　
+연말 쇼핑 전에 앱에서 잔액부터 한 번 열어 보세요.
+　
+연말에 온누리상품권으로 무엇을 사실 계획인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">💬 자유수다·질문</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 2027년 1월 1일부터 온누리상품권 어디에 쓰실래요? 1~3번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/digitalonnuri/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/digitalonnuri/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 2027년 1월 1일부터 온누리상품권 어디에 쓰실래요? 1~3번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/digitalonnuri/card_10.png" download="디지털온누리-10-2027사용처투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">46줄 · 855자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 참여형 설문 (댓글 번호)
+　
+2027년 1월 1일부터 온누리상품권 혜택이 사용처에 따라 달라져요.
+가장 먼저 챙겨 드릴 사용처와 지역을 골라 주세요.
+　
+────────────
+　
+■ 1번 : 전통시장 — 합계 10%, 명절 15%
+　
+· 구매 5% 할인에 전통시장 사용분 5%를 환급받아 평시 10%, 설·추석에는 최대 15%예요.
+　
+· 시장 안 가맹점에서 산 금액은 연말정산 소득공제 40%까지 챙길 수 있어요.
+　
+· 환급은 결제 직후 디지털 온누리상품권으로 앱에 자동 지급돼요.
+　
+■ 2번 : 비수도권 골목형상점가 — 합계 8%
+　
+· 구매 5% 할인에 3%를 더 환급받아 8%예요.
+　
+· 전통시장 반경 1km 이내나 인구감소지역은 2027년에도 점포 15개 이상이면 지정될 수 있어요.
+　
+· 다만 골목형상점가 사용분은 소득공제 40% 대상이 아니에요.
+　
+■ 3번 : 수도권 골목형상점가 — 합계 7%
+　
+· 구매 5% 할인에 2%를 더 환급받아 7%예요.
+　
+· 동네 골목 상권을 살리면서 내 부담도 줄이는 쪽이에요.
+　
+· 온라인 전통시장관 결제는 환급 대상이 아니라서 집에서 쓰는 쪽과는 달라요.
+　
+────────────
+　
+■ 댓글에 남겨 주세요
+　
+· 번호 하나와 사는 시·도(예: 경기 수원, 부산 해운대), 그리고 주로 장을 보는 곳.
+　
+· 2027년에 상품권을 새로 충전할 계획인지도 적어 주시면 환급 계산 예시를 정리해 드려요.
+　
+예시 : &quot;1번, 경기 수원, 주로 못골시장 가요. 1월 1일 이후 충전할게요.&quot;
+　
+가장 많이 고른 사용처를 정해 다음 글에서 환급 계산 예시로 보여 드릴게요.
+　
+1번 / 2번 / 3번 중 어디에 쓰실래요?
+　
+댓글로 번호 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🗂️ 게시판 순서 · 상태 표시 · 발행 순서 메모 (올리기 전 확인)</summary>
+      <p><b>게시판 순서(4단계 고정 · 9개)</b> : 1 📢 공지사항 → 2 👋 가입인사 → 3 핵심 주제 게시판(🎫 할인·환급 소식 · 📱 디지털온누리 앱 가이드 · 🛒 온라인 전통시장관·제휴몰 · 🏘️ 골목형상점가·가맹점 · 🧾 전통시장 소득공제) → 4 보조·자유 게시판(💬 자유수다·질문 · 🗂️ 지역별 자료실). 카페명·소개글·가입인사 질문·게시판 순서는 맨 위 <b>🏗️ 카페 세팅</b> 블록에서 복사해요.</p>
+      <p><b>12/27(일) 10:00 개설 직후 추천 5~6편</b> : 1번(공지 고정) → <b>2번</b>(10% 특별할인 조기 종료) → <b>3번</b>(D-4 2027년 개편) → <b>11번</b>(2027년 사용처 투표) → <b>4번</b>(앱 5단계) → <b>6번</b>(온라인 제휴몰).</p>
+      <p><b>이어 올리기</b> : 12/28(월) <b>5번</b>(충전 취소·환불) → <b>7번</b>(골목형상점가·가맹점) / 12/29(화) <b>8번</b>(소득공제 40%) → <b>10번</b>(연말연시 체크리스트) / 12/30(수) <b>9번</b>(2026년 결산·할인 변천). 발행 시각은 정각에 붙이지 말고 ±10~15분씩 흔들어 주세요.</p>
+      <p><b>상태 표시</b> : 2번은 ※ 긴급 속보, 3번은 ※ 마감 임박, 10번은 ※ 체크리스트, 11번은 ※ 참여형 설문(댓글 번호), 나머지는 ※ 상시 안내예요.</p>
+      <p><b>고정글 추천 3개</b> : ① 1번 공지글 ② 2번(할인 종료 속보) ③ 3번(D-4 2027년 개편)</p>
+      <p><b>지역 안내</b> : 지역 제한 없는 전국 공통 정보 카페예요(카테고리 생활 정보 또는 쇼핑·장보기 계열).</p>
+      <p><b>카드 안 날짜</b> : 카드 10장 모두 2026년 12월 27일 기준으로 적혀 있어요.</p>
+    </details>
+    <footer>
+      2026-12-27(일) · 전국 디지털온누리·온누리상품권 할인 정보통 · 신규 개설 첫 글 10편 + 카드 10장 + 공지 1편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "digitalonnuri", "cafe": "전국 디지털온누리·온누리상품권 할인 정보통", "date": "2026-12-27", "storageKey": "daangn-copy-digitalonnuri-20261227-v1", "setup": {"name": "전국 디지털온누리·온누리상품권 할인 정보통", "intro": "전국 디지털온누리·온누리상품권 할인 정보통에 오신 걸 환영해요.\n　\n디지털온누리 앱과 온누리상품권의 할인·환급·가맹점·소득공제 정보를\n전국 어디서나 한눈에 정리하는 공간이에요.\n　\n────────────\n　\n■ 이런 이야기를 나눠요\n　\n· 디지털온누리 앱 등록·충전·결제·환불 방법\n· 할인 판매와 2027년 사용처별 환급 소식\n· 온라인 전통시장관 제휴몰과 골목형상점가 가맹점\n· 전통시장 소득공제 40% 연말정산 팁\n　\n────────────\n　\n■ 꼭 지켜 주세요\n　\n· 할인율과 한도는 예산에 따라 바뀌니 결제 전 앱 공지를 확인해 주세요.\n· 상품권 재판매·현금화 유도 글과 외부 주소 글은 받지 않아요.\n　\n────────────\n　\n처음 오신 분은 사는 동네와 주로 가는 시장을 댓글로 남겨 주세요.\n　\n올해 온누리상품권, 어디에 가장 많이 쓰셨나요? 댓글로 알려 주세요!", "greeting": "사는 지역과 자주 가는 시장은?", "boards": "📋 게시판 구성 (4단계 순서 고정 · 9개)\n　\n1. 📢 공지사항 — 카페 안내, 꼭 지킬 규칙, 운영 원칙, 첫 인사 요청\n　\n2. 👋 가입인사 — 사는 지역·자주 가는 시장·상품권 사용 경험 첫 인사\n　\n3. 핵심 주제 게시판\n   · 🎫 할인·환급 소식 — 10%·7% 할인 판매 종료 속보, 2027년 1월 1일 5% 선할인·사용처별 환급, 지류 비할인 전환·카드구매 제한\n   · 📱 디지털온누리 앱 가이드 — 가입·충전계좌·결제카드 등록, 충전, QR·카드 결제, 충전 취소·환불\n   · 🛒 온라인 전통시장관·제휴몰 — 쇼핑몰 22곳·배달앱 9곳 사용법, 결제 순서, 환급 제외 주의\n   · 🏘️ 골목형상점가·가맹점 — 가맹점 찾기, 골목형상점가 지정 기준, 내 주변 사용처\n   · 🧾 전통시장 소득공제 — 연말정산 40% 공제 문턱·한도, 현금영수증, 제외 대상\n　\n4. 보조·자유 게시판\n   · 💬 자유수다·질문 — 사용 후기, 궁금증, 동네 시장 추천, 연말 쇼핑 이야기\n   · 🗂️ 지역별 자료실 — 시·도별 시장·상점가 정보, 보관용 자료\n　\n※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 4단계 순서를 그대로 지켜 주세요."}, "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 전국 디지털온누리·온누리상품권 할인 정보통에 오신 것을 환영합니다", "body": "※ 상시 안내 · 카페 이용 안내 (일정 별도)\n　\n전국 디지털온누리·온누리상품권 할인 정보통이에요.\n　\n디지털온누리 앱과 온누리상품권의 할인·환급·가맹점·소득공제 정보를\n전국 어디서나 한눈에 정리해 드리는 공간이에요.\n　\n────────────\n　\n■ 이렇게 운영해요\n　\n· 할인율·한도·환급률은 중소벤처기업부와 소상공인시장진흥공단 공식 발표를 확인해 정리해요.\n　\n· 발표 내용이 바뀌면 기준일을 적어 다시 안내해 드려요.\n　\n· 상품권을 사고파는 글과 외부 주소, 영리 목적 글은 올리지 않아요.\n　\n· 댓글로 사는 지역과 궁금한 점을 남기면 가까운 가맹점과 사용 팁을 함께 찾아 드려요.\n　\n────────────\n　\n■ 이런 글을 환영해요\n　\n· 디지털온누리 앱 등록·충전·결제·환불 방법\n　\n· 온라인 전통시장관 제휴몰과 골목형상점가 이용 팁\n　\n· 전통시장 소득공제 40% 연말정산 챙기기\n　\n· 2027년 온누리상품권 개편안과 지역별 소식\n　\n· 💬 자유수다·질문\n　\n────────────\n　\n■ 꼭 지켜 주세요\n　\n· 상품권 할인율과 한도는 예산에 따라 바뀔 수 있어 결제 전 앱 공지를 꼭 확인해 주세요.\n　\n· 서로의 정보를 비방하지 않고, 처음 오신 분의 질문을 반겨 주세요.\n　\n· 외부 주소와 외부 대화방으로 보내는 글은 올리지 않아요.\n　\n────────────\n　\n■ 처음 오신 분께\n　\n첫 인사로 사는 동네와 주로 장을 보는 시장 이름 하나만 남겨 주세요.\n　\n예를 들면 \"수원에 살고 주말마다 곡반정시장 가요\"처럼요.\n　\n올해 온누리상품권 할인으로 가장 아쉬웠던 점은 무엇인가요?"}, {"n": 2, "board": "🎫 할인·환급 소식", "title": "[긴급] 디지털온누리 10% 특별할인 조기 종료 — 12/31 기다리지 마세요", "body": "※ 긴급 속보 · 할인판매 종료 안내 (2026년 12월 26일 기준)\n　\n\"12월 31일까지 10% 특별할인\"이라고 알고 기다리신 분이 많아요.\n그런데 그 10% 특별할인은 예정일보다 훨씬 먼저 끝났어요.\n　\n────────────\n　\n■ 무슨 일이 있었나요\n　\n· 중소벤처기업부는 12월 10일 0시 30분부터 12월 31일 23시 30분까지 디지털 온누리상품권 할인율을 7%에서 10%로 올리겠다고 발표했어요.\n　\n· 특별할인 한도는 1인당 누적 100만원이었고, 12월 일반할인 한도 100만원과 따로 운영됐어요.\n　\n· 두 한도를 다 채우면 200만원어치를 183만원에 사서 최대 17만원을 아낄 수 있다는 계산이었어요.\n　\n· 그런데 특별할인 예산이 먼저 바닥나 12월 14일 오전 10시께 끝났어요. 당초 예정보다 17일 빠른 종료예요.\n　\n· 이때 팔린 금액은 3,900억원으로, 예상 판매 규모 4,500억원의 86.7%였어요.\n　\n────────────\n　\n■ 7% 일반할인도 끝났어요\n　\n· 10% 특별할인이 끝난 뒤에는 남은 한도에 7% 일반할인이 붙을 예정이었어요.\n　\n· 하지만 12월 24일 오후 3시께 2026년 예산이 바닥나면서 7% 일반할인 판매도 종료됐어요.\n　\n· 온누리상품권 공식 안내에도 2026년 온누리상품권 할인판매 예산 소진에 따라 디지털 상품권은 12월 24일 할인판매 종료, 지류 상품권은 12월 28일부터 비할인 판매라고 올라와 있어요.\n　\n· 지금 디지털온누리 앱에서 충전하면 할인 없이 액면가 그대로 결제돼요. 10만원어치면 10만원이 빠져나가요.\n　\n────────────\n　\n■ 지금 어떻게 해야 하나요\n　\n· 지금 2026년 안에 사 두려고 서두를 이유가 없어요. 할인도 환급도 없어요.\n　\n· 상품권 구매 자체가 막힌 것은 아니에요. 할인 없이 액면가로 살 수는 있어요.\n　\n· 온누리상품권 누리집과 디지털온누리 앱 공지에서 재개 안내가 나오는지 확인해 주세요.\n　\n· 다음 할인은 2027년 1월 1일부터 시작돼요. 5% 선할인에 사용처별 환급이 더해지는 방식이라, 다음 글에서 자세히 정리해 드릴게요.\n　\n· 2026년에 산 상품권은 2027년에 써도 새 환급 대상에서는 빠지니, 지금 꼭 쓸 만큼만 쓰는 편이 좋아요.\n　\n2026년 할인은 예산이 떨어지면 기간이 남아도 끝난다는 점, 이번에 확실히 확인했어요.\n　\n12월에 10% 특별할인 사 보신 분 계신가요?", "img": "assets/digitalonnuri/card_01.png", "imgName": "디지털온누리-01-10특별할인조기종료.png"}, {"n": 3, "board": "🎫 할인·환급 소식", "title": "[D-4] 12/31 전에 꼭 확인 — 2027년 1월 1일 온누리상품권 개편", "body": "※ 마감 임박 · 12월 31일 전 확인 (2027년 1월 1일 시행)\n　\n12월 31일이 다가오지만, 이제 12월 31일은 할인 마감일이 아니에요.\n대신 2027년 1월 1일부터 온누리상품권 구조가 크게 바뀌어요.\n　\n────────────\n　\n■ 2027년 1월 1일부터 이렇게 바뀌어요\n　\n· 디지털 온누리상품권을 살 때 5% 선할인을 받아요. 100만원어치를 95만원에 사는 방식이에요.\n　\n· 여기에 사용처에 따라 결제금액의 2~5%를 추가로 환급받아요.\n　\n· 전통시장에서 쓰면 5%를 더 돌려받아 합계 10% 혜택이에요.\n　\n· 비수도권 골목상권은 3%를 더 돌려받아 합계 8%, 수도권 골목상권은 2%를 더 돌려받아 합계 7%예요.\n　\n· 설·추석 명절에는 전통시장 환급률이 10%로 올라가 구매할인까지 합쳐 최대 15%가 돼요.\n　\n────────────\n　\n■ 환급은 이렇게 받아요\n　\n· 환급금은 따로 신청하지 않아도 결제 직후 디지털 온누리상품권으로 앱에 자동 지급돼요.\n　\n· 결제 전에 디지털온누리 앱이나 온누리상품권 누리집에서 가맹점 구분을 조회하면 환급률을 미리 볼 수 있어요.\n　\n· 결제를 취소하면 이미 지급된 환급금은 바로 회수돼요. 환급금을 다 쓴 뒤 취소하면 돌려받는 상품권에서 환급금만큼 차감돼요.\n　\n· 환급률은 예산 집행 상황에 따라 조정될 수 있고, 설·추석 행사기간과 세부 기준은 추후 따로 안내된다고 해요.\n　\n────────────\n　\n■ 12월 31일 전에 꼭 챙길 것\n　\n· 12월 31일까지 예정됐던 10% 특별할인은 12월 14일 조기 종료됐고, 7% 일반할인도 12월 24일 끝났어요. 지금은 할인 없이 액면가예요.\n　\n· 2026년에 구매·충전한 디지털 상품권은 2027년에 사용해도 환급 대상에서 빠져요. 환급을 노린다면 1월 1일 이후에 충전하세요.\n　\n· 지류 온누리상품권은 12월 28일부터 할인 없이 액면가로만 팔아요. 2026년 지류 할인을 받으려면 12월 27일까지가 마지막이에요.\n　\n· 2027년 1월 4일부터는 지류 온누리상품권을 살 때 카드 결제가 막혀요. 개인과 법인 모두 현금이나 계좌이체로만 살 수 있어요.\n　\n· 개인 할인 구매 한도는 지류 월 50만원, 디지털 월 100만원이고 디지털 보유 한도는 200만원이에요.\n　\n· 2027년 1월부터 가맹점별 연간 환전한도가 30억원으로 정해져요.\n　\n· 지류 상품권, 온라인 전통시장관 결제, 기업이 선물한 상품권, 상생페이백 등으로 받은 상품권은 환급 대상이 아니에요.\n　\n2027년은 많이 쓰는 곳이 아니라 어디에 쓰느냐가 혜택을 가르는 한 해예요.\n　\n2027년에는 전통시장과 골목상권 중 어디에 더 쓰고 싶으세요?", "img": "assets/digitalonnuri/card_02.png", "imgName": "디지털온누리-02-2027년개편D-4.png"}, {"n": 4, "board": "📱 디지털온누리 앱 가이드", "title": "[저장용] 디지털온누리 앱 등록·충전·카드·QR 결제 5단계", "body": "※ 상시 안내 · 앱 이용 방법 (할인율·한도는 앱 공지 확인)\n　\n디지털 온누리상품권은 카드형과 모바일형을 하나로 합친 통합 앱이에요.\n2025년 3월 한국조폐공사가 내놓은 디지털온누리 앱 하나로 충전부터 결제·잔액 조회까지 할 수 있어요.\n　\n────────────\n　\n■ 준비물\n　\n· 본인 명의 휴대전화와 본인 명의 은행 계좌 하나가 있으면 시작할 수 있어요.\n　\n· 본인 명의 신용·체크카드가 있으면 카드 결제도 함께 쓸 수 있어요.\n　\n· 앱은 구글 플레이와 앱스토어에서 이름이 디지털온누리이고 개발자가 한국조폐공사인지 확인하고 받으세요.\n　\n────────────\n　\n■ 5단계로 끝내요\n　\n· 1단계 앱 가입 : 약관에 동의하고 휴대전화 본인인증을 마친 뒤 간편비밀번호를 정해요.\n　\n· 2단계 충전계좌 등록 : 충전계좌 관리에서 본인 명의 계좌를 넣고 계좌 인증을 해요. 최대 10개까지 등록할 수 있어요.\n　\n· 3단계 결제카드 등록 : 결제카드 관리에서 본인 명의 카드를 등록해요. BC·KB국민·신한·삼성·현대·하나·롯데·우리·NH농협 9개 카드사가 안내돼 있고 최대 10개까지 등록돼요.\n　\n· 4단계 충전 : 홈의 충전하기에서 금액과 계좌를 고르고, 화면에 표시되는 할인율과 실제 출금액을 확인한 뒤 인증해요.\n　\n· 5단계 결제 : 가맹점에서 등록한 카드로 결제하면 잔액에서 먼저 빠져요. 앱의 QR 결제로 매장 QR을 스캔해 결제할 수도 있어요.\n　\n────────────\n　\n■ 꼭 기억할 5가지\n　\n· 카드는 상품권을 사는 수단이 아니에요. 충전은 계좌에서 빠져나가고, 카드는 충전 잔액을 쓰는 도구예요.\n　\n· 잔액이 결제금액보다 적으면 카드로 전액 결제돼요. 잔액 1만원으로 1만1,000원을 결제하면 1만원 잔액도 쓰이지 않고 카드로 1만1,000원이 나가요.\n　\n· 그래서 잔액이 모자라면 계산 전에 나눠 결제를 요청하거나 충전을 해 두세요.\n　\n· 계좌 등록·충전·충전 취소는 연말연시를 포함해 매일 밤 11시 30분부터 0시 30분까지 은행 점검으로 막힐 수 있어요.\n　\n· 카드를 재발급받거나 분실·유효기간 갱신이 되면 새 카드를 다시 등록해야 할 수 있고, 법인카드·가족카드·기프트카드 등은 카드사별로 등록이 제한될 수 있어요.\n　\n결제 전에는 앱 가맹점 찾기에서 그 가게가 카드결제와 QR결제를 모두 받는지 확인해 두세요.\n　\n디지털온누리 앱, 이미 써 보셨나요?", "img": "assets/digitalonnuri/card_03.png", "imgName": "디지털온누리-03-앱등록충전결제5단계.png"}, {"n": 5, "board": "📱 디지털온누리 앱 가이드", "title": "[저장용] 디지털온누리 충전 취소·환불 기준 — 7일과 60%", "body": "※ 상시 안내 · 충전 취소·환불 기준 (앱 화면 기준)\n　\n실수로 많이 충전했거나 갑자기 쓸 일이 없어졌을 때, 상품권을 되돌리는 기준을 정리해 왔어요.\n핵심은 7일 안에 안 썼으면 충전 취소, 그 뒤에는 60%를 쓴 뒤 잔액 환불이에요.\n　\n────────────\n　\n■ 상황별로 이렇게 달라요\n　\n· 충전 후 7일 이내이고 한 번도 안 썼다면 앱에서 충전을 취소할 수 있어요.\n　\n· 충전 후 7일이 지났거나 조금이라도 썼다면 충전 금액의 60% 이상을 쓴 뒤 남은 잔액을 환불받을 수 있어요.\n　\n· 10만원을 충전했다면 6만원 이상 쓰고 남은 4만원 이하를 환불 신청하는 구조예요.\n　\n· 가게에서 산 물건을 반품하는 것은 상품권 환불이 아니라 그 매장에서 결제 취소를 하는 거예요.\n　\n· 종이 지류 상품권은 구매 당일 산 금융기관에서 본인만 환불할 수 있어요.\n　\n────────────\n　\n■ 환불 금액은 표시금액과 달라요\n　\n· 할인을 받아 충전했다면 실제로 낸 구매액을 돌려받아요.\n　\n· 예를 들어 7% 할인으로 10만원어치를 9만3,000원에 충전했고 아직 안 썼다면, 충전 취소 때 돌려받는 금액은 9만3,000원이에요.\n　\n· 7일이 지나 남은 잔액을 환불할 때도 할인지원금을 빼고 지급하는 것이 원칙이에요.\n　\n· 무상으로 지급받은 금액은 환불 대상에서 빠져요.\n　\n· 실제 환불액은 앱의 충전취소·환불 화면에 표시되는 금액이 기준이에요.\n　\n────────────\n　\n■ 신청 순서\n　\n· 앱의 이용내역에서 그 충전 건의 충전일과 사용액을 먼저 확인해요.\n　\n· 7일 이내 미사용이면 충전 취소를, 아니면 잔액 환불을 선택해요.\n　\n· 화면에 표시되는 환불 대상 잔액과 빠지는 할인지원금, 최종 입금액을 확인하고 신청해요.\n　\n· 표시 금액이 예상과 다르면 신청 전에 디지털온누리 고객센터에 해당 충전일과 금액을 알려 주고 확인해요.\n　\n충전할 때는 쓸 금액만 나눠 충전하는 습관이 가장 안전해요.\n　\n충전 취소나 환불을 해 보신 적 있으신가요?", "img": "assets/digitalonnuri/card_04.png", "imgName": "디지털온누리-04-충전취소환불7일60.png"}, {"n": 6, "board": "🛒 온라인 전통시장관·제휴몰", "title": "[저장용] 온라인 전통시장관 제휴몰 사용법 — 쇼핑 22곳·배달 9곳", "body": "※ 상시 안내 · 온라인 제휴몰 이용 (목록은 수시 변경)\n　\n집에서 장을 봐도 온누리상품권을 쓸 수 있어요.\n단, 온누리상품권 누리집의 온라인 전통시장관에 올라 있는 쇼핑몰과 배달앱에서만 되고, 지류 상품권은 안 돼요.\n　\n────────────\n　\n■ 어디에서 쓸 수 있나요\n　\n· 2026년 10월 기준 온라인 전통시장관에는 쇼핑몰 22곳과 배달앱 9곳이 올라와 있어요.\n　\n· 대형몰 전용관 : 11번가 온누리마켓, 롯데ON 온누리상생스토어, 현대홈쇼핑 온누리샵, 공영쇼핑 전국팔도온누리장터, 우체국쇼핑 전통시장관, 사이소, 인어교주해적단.\n　\n· 온누리 쇼핑몰 : 온누리시장, 온누리전통시장, 온누리마켓, 온누리쇼핑, 온누리굿데이, 온누리팔도시장, 온누리5일장, 온누리핫딜, 온누리 찬스, 온누리공공몰, 인더마켓온누리몰, 지니어스몰, 온누리 놀장, 시장을 방으로 등.\n　\n· 배달앱 : 땡겨요, 먹깨비, 배달특급, 배달의 명수, 대구로, 전주맛배달, 머먹지, 휘파람, 온누리 권율로.\n　\n· 이름이 비슷한 쇼핑몰이 많으니 검색으로 찾지 말고 온누리상품권 누리집의 온라인 전통시장관에서 들어가세요.\n　\n· 목록은 수시로 바뀌니 주문 전에 누리집에서 다시 확인해요.\n　\n────────────\n　\n■ 결제 순서는 이래요\n　\n· 1. 디지털온누리 앱에서 충전해요. 2026년 12월 26일 현재는 할인 없이 액면가 충전이에요.\n　\n· 2. 온누리상품권 누리집의 온라인 전통시장관에서 쇼핑몰이나 배달앱을 골라 들어가요.\n　\n· 3. 상품에 디지털온누리 상품권 표시가 있는지 확인해요.\n　\n· 4. 주문서의 결제수단에서 디지털온누리를 선택하고 앱 인증을 마쳐요.\n　\n· 5. 앱의 이용내역과 쇼핑몰 주문내역에서 결제 완료와 차감 내역을 함께 확인해요.\n　\n────────────\n　\n■ 놓치기 쉬운 주의사항\n　\n· 11번가·롯데ON·현대홈쇼핑 같은 대형몰은 전용관이나 승인 판매자, 대상 상품에서만 결제돼요. 아무 상품이나 결제되지 않아요.\n　\n· 온라인 결제에서 평소 쓰던 카드 결제를 고르면 상품권 잔액이 아니라 카드로 나가요. 결제수단 이름을 꼭 보세요.\n　\n· 잔액이 부족하면 결제가 진행되지 않거나 부족분이 자동충전될 수 있으니 주문 전에 잔액과 자동충전 설정을 확인해요.\n　\n· 온라인 전통시장관 결제는 2027년 1월부터 시행되는 사용처별 환급 대상에서 빠져요.\n　\n· 2027년 1월부터는 온라인 전통시장관에서 사치성 상품과 해외여행상품 판매가 제한되고, 상품별 판매가격 상한이 200만원으로 정해져요.\n　\n· 쇼핑몰에 따라 부분취소나 반품이 안 되는 곳이 있으니 주문 전에 안내를 확인해요.\n　\n집에서 장보면서 온누리상품권을 써 보신 적 있으신가요?", "img": "assets/digitalonnuri/card_05.png", "imgName": "디지털온누리-05-온라인전통시장관제휴몰.png"}, {"n": 7, "board": "🏘️ 골목형상점가·가맹점", "title": "[저장용] 골목형상점가 온누리상품권 가맹점 찾는 법", "body": "※ 상시 안내 · 가맹점 찾기 (지정 현황은 지자체 공지 확인)\n　\n전통시장이 아닌 동네 골목에서도 온누리상품권을 쓸 수 있어요.\n그런 곳을 골목형상점가라고 불러요.\n　\n────────────\n　\n■ 골목형상점가가 뭐예요\n　\n· 전통시장 및 상점가 육성을 위한 특별법에 따라 시장·군수·구청장이 조례로 지정한 상권이에요.\n　\n· 소상공인 가게가 일정 구역 안에 밀집해 있는 곳이 대상이에요.\n　\n· 골목형상점가로 지정되면 그 구역의 가게가 온누리상품권 가맹점으로 등록할 수 있어요.\n　\n· 다만 지정됐다고 그 구역의 모든 가게가 가맹점은 아니에요. 실제로는 가맹 등록을 마친 가게에서만 결제돼요.\n　\n────────────\n　\n■ 가맹점 찾는 4가지 방법\n　\n· 디지털온누리 앱 : 메인 화면의 가맹점 찾기에서 가맹점·시장·지역·내 주변을 골라 찾아요. 내 주변은 지도에서 가까운 가맹점을 보여 줘요.\n　\n· 온누리상품권 누리집 : 사용처의 가맹점 찾기에서 시·도와 시·군·구를 고르고 구역별(전체·전통시장·상점가), 결제 방식, 업종별로 좁혀서 찾아요.\n　\n· 전통시장 통통 : 전통시장과 상점가, 골목형상점가 현황을 함께 볼 수 있어요.\n　\n· 매장 출입문에 붙은 온누리상품권 가맹점 스티커를 확인해요.\n　\n────────────\n　\n■ 2027년 지정 기준이 달라져요\n　\n· 지금은 2,000제곱미터 이내에 소상공인 점포가 15개 이상(인구감소지역 10개 이상) 밀집해야 해요.\n　\n· 2027년부터는 기초지자체 재정자립도에 따라 상위 25%는 30개 이상, 중위 50%는 20개 이상, 하위 25%는 15개 이상으로 나뉘어요.\n　\n· 전통시장 반경 1km 이내 상권과 인구감소지역은 재정자립도와 관계없이 15개 이상이면 돼요.\n　\n· 지자체 조례로 기준을 더 낮추던 것은 폐지되고, 인위적으로 상권을 쪼개는 것도 제한돼요.\n　\n· 이 기준은 시행규칙 입법예고를 거쳐 2027년 1월부터 시행될 예정이에요.\n　\n────────────\n　\n■ 방문 전 체크리스트\n　\n· 그 가게가 카드결제를 받는지 QR결제만 되는지 확인해요.\n　\n· 골목형상점가에서 쓴 금액은 전통시장 사용분이 아니라서 소득공제 40%가 적용되지 않아요.\n　\n· 가게 이름이 바뀌거나 가맹이 끝난 곳이 있으니 방문 직전에 앱에서 한 번 더 확인해요.\n　\n· 서울시는 2025년 말 99곳이던 골목형상점가를 2026년에 100곳 새로 지정하고 2029년까지 600곳으로 늘린다고 밝혔어요.\n　\n자주 가는 동네 골목에서 온누리상품권 가맹점을 본 적 있으신가요?", "img": "assets/digitalonnuri/card_06.png", "imgName": "디지털온누리-06-골목형상점가가맹점찾기.png"}, {"n": 8, "board": "🧾 전통시장 소득공제", "title": "[저장용] 전통시장 소득공제 40% 챙기기 — 문턱·한도·제외", "body": "※ 상시 안내 · 연말정산 제도 정리 (개인 조건 별도)\n　\n온누리상품권을 전통시장에서 쓰면 연말정산 소득공제를 40%까지 받을 수 있어요.\n신용카드 15%, 체크카드·현금영수증 30%보다 높은 공제율이에요.\n　\n────────────\n　\n■ 40%가 붙는 조건\n　\n· 근로소득이 있는 거주자(일용근로자는 제외)가 회사에 다니는 기간에 쓴 금액이 대상이에요.\n　\n· 한 해 신용카드 등 사용액 합계가 총급여의 25%를 넘어야 공제가 시작돼요. 총급여 4,000만원이면 1,000만원을 넘는 부분부터예요.\n　\n· 전통시장 구역 안의 사업자에게 쓴 금액만 40%예요. 상품권 가맹점이라도 전통시장 구역 밖이면 결제 수단에 따라 15%나 30%만 붙어요.\n　\n· 준대규모점포와 시장 안팎 매출이 구분되지 않는 사업자는 전통시장 사용분에서 빠져요.\n　\n· 상품권을 산 금액은 공제 대상이 아니에요. 상품권으로 물건을 산 사용액이 기준이에요.\n　\n────────────\n　\n■ 한도와 문턱\n　\n· 기본 한도는 총급여 7,000만원 이하이면 연 300만원, 초과하면 연 250만원이에요.\n　\n· 자녀가 있으면 2026년 사용분부터 1명에 50만원, 2명 이상이면 100만원까지 늘어나요. 7,000만원 초과자는 1명 25만원, 최대 50만원이에요.\n　\n· 기본 한도를 넘으면 전통시장·대중교통 사용분에 추가 한도가 붙어요. 총급여 7,000만원 이하이면 연 300만원, 초과하면 연 200만원이고 전통시장 단독 추가 한도는 연 200만원이에요.\n　\n· 12월에 사서 1월에 쓰면 쓴 해의 공제로 잡혀요. 연도를 가르는 기준은 결제일이에요.\n　\n────────────\n　\n■ 상품권 종류별로 확인할 점\n　\n· 디지털온누리 앱에서 연말정산 개인정보 수집·이용에 동의해 두면 사용 내역이 연말정산 자료에 반영된다는 안내가 있어요. 마이페이지의 약관동의내역에서 미리 확인해 두세요.\n　\n· 지류 상품권은 가게에 현금영수증을 따로 요청해야 기록이 남아요.\n　\n· 현금영수증을 못 받았다면 거래일부터 3년 안에 홈택스에서 미발급 신고로 발급을 요청할 수 있어요.\n　\n· 어느 가게가 전통시장 구역 안인지는 홈택스의 전통시장 정보 조회에서 확인할 수 있어요.\n　\n· 최종 반영 여부는 2026년 연말정산 간소화 자료의 전통시장 사용분에서 꼭 확인해요.\n　\n올해 전통시장에서 온누리상품권 얼마나 쓰셨나요?", "img": "assets/digitalonnuri/card_07.png", "imgName": "디지털온누리-07-전통시장소득공제40.png"}, {"n": 9, "board": "🎫 할인·환급 소식", "title": "[정리] 2026년 온누리상품권 6.1조 역대 최대 — 할인 변천 한눈에", "body": "※ 상시 안내 · 2026년 판매 결산 (12월 14일 기준)\n　\n2026년은 온누리상품권에 가장 많은 돈이 몰린 해가 됐어요.\n판매액과 할인 제도가 어떻게 흘러왔는지 한눈에 정리해 드려요.\n　\n────────────\n　\n■ 숫자로 보는 2026년\n　\n· 2026년 판매액은 12월 14일 기준 6조 1,000억원으로 2009년 발행 이래 역대 최대예요.\n　\n· 연도별 판매액은 2023년 2조 9,000억원, 2024년 4조 3,000억원, 2025년 3조 8,000억원이었어요.\n　\n· 발행 목표 5조 5,000억원은 11월에 이미 조기 달성했어요.\n　\n· 연말 10% 특별할인 닷새 동안 3,900억원어치가 팔렸고, 첫날 0시 30분부터 오후 1시까지 1,496억원어치가 나갔어요.\n　\n────────────\n　\n■ 2026년 할인은 이렇게 흘렀어요\n　\n· 평시 : 디지털 온누리상품권은 7% 선할인, 월 100만원 한도였어요. 지류 상품권은 5%, 월 50만원 한도였어요.\n　\n· 5월 동행축제 : 짧은 기간 10% 할인에 한도 30만원을 따로 얹었어요.\n　\n· 12월 10일 : 연말 소비 진작을 위해 디지털 할인율을 10%로 올리고 1인당 100만원 한도를 따로 줬어요.\n　\n· 12월 14일 : 10% 특별할인이 예산 소진으로 조기 종료됐어요.\n　\n· 12월 24일 : 7% 일반할인까지 예산 소진으로 종료됐어요.\n　\n· 12월 28일 : 지류 상품권도 비할인 판매로 전환돼요.\n　\n────────────\n　\n■ 2027년에는 다시 달라져요\n　\n· 2027년 1월 1일부터 디지털 상품권은 5% 선할인에 사용처별 환급 2~5%가 더해져요.\n　\n· 전통시장은 합계 10%(설·추석 15%), 비수도권 골목상권은 8%, 수도권 골목상권은 7%예요.\n　\n· 지류 상품권 할인율은 5% 그대로 유지돼요.\n　\n· 2027년 1월 4일부터는 지류 상품권의 카드 결제가 막혀요.\n　\n· 환급률은 예산 집행 상황에 따라 조정될 수 있어요.\n　\n────────────\n　\n■ 이렇게 챙기세요\n　\n· 12월 26일 현재 앱에서는 할인 없이 액면가로 충전돼요. 2026년 안에 미리 사 둘 이유가 없어요.\n　\n· 환급을 받으려면 2027년 1월 1일 이후에 충전하세요. 2026년 충전분은 환급 대상이 아니에요.\n　\n· 보유 한도는 200만원이에요. 잔액이 가득하면 일부를 쓴 뒤에야 더 충전할 수 있어요.\n　\n2026년 할인 중 가장 아쉬웠던 순간은 언제였나요?", "img": "assets/digitalonnuri/card_08.png", "imgName": "디지털온누리-08-2026년판매결산.png"}, {"n": 10, "board": "📱 디지털온누리 앱 가이드", "title": "[체크리스트] 연말연시 온누리상품권 쓰기 전 잔액·자동충전 확인", "body": "※ 체크리스트 · 연말연시 사용 전 확인 (기준일 12월 26일)\n　\n연말에 상품권을 쓸 일이 많아지는 시기예요.\n결제가 안 되거나 카드로 빠져나가는 일을 막으려면 이 6가지만 확인해요.\n　\n────────────\n　\n■ 결제 전 6가지\n　\n· 1. 잔액과 결제금액을 먼저 비교해요. 잔액이 모자라면 등록한 카드로 전액 결제될 수 있어요.\n　\n· 2. 모자라면 매장에 나눠 결제를 부탁하거나 앱에서 충전해요. 충전은 밤 11시 30분부터 0시 30분까지 막힐 수 있어요.\n　\n· 3. 자동충전을 켜 뒀다면 설정 금액이 맞는지 확인해요. QR 결제와 온라인 결제는 화면에 표시되는 자동충전 안내를 먼저 봐요.\n　\n· 4. 앱 가맹점 찾기에서 그 가게가 카드결제와 QR결제 중 무엇을 받는지 확인해요.\n　\n· 5. 결제 후 앱의 이용내역에서 잔액 차감을 확인해요.\n　\n· 6. 2027년 1월 1일 이후에는 결제 전에 가맹점 구분과 환급률을 조회해요.\n　\n────────────\n　\n■ 환불·취소가 필요할 때\n　\n· 충전 후 7일 이내이고 안 썼다면 앱에서 충전을 취소할 수 있어요.\n　\n· 7일이 지났거나 썼다면 충전 금액의 60% 이상 쓴 뒤 잔액 환불을 신청해요.\n　\n· 가게 결제를 취소하면 그 결제로 받은 환급금은 바로 회수돼요.\n　\n────────────\n　\n■ 2027년 1월 1일 전후로 꼭 기억해요\n　\n· 2026년 충전분은 2027년에 써도 환급이 없어요.\n　\n· 2027년 1월 4일부터 지류 상품권은 현금·계좌이체로만 살 수 있어요.\n　\n· 지류 상품권은 12월 28일부터 비할인 판매예요.\n　\n· 보유 한도 200만원, 디지털 월 할인 구매 한도 100만원은 2027년에도 그대로예요.\n　\n연말 쇼핑 전에 앱에서 잔액부터 한 번 열어 보세요.\n　\n연말에 온누리상품권으로 무엇을 사실 계획인가요?", "img": "assets/digitalonnuri/card_09.png", "imgName": "디지털온누리-09-연말연시결제체크리스트.png"}, {"n": 11, "board": "💬 자유수다·질문", "title": "[투표] 2027년 1월 1일부터 온누리상품권 어디에 쓰실래요? 1~3번", "body": "※ 상시 안내 · 참여형 설문 (댓글 번호)\n　\n2027년 1월 1일부터 온누리상품권 혜택이 사용처에 따라 달라져요.\n가장 먼저 챙겨 드릴 사용처와 지역을 골라 주세요.\n　\n────────────\n　\n■ 1번 : 전통시장 — 합계 10%, 명절 15%\n　\n· 구매 5% 할인에 전통시장 사용분 5%를 환급받아 평시 10%, 설·추석에는 최대 15%예요.\n　\n· 시장 안 가맹점에서 산 금액은 연말정산 소득공제 40%까지 챙길 수 있어요.\n　\n· 환급은 결제 직후 디지털 온누리상품권으로 앱에 자동 지급돼요.\n　\n■ 2번 : 비수도권 골목형상점가 — 합계 8%\n　\n· 구매 5% 할인에 3%를 더 환급받아 8%예요.\n　\n· 전통시장 반경 1km 이내나 인구감소지역은 2027년에도 점포 15개 이상이면 지정될 수 있어요.\n　\n· 다만 골목형상점가 사용분은 소득공제 40% 대상이 아니에요.\n　\n■ 3번 : 수도권 골목형상점가 — 합계 7%\n　\n· 구매 5% 할인에 2%를 더 환급받아 7%예요.\n　\n· 동네 골목 상권을 살리면서 내 부담도 줄이는 쪽이에요.\n　\n· 온라인 전통시장관 결제는 환급 대상이 아니라서 집에서 쓰는 쪽과는 달라요.\n　\n────────────\n　\n■ 댓글에 남겨 주세요\n　\n· 번호 하나와 사는 시·도(예: 경기 수원, 부산 해운대), 그리고 주로 장을 보는 곳.\n　\n· 2027년에 상품권을 새로 충전할 계획인지도 적어 주시면 환급 계산 예시를 정리해 드려요.\n　\n예시 : \"1번, 경기 수원, 주로 못골시장 가요. 1월 1일 이후 충전할게요.\"\n　\n가장 많이 고른 사용처를 정해 다음 글에서 환급 계산 예시로 보여 드릴게요.\n　\n1번 / 2번 / 3번 중 어디에 쓰실래요?\n　\n댓글로 번호 남겨 주세요!", "img": "assets/digitalonnuri/card_10.png", "imgName": "디지털온누리-10-2027사용처투표.png"}]}</script>
+<script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var sbtn = e.target.closest('button[data-copy-setup]');
+      if (sbtn) {
+        var sk = sbtn.getAttribute('data-copy-setup');
+        var stext = (DATA.setup && DATA.setup[sk]) || '';
+        copyText(keepBlank(stext)).then(function () {
+          flash(sbtn, '복사됨! ✅');
+          toast('📋 복사 완료 — 카페 설정 칸에 길게 눌러 붙여넣기');
+        }).catch(function () {
+          toast('복사가 막혔어요. 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+        });
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>

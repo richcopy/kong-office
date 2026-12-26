@@ -1,0 +1,1342 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="수원·화성·오산 지원금·지역화폐 쏙쏙 신규 당근 카페 첫 글 11편 — 휴대폰에서 제목·본문 복사, 카드 이미지 저장을 원클릭으로 하는 복붙 페이지">
+<title>📋 수원·화성·오산 지원금·지역화폐 쏙쏙 원클릭 복붙함 · 2026-12-27</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #1d4ed8;
+    --accent-dark: #1e3a8a;
+    --accent-soft: #eff6ff;
+    --accent-line: #bfdbfe;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #16233a; color: #fdf8ee; border-bottom: 1px solid rgba(217,169,74,.34); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; height: 48px; }
+  .topbar-in a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 13px; font-weight: 800; color: #fdf8ee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #16233a; background: #f3d58b; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .meta { margin: 6px 0 0; font-size: 12.5px; color: var(--sub); }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .tag { font-size: 11px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 6px; padding: 1px 6px; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 14px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+  @media print { .topbar, .btn, .check, #toast, .summary { display: none !important; } }
+  details.setup { margin-top: 12px; background: var(--card); border: 1px solid var(--accent-line); border-radius: 16px; box-shadow: var(--shadow); }
+  details.setup > summary { cursor: pointer; padding: 14px 14px; font-size: 14px; font-weight: 800; color: var(--accent-dark); list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.setup > summary::-webkit-details-marker { display: none; }
+  details.setup > summary::before { content: "▸"; color: var(--sub); }
+  details.setup[open] > summary::before { content: "▾"; }
+  .setup-body { padding: 0 14px 14px; }
+  .setup-body h3 { margin: 14px 0 0; font-size: 13.5px; font-weight: 800; color: #374151; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .setup-body h3 span { font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .setup-body .actions { margin-top: 8px; }
+  .setup-body pre.bodytext { max-height: 42vh; }
+  .profile-box { margin-top: 12px; padding: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .profile-box .imgrow { margin-top: 0; }
+  .profile-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 800; color: var(--accent-dark); }
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="cbtitle">🥕 수원·화성·오산 지원금·지역화폐 쏙쏙 복붙함</span>
+      <span class="topcount" id="topcount">0 / 11</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🥕 당근 카페 신규 개설 · 원클릭 복붙함</p>
+      <h1>수원·화성·오산 지원금·지역화폐 쏙쏙</h1>
+      <p class="meta">2026-12-27(일) 10:00 개설 예정 · 1번 계정(경기·김포) · 수원특례시·화성특례시·오산시 · 공지 1편 + 글 10편 = 11편 · 카드 10장 + 프로필 1장</p>
+      <ol class="howto">
+        <li><b>카페 세팅</b>은 맨 위 <b>🏗️ 카페 세팅</b> 블록을 펼쳐 카페명·소개글·가입인사 질문·게시판 순서를 복사해 넣어요.</li>
+        <li><b>카페 글쓰기</b>를 열고 카드의 <b>추천 게시판</b> 배지와 같은 게시판을 고릅니다.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> (<kbd>Ctrl</kbd>+<kbd>V</kbd>) · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올리기 (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <details class="setup" id="cafe-setup">
+      <summary>🏗️ 카페 세팅 — 카페명·소개글·게시판 순서<span class="pv-meta">눌러서 펼치기</span></summary>
+      <div class="setup-body">
+        <h3>① 카페명<span>공백 포함 20자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="name">📋 카페명 복사</button></div>
+        <pre class="bodytext">수원·화성·오산 지원금·지역화폐 쏙쏙</pre>
+        <h3>② 카페 소개글<span>500자 이내 · 491자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="intro">📋 소개글 복사</button></div>
+        <pre class="bodytext">수원·화성·오산 지원금·지역화폐 쏙쏙에 오신 걸 환영해요.
+　
+희망화성지역화폐, 수원페이, 오산 오색전의 인센티브·월 한도·캐시백·충전 시각을
+날짜와 금액으로 정리해 드려요.
+경기지역화폐 발급·충전, 사용처·제외 업종, 연말정산 소득공제 30%,
+환불·유효기간까지 한 번에 챙길 수 있어요.
+지원금·환급금 소식도 모아요.
+운영자는 화성수원지원금지기예요.
+　
+────────────
+　
+■ 이런 이야기를 나눠요
+　
+· 희망화성지역화폐·수원페이·오산 오색전 인센티브와 한도
+· 월별 충전 시각과 캐시백·착한가격업소 환급
+· 발급·충전·사용처, 연말정산 소득공제, 환불·유효기간
+· 경기도·수원·화성·오산 지원금·생활비 혜택
+　
+────────────
+　
+■ 꼭 지켜 주세요
+　
+· 홍보·판매 글은 받지 않아요.
+· 외부 주소와 외부 대화방 유도 글은 올리지 않아요.
+· 요율·한도는 바뀔 수 있으니 각 시 공지를 확인해 주세요.
+　
+처음 오신 분은 사는 동네와 주로 쓰는 지역화폐를 남겨 주세요.</pre>
+        <h3>③ 가입인사 질문<span>1줄 · 19자</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="greeting">📋 가입인사 질문 복사</button></div>
+        <pre class="bodytext">사는 동네와 주로 쓰는 지역화폐는?</pre>
+        <h3>④ 게시판 순서<span>4단계 고정 · 9개 게시판</span></h3>
+        <div class="actions"><button type="button" class="btn btn-primary" data-copy-setup="boards">📋 게시판 순서 복사</button></div>
+        <pre class="bodytext">📋 게시판 구성 (4단계 순서 고정 · 9개)
+　
+1단계 · 기본 게시판
+1. 📢 공지사항 — 카페 안내, 꼭 지킬 규칙, 운영 원칙, 첫 인사 요청
+2. 👋 가입인사 — 사는 동네(수원·화성·오산)와 주로 쓰는 지역화폐 첫 인사
+　
+2단계 · 핵심 주제 게시판
+3. 💳 지역화폐·상품권 — 희망화성지역화폐·수원페이·오산 오색전·경기지역화폐·온누리상품권 인센티브·한도·충전·캐시백·사용처 (지역화폐 전용 게시판)
+4. 💰 지원금·혜택 — 경기도·수원·화성·오산 지원금·수당·보조금 신청 대상과 금액
+5. 🧾 환급금·캐시백 — 연말정산 소득공제, 착한가격업소 캐시백, 미환급금·환불 안내
+6. 🛒 할인·특가·생활비 — 전통시장·골목형상점가·마트 할인, 생활비 절약 팁
+　
+3단계 · 보조 게시판
+7. 📅 신청 일정·마감 — 매월 1일 충전 시작 시각, 신청 기간·마감 달력
+8. 🏙️ 수원·화성·오산 소식 — 수원특례시·화성특례시·오산시 정책·행사·교통·생활 소식
+　
+4단계 · 참여 게시판
+9. 💬 자유수다·질문 — 지역화폐 사용 후기, 궁금한 점 질문, 동네 잡담
+　
+※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 순서를 그대로 지켜 주세요.</pre>
+      </div>
+    </details>
+
+    <section class="profile-box" aria-label="카페 프로필 이미지">
+      <p class="profile-title">👤 카페 프로필 이미지 — 카페 개설 화면에서 올려요</p>
+      <div class="imgrow">
+        <a class="thumb" href="assets/suwonpay/profile.png" target="_blank" rel="noopener" title="프로필 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/profile.png" width="1080" height="1080" loading="lazy" decoding="async" alt="수원·화성·오산 지원금·지역화폐 쏙쏙 카페 프로필 이미지"></a>
+        <div class="imginfo">
+          <p class="imglabel">🖼️ 카페 프로필 · 1080×1080 PNG</p>
+          <a class="btn btn-img" href="assets/suwonpay/profile.png" download="수원화성오산-프로필.png" data-save-img="1">⬇️ 프로필 저장</a>
+          <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+        </div>
+      </div>
+    </section>
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 이미 올린 글 체크</strong>
+        <span class="count" id="count">0 / 11편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <div class="chips" id="chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button></div>
+      <div class="sum-foot">
+        <span>올린 글은 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card" id="card-1" data-n="1">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">📢 공지사항</span>
+          <span class="tag">고정 공지</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[공지] 수원·화성·오산 지원금·지역화폐 쏙쏙에 오신 것을 환영합니다</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">50줄 · 763자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 카페 이용 안내 (제도·일정은 각 시 공지 확인)
+　
+수원·화성·오산 지원금·지역화폐 쏙쏙 카페예요.
+　
+수원페이, 희망화성지역화폐, 오산 오색전을 비롯해
+경기도와 세 도시의 지원금·환급금·생활비 혜택을 정리해 드려요.
+　
+────────────
+　
+■ 이렇게 운영해요
+　
+· 운영자는 화성수원지원금지기예요.
+　
+· 요율·한도·일정은 각 시 공지와 공식 안내를 기준으로 정리해요.
+　
+· 제도는 바뀔 수 있으니 신청 전에 각 시 공지와 공식 안내를 꼭 확인해 주세요.
+　
+· 특정 업체·상품을 홍보하는 글과 판매 글은 받지 않아요.
+　
+· 외부 주소와 외부 대화방으로 보내는 글은 올리지 않아요.
+　
+────────────
+　
+■ 이런 글을 환영해요
+　
+· 희망화성지역화폐·수원페이·오산 오색전 인센티브와 한도
+　
+· 월별 충전 시작 시각과 캐시백·착한가격업소 환급
+　
+· 경기지역화폐 발급·충전 방법과 사용처·제외 업종
+　
+· 연말정산 소득공제, 환불·유효기간
+　
+· 경기도·수원·화성·오산 지원금과 생활비 절감 혜택
+　
+────────────
+　
+■ 꼭 지켜 주세요
+　
+· 서로의 글에 불편한 표현을 쓰지 않고, 처음 오신 분의 질문을 반겨 주세요.
+　
+· 제도가 바뀐 내용은 날짜와 함께 알려 주시면 큰 도움이 돼요.
+　
+· 같은 내용의 도배 글과 광고 글은 정리할 수 있어요.
+　
+■ 처음 오신 분께
+　
+첫 인사로 사는 동네(수원·화성·오산)와 주로 쓰는 지역화폐 하나만 남겨 주세요.
+　
+이번 달 가장 궁금한 지역화폐 소식은 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-2" data-n="2">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 희망화성·수원페이·오산 오색전 12월 혜택 한눈에 비교</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 희망화성·수원페이·오산 오색전 12월 혜택 한눈에 비교"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_01.png" download="수원화성오산-01-3종지역화폐한눈에비교.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">58줄 · 965자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (다음 달 요율·한도는 사전 확인 필요)
+　
+수원·화성·오산에서 쓰는 경기지역화폐 세 장을
+2026년 12월 26일 기준으로 한눈에 정리했어요.
+　
+────────────
+　
+■ 12월 26일 기준 한눈에 비교
+　
+· 희망화성지역화폐 : 인센티브 10% · 월 구매한도 50만 원 · 월 최대 5만 원
+　
+· 수원페이 : 인센티브 10% · 월 충전한도 50만 원 · 월 최대 5만 원
+　
+· 오산 오색전 : 인센티브 8% · 월 충전한도 50만 원 · 월 최대 4만 원
+　
+────────────
+　
+■ 12월에만 더 붙는 혜택
+　
+· 화성은 12월 31일까지 결제액 10% 캐시백(1인 최대 3만 원)이 더 붙어요.
+　
+· 수원은 착한가격업소에서 결제하면 5% 캐시백(월 5만 원 한도)을 줘요.
+　
+· 오산도 착한가격업소 5% 캐시백을 12월 31일까지 운영해요.
+　
+────────────
+　
+■ 충전은 언제 열리나요
+　
+· 화성 : 매월 1일 오후 3시부터
+　
+· 수원 : 매월 1일 오전 9시부터 (달마다 공지 확인)
+　
+· 오산 : 충전 즉시 인센티브 지급, 예산 소진 시까지
+　
+────────────
+　
+■ 세 장 모두 공통
+　
+· 만 14세 이상이면 누구나 발급하고, 사는 지역 제한이 없어요.
+　
+· 연말정산 소득공제 30%, 전통시장 사용분은 40%예요.
+　
+· 충전한 돈은 해당 시 관내 가맹점에서만 쓸 수 있어요.
+　
+────────────
+　
+■ 2027년은 아직 공고 전
+　
+· 화성은 2027년 발행 목표 1조 원, 상시 10%·월 50만 원으로 추진해요.
+　
+· 경기도 도비가 24% 줄어 수원·오산의 2027년 요율과 한도는 사전 확인 필요해요.
+　
+· 2027년 국비는 2조 5,600억 원으로 늘어 기본 할인 8~14%, 명절엔 최대 19%까지 가능해요.
+　
+────────────
+　
+세 지역화폐 중 이번 달에 가장 많이 쓴 건 어느 것인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-3" data-n="3">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[화성] 희망화성지역화폐 12월 20% 혜택 — 인센티브 10% + 캐시백 10%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [화성] 희망화성지역화폐 12월 20% 혜택 — 인센티브 10% + 캐시백 10%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_02.png" download="수원화성오산-02-희망화성12월20혜택.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 853자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (캐시백은 예산 소진 시 조기 종료)
+　
+화성특례시 지역화폐 희망화성지역화폐는
+12월 한 달 동안 인센티브와 캐시백을 합쳐 최대 20% 혜택을 줘요.
+　
+────────────
+　
+■ 12월 코리요 그랜드 페스티벌 캐시백
+　
+· 기간 : 2026년 12월 1일 ~ 12월 31일 (예산 소진 시 조기 종료)
+　
+· 대상 : 본인 충전금으로 3만 원 이상 결제한 금액
+　
+· 내용 : 결제액의 10% 캐시백, 1인당 최대 3만 원
+　
+· 캐시백 사용기한 : 2027년 3월 31일까지
+　
+────────────
+　
+■ 충전 인센티브는 그대로 10%
+　
+· 충전액의 10%, 월 구매한도 50만 원까지 → 월 최대 5만 원
+　
+· 50만 원을 넘겨 충전한 금액에는 인센티브가 붙지 않아요.
+　
+· 충전 시작은 매월 1일 오후 3시예요. 3시 전에는 미리 대기할 수 없어요.
+　
+· 2026년 8월 1일부터 월 구매한도가 100만 원에서 50만 원으로 줄었어요.
+　
+────────────
+　
+■ 계산은 이렇게
+　
+· 3만 원을 결제하면 캐시백은 3,000원이에요.
+　
+· 캐시백은 본인 충전금으로 결제한 금액에만 붙어요.
+　
+· 인센티브는 충전할 때, 캐시백은 결제할 때 기준이 달라요.
+　
+────────────
+　
+■ 2027년 계획
+　
+· 2027년 발행 목표는 1조 원, 할인율은 상시 10%, 월 한도 50만 원이에요.
+　
+· 인센티브 910억 원과 캐시백 30억 원, 모두 940억 원을 편성할 계획이에요.
+　
+· 2027년 1월 요율과 캐시백 일정은 시 공지로 다시 확인해 주세요.
+　
+────────────
+　
+12월 캐시백, 어디에 쓰고 싶으신가요? 댓글로 알려 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-4" data-n="4">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[수원] 수원페이 12월 정리 — 인센티브 10%·월 50만 원·착한가격업소 5%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [수원] 수원페이 12월 정리 — 인센티브 10%·월 50만 원·착한가격업소 5%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_03.png" download="수원화성오산-03-수원페이12월정리.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 884자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (2027년 1월 요율은 사전 확인 필요)
+　
+수원페이는 매월 1일 인센티브 충전이 열리면
+예산이 금방 떨어지는 지역화폐예요. 12월 기준으로 정리했어요.
+　
+────────────
+　
+■ 12월 인센티브와 한도
+　
+· 충전액의 10%, 월 충전한도 50만 원 → 월 최대 5만 원
+　
+· 1인당 보유한도는 100만 원이라, 잔액을 써야 남은 한도만큼 충전돼요.
+　
+· 인센티브는 매월 1일 오전 9시부터 예산 소진 시까지 지급돼요.
+　
+· 2026년 2월과 9월에는 20%로 올려 50만 원 충전에 10만 원을 줬어요.
+　
+────────────
+　
+■ 12월에 더 받을 수 있는 캐시백
+　
+· 착한가격업소 수원페이 가맹점 165개소에서 결제하면 5% 캐시백
+　
+· 1인당 월 5만 원 한도, 예산 소진 시까지 진행해요.
+　
+· 11월 5% 추가 캐시백과 12월 4~10일 새빛세일페스타 환급은 끝났어요.
+　
+────────────
+　
+■ 사용처와 제외 업종
+　
+· 수원시 안 연매출 12억 원 이하 가맹점에서 쓸 수 있어요.
+　
+· 전통시장·상점가·골목형상점가·약국·산후조리원 등은 연매출 30억 원 이하까지 가능해요.
+　
+· 대형마트·백화점·기업형 슈퍼마켓·유흥업소·온라인 결제는 쓸 수 없어요.
+　
+────────────
+　
+■ 규모와 2027년
+　
+· 이용자는 2026년 10월 말 기준 98만 1,325명이에요.
+　
+· 2027년에는 경기도 도비가 줄어 수원시 몫도 15억 원 덜 받을 예정이에요.
+　
+· 수원시는 12월 1~13일 이용자 설문을 거쳐 내년 방식을 정할 계획이에요.
+　
+· 2027년 1월 인센티브율과 한도는 사전 확인 필요해요.
+　
+────────────
+　
+수원페이 인센티브, 몇 월에 가장 많이 받으셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-5" data-n="5">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[오산] 오산 오색전 12월 — 인센티브 8%·월 50만 원, 명절엔 10%</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [오산] 오산 오색전 12월 — 인센티브 8%·월 50만 원, 명절엔 10%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_04.png" download="수원화성오산-04-오산오색전12월.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">60줄 · 944자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (12월은 8%, 경기지역화폐 앱 안내 확인)
+　
+오산시 지역화폐 오색전은 평소 8% 적립으로 운영되고,
+설·추석·가정의 달에만 10%로 올라가요.
+　
+────────────
+　
+■ 12월 오색전은 8%
+　
+· 충전액의 8%, 월 충전한도 50만 원 → 월 최대 4만 원
+　
+· 명절·가정의 달에는 10%, 50만 원 충전 시 5만 원이 붙어요.
+　
+· 인센티브는 충전 즉시 붙고, 예산이 소진되면 끝나요.
+　
+· 2026년 12월 26일 기준 12월 요율은 8%예요.
+　
+────────────
+　
+■ 2026년에 오르내린 기록
+　
+· 1월 8% → 2월 설 10% → 3~4월 8% → 5월 10%
+　
+· 6~8월 8% → 9월 추석 10% → 10~12월 8%
+　
+· 2월부터 월 충전한도는 100만 원에서 50만 원으로 바뀌었어요.
+　
+· 9월에는 예산 7억 1,570만 원이 시작 11시간 만에 소진됐어요.
+　
+────────────
+　
+■ 헷갈리기 쉬운 한도
+　
+· 카드당 충전한도는 200만 원으로 안내돼 있어요.
+　
+· 월 50만 원은 인센티브가 붙는 한도라, 카드 충전한도와는 달라요.
+　
+· 유효기간은 발행일로부터 3년이에요.
+　
+· 시 안내 페이지에 예년 기준(월 8만 원) 문구가 남아 있을 수 있어요.
+　
+· 실제 요율과 한도는 경기지역화폐 앱 충전 화면에서 확인해 주세요.
+　
+────────────
+　
+■ 12월에 더 챙길 것
+　
+· 오산시 착한가격업소에서 오색전으로 결제하면 5% 캐시백 (12월 31일까지)
+　
+· 11월 5~15일 코리아 그랜드 페스티벌 5% 캐시백은 종료됐어요.
+　
+────────────
+　
+■ 2027년은
+　
+· 2027년 1월 인센티브율과 한도는 공식 공고 전이라 사전 확인 필요해요.
+　
+────────────
+　
+오색전은 명절에 10%로 돌아와요. 다음 명절엔 얼마나 충전할 계획인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-6" data-n="6">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[가이드] 경기지역화폐 카드 발급·충전 — 처음 한 번만 따라 하면 돼요</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [가이드] 경기지역화폐 카드 발급·충전 — 처음 한 번만 따라 하면 돼요"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_05.png" download="수원화성오산-05-경기지역화폐발급충전.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 794자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (시·군 안내가 우선)
+　
+수원페이, 희망화성지역화폐, 오산 오색전은 모두
+경기지역화폐 카드로 발급받고 충전해서 써요.
+　
+────────────
+　
+■ 신청 자격
+　
+· 만 14세 이상이면 누구나 발급받을 수 있어요.
+　
+· 사는 지역이 달라도 카드를 만들 수 있지만, 충전한 돈은 해당 시에서만 써요.
+　
+· 본인 명의 휴대폰과 본인 명의 은행계좌가 필요해요.
+　
+────────────
+　
+■ 발급 방법
+　
+· 경기지역화폐 앱에서 시·군을 고르고 카드를 신청해요.
+　
+· 화성은 경기지역화폐 사용자 포털이나 NH농협 창구로도 신청할 수 있어요.
+　
+· 수원은 IBK기업은행·농협 방문 발급 안내도 있어요.
+　
+· 오산은 NH농협은행·오산농협·신협·새마을금고 본지점에서도 발급돼요.
+　
+────────────
+　
+■ 충전 방법
+　
+· 경기지역화폐 앱에서 본인 계좌를 연결하고 금액을 충전해요.
+　
+· 수원페이는 최소 1만 원부터 충전할 수 있어요.
+　
+· 오산 오색전은 기준 잔액·월 정액 자동충전을 설정할 수 있어요.
+　
+· 화성은 오프라인 충전 시 서화성농협·정남농협·조암농협은 빠져요.
+　
+────────────
+　
+■ 충전할 때 주의할 점
+　
+· 화성은 매월 1일 오후 3시, 수원은 매월 1일 오전 9시에 인센티브가 열려요.
+　
+· 예산이 떨어지면 그 달 인센티브는 끝나고, 나중에 충전해도 소급되지 않아요.
+　
+· 충전하기 전에 충전 화면에 인센티브가 표시되는지 꼭 확인해 주세요.
+　
+────────────
+　
+카드를 만들 때 가장 헷갈렸던 단계는 무엇이었나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-7" data-n="7">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">💳 지역화폐·상품권</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[가이드] 지역화폐 사용처와 제외 업종 — 12억·30억 기준 한 번에 정리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [가이드] 지역화폐 사용처와 제외 업종 — 12억·30억 기준 한 번에 정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_06.png" download="수원화성오산-06-사용처제외업종.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">56줄 · 905자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (가맹점 등록 여부는 경기지역화폐 앱 확인)
+　
+지역화폐는 아무 데서나 결제되는 게 아니에요.
+시마다 매출 기준과 제외 업종이 조금씩 달라요.
+　
+────────────
+　
+■ 기본 기준은 연매출 12억 원 이하
+　
+· 수원페이는 수원시 안 연매출 12억 원 이하 가맹점에서 쓸 수 있어요.
+　
+· 희망화성지역화폐는 화성시 안 연매출 12억 원 이하 가맹점이에요.
+　
+· 화성은 병원·약국에 한해 연매출 30억 원 이하까지 쓸 수 있어요.
+　
+· 오산 오색전은 오산시 안 소상공인·전통시장의 IC카드 단말기 가맹점이에요.
+　
+────────────
+　
+■ 전통시장·골목형상점가는 30억 원까지
+　
+· 수원페이는 전통시장·상점가·골목형상점가가 연매출 30억 원 이하까지 가능해요.
+　
+· 그 밖의 예외 업종은 수원시 안내를 확인해 주세요.
+　
+· 같은 가게라도 지점마다 등록 여부가 달라 미리 확인하는 게 좋아요.
+　
+· 가맹점은 경기지역화폐 앱의 가맹점 찾기에서 확인할 수 있어요.
+　
+────────────
+　
+■ 세 지역 모두 쓰기 어려운 곳
+　
+· 백화점, 대형마트, 기업형 슈퍼마켓(SSM) 등 대규모 점포
+　
+· 유흥업소·사행성 업소 등 제한 업종
+　
+· 온라인 결제 (화성은 경기도 공공배달 서비스 배달특급만 예외)
+　
+· 본사가 직영하는 프랜차이즈 매장 (스타벅스·버거킹·맥도날드 등)
+　
+· 다른 시·군에 있는 가맹점, 대중교통
+　
+────────────
+　
+■ 결제가 안 될 때
+　
+· 그 가게가 가맹점으로 등록됐는지 가맹점 찾기에서 먼저 확인해요.
+　
+· 결제 취소는 결제한 가맹점에 직접 가야 할 수 있어요.
+　
+· 카드 잔액은 ATM에서 현금으로 뽑을 수 없어요.
+　
+────────────
+　
+동네에서 지역화폐가 잘 되는 가게가 있나요? 추천해 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-8" data-n="8">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">🧾 환급금·캐시백</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[연말정산] 지역화폐 소득공제 30% — 충전이 아니라 실제 사용액이 기준</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [연말정산] 지역화폐 소득공제 30% — 충전이 아니라 실제 사용액이 기준"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_07.png" download="수원화성오산-07-지역화폐소득공제30.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">50줄 · 802자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 귀속 기준 (2027년 초 연말정산 안내 확인)
+　
+지역화폐는 체크카드처럼 연말정산 소득공제를 받을 수 있어요.
+다만 충전만 해서는 안 되고, 가맹점에서 쓴 금액만 인정돼요.
+　
+────────────
+　
+■ 공제율
+　
+· 일반 가맹점 사용분 30%, 전통시장 사용분은 40%예요.
+　
+· 신용카드(15%)보다 공제율이 높아요.
+　
+· 수원페이·희망화성지역화폐·오산 오색전 모두 30% 공제가 안내돼 있어요.
+　
+────────────
+　
+■ 계산 기준
+　
+· 2026년 1월 1일 ~ 12월 31일 실제 결제한 적격 사용액이 대상이에요.
+　
+· 신용카드·체크카드·현금영수증 등 합친 금액이 총급여의 25%를 넘어야 해요.
+　
+· 12월에 충전하고 1월에 쓴 금액은 2027년 귀속으로 넘어가요.
+　
+· 쓰지 않은 충전 잔액, 환불한 금액은 공제 대상에서 빠져요.
+　
+────────────
+　
+■ 신청 방법
+　
+· 화성은 본인 명의 카드 등록 시 자동 신청되고, 소급 적용은 안 돼요.
+　
+· 경기지역화폐 앱의 소득공제 신청 메뉴에서 신청 여부를 확인해요.
+　
+· 신청 전에 쓴 금액은 소급되지 않을 수 있으니 지금 상태를 확인해 주세요.
+　
+────────────
+　
+■ 예시로 보면
+　
+· 총급여 3,600만 원이면 최저사용금액은 900만 원이에요.
+　
+· 다른 카드로 900만 원을 채운 뒤 지역화폐 120만 원을 더 쓰면 공제액 36만 원이 늘어요.
+　
+· 36만 원은 돌려받는 돈이 아니라 소득에서 빼 주는 금액이에요.
+　
+────────────
+　
+올해 지역화폐 소득공제 신청은 해 두셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-9" data-n="9">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🧾 환급금·캐시백</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[가이드] 지역화폐 충전 취소·환불·유효기간 — 잔액 남으면 챙겨야 할 것</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [가이드] 지역화폐 충전 취소·환불·유효기간 — 잔액 남으면 챙겨야 할 것"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_08.png" download="수원화성오산-08-충전취소환불유효기간.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">52줄 · 849자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (환불 조건은 시·군 안내 확인)
+　
+지역화폐에 남은 잔액은 아무 때나 현금으로 돌려받는 게 아니에요.
+환불 조건과 유효기간을 시·군마다 정리했어요.
+　
+────────────
+　
+■ 환불 조건은 세 지역이 비슷해요
+　
+· 마지막 충전 시점 잔액의 60% 이상을 결제해야 남은 금액을 환불해요.
+　
+· 잔액이 1만 원 이하일 때는 80% 이상 결제하면 환불돼요.
+　
+· 조건을 채우면 수수료 없이 연결 계좌로 돌려받아요.
+　
+────────────
+　
+■ 시·군별 차이
+　
+· 수원페이는 경기지역화폐 앱에서 직접 환불 신청하고, 조건을 못 채우면 금융수수료를 내요.
+　
+· 희망화성지역화폐는 충전 후 7일 이내, 이용내역이 없으면 충전 취소가 돼요.
+　
+· 희망화성지역화폐 환불도 경기지역화폐 앱에서 신청하며, 조건 밖이면 수수료가 붙어요.
+　
+· 오산 오색전은 같은 조건으로 환불되고, 연결 계좌로 3일 이내 입금돼요.
+　
+· 오산 오색전은 인센티브가 환불되지 않고 카드 잔액만 돌려받아요.
+　
+────────────
+　
+■ 유효기간
+　
+· 희망화성지역화폐는 충전일로부터 5년이에요.
+　
+· 오산 오색전은 발행일로부터 3년이에요.
+　
+· 수원페이 유효기간은 공식 안내에서 확인되지 않아 사전 확인 필요해요.
+　
+────────────
+　
+■ 정책발행분은 환불이 안 돼요
+　
+· 수원페이·오산 오색전의 정책발행분(청년기본소득·산후조리비 등)은 환불이 안 돼요.
+　
+· 오산 오색전 유효기간이 끝나면 잔액의 90%까지 환불받을 수 있어요.
+　
+· 카드 잔액은 ATM에서 현금으로 인출할 수 없어요.
+　
+────────────
+　
+지역화폐 잔액이 얼마나 남았는지 확인해 보셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-10" data-n="10">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">💰 지원금·혜택</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[저장용] 경기도·수원·화성·오산 생활비 지원금·환급금 총정리</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 경기도·수원·화성·오산 생활비 지원금·환급금 총정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_09.png" download="수원화성오산-09-생활비지원금총정리.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">74줄 · 1258자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 기준 (신청 기간·예산은 공고 확인)
+　
+경기도와 수원·화성·오산에서 받을 수 있는 생활비 지원과
+환급금을 한 번에 정리했어요.
+　
+────────────
+　
+■ 경기도 공통
+　
+· 청년기본소득 : 만 24세, 분기 25만 원·최대 100만 원 (지역화폐)
+　
+· 어린이·청소년 교통비 : 만 6~18세, 연 최대 24만 원 (분기 6만 원)
+　
+· 산후조리비 : 2026년 12월 31일 출생아까지 1인당 50만 원 (지역화폐)
+　
+· 청년 면접수당 : 면접 1회 5만 원, 연 최대 15만 원 (최대 3회)
+　
+· 산후조리비 2027년 출생아는 지원이 끝나고, 2026년 출생아는 출생일부터 12개월 안에 신청할 수 있어요.
+　
+────────────
+　
+■ 수원시
+　
+· 출산지원금 : 첫째 50만·둘째 100만·셋째 200만·넷째 500만·다섯째 이상 1,000만 원
+　
+· 어르신·장애인 교통비 : 연 최대 28만 원 (분기 7만 원)
+　
+· 사회초년생 교통비 : 만 19~23세, 연 최대 27만 7,200원
+　
+· 임신부 가사지원 : 1인 최대 20만 원, 2027년 1월 4일부터 1분기 신청
+　
+· 가족돌봄수당 : 아동 1명 월 20만 원, 2027년 2월 1일부터 신청
+　
+────────────
+　
+■ 화성특례시
+　
+· 출산지원금 : 첫째 100만·둘째·셋째 200만·넷째 이상 300만 원
+　
+· 무상교통 : 6~23세·65세 이상, 관내 버스 요금 지원 (최대 연 156만 6,000원)
+　
+· 청년 내:일 응원금 : 최대 100만 원 화성 지역화폐
+　
+· 2027년 혼인지원금 : 2027년 1월 1일 이후 혼인신고 가구당 100만 원
+　
+· 청년 부동산 중개보수·이사비 : 최대 50만 원
+　
+────────────
+　
+■ 오산시
+　
+· 출산장려금 : 첫째 20만·둘째 50만·셋째 300만·넷째 이상 600만 원
+　
+· 출산축하용품 : 오색전 10만 원
+　
+· 중증장애인 택시요금 : 60%, 월 최대 5만 원
+　
+· 청년·신혼부부 전월세 보증금 대출이자 : 최대 100만 원
+　
+· 초등학교 입학축하금 : 오색전 10만 원
+　
+────────────
+　
+■ 환급금 챙기기
+　
+· 지역화폐 캐시백과 착한가격업소 환급은 예산이 떨어지면 먼저 끝나요.
+　
+· 연말정산 소득공제는 2027년 초 간소화 자료에서 꼭 확인해요.
+　
+· 2027년 1월 요율·한도와 신청 일정은 공고가 나오면 다시 정리해 드릴게요.
+　
+────────────
+　
+이 중에서 올해 받아 보신 지원금은 무엇인가요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+      <article class="card" id="card-11" data-n="11">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">💬 자유수다·질문</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 올림"><span>올림</span></label>
+        </div>
+        <div class="card-body">
+          <h2 class="title">[투표] 12월 남은 지역화폐, 어디에 쓰실래요? — 1번·2번·3번·4번</h2>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/suwonpay/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/suwonpay/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [투표] 12월 남은 지역화폐, 어디에 쓰실래요? — 1번·2번·3번·4번"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/suwonpay/card_10.png" download="수원화성오산-10-12월남은지역화폐투표.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">37줄 · 518자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 참여형 투표 (매월 1일 충전 일정 별도)
+　
+12월도 얼마 남지 않았어요.
+남은 지역화폐와 12월 캐시백을 어디에 쓸지 골라 주세요.
+　
+────────────
+　
+■ 1번 동네 장보기
+　
+전통시장·골목형상점가에서 장보기.
+경기지역화폐는 전통시장 사용분 소득공제 40%까지 챙길 수 있어요.
+　
+■ 2번 외식·카페
+　
+동네 음식점·카페에서 결제하기.
+화성은 12월 31일까지 결제액 10% 캐시백이 붙어요.
+　
+■ 3번 착한가격업소
+　
+수원·오산 착한가격업소에서 5% 캐시백 받기.
+수원은 1인당 월 5만 원 한도예요.
+　
+■ 4번 다음 달 충전 계획
+　
+2027년 1월 충전을 미리 계획하기.
+인센티브는 매월 1일 시작 시각에 열려요.
+　
+────────────
+　
+■ 댓글로 남겨 주세요
+　
+번호와 사는 동네(수원·화성·오산)를 함께 적어 주세요.
+다음 글에서 지역별 사용처를 더 자세히 정리해 드릴게요.
+　
+────────────
+　
+1번 / 2번 / 3번 / 4번 중 골라 댓글로 번호 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <details class="excluded">
+      <summary>🗂️ 게시판 순서 · 상태 표시 · 발행 순서 메모 (올리기 전 확인)</summary>
+      <p><b>게시판 순서(4단계 고정 · 9개)</b> : 1단계 📢 공지사항 · 👋 가입인사 → 2단계 💳 지역화폐·상품권 · 💰 지원금·혜택 · 🧾 환급금·캐시백 · 🛒 할인·특가·생활비 → 3단계 📅 신청 일정·마감 · 🏙️ 수원·화성·오산 소식 → 4단계 💬 자유수다·질문. 카페명·소개글·가입인사 질문·게시판 순서는 맨 위 <b>🏗️ 카페 세팅</b> 블록에서 복사해요.</p>
+      <p><b>12/27(일) 10:00 개설 직후 추천 6편</b> : 1번(공지 고정) → <b>2번</b>(3종 비교) → <b>3번</b>(화성 12월 캐시백) → <b>11번</b>(12월 사용처 투표) → <b>4번</b>(수원페이 12월) → <b>6번</b>(발급·충전 가이드).</p>
+      <p><b>이어 올리기</b> : 다음 날 <b>5번</b>(오산 오색전 12월) → <b>8번</b>(소득공제 30%) / 그다음 날 <b>7번</b>(사용처·제외 업종) → <b>10번</b>(지원금·환급금 총정리) / 마지막 <b>9번</b>(충전 취소·환불·유효기간). 발행 시각은 정각에 붙이지 말고 ±10~15분씩 흔들어 주세요.</p>
+      <p><b>상태 표시</b> : 2~10번은 ※ 상시 안내(제도·금액 정리), 11번은 ※ 참여형 투표(댓글 번호)예요.</p>
+      <p><b>고정글 추천 3개</b> : ① 1번 공지글 ② 2번(3종 비교) ③ 10번(지원금·환급금 총정리)</p>
+      <p><b>지역 안내</b> : 경기도 수원특례시·화성특례시·오산시 전역을 다뤄요.</p>
+      <p><b>카드 안 날짜</b> : 카드 10장 모두 2026년 12월 27일 기준으로 적혀 있어요.</p>
+    </details>
+    <footer>
+      2026-12-27(일) · 수원·화성·오산 지원금·지역화폐 쏙쏙 · 신규 개설 첫 글 10편 + 카드 10장 + 공지 1편 원클릭 복붙함 · <a href="../">메인으로</a>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "suwonpay", "cafe": "수원·화성·오산 지원금·지역화폐 쏙쏙", "date": "2026-12-27", "storageKey": "daangn-copy-suwonpay-20261227-v1", "setup": {"name": "수원·화성·오산 지원금·지역화폐 쏙쏙", "intro": "수원·화성·오산 지원금·지역화폐 쏙쏙에 오신 걸 환영해요.\n　\n희망화성지역화폐, 수원페이, 오산 오색전의 인센티브·월 한도·캐시백·충전 시각을\n날짜와 금액으로 정리해 드려요.\n경기지역화폐 발급·충전, 사용처·제외 업종, 연말정산 소득공제 30%,\n환불·유효기간까지 한 번에 챙길 수 있어요.\n지원금·환급금 소식도 모아요.\n운영자는 화성수원지원금지기예요.\n　\n────────────\n　\n■ 이런 이야기를 나눠요\n　\n· 희망화성지역화폐·수원페이·오산 오색전 인센티브와 한도\n· 월별 충전 시각과 캐시백·착한가격업소 환급\n· 발급·충전·사용처, 연말정산 소득공제, 환불·유효기간\n· 경기도·수원·화성·오산 지원금·생활비 혜택\n　\n────────────\n　\n■ 꼭 지켜 주세요\n　\n· 홍보·판매 글은 받지 않아요.\n· 외부 주소와 외부 대화방 유도 글은 올리지 않아요.\n· 요율·한도는 바뀔 수 있으니 각 시 공지를 확인해 주세요.\n　\n처음 오신 분은 사는 동네와 주로 쓰는 지역화폐를 남겨 주세요.", "greeting": "사는 동네와 주로 쓰는 지역화폐는?", "boards": "📋 게시판 구성 (4단계 순서 고정 · 9개)\n　\n1단계 · 기본 게시판\n1. 📢 공지사항 — 카페 안내, 꼭 지킬 규칙, 운영 원칙, 첫 인사 요청\n2. 👋 가입인사 — 사는 동네(수원·화성·오산)와 주로 쓰는 지역화폐 첫 인사\n　\n2단계 · 핵심 주제 게시판\n3. 💳 지역화폐·상품권 — 희망화성지역화폐·수원페이·오산 오색전·경기지역화폐·온누리상품권 인센티브·한도·충전·캐시백·사용처 (지역화폐 전용 게시판)\n4. 💰 지원금·혜택 — 경기도·수원·화성·오산 지원금·수당·보조금 신청 대상과 금액\n5. 🧾 환급금·캐시백 — 연말정산 소득공제, 착한가격업소 캐시백, 미환급금·환불 안내\n6. 🛒 할인·특가·생활비 — 전통시장·골목형상점가·마트 할인, 생활비 절약 팁\n　\n3단계 · 보조 게시판\n7. 📅 신청 일정·마감 — 매월 1일 충전 시작 시각, 신청 기간·마감 달력\n8. 🏙️ 수원·화성·오산 소식 — 수원특례시·화성특례시·오산시 정책·행사·교통·생활 소식\n　\n4단계 · 참여 게시판\n9. 💬 자유수다·질문 — 지역화폐 사용 후기, 궁금한 점 질문, 동네 잡담\n　\n※ 새 게시판을 추가하거나 이름을 바꿀 때도 이 순서를 그대로 지켜 주세요."}, "items": [{"n": 1, "board": "📢 공지사항", "title": "[공지] 수원·화성·오산 지원금·지역화폐 쏙쏙에 오신 것을 환영합니다", "body": "※ 상시 안내 · 카페 이용 안내 (제도·일정은 각 시 공지 확인)\n　\n수원·화성·오산 지원금·지역화폐 쏙쏙 카페예요.\n　\n수원페이, 희망화성지역화폐, 오산 오색전을 비롯해\n경기도와 세 도시의 지원금·환급금·생활비 혜택을 정리해 드려요.\n　\n────────────\n　\n■ 이렇게 운영해요\n　\n· 운영자는 화성수원지원금지기예요.\n　\n· 요율·한도·일정은 각 시 공지와 공식 안내를 기준으로 정리해요.\n　\n· 제도는 바뀔 수 있으니 신청 전에 각 시 공지와 공식 안내를 꼭 확인해 주세요.\n　\n· 특정 업체·상품을 홍보하는 글과 판매 글은 받지 않아요.\n　\n· 외부 주소와 외부 대화방으로 보내는 글은 올리지 않아요.\n　\n────────────\n　\n■ 이런 글을 환영해요\n　\n· 희망화성지역화폐·수원페이·오산 오색전 인센티브와 한도\n　\n· 월별 충전 시작 시각과 캐시백·착한가격업소 환급\n　\n· 경기지역화폐 발급·충전 방법과 사용처·제외 업종\n　\n· 연말정산 소득공제, 환불·유효기간\n　\n· 경기도·수원·화성·오산 지원금과 생활비 절감 혜택\n　\n────────────\n　\n■ 꼭 지켜 주세요\n　\n· 서로의 글에 불편한 표현을 쓰지 않고, 처음 오신 분의 질문을 반겨 주세요.\n　\n· 제도가 바뀐 내용은 날짜와 함께 알려 주시면 큰 도움이 돼요.\n　\n· 같은 내용의 도배 글과 광고 글은 정리할 수 있어요.\n　\n■ 처음 오신 분께\n　\n첫 인사로 사는 동네(수원·화성·오산)와 주로 쓰는 지역화폐 하나만 남겨 주세요.\n　\n이번 달 가장 궁금한 지역화폐 소식은 무엇인가요?"}, {"n": 2, "board": "💳 지역화폐·상품권", "title": "[저장용] 희망화성·수원페이·오산 오색전 12월 혜택 한눈에 비교", "body": "※ 상시 안내 · 2026년 12월 기준 (다음 달 요율·한도는 사전 확인 필요)\n　\n수원·화성·오산에서 쓰는 경기지역화폐 세 장을\n2026년 12월 26일 기준으로 한눈에 정리했어요.\n　\n────────────\n　\n■ 12월 26일 기준 한눈에 비교\n　\n· 희망화성지역화폐 : 인센티브 10% · 월 구매한도 50만 원 · 월 최대 5만 원\n　\n· 수원페이 : 인센티브 10% · 월 충전한도 50만 원 · 월 최대 5만 원\n　\n· 오산 오색전 : 인센티브 8% · 월 충전한도 50만 원 · 월 최대 4만 원\n　\n────────────\n　\n■ 12월에만 더 붙는 혜택\n　\n· 화성은 12월 31일까지 결제액 10% 캐시백(1인 최대 3만 원)이 더 붙어요.\n　\n· 수원은 착한가격업소에서 결제하면 5% 캐시백(월 5만 원 한도)을 줘요.\n　\n· 오산도 착한가격업소 5% 캐시백을 12월 31일까지 운영해요.\n　\n────────────\n　\n■ 충전은 언제 열리나요\n　\n· 화성 : 매월 1일 오후 3시부터\n　\n· 수원 : 매월 1일 오전 9시부터 (달마다 공지 확인)\n　\n· 오산 : 충전 즉시 인센티브 지급, 예산 소진 시까지\n　\n────────────\n　\n■ 세 장 모두 공통\n　\n· 만 14세 이상이면 누구나 발급하고, 사는 지역 제한이 없어요.\n　\n· 연말정산 소득공제 30%, 전통시장 사용분은 40%예요.\n　\n· 충전한 돈은 해당 시 관내 가맹점에서만 쓸 수 있어요.\n　\n────────────\n　\n■ 2027년은 아직 공고 전\n　\n· 화성은 2027년 발행 목표 1조 원, 상시 10%·월 50만 원으로 추진해요.\n　\n· 경기도 도비가 24% 줄어 수원·오산의 2027년 요율과 한도는 사전 확인 필요해요.\n　\n· 2027년 국비는 2조 5,600억 원으로 늘어 기본 할인 8~14%, 명절엔 최대 19%까지 가능해요.\n　\n────────────\n　\n세 지역화폐 중 이번 달에 가장 많이 쓴 건 어느 것인가요?", "img": "assets/suwonpay/card_01.png", "imgName": "수원화성오산-01-3종지역화폐한눈에비교.png"}, {"n": 3, "board": "💳 지역화폐·상품권", "title": "[화성] 희망화성지역화폐 12월 20% 혜택 — 인센티브 10% + 캐시백 10%", "body": "※ 상시 안내 · 2026년 12월 기준 (캐시백은 예산 소진 시 조기 종료)\n　\n화성특례시 지역화폐 희망화성지역화폐는\n12월 한 달 동안 인센티브와 캐시백을 합쳐 최대 20% 혜택을 줘요.\n　\n────────────\n　\n■ 12월 코리요 그랜드 페스티벌 캐시백\n　\n· 기간 : 2026년 12월 1일 ~ 12월 31일 (예산 소진 시 조기 종료)\n　\n· 대상 : 본인 충전금으로 3만 원 이상 결제한 금액\n　\n· 내용 : 결제액의 10% 캐시백, 1인당 최대 3만 원\n　\n· 캐시백 사용기한 : 2027년 3월 31일까지\n　\n────────────\n　\n■ 충전 인센티브는 그대로 10%\n　\n· 충전액의 10%, 월 구매한도 50만 원까지 → 월 최대 5만 원\n　\n· 50만 원을 넘겨 충전한 금액에는 인센티브가 붙지 않아요.\n　\n· 충전 시작은 매월 1일 오후 3시예요. 3시 전에는 미리 대기할 수 없어요.\n　\n· 2026년 8월 1일부터 월 구매한도가 100만 원에서 50만 원으로 줄었어요.\n　\n────────────\n　\n■ 계산은 이렇게\n　\n· 3만 원을 결제하면 캐시백은 3,000원이에요.\n　\n· 캐시백은 본인 충전금으로 결제한 금액에만 붙어요.\n　\n· 인센티브는 충전할 때, 캐시백은 결제할 때 기준이 달라요.\n　\n────────────\n　\n■ 2027년 계획\n　\n· 2027년 발행 목표는 1조 원, 할인율은 상시 10%, 월 한도 50만 원이에요.\n　\n· 인센티브 910억 원과 캐시백 30억 원, 모두 940억 원을 편성할 계획이에요.\n　\n· 2027년 1월 요율과 캐시백 일정은 시 공지로 다시 확인해 주세요.\n　\n────────────\n　\n12월 캐시백, 어디에 쓰고 싶으신가요? 댓글로 알려 주세요!", "img": "assets/suwonpay/card_02.png", "imgName": "수원화성오산-02-희망화성12월20혜택.png"}, {"n": 4, "board": "💳 지역화폐·상품권", "title": "[수원] 수원페이 12월 정리 — 인센티브 10%·월 50만 원·착한가격업소 5%", "body": "※ 상시 안내 · 2026년 12월 기준 (2027년 1월 요율은 사전 확인 필요)\n　\n수원페이는 매월 1일 인센티브 충전이 열리면\n예산이 금방 떨어지는 지역화폐예요. 12월 기준으로 정리했어요.\n　\n────────────\n　\n■ 12월 인센티브와 한도\n　\n· 충전액의 10%, 월 충전한도 50만 원 → 월 최대 5만 원\n　\n· 1인당 보유한도는 100만 원이라, 잔액을 써야 남은 한도만큼 충전돼요.\n　\n· 인센티브는 매월 1일 오전 9시부터 예산 소진 시까지 지급돼요.\n　\n· 2026년 2월과 9월에는 20%로 올려 50만 원 충전에 10만 원을 줬어요.\n　\n────────────\n　\n■ 12월에 더 받을 수 있는 캐시백\n　\n· 착한가격업소 수원페이 가맹점 165개소에서 결제하면 5% 캐시백\n　\n· 1인당 월 5만 원 한도, 예산 소진 시까지 진행해요.\n　\n· 11월 5% 추가 캐시백과 12월 4~10일 새빛세일페스타 환급은 끝났어요.\n　\n────────────\n　\n■ 사용처와 제외 업종\n　\n· 수원시 안 연매출 12억 원 이하 가맹점에서 쓸 수 있어요.\n　\n· 전통시장·상점가·골목형상점가·약국·산후조리원 등은 연매출 30억 원 이하까지 가능해요.\n　\n· 대형마트·백화점·기업형 슈퍼마켓·유흥업소·온라인 결제는 쓸 수 없어요.\n　\n────────────\n　\n■ 규모와 2027년\n　\n· 이용자는 2026년 10월 말 기준 98만 1,325명이에요.\n　\n· 2027년에는 경기도 도비가 줄어 수원시 몫도 15억 원 덜 받을 예정이에요.\n　\n· 수원시는 12월 1~13일 이용자 설문을 거쳐 내년 방식을 정할 계획이에요.\n　\n· 2027년 1월 인센티브율과 한도는 사전 확인 필요해요.\n　\n────────────\n　\n수원페이 인센티브, 몇 월에 가장 많이 받으셨나요?", "img": "assets/suwonpay/card_03.png", "imgName": "수원화성오산-03-수원페이12월정리.png"}, {"n": 5, "board": "💳 지역화폐·상품권", "title": "[오산] 오산 오색전 12월 — 인센티브 8%·월 50만 원, 명절엔 10%", "body": "※ 상시 안내 · 2026년 12월 기준 (12월은 8%, 경기지역화폐 앱 안내 확인)\n　\n오산시 지역화폐 오색전은 평소 8% 적립으로 운영되고,\n설·추석·가정의 달에만 10%로 올라가요.\n　\n────────────\n　\n■ 12월 오색전은 8%\n　\n· 충전액의 8%, 월 충전한도 50만 원 → 월 최대 4만 원\n　\n· 명절·가정의 달에는 10%, 50만 원 충전 시 5만 원이 붙어요.\n　\n· 인센티브는 충전 즉시 붙고, 예산이 소진되면 끝나요.\n　\n· 2026년 12월 26일 기준 12월 요율은 8%예요.\n　\n────────────\n　\n■ 2026년에 오르내린 기록\n　\n· 1월 8% → 2월 설 10% → 3~4월 8% → 5월 10%\n　\n· 6~8월 8% → 9월 추석 10% → 10~12월 8%\n　\n· 2월부터 월 충전한도는 100만 원에서 50만 원으로 바뀌었어요.\n　\n· 9월에는 예산 7억 1,570만 원이 시작 11시간 만에 소진됐어요.\n　\n────────────\n　\n■ 헷갈리기 쉬운 한도\n　\n· 카드당 충전한도는 200만 원으로 안내돼 있어요.\n　\n· 월 50만 원은 인센티브가 붙는 한도라, 카드 충전한도와는 달라요.\n　\n· 유효기간은 발행일로부터 3년이에요.\n　\n· 시 안내 페이지에 예년 기준(월 8만 원) 문구가 남아 있을 수 있어요.\n　\n· 실제 요율과 한도는 경기지역화폐 앱 충전 화면에서 확인해 주세요.\n　\n────────────\n　\n■ 12월에 더 챙길 것\n　\n· 오산시 착한가격업소에서 오색전으로 결제하면 5% 캐시백 (12월 31일까지)\n　\n· 11월 5~15일 코리아 그랜드 페스티벌 5% 캐시백은 종료됐어요.\n　\n────────────\n　\n■ 2027년은\n　\n· 2027년 1월 인센티브율과 한도는 공식 공고 전이라 사전 확인 필요해요.\n　\n────────────\n　\n오색전은 명절에 10%로 돌아와요. 다음 명절엔 얼마나 충전할 계획인가요?", "img": "assets/suwonpay/card_04.png", "imgName": "수원화성오산-04-오산오색전12월.png"}, {"n": 6, "board": "💳 지역화폐·상품권", "title": "[가이드] 경기지역화폐 카드 발급·충전 — 처음 한 번만 따라 하면 돼요", "body": "※ 상시 안내 · 2026년 12월 기준 (시·군 안내가 우선)\n　\n수원페이, 희망화성지역화폐, 오산 오색전은 모두\n경기지역화폐 카드로 발급받고 충전해서 써요.\n　\n────────────\n　\n■ 신청 자격\n　\n· 만 14세 이상이면 누구나 발급받을 수 있어요.\n　\n· 사는 지역이 달라도 카드를 만들 수 있지만, 충전한 돈은 해당 시에서만 써요.\n　\n· 본인 명의 휴대폰과 본인 명의 은행계좌가 필요해요.\n　\n────────────\n　\n■ 발급 방법\n　\n· 경기지역화폐 앱에서 시·군을 고르고 카드를 신청해요.\n　\n· 화성은 경기지역화폐 사용자 포털이나 NH농협 창구로도 신청할 수 있어요.\n　\n· 수원은 IBK기업은행·농협 방문 발급 안내도 있어요.\n　\n· 오산은 NH농협은행·오산농협·신협·새마을금고 본지점에서도 발급돼요.\n　\n────────────\n　\n■ 충전 방법\n　\n· 경기지역화폐 앱에서 본인 계좌를 연결하고 금액을 충전해요.\n　\n· 수원페이는 최소 1만 원부터 충전할 수 있어요.\n　\n· 오산 오색전은 기준 잔액·월 정액 자동충전을 설정할 수 있어요.\n　\n· 화성은 오프라인 충전 시 서화성농협·정남농협·조암농협은 빠져요.\n　\n────────────\n　\n■ 충전할 때 주의할 점\n　\n· 화성은 매월 1일 오후 3시, 수원은 매월 1일 오전 9시에 인센티브가 열려요.\n　\n· 예산이 떨어지면 그 달 인센티브는 끝나고, 나중에 충전해도 소급되지 않아요.\n　\n· 충전하기 전에 충전 화면에 인센티브가 표시되는지 꼭 확인해 주세요.\n　\n────────────\n　\n카드를 만들 때 가장 헷갈렸던 단계는 무엇이었나요?", "img": "assets/suwonpay/card_05.png", "imgName": "수원화성오산-05-경기지역화폐발급충전.png"}, {"n": 7, "board": "💳 지역화폐·상품권", "title": "[가이드] 지역화폐 사용처와 제외 업종 — 12억·30억 기준 한 번에 정리", "body": "※ 상시 안내 · 2026년 12월 기준 (가맹점 등록 여부는 경기지역화폐 앱 확인)\n　\n지역화폐는 아무 데서나 결제되는 게 아니에요.\n시마다 매출 기준과 제외 업종이 조금씩 달라요.\n　\n────────────\n　\n■ 기본 기준은 연매출 12억 원 이하\n　\n· 수원페이는 수원시 안 연매출 12억 원 이하 가맹점에서 쓸 수 있어요.\n　\n· 희망화성지역화폐는 화성시 안 연매출 12억 원 이하 가맹점이에요.\n　\n· 화성은 병원·약국에 한해 연매출 30억 원 이하까지 쓸 수 있어요.\n　\n· 오산 오색전은 오산시 안 소상공인·전통시장의 IC카드 단말기 가맹점이에요.\n　\n────────────\n　\n■ 전통시장·골목형상점가는 30억 원까지\n　\n· 수원페이는 전통시장·상점가·골목형상점가가 연매출 30억 원 이하까지 가능해요.\n　\n· 그 밖의 예외 업종은 수원시 안내를 확인해 주세요.\n　\n· 같은 가게라도 지점마다 등록 여부가 달라 미리 확인하는 게 좋아요.\n　\n· 가맹점은 경기지역화폐 앱의 가맹점 찾기에서 확인할 수 있어요.\n　\n────────────\n　\n■ 세 지역 모두 쓰기 어려운 곳\n　\n· 백화점, 대형마트, 기업형 슈퍼마켓(SSM) 등 대규모 점포\n　\n· 유흥업소·사행성 업소 등 제한 업종\n　\n· 온라인 결제 (화성은 경기도 공공배달 서비스 배달특급만 예외)\n　\n· 본사가 직영하는 프랜차이즈 매장 (스타벅스·버거킹·맥도날드 등)\n　\n· 다른 시·군에 있는 가맹점, 대중교통\n　\n────────────\n　\n■ 결제가 안 될 때\n　\n· 그 가게가 가맹점으로 등록됐는지 가맹점 찾기에서 먼저 확인해요.\n　\n· 결제 취소는 결제한 가맹점에 직접 가야 할 수 있어요.\n　\n· 카드 잔액은 ATM에서 현금으로 뽑을 수 없어요.\n　\n────────────\n　\n동네에서 지역화폐가 잘 되는 가게가 있나요? 추천해 주세요!", "img": "assets/suwonpay/card_06.png", "imgName": "수원화성오산-06-사용처제외업종.png"}, {"n": 8, "board": "🧾 환급금·캐시백", "title": "[연말정산] 지역화폐 소득공제 30% — 충전이 아니라 실제 사용액이 기준", "body": "※ 상시 안내 · 2026년 귀속 기준 (2027년 초 연말정산 안내 확인)\n　\n지역화폐는 체크카드처럼 연말정산 소득공제를 받을 수 있어요.\n다만 충전만 해서는 안 되고, 가맹점에서 쓴 금액만 인정돼요.\n　\n────────────\n　\n■ 공제율\n　\n· 일반 가맹점 사용분 30%, 전통시장 사용분은 40%예요.\n　\n· 신용카드(15%)보다 공제율이 높아요.\n　\n· 수원페이·희망화성지역화폐·오산 오색전 모두 30% 공제가 안내돼 있어요.\n　\n────────────\n　\n■ 계산 기준\n　\n· 2026년 1월 1일 ~ 12월 31일 실제 결제한 적격 사용액이 대상이에요.\n　\n· 신용카드·체크카드·현금영수증 등 합친 금액이 총급여의 25%를 넘어야 해요.\n　\n· 12월에 충전하고 1월에 쓴 금액은 2027년 귀속으로 넘어가요.\n　\n· 쓰지 않은 충전 잔액, 환불한 금액은 공제 대상에서 빠져요.\n　\n────────────\n　\n■ 신청 방법\n　\n· 화성은 본인 명의 카드 등록 시 자동 신청되고, 소급 적용은 안 돼요.\n　\n· 경기지역화폐 앱의 소득공제 신청 메뉴에서 신청 여부를 확인해요.\n　\n· 신청 전에 쓴 금액은 소급되지 않을 수 있으니 지금 상태를 확인해 주세요.\n　\n────────────\n　\n■ 예시로 보면\n　\n· 총급여 3,600만 원이면 최저사용금액은 900만 원이에요.\n　\n· 다른 카드로 900만 원을 채운 뒤 지역화폐 120만 원을 더 쓰면 공제액 36만 원이 늘어요.\n　\n· 36만 원은 돌려받는 돈이 아니라 소득에서 빼 주는 금액이에요.\n　\n────────────\n　\n올해 지역화폐 소득공제 신청은 해 두셨나요?", "img": "assets/suwonpay/card_07.png", "imgName": "수원화성오산-07-지역화폐소득공제30.png"}, {"n": 9, "board": "🧾 환급금·캐시백", "title": "[가이드] 지역화폐 충전 취소·환불·유효기간 — 잔액 남으면 챙겨야 할 것", "body": "※ 상시 안내 · 2026년 12월 기준 (환불 조건은 시·군 안내 확인)\n　\n지역화폐에 남은 잔액은 아무 때나 현금으로 돌려받는 게 아니에요.\n환불 조건과 유효기간을 시·군마다 정리했어요.\n　\n────────────\n　\n■ 환불 조건은 세 지역이 비슷해요\n　\n· 마지막 충전 시점 잔액의 60% 이상을 결제해야 남은 금액을 환불해요.\n　\n· 잔액이 1만 원 이하일 때는 80% 이상 결제하면 환불돼요.\n　\n· 조건을 채우면 수수료 없이 연결 계좌로 돌려받아요.\n　\n────────────\n　\n■ 시·군별 차이\n　\n· 수원페이는 경기지역화폐 앱에서 직접 환불 신청하고, 조건을 못 채우면 금융수수료를 내요.\n　\n· 희망화성지역화폐는 충전 후 7일 이내, 이용내역이 없으면 충전 취소가 돼요.\n　\n· 희망화성지역화폐 환불도 경기지역화폐 앱에서 신청하며, 조건 밖이면 수수료가 붙어요.\n　\n· 오산 오색전은 같은 조건으로 환불되고, 연결 계좌로 3일 이내 입금돼요.\n　\n· 오산 오색전은 인센티브가 환불되지 않고 카드 잔액만 돌려받아요.\n　\n────────────\n　\n■ 유효기간\n　\n· 희망화성지역화폐는 충전일로부터 5년이에요.\n　\n· 오산 오색전은 발행일로부터 3년이에요.\n　\n· 수원페이 유효기간은 공식 안내에서 확인되지 않아 사전 확인 필요해요.\n　\n────────────\n　\n■ 정책발행분은 환불이 안 돼요\n　\n· 수원페이·오산 오색전의 정책발행분(청년기본소득·산후조리비 등)은 환불이 안 돼요.\n　\n· 오산 오색전 유효기간이 끝나면 잔액의 90%까지 환불받을 수 있어요.\n　\n· 카드 잔액은 ATM에서 현금으로 인출할 수 없어요.\n　\n────────────\n　\n지역화폐 잔액이 얼마나 남았는지 확인해 보셨나요?", "img": "assets/suwonpay/card_08.png", "imgName": "수원화성오산-08-충전취소환불유효기간.png"}, {"n": 10, "board": "💰 지원금·혜택", "title": "[저장용] 경기도·수원·화성·오산 생활비 지원금·환급금 총정리", "body": "※ 상시 안내 · 2026년 12월 기준 (신청 기간·예산은 공고 확인)\n　\n경기도와 수원·화성·오산에서 받을 수 있는 생활비 지원과\n환급금을 한 번에 정리했어요.\n　\n────────────\n　\n■ 경기도 공통\n　\n· 청년기본소득 : 만 24세, 분기 25만 원·최대 100만 원 (지역화폐)\n　\n· 어린이·청소년 교통비 : 만 6~18세, 연 최대 24만 원 (분기 6만 원)\n　\n· 산후조리비 : 2026년 12월 31일 출생아까지 1인당 50만 원 (지역화폐)\n　\n· 청년 면접수당 : 면접 1회 5만 원, 연 최대 15만 원 (최대 3회)\n　\n· 산후조리비 2027년 출생아는 지원이 끝나고, 2026년 출생아는 출생일부터 12개월 안에 신청할 수 있어요.\n　\n────────────\n　\n■ 수원시\n　\n· 출산지원금 : 첫째 50만·둘째 100만·셋째 200만·넷째 500만·다섯째 이상 1,000만 원\n　\n· 어르신·장애인 교통비 : 연 최대 28만 원 (분기 7만 원)\n　\n· 사회초년생 교통비 : 만 19~23세, 연 최대 27만 7,200원\n　\n· 임신부 가사지원 : 1인 최대 20만 원, 2027년 1월 4일부터 1분기 신청\n　\n· 가족돌봄수당 : 아동 1명 월 20만 원, 2027년 2월 1일부터 신청\n　\n────────────\n　\n■ 화성특례시\n　\n· 출산지원금 : 첫째 100만·둘째·셋째 200만·넷째 이상 300만 원\n　\n· 무상교통 : 6~23세·65세 이상, 관내 버스 요금 지원 (최대 연 156만 6,000원)\n　\n· 청년 내:일 응원금 : 최대 100만 원 화성 지역화폐\n　\n· 2027년 혼인지원금 : 2027년 1월 1일 이후 혼인신고 가구당 100만 원\n　\n· 청년 부동산 중개보수·이사비 : 최대 50만 원\n　\n────────────\n　\n■ 오산시\n　\n· 출산장려금 : 첫째 20만·둘째 50만·셋째 300만·넷째 이상 600만 원\n　\n· 출산축하용품 : 오색전 10만 원\n　\n· 중증장애인 택시요금 : 60%, 월 최대 5만 원\n　\n· 청년·신혼부부 전월세 보증금 대출이자 : 최대 100만 원\n　\n· 초등학교 입학축하금 : 오색전 10만 원\n　\n────────────\n　\n■ 환급금 챙기기\n　\n· 지역화폐 캐시백과 착한가격업소 환급은 예산이 떨어지면 먼저 끝나요.\n　\n· 연말정산 소득공제는 2027년 초 간소화 자료에서 꼭 확인해요.\n　\n· 2027년 1월 요율·한도와 신청 일정은 공고가 나오면 다시 정리해 드릴게요.\n　\n────────────\n　\n이 중에서 올해 받아 보신 지원금은 무엇인가요?", "img": "assets/suwonpay/card_09.png", "imgName": "수원화성오산-09-생활비지원금총정리.png"}, {"n": 11, "board": "💬 자유수다·질문", "title": "[투표] 12월 남은 지역화폐, 어디에 쓰실래요? — 1번·2번·3번·4번", "body": "※ 상시 안내 · 참여형 투표 (매월 1일 충전 일정 별도)\n　\n12월도 얼마 남지 않았어요.\n남은 지역화폐와 12월 캐시백을 어디에 쓸지 골라 주세요.\n　\n────────────\n　\n■ 1번 동네 장보기\n　\n전통시장·골목형상점가에서 장보기.\n경기지역화폐는 전통시장 사용분 소득공제 40%까지 챙길 수 있어요.\n　\n■ 2번 외식·카페\n　\n동네 음식점·카페에서 결제하기.\n화성은 12월 31일까지 결제액 10% 캐시백이 붙어요.\n　\n■ 3번 착한가격업소\n　\n수원·오산 착한가격업소에서 5% 캐시백 받기.\n수원은 1인당 월 5만 원 한도예요.\n　\n■ 4번 다음 달 충전 계획\n　\n2027년 1월 충전을 미리 계획하기.\n인센티브는 매월 1일 시작 시각에 열려요.\n　\n────────────\n　\n■ 댓글로 남겨 주세요\n　\n번호와 사는 동네(수원·화성·오산)를 함께 적어 주세요.\n다음 글에서 지역별 사용처를 더 자세히 정리해 드릴게요.\n　\n────────────\n　\n1번 / 2번 / 3번 / 4번 중 골라 댓글로 번호 남겨 주세요!", "img": "assets/suwonpay/card_10.png", "imgName": "수원화성오산-10-12월남은지역화폐투표.png"}]}</script>
+<script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) cnt++;
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 올림 체크 — 다음 글로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var sbtn = e.target.closest('button[data-copy-setup]');
+      if (sbtn) {
+        var sk = sbtn.getAttribute('data-copy-setup');
+        var stext = (DATA.setup && DATA.setup[sk]) || '';
+        copyText(keepBlank(stext)).then(function () {
+          flash(sbtn, '복사됨! ✅');
+          toast('📋 복사 완료 — 카페 설정 칸에 길게 눌러 붙여넣기');
+        }).catch(function () {
+          toast('복사가 막혔어요. 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+        });
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    refresh();
+  })();
+  </script>
+</body>
+</html>
