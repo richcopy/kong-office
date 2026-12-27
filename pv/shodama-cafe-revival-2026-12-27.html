@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="2026년 12월 27일 (일) 쇼다마 네이버 카페(cafe.naver.com/emshow) 리뉴얼 원클릭 복붙함 — 게시판 3종 세팅 · 멤버 환영·가입인사 공지 · [무료 자료실] 안내 글 + 워크시트 PDF 8종 목록 · 공개 게시판 맛보기 글 3편">
+<title>📋 쇼다마 카페 리뉴얼 원클릭 복붙함 · 12월 27일 (일) · 쇼핑몰 다이렉트 마스터</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --card-muted: #f0f2f5;
+    --text: #111827;
+    --text-sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --cafe: #b45309;
+    --cafe-soft: #fffbeb;
+    --cafe-line: #fde68a;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --lock: #b91c1c;
+    --lock-soft: #fef2f2;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #16233a;
+    color: #fdf8ee;
+    border-bottom: 1px solid rgba(217, 169, 74, .34);
+  }
+  .topbar-in {
+    max-width: 880px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 10px; height: 50px;
+  }
+  .topbar-in a {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .topbar-in a:hover { color: #fff; }
+  .topbar-in .cbtitle {
+    margin-left: auto; font-size: 13px; font-weight: 700; color: #fdf8ee; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+  .hero { padding: 18px 2px 4px; }
+  .hero h1 {
+    margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35;
+  }
+  .hero .sub { margin: 6px 0 0; font-size: 13px; color: var(--text-sub); }
+  .hero .cafe-link { color: var(--accent); font-weight: 700; text-decoration: none; }
+  .howto {
+    margin: 12px 0 0; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+  }
+  .howto b { color: var(--accent); }
+  .howto ol { margin: 4px 0 0; padding-left: 19px; }
+  .howto li { margin: 2px 0; }
+  .howto .muse {
+    margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border);
+    color: #92400e; font-weight: 600;
+  }
+  .toc {
+    display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 2px;
+  }
+  .toc a {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 7px 12px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--border);
+    text-decoration: none; font-size: 13px; font-weight: 700; color: #1f2937;
+  }
+  .toc a b {
+    display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 11px;
+  }
+  .art {
+    margin-top: 14px; padding: 18px 18px 16px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .art-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; scroll-margin-top: 60px; }
+  .art-head .num {
+    width: 24px; height: 24px; border-radius: 999px;
+    background: var(--cafe); color: #fff; font-size: 13px; font-weight: 800;
+    display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .art-head h2 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+  .lead { margin: 8px 0 0; font-size: 13px; color: var(--text-sub); }
+  .lead b { color: #374151; }
+
+  /* 버튼 */
+  .btn {
+    appearance: none; border: 1px solid #cbd5e1; background: #fff; color: #1f2937;
+    font: inherit; font-weight: 700; font-size: 13.5px; line-height: 1.3;
+    padding: 9px 13px; border-radius: 10px; cursor: pointer;
+    white-space: nowrap; flex: 0 0 auto;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .btn-sm { padding: 5px 10px; font-size: 12.5px; border-radius: 8px; }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  /* 섹션 1 게시판 카드 */
+  .board {
+    margin-top: 12px; padding: 12px 14px;
+    border: 1px solid var(--cafe-line); background: var(--cafe-soft);
+    border-radius: 12px;
+  }
+  .board-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .bnum { font-size: 15px; font-weight: 800; color: #b45309; flex: 0 0 auto; }
+  .bname {
+    font-size: 16px; font-weight: 800; color: #78350f; letter-spacing: -0.01em;
+    word-break: keep-all; flex: 1 1 auto; min-width: 180px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip {
+    display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 9px;
+    border-radius: 999px; background: #fef3c7; color: #92400e;
+  }
+  .chip-ok { background: var(--ok-soft); color: #047857; }
+  .chip-lock { background: var(--lock-soft); color: var(--lock); }
+  .bdesc { margin: 8px 0 0; font-size: 13.5px; color: #4b5563; line-height: 1.7; }
+
+  /* 복사 블록 */
+  .copyblock { margin-top: 14px; }
+  .cb-head {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .cb-title { font-size: 14px; font-weight: 800; color: #111827; flex: 1 1 auto; }
+  .ctext {
+    margin: 0; padding: 12px 14px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 10px;
+    font-size: 14px; line-height: 1.8; color: #1f2937;
+    white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere;
+    font-family: inherit;
+  }
+  .warnbox {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 14px; padding: 10px 12px;
+    background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px;
+    font-size: 13.5px; font-weight: 800; color: #9a3412; line-height: 1.6;
+  }
+  .warnbox > span { flex: 1 1 220px; }
+  .infobox {
+    margin-top: 12px; padding: 10px 12px;
+    background: var(--accent-soft); border: 1px solid #bfdbfe; border-radius: 10px;
+    font-size: 13px; color: #1e3a8a; line-height: 1.7;
+  }
+  .infobox b { font-weight: 800; }
+
+  /* 풀어쓰는 미리보기 (리치) */
+  .rich {
+    padding: 14px 14px 12px;
+    border: 1px solid var(--border); border-radius: 10px; background: #fff;
+    word-break: break-word; overflow-wrap: anywhere;
+  }
+  .rich p { margin: 0; line-height: 1.75; }
+  details.preview { margin-top: 10px; }
+  details.preview > summary {
+    cursor: pointer; font-size: 12.5px; font-weight: 700; color: var(--text-sub);
+    padding: 4px 0; list-style-position: inside;
+  }
+  details.preview[open] > summary { margin-bottom: 4px; }
+
+  /* 글 카드 */
+  .post {
+    margin-top: 14px; padding: 14px 14px 12px;
+    border: 1px solid var(--border); border-radius: 14px; background: #fcfcfd;
+  }
+  .post:first-of-type { margin-top: 12px; }
+  .post-head { display: flex; align-items: center; gap: 8px; }
+  .post-head .num {
+    width: 22px; height: 22px; border-radius: 999px; background: var(--accent); color: #fff;
+    font-size: 12px; font-weight: 800; display: inline-grid; place-items: center;
+  }
+  .post-label { font-size: 12.5px; font-weight: 800; color: var(--accent); }
+  .ttl-row { display: flex; align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .ttl { font-size: 15.5px; font-weight: 800; line-height: 1.5; flex: 1 1 260px; word-break: keep-all; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .kw { margin: 8px 0 0; font-size: 12px; color: var(--text-sub); word-break: break-word; }
+
+  /* PDF 목록 */
+  .filelist { list-style: none; margin: 12px 0 0; padding: 0; }
+  .filelist li {
+    padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: #fff;
+  }
+  .filelist li + li { margin-top: 8px; }
+  .fl-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .fl-num {
+    width: 20px; height: 20px; border-radius: 999px; background: var(--card-muted); color: #374151;
+    font-size: 11px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto;
+  }
+  .fl-title { font-size: 14px; font-weight: 800; color: #111827; flex: 1 1 200px; word-break: keep-all; }
+  .fl-pages {
+    font-size: 11.5px; font-weight: 800; color: #92400e; background: #fef3c7;
+    padding: 1px 7px; border-radius: 999px; white-space: nowrap;
+  }
+  .fl-file {
+    margin-top: 4px; font-size: 12px; color: #6b7280; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    word-break: break-all;
+  }
+  .fl-desc { margin-top: 4px; font-size: 13px; color: #4b5563; line-height: 1.65; }
+
+  .foot { margin-top: 22px; text-align: center; font-size: 12px; color: #9ca3af; line-height: 1.7; }
+  #toast {
+    position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(14px);
+    max-width: calc(100vw - 28px);
+    background: #111827; color: #fff; font-size: 13px; font-weight: 700;
+    padding: 10px 16px; border-radius: 999px; box-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+    opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; z-index: 80;
+    text-align: center; line-height: 1.5;
+  }
+  #toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 12px 56px; }
+    .art { padding: 15px 13px 14px; border-radius: 14px; }
+    .hero h1 { font-size: 20px; }
+    .bname { font-size: 15px; min-width: 0; }
+    .rich { padding: 12px 11px 10px; }
+    .rich p { line-height: 1.7; }
+    #toast { bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a href="../index.html">← 콩이 비서실</a>
+    <span class="cbtitle">쇼다마 카페 리뉴얼 복붙함 · 12/27</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>📋 쇼다마 카페 리뉴얼 원클릭 복붙함</h1>
+    <p class="sub">2026년 12월 27일 (일) · 네이버 카페 <a class="cafe-link" href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">쇼핑몰 다이렉트 마스터 (cafe.naver.com/emshow)</a> · 게시판 3종 · 가입인사 공지 · 무료 자료실 · 공개 맛보기 글 3편</p>
+    <div class="howto">
+      <b>이 페이지 하나면 끝</b> — 버튼을 누르면 클립보드에 복사돼요. 순서대로 따라 하세요.
+      <ol>
+        <li><b>섹션 1</b> — 카페 관리 → <b>게시판·글</b> → 게시판 추가 → 아래 이름·권한 그대로 저장</li>
+        <li><b>섹션 2</b> — <b>멤버 환영 관리</b> 문구, <b>가입인사 🖐️</b> 공지·질문 붙여넣기</li>
+        <li><b>섹션 3</b> — <b>[무료 자료실]</b>에 안내 글 1개 올리고 워크시트 PDF 8종 첨부</li>
+        <li><b>섹션 4</b> — <b>AI 에이전트 · 셀러 활용 꿀팁</b>에 맛보기 글 3편 제목·본문 복사해서 발행</li>
+      </ol>
+      <div class="muse">🤖 뮤즈에게 맡길 때 — 이 URL 하나만 전달하면 그대로 세팅할 수 있어요. <a class="cafe-link" href="https://cafe.naver.com/emshow/116" target="_blank" rel="noopener">emshow/116</a>은 절대 잠그지 마세요!</div>
+    </div>
+    <nav class="toc" aria-label="바로가기">
+  <a href="#sec1"><b>1</b> 게시판 3종 세트</a>
+  <a href="#sec2"><b>2</b> 환영·가입인사</a>
+  <a href="#sec3"><b>3</b> 무료 자료실</a>
+  <a href="#sec4"><b>4</b> 맛보기 3편</a>
+</nav>
+  </section>
+
+  <!-- ================= 섹션 1 ================= -->
+  <section class="art" id="sec1">
+    <div class="art-head"><span class="num">1</span><h2>게시판 3종 세팅 요약</h2><a class="btn btn-sm" style="margin-left:auto;text-decoration:none" href="#sec1-all">전체 요약 ↓</a></div>
+    <p class="lead">카페 관리 → <b>게시판·글</b> → <b>게시판 추가</b>(또는 게시판 설정)에서 아래 이름과 권한 그대로 저장하세요. <b>이름은 버튼으로 복사</b>하면 오타가 없어요.</p>
+  <div class="board">
+    <div class="board-top">
+      <span class="bnum">①</span>
+      <span class="bname" id="b1-name">AI 에이전트 · 셀러 활용 꿀팁</span>
+      <button type="button" class="btn btn-sm" data-copy-el="b1-name">📋 이름 복사</button>
+    </div>
+    <div class="chips"><span class="chip chip-ok">읽기 권한 · 전체 공개</span><span class="chip">구 menus/91 복구</span></div>
+    <p class="bdesc">네이버 검색 유입용 공개 게시판. 섹션 4의 맛보기 글 3편을 여기에 올리면 다시 검색으로 들어와요.</p>
+  </div>
+  <div class="board">
+    <div class="board-top">
+      <span class="bnum">②</span>
+      <span class="bname" id="b2-name">[무료 자료실] 셀러 AI 워크시트</span>
+      <button type="button" class="btn btn-sm" data-copy-el="b2-name">📋 이름 복사</button>
+    </div>
+    <div class="chips"><span class="chip chip-lock">읽기 권한 · 성공셀러 이상</span><span class="chip">자동 등업 미끼!</span></div>
+    <p class="bdesc">성공셀러가 되면 바로 열리는 무료 워크시트 PDF 8종 보관소. 섹션 3의 안내 글 1개를 매니저 글로 올리고 PDF 8종을 첨부해요.</p>
+  </div>
+  <div class="board">
+    <div class="board-top">
+      <span class="bnum">③</span>
+      <span class="bname" id="b3-name">미션 제출🔥</span>
+      <button type="button" class="btn btn-sm" data-copy-el="b3-name">📋 이름 복사</button>
+    </div>
+    <div class="chips"><span class="chip chip-lock">읽기·쓰기 · 수강생 등급 전용</span><span class="chip">스월백 벤치마킹 핵심 엔진!</span></div>
+    <p class="bdesc">수강생이 수업 과제를 '1주차 미션' 번호로 직접 제출하는 게시판. 회원 글쓰기가 쌓여 카페가 살아나요.</p>
+  </div>
+    <div class="warnbox"><span id="s1-notice">※ 기존 emshow/116 랜딩 페이지는 절대 잠그지 않고 100% 전체 공개 유지!</span><button type="button" class="btn btn-sm" data-copy-el="s1-notice">📋 복사</button></div>
+    <div class="copyblock" id="sec1-all">
+      <div class="cb-head"><span class="cb-title">3종 세팅 한 번에 복사 (뮤즈 전달용)</span><button type="button" class="btn btn-sm btn-primary" data-copy-el="s1-all">📋 전체 복사</button></div>
+      <pre class="ctext" id="s1-all">[쇼다마 카페 게시판 3종 세팅 — 2026-12-27]
+
+① AI 에이전트 · 셀러 활용 꿀팁 — 읽기 권한: 전체 공개 (검색 유입용)
+② [무료 자료실] 셀러 AI 워크시트 — 읽기 권한: 성공셀러 이상 (자동 등업 미끼)
+③ 미션 제출🔥 — 읽기·쓰기 권한: 수강생 등급 전용 (수강생 미션 제출 엔진)
+
+※ 기존 emshow/116 랜딩 페이지는 절대 잠그지 않고 100% 전체 공개 유지!</pre>
+    </div>
+    <div class="infobox">✅ <b>현재 설정 그대로 둘 것</b> — 성공셀러 자동등업 조건은 이미 <b>'게시글 1 · 댓글 1 · 방문 1'</b>로 돼 있어요. 바꿀 필요 없이, 위 세 게시판 권한만 잡으면 끝!</div>
+  </section>
+
+  <!-- ================= 섹션 2 ================= -->
+  <section class="art" id="sec2">
+    <div class="art-head"><span class="num">2</span><h2>멤버 환영 관리 &amp; 가입인사 공지 문구</h2></div>
+    <p class="lead">카페 관리 → 왼쪽 <b>멤버 환영 관리</b>, 그리고 <b>가입인사 🖐️</b> 게시판 공지에 아래 문구를 그대로 붙여넣으세요.</p>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">2-1 · 멤버 환영 관리 — 가입 축하 환영 문구</span><button type="button" class="btn btn-sm" data-copy-el="s2-welcome">📋 복사</button></div>
+      <pre class="ctext" id="s2-welcome">안녕하세요, 쇼핑몰 다이렉트 마스터 '쇼다마'입니다 👋
+
+가입인사 1개 + 다른 글 댓글 1개 + 방문 1회만 남겨 주시면
+성공셀러 자동등업 → 무료 AI 워크시트 8종이 바로 열려요!
+
+· 가입인사 🖐️ 게시판에 관심 분야 한 줄만 적어 주세요
+  (예: 쿠팡 / 스마트스토어 / AI 자동화)
+· 마음에 드는 글에 댓글 1개만 달아 주세요
+
+오늘 바로 [무료 자료실]에서 워크시트 받아 가세요!</pre>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">2-2 · 가입인사 공지 — 제목</span><button type="button" class="btn btn-sm" data-copy-el="s2-notice-title">📋 제목 복사</button></div>
+      <div class="ctext" id="s2-notice-title">[공지] 가입인사 1 + 댓글 1 + 방문 1 → 성공셀러 자동등업, 무료 AI 워크시트 8종 바로 열려요!</div>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">2-2 · 가입인사 공지 — 본문</span><button type="button" class="btn btn-sm btn-primary" data-rich-el="s2-notice-body">📋 본문 서식 그대로 복사</button></div>
+      <details class="preview" open>
+        <summary>본문 미리보기 · 서식 그대로</summary>
+        <div class="rich" id="s2-notice-body">
+<p><span style="font-size:19px;color:#111827;">안녕하세요, 쇼핑몰 다이렉트 마스터 '쇼다마'입니다.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">카페에 와 주셔서 감사해요. 아래 3가지만 남기면 무료 AI 워크시트가 바로 열립니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 성공셀러 자동등업 조건 — 3가지만</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 가입인사 1개 — 이 게시판에 인사 글 1개</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 다른 글 댓글 1개 — 마음에 드는 글에 한 줄</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 방문 1회 — 가입하고 카페에 한 번 들어오면 끝</span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>→ 조건을 채우는 즉시 '성공셀러'로 자동등업 → [무료 자료실] 셀러 AI 워크시트 8종이 바로 열립니다!</b></span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 가입인사, 이렇게만 쓰면 돼요</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">관심 분야 한 줄만 남겨 주세요 (예: 쿠팡 / 스마트스토어 / AI 자동화)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">지금 가장 고민인 것 한 줄 (예: 상세페이지, 소싱, 광고비)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">형식은 자유예요. 위 두 줄을 그대로 복사해서 내 상황으로 바꿔 쓰셔도 됩니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ [무료 자료실]에서 바로 받는 워크시트 8종</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 초보 셀러 AI 비서 첫 세팅 &amp; 매일 체크리스트 (1쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 2027년 셀러 시즌 캘린더 체크리스트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 마케팅·콘텐츠 AI 지시문 실전 워크시트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 운영 자동화 AI 지시문 실전 워크시트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 상세페이지 설득 카피 AI 지시문 실전 워크시트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· CS·반품·리뷰 응대 AI 지시문 실전 워크시트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 손익분기·ROAS 실전 계산 워크시트 (2쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· AI 쇼핑몰 왕초보 첫주문 가이드 — 무료 전자책 (31쪽)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">오늘 한 줄 남기고, [무료 자료실]에서 바로 받아 가세요!</span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 가입인사에는 전화번호·계좌번호 같은 개인정보를 적지 마세요.</b></span></p>
+        </div>
+      </details>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">2-3 · 가입인사 게시판 질문 한 줄 (가입 질문·환영 글에)</span><button type="button" class="btn btn-sm" data-copy-el="s2-question">📋 복사</button></div>
+      <div class="ctext" id="s2-question">관심 분야 한 줄만 남겨 주세요 (예: 쿠팡 / 스마트스토어 / AI 자동화)</div>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">2-4 · 자동등업 조건 한 줄 (공지·카톡·소개글에 붙일 문장)</span><button type="button" class="btn btn-sm" data-copy-el="s2-rule">📋 복사</button></div>
+      <div class="ctext" id="s2-rule">가입인사 1개 + 다른 글 댓글 1개 + 방문 1회 = 성공셀러 자동등업 → 무료 AI 워크시트 8종 즉시 오픈!</div>
+    </div>
+  </section>
+
+  <!-- ================= 섹션 3 ================= -->
+  <section class="art" id="sec3">
+    <div class="art-head"><span class="num">3</span><h2>[무료 자료실] 업로드용 안내 글 + 워크시트 PDF 8종</h2></div>
+    <p class="lead">게시판 <b>[무료 자료실] 셀러 AI 워크시트</b>(읽기 권한: 성공셀러 이상)에 이 글 1개를 매니저 글로 올리고, 아래 PDF 8종을 <b>파일 첨부</b>로 함께 올리세요.</p>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">3-1 · 자료실 안내 글 — 제목</span><button type="button" class="btn btn-sm" data-copy-el="s3-title">📋 제목 복사</button></div>
+      <div class="ctext" id="s3-title">[무료 자료실] 셀러 AI 워크시트 8종 모음 — 가입인사 1 + 댓글 1 자동등업 후 바로 받아 가세요</div>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">3-1 · 자료실 안내 글 — 본문</span><button type="button" class="btn btn-sm btn-primary" data-rich-el="s3-body">📋 본문 서식 그대로 복사</button></div>
+      <details class="preview" open>
+        <summary>본문 미리보기 · 서식 그대로</summary>
+        <div class="rich" id="s3-body">
+<p><span style="font-size:19px;color:#111827;">안녕하세요, 쇼다마입니다.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">카페 [무료 자료실]에 셀러 AI 워크시트 8종을 한곳에 모아 두었어요.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">모두 실제 쇼핑몰 운영에 그대로 쓰는 지시문과 체크리스트만 담았습니다. 저장해 두고 한 장씩 따라 해 보세요.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 무료 워크시트 8종 — 한눈에 보기</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>① 초보 셀러 AI 비서 첫 세팅 &amp; 매일 체크리스트 (1쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">가입·첫 대화 3단계 → 매일 아침 5분 AI 지시문 5줄 → 꼭 지킬 주의사항 3가지. AI가 처음이면 여기부터 시작하세요.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>② 2027년 셀러 시즌 캘린더 체크리스트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">2027년 주요 시즌 표 + 시즌별 역산 체크리스트 4단계 + 내 쇼핑몰 시즌 메모 7칸. 발주 마감을 달력 보고 챙깁니다.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>③ 마케팅·콘텐츠 AI 지시문 실전 워크시트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">시즌 캘린더·15초 숏폼 대본·블로그 글 — 지시문 7개 + 내 콘텐츠 캘린더 워크시트.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>④ 운영 자동화 AI 지시문 실전 워크시트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">업무 매뉴얼·주간 루틴·90일 플랜 — 지시문 7개 + 내 업무 매뉴얼·루틴 워크시트.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>⑤ 상세페이지 설득 카피 AI 지시문 실전 워크시트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">후킹·공감·클로징 — 지시문 7개 + 상세페이지 8블록 워크시트.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>⑥ CS·반품·리뷰 응대 AI 지시문 실전 워크시트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">사실 확인 → 응대 초안 → 기록·재발 방지 3단계 — 지시문 7개 + CS 응대 기록 워크시트.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>⑦ 손익분기·ROAS 실전 계산 워크시트 (2쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">공식 6개 + 예시 계산표 + 주간 손익표 워크시트 — 광고 켜기 전에 꼭 보세요.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>⑧ AI 쇼핑몰 왕초보 첫주문 가이드 — 무료 전자책 (31쪽)</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">소싱부터 상세페이지·사입·운영까지, 0 → 1 첫 주문을 만드는 4주 순서.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 받는 방법</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">1. 가입인사 🖐️ 게시판에 관심 분야 한 줄 남기기</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">2. 마음에 드는 글에 댓글 1개 달기 (가입 후 방문 1회 포함)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">→ 조건을 채우는 즉시 성공셀러 자동등업 → 이 게시판 [무료 자료실]이 바로 열립니다!</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 이렇게 써 보세요</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 하루에 한 장만 골라 지시문을 그대로 복사해 AI에게 붙여넣고, [ ] 안만 내 상품으로 바꾸세요.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 결과는 '시트 1개 + 표 1개'로 저장해 두면 다음 주 점검이 훨씬 쉬워집니다.</span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 고객 이름·전화번호·계좌번호 같은 개인정보는 AI 입력에 넣지 마세요.</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 가격·마진·세금·인증 숫자는 AI 답을 초안으로 쓰고 반드시 한 번 더 확인하세요.</b></span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>💬 댓글로 한 줄</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">8종 중 어떤 워크시트부터 받아 보고 싶으세요? 번호 하나만 댓글로 남겨 주세요.</span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 얼리버드 20만 원 할인 — 12월 31일(목) 마감</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 서울반(토) 1/9 잔여 1석 · 부산반(일) 1/10 마감 · 부산반(월) 1/11 잔여 1석 · 김포반(수) 1/13 잔여 1석</span></p>
+        </div>
+      </details>
+    </div>
+
+    <div class="copyblock">
+      <div class="cb-head"><span class="cb-title">3-2 · 첨부할 워크시트 PDF 8종 (실제 확인된 공개 파일)</span><button type="button" class="btn btn-sm" data-copy-el="s1-files">📋 파일명 8개 복사</button></div>
+      <pre class="ctext" id="s1-files" style="display:none">초보-셀러-AI-비서-첫-세팅-체크리스트.pdf
+2027년-셀러-시즌-캘린더-체크리스트.pdf
+마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf
+운영-자동화-AI-지시문-실전-워크시트.pdf
+상세페이지-설득카피-AI-지시문-실전-워크시트.pdf
+CS-반품-리뷰응대-AI-지시문-실전-워크시트.pdf
+손익분기-ROAS-실전-계산-워크시트.pdf
+AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
+      <ol class="filelist">
+    <li>
+      <div class="fl-top"><span class="fl-num">1</span><span class="fl-title">초보 셀러 AI 비서 첫 세팅 &amp; 매일 체크리스트</span><span class="fl-pages">1쪽</span></div>
+      <div class="fl-file">초보-셀러-AI-비서-첫-세팅-체크리스트.pdf</div>
+      <div class="fl-desc">가입·첫 대화 3단계 → 매일 아침 5분 AI 지시문 5줄 → 주의사항 3가지 (기초 자료 1탄)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">2</span><span class="fl-title">2027년 셀러 시즌 캘린더 체크리스트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">2027년-셀러-시즌-캘린더-체크리스트.pdf</div>
+      <div class="fl-desc">2027년 주요 시즌 표 + 시즌 역산 체크리스트 4단계 + 시즌 메모 7칸 + AI 지시문 3개</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">3</span><span class="fl-title">마케팅·콘텐츠 AI 지시문 실전 워크시트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">마케팅-콘텐츠-AI-지시문-실전-워크시트.pdf</div>
+      <div class="fl-desc">시즌 캘린더·숏폼 대본·블로그 글 — 지시문 7개 + 콘텐츠 캘린더 워크시트 (수강생 노트 ④)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">4</span><span class="fl-title">운영 자동화 AI 지시문 실전 워크시트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">운영-자동화-AI-지시문-실전-워크시트.pdf</div>
+      <div class="fl-desc">업무 매뉴얼·주간 루틴·90일 플랜 — 지시문 7개 + 업무 매뉴얼·루틴 워크시트 (수강생 노트 ⑥)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">5</span><span class="fl-title">상세페이지 설득 카피 AI 지시문 실전 워크시트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">상세페이지-설득카피-AI-지시문-실전-워크시트.pdf</div>
+      <div class="fl-desc">후킹·공감·클로징 — 지시문 7개 + 상세페이지 8블록 워크시트 (수강생 노트 ⑦)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">6</span><span class="fl-title">CS·반품·리뷰 응대 AI 지시문 실전 워크시트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">CS-반품-리뷰응대-AI-지시문-실전-워크시트.pdf</div>
+      <div class="fl-desc">사실 확인 → 응대 초안 → 기록·재발 방지 — 지시문 7개 + CS 응대 기록 워크시트 (수강생 노트 ⑧)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">7</span><span class="fl-title">손익분기·ROAS 실전 계산 워크시트</span><span class="fl-pages">2쪽</span></div>
+      <div class="fl-file">손익분기-ROAS-실전-계산-워크시트.pdf</div>
+      <div class="fl-desc">공식 6개 + 예시 계산표 + 주간 손익표 워크시트 + AI 지시문 3개 (수강생 노트 ⑨)</div>
+    </li>
+    <li>
+      <div class="fl-top"><span class="fl-num">8</span><span class="fl-title">AI 쇼핑몰 왕초보 첫주문 가이드 (무료 전자책)</span><span class="fl-pages">31쪽</span></div>
+      <div class="fl-file">AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</div>
+      <div class="fl-desc">소싱부터 상세페이지·사입·운영까지, 0 → 1 첫 주문을 만드는 4주 순서 (무료배포판)</div>
+    </li>
+      </ol>
+      <div class="infobox">📂 원본 위치: <b>downloads/</b> 폴더 (위 파일명 그대로) — 카페 글쓰기 → <b>파일 첨부</b>로 8개를 한 번에 올리면 돼요.<br>※ 확인 결과 공개 가능한 무료 파일은 <b>8종</b>이에요 — 워크시트·체크리스트 7종 + 무료 전자책 1종. (유료 실전 워크북·계산기 풀세트는 제외)</div>
+    </div>
+  </section>
+
+  <!-- ================= 섹션 4 ================= -->
+  <section class="art" id="sec4">
+    <div class="art-head"><span class="num">4</span><h2>공개 게시판 맛보기 글 3편 — AI 에이전트 · 셀러 활용 꿀팁</h2></div>
+    <p class="lead">네이버 검색 유입용 짧은 실전 AI 셀러 팁 3편이에요. <b>제목 복사 → 제목 칸</b>, <b>본문 서식 그대로 복사 → 본문 칸</b>에 붙여넣고 순서대로 발행하세요. (공개 글 3편에는 내부 용어 0건 · 문단 사이 빈 줄 유지)</p>
+  <article class="post" id="post-p1">
+    <div class="post-head">
+      <span class="num">1</span>
+      <span class="post-label">재고·발주 점검</span>
+    </div>
+    <div class="ttl-row">
+      <div class="ttl" id="p1-title">[실전 팁] 재고·발주 품절 위험 3분 점검 — AI 셀러 쇼핑몰자동화 첫 단계 (스마트스토어·쿠팡)</div>
+      <button type="button" class="btn btn-sm" data-copy-el="p1-title">📋 제목 복사</button>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" data-rich-el="p1-body">📋 본문 서식 그대로 복사</button>
+    </div>
+    <details class="preview" open>
+      <summary>본문 미리보기 · 서식 그대로</summary>
+      <div class="rich" id="p1-body">
+<p><span style="font-size:19px;color:#111827;">쇼핑몰을 하다 보면 제일 아까운 게 '팔릴 때 품절'이에요.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">재고 엑셀은 열었는데 어디부터 봐야 할지 막막하죠. 이럴 땐 재고 표를 그대로 AI에게 붙여넣고, 품절 위험 상품부터 뽑게 하면 됩니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 1단계 — 품절 위험부터 뽑기</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"아래 재고 표에서 품절 위험이 큰 상품 10개만 뽑아 줘. 컬럼: 상품명 / 현재 재고 / 최근 7일 판매량 / 하루 평균 판매량 / 남은 일수(현재 재고 ÷ 하루 평균) / 품절 예상일. 판매량이 0인 상품은 빼 줘. 재고 표: [붙여넣기]"</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">이 한 줄이면 '언제 끊기는지'가 숫자로 보여요.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 2단계 — 발주 필요 수량 계산</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"위 표에 '권장 발주 수량' 컬럼을 추가해 줘. 공식은 (하루 평균 판매량 × 리드타임 일수 + 안전재고) − 현재 재고야. 리드타임은 7일, 안전재고는 14일 판매량으로 잡아 줘. 결과가 0 이하면 0으로 표시해 줘."</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">리드타임(공장에서 우리 창고까지 오는 날)과 안전재고는 내 상품에 맞게 숫자만 바꾸면 돼요.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 3단계 — 오늘 발주 리스트로 저장</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"권장 발주 수량이 1개 이상인 상품만 '오늘 발주 리스트' 5줄로 정리해 줘. 품절 예상일이 빠른 순서로, 상품명·수량·예상 발주 금액(단가 × 수량)을 적어 줘. 단가는 내가 준 표에 있을 때만 계산하고, 없으면 '(단가 없음)'이라고 표시해 줘."</b></span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 꼭 확인할 것</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ AI가 계산한 남은 일수·발주 수량은 꼭 한 번 검산하세요. 취소·반품 수량을 빼지 않은 판매량은 실제보다 부풀려집니다.</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 고객 이름·전화번호·주소는 재고 표에서 빼고 붙여넣으세요.</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">재고 점검은 매주 월요일 아침 10분이면 충분해요. 엑셀을 다 뒤지기 전에, AI에게 한 번 붙여넣어 보세요.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>📌 실전 워크시트 원본은 카페 [무료 자료실]에서 (가입인사 1 + 댓글 1 자동등업)</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 얼리버드 20만 원 할인 — 12월 31일(목) 마감</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 서울반(토) 1/9 잔여 1석 · 부산반(일) 1/10 마감 · 부산반(월) 1/11 잔여 1석 · 김포반(수) 1/13 잔여 1석</span></p>
+      </div>
+    </details>
+    <p class="kw">참고 키워드 · 쇼핑몰자동화, AI셀러, 재고관리, 발주, 품절, 스마트스토어, 쿠팡, AI지시문</p>
+  </article>
+  <article class="post" id="post-p2">
+    <div class="post-head">
+      <span class="num">2</span>
+      <span class="post-label">CS·리뷰 응대</span>
+    </div>
+    <div class="ttl-row">
+      <div class="ttl" id="p2-title">[실전 팁] CS 문의·리뷰 답장 3분 만에 끝내는 AI 응대 순서 — 반품·배송 지연·악플 리뷰까지 (쇼핑몰자동화)</div>
+      <button type="button" class="btn btn-sm" data-copy-el="p2-title">📋 제목 복사</button>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" data-rich-el="p2-body">📋 본문 서식 그대로 복사</button>
+    </div>
+    <details class="preview" open>
+      <summary>본문 미리보기 · 서식 그대로</summary>
+      <div class="rich" id="p2-body">
+<p><span style="font-size:19px;color:#111827;">문의가 몰리는 시간은 정해져 있어요. 아침 9시, 점심 직후, 저녁 9시. 그때마다 같은 답장을 손으로 쓰고 있으면 하루 1시간이 그냥 날아갑니다.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">AI에게 '답장 써 줘'만 시키면 어디에도 안 맞는 뻔한 문장이 나와요. 순서를 3단계로 나누면 바로 쓸 수 있는 초안이 나옵니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 1단계 — 사실부터 확인하기</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"아래 고객 문의를 읽고, 답장 전에 내가 확인해야 할 사실을 질문 5개로 정리해 줘. 주문번호·상품 상태·요청 내용·기한·보상 여부를 확인하게 해 줘. 문의: [붙여넣기]"</b></span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 2단계 — 답장 초안 2개 받기</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"위 문의에 답할 정중한 답장 초안을 '짧게 1개, 자세히 1개' 써 줘. 첫 문장은 사과·공감, 가운데는 확인된 사실과 처리 방법, 마지막은 다음 단계 안내로 끝내 줘. 내가 아직 확인하지 않은 내용은 '(확인 후 안내)'로 비워 둬."</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">내가 정하지 않은 환불·쿠폰 금액을 AI가 마음대로 약속하지 않게, 확인 전 내용은 비워 두게 하는 게 포인트예요.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 3단계 — 기록하고 재발 막기</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"이 문의를 한 줄 기록으로 남겨 줘. 컬럼: 문의 유형 / 고객이 원한 것 / 내가 안내한 해결 / 결과 / 재발 방지 한 줄. 같은 유형이 3번 이상이면 상세페이지나 공지에 미리 적을 문구도 제안해 줘."</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">이 기록이 1주일만 쌓이면, 같은 문의가 다시 왔을 때 그대로 복붙하면 됩니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 반품·악플 리뷰도 같은 틀로</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">반품 요청은 '사실 확인 → 처리 방법 → 반송 안내', 별점 1점 리뷰는 '감사 인사 → 문제 인정 → 해결 제안' 순서로 같은 3단계 틀을 그대로 씁니다. 감정적으로 받아치지 않고, 사실과 해결책만 남기는 게 핵심이에요.</span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 고객 이름·전화번호·주소·계좌번호는 AI에 넣지 말고 지운 뒤 붙여넣으세요.</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 환불·보상·법적 책임에 대한 최종 결정은 꼭 내가 확인하세요.</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>📌 실전 워크시트 원본은 카페 [무료 자료실]에서 (가입인사 1 + 댓글 1 자동등업)</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 얼리버드 20만 원 할인 — 12월 31일(목) 마감</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 서울반(토) 1/9 잔여 1석 · 부산반(일) 1/10 마감 · 부산반(월) 1/11 잔여 1석 · 김포반(수) 1/13 잔여 1석</span></p>
+      </div>
+    </details>
+    <p class="kw">참고 키워드 · 쇼핑몰자동화, AI셀러, CS응대, 리뷰응대, 반품, 배송지연, 스마트스토어, AI지시문</p>
+  </article>
+  <article class="post" id="post-p3">
+    <div class="post-head">
+      <span class="num">3</span>
+      <span class="post-label">손익분기 ROAS</span>
+    </div>
+    <div class="ttl-row">
+      <div class="ttl" id="p3-title">[실전 팁] 광고 켜기 전 30초 — 손익분기 ROAS로 광고비 상한 잡는 법 (스마트스토어·쿠팡 셀러)</div>
+      <button type="button" class="btn btn-sm" data-copy-el="p3-title">📋 제목 복사</button>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" data-rich-el="p3-body">📋 본문 서식 그대로 복사</button>
+    </div>
+    <details class="preview" open>
+      <summary>본문 미리보기 · 서식 그대로</summary>
+      <div class="rich" id="p3-body">
+<p><span style="font-size:19px;color:#111827;">매출이 늘었는데 통장 잔고가 그대로라면, 범인은 대개 세 가지예요. 상품원가, 수수료·배송비, 광고비.</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">광고를 켜기 전에 '내 상품은 ROAS 몇 %부터 남는지'만 먼저 계산해 두면, 광고비를 어디까지 써도 되는지 바로 보입니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 손익분기 ROAS, 공식은 딱 3줄</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 공헌이익 = 매출 − 상품원가 − 수수료 − 배송비 (광고비 넣기 전)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 공헌이익률(%) = 공헌이익 ÷ 매출 × 100</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 손익분기 ROAS(%) = 100 ÷ 공헌이익률(%)</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">예를 들어 볼게요. 매출 1,000만 원, 원가 400만 원, 수수료 60만 원, 배송비 50만 원이면</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">→ 공헌이익 490만 원 (49%) → 손익분기 ROAS = 100 ÷ 49 ≒ 204%</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">광고 매출이 광고비의 204%를 넘어야 광고 후에도 남는 돈이 생깁니다. 그 아래에서 광고를 돌리면 팔수록 손해예요.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 광고비 상한도 같이 구해 두세요</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">광고비 상한 = 공헌이익 − 고정비. 고정비가 한 달 190만 원이라면 이 상품에서 쓸 수 있는 광고비는 최대 300만 원이고, 요즘 ROAS가 320%라면 현실적인 광고비 상한은 더 낮아집니다.</span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ AI에게 이렇게 물어보세요</b></span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>"아래 숫자로 주간 손익표와 손익분기 ROAS를 계산해 줘. 총매출 1,000만 원 / 상품원가 400만 원 / 수수료 60만 원 / 배송비 50만 원 / 광고비 100만 원 / 광고 매출 320만 원 / 고정비 190만 원. 표 컬럼은 항목·금액·매출 대비 비중·계산식이고, 마지막에 이번 주 ROAS와 손익분기 ROAS를 비교해서 안전·위험을 알려 줘. 계산은 한 번 더 검산해 줘."</b></span></p><p><br></p><p><span style="font-size:24px;color:#0078cb;"><b>■ 꼭 확인할 것</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 취소·반품을 뺀 실매출로 계산하세요. 가장 흔한 실수는 반품을 빼지 않은 매출로 ROAS를 보는 것입니다.</b></span></p><p><br></p><p><span style="font-size:19px;color:#e53935;"><b>※ 수수료는 판매 수수료와 결제 수수료를 합쳐 넣고, 숫자는 내 정산 내역으로 한 번 더 확인하세요.</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">광고를 켜기 전, 30초만 이 계산부터 해 보세요. 광고비를 늘리기 전에 손익분기 ROAS부터 확인하는 습관이 매출보다 남는 돈을 지켜 줍니다.</span></p><p><br></p><p><span style="font-size:19px;color:#0078cb;"><b>📌 실전 워크시트 원본은 카페 [무료 자료실]에서 (가입인사 1 + 댓글 1 자동등업)</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 1기 모집 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/6uSLMq</b></span></p><p><br></p><p><span style="font-size:24px;color:#e53935;"><b>2027년 NEW 쇼다마+AI 카카오톡 상담 🔥</b></span></p><p><br></p><p><span style="font-size:19px;color:#1d4ed8;"><b>https://vo.la/RM3KWQ</b></span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 얼리버드 20만 원 할인 — 12월 31일(목) 마감</span></p><p><br></p><p><span style="font-size:19px;color:#111827;">· 서울반(토) 1/9 잔여 1석 · 부산반(일) 1/10 마감 · 부산반(월) 1/11 잔여 1석 · 김포반(수) 1/13 잔여 1석</span></p>
+      </div>
+    </details>
+    <p class="kw">참고 키워드 · 쇼핑몰자동화, AI셀러, 손익분기ROAS, ROAS, 광고비, 공헌이익, 마진, 스마트스토어, 쿠팡</p>
+  </article>
+  </section>
+
+  <p class="foot">2026-12-27 (일) 제작 · 쇼다마 카페 리뉴얼용 작업 페이지 (noindex)<br>공개 게시판 맛보기 글 3편 · [무료 자료실] 안내 글 · 가입인사 공지 — 복사 버튼으로 그대로 발행</p>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+  (function () {
+    "use strict";
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); resolve(); } catch (e) { reject(e); }
+        document.body.removeChild(ta);
+      });
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2200);
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label || '✅ 복사 완료!';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 2000);
+    }
+
+    function copyRich(el, btn) {
+      var html = el.innerHTML.trim();
+      var plain = el.innerText.replace(/\n{3,}/g, '\n\n').trim();
+      function ok() {
+        flash(btn, '✅ 서식째 복사 완료!');
+        toast('✨ 본문 서식째 복사 완료 — 카페 본문에 Ctrl+V 하세요');
+      }
+      function legacy() {
+        var done = false;
+        try {
+          var range = document.createRange();
+          range.selectNodeContents(el);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          done = document.execCommand('copy');
+          sel.removeAllRanges();
+        } catch (e) { done = false; }
+        if (done) ok();
+        else toast('복사가 막혔어요. 미리보기 본문을 직접 선택해 복사해 주세요');
+      }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write && window.isSecureContext) {
+        try {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(ok, legacy);
+          return;
+        } catch (e) { /* 폴백 */ }
+      }
+      legacy();
+    }
+
+    document.addEventListener('click', function (e) {
+      var rb = e.target.closest('button[data-rich-el]');
+      if (rb) {
+        var rel = document.getElementById(rb.getAttribute('data-rich-el'));
+        if (rel) copyRich(rel, rb);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy-el]');
+      if (!btn) return;
+      var el = document.getElementById(btn.getAttribute('data-copy-el'));
+      if (!el) return;
+      var text = el.innerText.replace(/\u00a0/g, ' ').trim();
+      copyText(text).then(function () {
+        flash(btn);
+        toast('📋 복사 완료 — Ctrl+V 하세요');
+      }).catch(function () {
+        toast('복사가 막혔어요. 글자를 직접 선택해 복사해 주세요');
+      });
+    });
+  })();
+</script>
+</body>
+</html>
