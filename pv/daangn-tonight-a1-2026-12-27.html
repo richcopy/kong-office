@@ -1,0 +1,2084 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7c2d12">
+<meta name="robots" content="noindex">
+<meta name="description" content="당근 카페 1번 계정 17곳 — 오늘 밤 카페당 1편씩 올리는 휴대폰 원클릭 복붙함(제목·본문 복사·클린 카드 저장)">
+<title>🥕 당근 카페 1번 계정 · 오늘 밤 1편씩 복붙함 · 17곳 · 2026-12-27</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --muted: #f0f2f5;
+    --text: #111827;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --accent: #f97316;
+    --accent-dark: #c2410c;
+    --accent-soft: #fff7ed;
+    --accent-line: #fed7aa;
+    --ok: #059669;
+    --ok-soft: #ecfdf5;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: #7c2d12; color: #fff7ed; border-bottom: 1px solid rgba(253,186,116,.45); }
+  .topbar-in { max-width: 560px; margin: 0 auto; padding: 0 12px; display: flex; align-items: center; gap: 8px; height: 48px; }
+  .topbar-in a { color: #fff7ed; opacity: .85; text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .acct-pill { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; background: #fff7ed; color: #7c2d12; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .topbar-in .cbtitle { flex: 1 1 auto; min-width: 0; font-size: 12.5px; font-weight: 800; color: #fff7ed; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topcount { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #7c2d12; background: #fdba74; border-radius: 999px; padding: 3px 9px; }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 12px 60px; }
+
+  .hero { padding: 16px 4px 2px; }
+  .kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); letter-spacing: -.01em; }
+  .hero h1 { margin: 5px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; word-break: keep-all; }
+  .acct-banner { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--accent); background: var(--accent-soft); color: var(--accent-dark); font-size: 13px; font-weight: 800; line-height: 1.6; word-break: keep-all; }
+  .meta { margin: 8px 0 0; font-size: 12.5px; color: var(--sub); line-height: 1.65; word-break: keep-all; }
+  .howto { margin: 12px 0 0; padding: 12px 14px 12px 30px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; font-size: 13px; color: #374151; line-height: 1.75; box-shadow: var(--shadow); }
+  .howto li { margin: 2px 0; word-break: keep-all; }
+  .howto b { color: var(--accent-dark); }
+  kbd { display: inline-block; padding: 0 5px; border: 1px solid #d1d5db; border-bottom-width: 2px; border-radius: 5px; background: #f9fafb; font-family: inherit; font-size: 11px; font-weight: 700; color: #374151; }
+
+  .summary { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .sum-head strong { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+  .count { font-size: 13.5px; font-weight: 800; color: var(--accent-dark); white-space: nowrap; }
+  .bar { margin-top: 9px; height: 10px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+  .barfill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); transition: width .25s ease; }
+  .chiplabel { margin: 10px 0 0; font-size: 11.5px; font-weight: 800; color: var(--sub); }
+  .cafe-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .cchip { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .cchip .cnum { font-size: 11px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border-radius: 999px; padding: 1px 6px; }
+  .cchip.done { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+  .cchip.done .cnum { color: var(--ok); background: #d1fae5; }
+  .chip { width: 34px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+  .chip.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .sum-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .sum-foot span { font-size: 11.5px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .reset { flex: 0 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--sub); font: inherit; font-size: 12px; font-weight: 700; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+
+  .missing-note { margin-top: 12px; padding: 11px 13px; border-radius: 13px; border: 1px dashed #cbd5e1; background: #f8fafc; font-size: 12.5px; color: #475569; line-height: 1.65; word-break: keep-all; }
+  .missing-note b { color: #334155; }
+  .missing-note code { font-size: 11.5px; background: #eef2f7; border-radius: 5px; padding: 1px 5px; }
+
+  .cafe-sec { margin-top: 14px; scroll-margin-top: 58px; }
+  .sec-head { padding: 12px 14px 11px; background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 14px; box-shadow: var(--shadow); }
+  .cafe-sec.flash .sec-head { outline: 3px solid var(--accent-line); outline-offset: 2px; }
+  .sec-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .sec-title { margin: 0; flex: 1 1 auto; min-width: 0; font-size: 15.5px; font-weight: 800; line-height: 1.4; letter-spacing: -.01em; word-break: keep-all; }
+  .sec-count { flex: 0 0 auto; margin-left: auto; font-size: 12px; font-weight: 800; color: var(--accent-dark); white-space: nowrap; }
+  .sec-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .sec-chips .chip { width: 30px; height: 28px; font-size: 12px; }
+  .sec-note { margin-left: auto; font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; }
+
+  .card { margin-top: 12px; padding: 14px 14px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: 58px; }
+  .card.flash { outline: 3px solid var(--accent-line); }
+  .card-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .num { width: 25px; height: 25px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: inline-grid; place-items: center; flex: 0 0 auto; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 800; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 9px; line-height: 1.5; }
+  .check { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; font-weight: 800; color: #374151; cursor: pointer; user-select: none; }
+  .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+  .card.done .check { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .title { margin: 10px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; word-break: keep-all; }
+
+  .actions { display: flex; gap: 8px; margin-top: 10px; }
+  .btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 48px; padding: 10px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--text); font: inherit; font-size: 14.5px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 6px 14px -10px var(--accent); }
+  .btn.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-primary.done { background: var(--ok); color: #fff; }
+  .btn-img { flex: 0 0 auto; width: 100%; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
+  .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+  .imgrow { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; }
+  .thumb { flex: 0 0 112px; width: 112px; height: 112px; display: block; overflow: hidden; border-radius: 11px; border: 1px solid var(--border); background: #fff; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .imginfo { flex: 1 1 auto; min-width: 0; }
+  .imglabel { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--accent-dark); }
+  .imgnote { margin: 6px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; word-break: keep-all; }
+  .imgnote b { color: #374151; }
+
+  details.pv { margin-top: 10px; border-top: 1px solid var(--border); }
+  details.pv summary { cursor: pointer; padding: 11px 2px 4px; font-size: 13px; font-weight: 800; color: #374151; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details.pv summary::-webkit-details-marker { display: none; }
+  details.pv summary::before { content: "▸"; color: var(--sub); }
+  details.pv[open] summary::before { content: "▾"; }
+  .pv-meta { margin-left: auto; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  pre.bodytext { margin: 6px 0 4px; padding: 14px 14px; background: #f9fafb; border: 1px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 1.72; color: #141414; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; max-height: 70vh; overflow-y: auto; }
+
+  .muted-done { display: none; margin: 8px 0 2px; font-size: 12.5px; font-weight: 700; color: var(--ok); }
+  .card.done { background: #f1f3f5; opacity: .62; }
+  .card.done .card-body { display: none; }
+  .card.done .muted-done { display: block; }
+  .card.done .num { background: var(--ok); }
+
+  details.excluded { margin-top: 18px; padding: 12px 14px; background: #fafafa; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+  details.excluded summary { cursor: pointer; font-weight: 800; color: #6b7280; }
+  details.excluded b { color: #374151; }
+  details.excluded p { margin: 6px 0; word-break: keep-all; }
+
+  footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--sub); text-align: center; line-height: 1.8; }
+  footer a { color: var(--accent-dark); text-decoration: none; font-weight: 700; }
+  .other-accts { margin-top: 6px; font-size: 11.5px; }
+  .other-accts a { margin: 0 4px; }
+
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 14px); background: #1f2937; color: #f9fafb; font-size: 13px; font-weight: 700; padding: 11px 17px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 60; box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .45); max-width: 92vw; text-align: center; }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 20px; }
+    .title { font-size: 16px; }
+    .btn { font-size: 13.5px; }
+    .thumb { flex-basis: 96px; width: 96px; height: 96px; }
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="../">← 메인</a>
+      <span class="acct-pill">1번 계정 전용</span>
+      <span class="cbtitle">🥕 1번 계정 · 오늘 밤 1편씩 (17곳)</span>
+      <span class="topcount" id="topcount">0 / 17</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">🟠 1번 계정 전용 · 당근 카페 17곳 · 오늘 밤 1편씩</p>
+      <h1>🥕 당근 카페 1번 계정 · 오늘 밤 1편씩 복붙함</h1>
+      <p class="acct-banner">🟠 이 페이지는 <b>1번 계정 전용</b>이에요. 당근 앱이 <b>1번 계정</b>인지 먼저 확인해 주세요!</p>
+      <p class="meta">2026-12-27(일) 밤 · 카페 17곳 × 1편 = 17편 · 카페당 대표 카드 이미지 1장(1080×1080 PNG) 17장 · 오늘 개명한 <b>서울 서남권</b> · <b>강남4구</b> 새 이름 반영</p>
+      <ol class="howto">
+        <li>당근 앱에서 <b>1번 계정</b>으로 로그인 → 위의 <b>카페별 바로가기</b>로 카페를 찾고, <b>카페 글쓰기</b>에서 카드의 <b>게시판 배지</b>와 같은 게시판을 골라요.</li>
+        <li><b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b> · <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로)</li>
+        <li><b>⬇️ 이미지 저장</b> → 사진 첨부로 올리기 (버튼이 안 되면 사진을 <b>길게 눌러</b> 저장)</li>
+        <li>올린 카페는 <b>완료</b> 체크 → 카드가 흐리게 접혀서 헷갈리지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="summary" id="summary" aria-label="진행률">
+      <div class="sum-head">
+        <strong>✅ 오늘 밤 1편씩 체크</strong>
+        <span class="count" id="count">0 / 17편 완료</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="17" aria-valuenow="0" id="bar"><div class="barfill" id="barfill"></div></div>
+      <p class="chiplabel">👇 카페별 바로가기 (17곳)</p>
+      <div class="cafe-chips" id="cafeChips"><button type="button" class="cchip" data-jump-cafe="syopingmol-dail" aria-label="퇴근 후 N잡 · 재택부업 · 부수입 정보통 섹션으로 이동"><span class="cname">퇴근 후 N잡</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gimpo-jiwongeum" aria-label="김포 지원금·생활비·김포페이·환급금 정보통 섹션으로 이동"><span class="cname">김포 지원금</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gimpo-daengnyan" aria-label="주말에 아이랑·실내 나들이 코스 섹션으로 이동"><span class="cname">주말에 아이랑</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="incheongeomdan" aria-label="인천·검단·부평 iH·LH 청약·임대 섹션으로 이동"><span class="cname">인천·검단</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gyeonggi-jiwo-1" aria-label="부천·시흥·안산 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">부천·시흥·안산</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gangseobanghwa" aria-label="강서양천마포은평 지원금·생활비·서울페이 섹션으로 이동"><span class="cname">강서양천마포은평</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="yeongdeungpo-ji" aria-label="서울 테니스 코트예약·레슨·조인 정보통 섹션으로 이동"><span class="cname">서울 테니스</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="yeongdeungpo-al" aria-label="서울 파크골프 구장·예약·동반자 정보통 섹션으로 이동"><span class="cname">서울 파크골프</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gimpo-jachwi-kk" aria-label="김포·검단 자동차수리 견적·공임 가격정보공유 섹션으로 이동"><span class="cname">김포·검단 자동차</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gimposi-cheong" aria-label="김포시 LH·GH 청약·임대·행복주택 쏙쏙 섹션으로 이동"><span class="cname">김포시 LH·GH</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="yeongdeungpogur" aria-label="서울 서남권 LH·SH 청약·임대 알림방 섹션으로 이동"><span class="cname">서울 서남권</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="nam-yangjugul-3" aria-label="남양주·구리 청약·임대 쏙쏙 섹션으로 이동"><span class="cname">남양주·구리</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="gangnamseocho-1" aria-label="강남4구 LH·SH 청약·임대 알림방 섹션으로 이동"><span class="cname">강남4구</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="suwonyonginhwas" aria-label="수원·용인·화성 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">수원·용인·화성</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="seongnambunda-2" aria-label="성남·분당·광주 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">성남·분당·광주</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="z22lc0" aria-label="의정부·양주·포천 LH·청약·임대 쏙쏙 섹션으로 이동"><span class="cname">의정부·양주·포천</span><span class="cnum">0/1</span></button><button type="button" class="cchip" data-jump-cafe="bucheonpei-sayo" aria-label="부천페이 사용처·혜택·할인 쏙쏙 섹션으로 이동"><span class="cname">부천페이</span><span class="cnum">0/1</span></button></div>
+      <div class="sum-foot">
+        <span>올린 카페는 흐리게 접혀요. 이 브라우저에 자동으로 저장됩니다.</span>
+        <button type="button" class="reset" id="resetBtn">전체 해제</button>
+      </div>
+    </section>
+
+    <div class="grp" id="grp-all">
+    <section class="cafe-sec" id="sec-syopingmol-dail">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">퇴근 후 N잡 · 재택부업 · 부수입 정보통</h2>
+          <span class="sec-count" data-cafe-count="syopingmol-dail">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="1" aria-label="1번 글로 이동">1</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-1" data-n="1" data-cafe="syopingmol-dail">
+        <div class="card-head">
+          <span class="num">1</span>
+          <span class="badge">🧭 시작 전 체크리스트</span>
+          <label class="check"><input type="checkbox" data-check="1" aria-label="1번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[체크리스트] 부업 소득과 건강보험 — 피부양자 연 500만·2,000만 기준</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="1">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="1">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-01-syopingmol-dail.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-01-syopingmol-dail.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 부업 소득과 건강보험 — 피부양자 연 500만·2,000만 기준"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-01-syopingmol-dail.png" download="퇴근후N잡-01-부업소득과건강보험.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">54줄 · 894자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+부업을 시작하기 전에 가장 많이 걸리는 게 건강보험 피부양자 자격이에요.
+정해진 소득·재산 기준을 넘으면 지역가입자로 바뀌어 보험료가 붙어요.
+국민건강보험공단 기준을 숫자로 정리했어요.
+　
+────────────
+　
+■ 소득 요건
+　
+· 모든 소득을 합쳐 연 2,000만 원 이하여야 해요.
+　
+· 사업소득은 없어야 해요. 다만 사업자등록이 없으면 사업소득 연 500만 원 이하까지는 사업소득이 없는 것으로 봐요.
+　
+· 주택임대소득이 있으면 사업자등록이 없어도 제외돼요.
+　
+· 기혼자는 부부가 모두 이 요건을 충족해야 해요.
+　
+────────────
+　
+■ 재산 요건
+　
+· 재산세 과세표준 합이 5억 4,000만 원 이하면 돼요.
+　
+· 5억 4,000만 원을 넘고 9억 원 이하이면 연 소득 1,000만 원 이하일 때만 인정돼요.
+　
+· 형제자매는 재산세 과표 1억 8,000만 원 이하여야 해요.
+　
+· 재산 종류는 토지·건축물·주택·선박·항공기예요.
+　
+────────────
+　
+■ 부업자에게 중요한 부분
+　
+· 사업자등록 없이 3.3%를 떼고 받는 인적용역 소득은 연 500만 원까지 피부양자 자격이 유지돼요.
+　
+· 사업자등록을 내면 소득이 조금이라도 있으면 피부양자에서 빠질 수 있어요.
+　
+· 소득이 기준을 넘으면 그 소득이 생긴 달의 다음 달 말일이나 그 달 말일에 자격이 상실돼요.
+　
+· 2026년 지급분 3.3% 원천징수는 부업 소득에도 적용돼요.
+　
+────────────
+　
+■ 확인할 때
+　
+· 이 기준은 국민건강보험법 시행규칙 별표 기준이에요.
+　
+· 가족의 직장가입자 자격이 바뀌면 피부양자 요건도 다시 봐야 해요.
+　
+· 올 한 해 부업 소득이 500만 원을 넘을 것 같으면 미리 공단에 확인하세요.
+　
+지금 부업으로 3.3% 소득을 받고 계신가요?
+댓글로 어떤 부업인지와 월평균 금액을 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gimpo-jiwongeum">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">김포 지원금·생활비·김포페이·환급금 정보통</h2>
+          <span class="sec-count" data-cafe-count="gimpo-jiwongeum">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="2" aria-label="2번 글로 이동">2</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-2" data-n="2" data-cafe="gimpo-jiwongeum">
+        <div class="card-head">
+          <span class="num">2</span>
+          <span class="badge">🧾 제도정리</span>
+          <label class="check"><input type="checkbox" data-check="2" aria-label="2번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[환급] 2027 근로·자녀장려금 — 3월 15일 반기, 5월 정기</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="2">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="2">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-02-gimpo-jiwongeum.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-02-gimpo-jiwongeum.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [환급] 2027 근로·자녀장려금 — 3월 15일 반기, 5월 정기"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-02-gimpo-jiwongeum.png" download="김포지원금-02-2027근로자녀장려금.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">61줄 · 1,269자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+2027년에 신청하는 근로장려금과 자녀장려금 일정을 정리했어요.
+　
+2026년 소득분은 3월 반기와 5월 정기로 나뉘어 신청하고, 2027년 소득분부터는 기준이 올라가요.
+　
+내 소득과 재산이 어디에 해당하는지 미리 따져 두면 좋아요.
+　
+────────────
+　
+■ 2027년 신청 일정
+　
+· 2026년 하반기분 반기신청은 2027년 3월 1일부터 15일까지이고, 지급은 6월 30일까지예요.
+　
+· 2026년 귀속 정기신청은 2027년 5월 1일부터 31일까지이고, 지급은 9월 말까지예요.
+　
+· 정기신청을 놓치면 2027년 6월 2일부터 12월 1일까지 기한 후 신청을 할 수 있어요. 이때는 95%만 받아요.
+　
+· 반기신청은 근로소득만 있는 사람이 할 수 있고, 사업·종교인 소득이 있으면 5월 정기신청만 돼요.
+　
+────────────
+　
+■ 2026년 소득분 기준
+　
+· 근로장려금은 부부합산 총소득이 단독 2,200만 원, 홑벌이 3,200만 원, 맞벌이 4,400만 원 미만이어야 해요.
+　
+· 최대 지급액은 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원이에요.
+　
+· 자녀장려금은 18세 미만 부양자녀가 있고 부부합산 총소득 7,000만 원 미만, 재산 2억 4,000만 원 미만이면 받을 수 있어요.
+　
+· 자녀장려금은 자녀 1명당 최대 100만 원이고, 홑벌이는 총급여 2,100만 원·맞벌이는 2,500만 원 미만일 때 최대예요.
+　
+· 재산이 1억 7,000만 원 이상이면 50%만 받아요.
+　
+────────────
+　
+■ 2027년 소득분부터 오르는 기준
+　
+· 2027년 소득분부터 근로장려금 소득 기준은 단독 2,600만 원, 홑벌이 3,700만 원, 맞벌이 5,200만 원 미만으로 올라요.
+　
+· 최대 지급액도 단독 180만 원, 홑벌이 310만 원, 맞벌이 360만 원으로 오를 예정이에요.
+　
+· 다만 2027년 3월과 5월에 신청하는 2026년 소득분에는 종전 기준이 적용돼요.
+　
+· 새 기준이 처음 적용되는 건 2027년 9월 반기신청(2027년 상반기 소득)부터예요.
+　
+· 자녀장려금은 별도 반기 지급이 없고, 반기신청자라면 6월 정산 때 함께 받아요.
+　
+────────────
+　
+■ 신청 전 체크
+　
+· 반기신청자는 자녀장려금도 함께 신청한 것으로 처리돼요.
+　
+· 자녀세액공제와 중복해서 받으면 그만큼 차감돼요.
+　
+· 신청은 안내문 QR코드, 홈택스, ARS로 할 수 있고, 자동신청에 동의하면 다음 2년은 자동으로 신청돼요.
+　
+2027년 장려금, 내 가구는 얼마나 받을 수 있을까요?
+　
+소득 유형을 댓글로 남겨 주시면 함께 계산해 볼게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gimpo-daengnyan">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">주말에 아이랑·실내 나들이 코스</h2>
+          <span class="sec-count" data-cafe-count="gimpo-daengnyan">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="3" aria-label="3번 글로 이동">3</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-3" data-n="3" data-cafe="gimpo-daengnyan">
+        <div class="card-head">
+          <span class="num">3</span>
+          <span class="badge">🗓️ 주말 체험·예약 팁</span>
+          <label class="check"><input type="checkbox" data-check="3" aria-label="3번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[긴급] 한강 눈썰매장 12월 31일 개장 — 뚝섬·여의도 6,000원, 잠원은 쉼</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="3">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="3">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-03-gimpo-daengnyan.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-03-gimpo-daengnyan.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 한강 눈썰매장 12월 31일 개장 — 뚝섬·여의도 6,000원, 잠원은 쉼"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-03-gimpo-daengnyan.png" download="주말에아이랑-03-한강눈썰매장12월31일개장.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">58줄 · 893자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 12월 27일 서울시 안내 기준
+　
+한강공원 눈썰매장 개장일이 12월 24일에서 12월 31일로 일주일 늦춰졌어요.
+인공눈을 만들 만큼 기온이 내려가지 않아서라고 해요.
+올겨울 한강 눈썰매장은 뚝섬과 여의도 두 곳만 열어요.
+　
+────────────
+　
+■ 개장 시간과 기간
+　
+· 운영 기간 : 2026년 12월 31일 ~ 2027년 2월 14일
+　
+· 운영 시간 : 매일 09:00 ~ 17:00 (주말·공휴일 포함, 휴무일 없음)
+　
+· 12:00 ~ 13:00는 슬로프 정비로 썰매를 쉬어요.
+　
+· 1월 1일~3일은 뚝섬만 밤 8시까지 연장 운영해요.
+　
+· 날씨에 따라 개장일이 또 바뀔 수 있어요.
+　
+────────────
+　
+■ 뚝섬과 여의도
+　
+· 뚝섬 한강공원 (광진) : 대형 80m + 어린이용 30m 슬로프 · 7호선 뚝섬유원지역 2번 출구 도보 5분
+　
+· 여의도 한강공원 (영등포) : 대형 90m 슬로프 · 9호선 국회의사당역 1번 출구 도보 15분
+　
+· 잠원 한강공원은 수영장 리모델링으로 이번 겨울 운영하지 않아요.
+　
+· 어린 자녀와 간다면 어린이 슬로프가 있는 뚝섬이 편해요.
+　
+────────────
+　
+■ 요금
+　
+· 1인 6,000원 (모든 연령)
+　
+· 36개월 미만 무료 (증빙서류 필요, 슬로프 이용 불가)
+　
+· 65세 이상·장애인 등은 50% 감면 (3,000원)
+　
+· 당일 한강버스 이용권을 보여 주면 50% 할인이 돼요.
+　
+· 감면은 증빙서류 원본을 보여 줘야 하고 휴대폰 캡처는 안 돼요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 미세먼지 비상저감조치나 초미세먼지 경보 때는 운영을 멈출 수 있어요.
+　
+· 자전거와 킥보드는 반입할 수 없어요.
+　
+· 놀이기구 이용료는 입장료와 별도예요.
+　
+겨울방학에 아이와 한강 눈썰매장에 갈 계획인가요?
+댓글로 아이 나이와 가고 싶은 곳을 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-incheongeomdan">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">인천·검단·부평 iH·LH 청약·임대</h2>
+          <span class="sec-count" data-cafe-count="incheongeomdan">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="4" aria-label="4번 글로 이동">4</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-4" data-n="4" data-cafe="incheongeomdan">
+        <div class="card-head">
+          <span class="num">4</span>
+          <span class="badge">💸 지원금소식</span>
+          <label class="check"><input type="checkbox" data-check="4" aria-label="4번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[청년] 인천 청년 월세 20만·드림통장 720만</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="4">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="4">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-04-incheongeomdan.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-04-incheongeomdan.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [청년] 인천 청년 월세 20만·드림통장 720만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-04-incheongeomdan.png" download="인천검단-04-인천청년월세20만드림통장720만.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">51줄 · 924자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (신청 일정 별도)
+　
+인천시가 2027년 청년정책을 주거·일자리·진로 세 갈래로 넓혔어요.
+　
+부모와 따로 사는 청년은 월세 지원을, 재직 청년은 통장 매칭을 받을 수 있어요.
+　
+새로 생긴 운전면허 교육비와 전입 웰컴키트도 눈에 띄어요.
+　
+────────────
+　
+■ 주거·자산 형성
+　
+· 월세 지원 : 부모와 따로 사는 18~39세 무주택 청년에게 월 최대 20만 원을 최대 24회 지원해요.
+　
+· 드림For청년통장 : 재직 청년이 3년간 매달 10만 원을 넣으면 시가 같은 금액을 보태 720만 원을 만들어 줘요.
+　
+· 드림For청년통장은 2027년 신규 300명을 뽑아요.
+　
+· 저소득 청년 운전면허 교육비 : 기초생활수급자·차상위 청년에게 최대 50만 원을 지원해요(100명 신규).
+　
+· 웰컴키트 : 다른 시·도에서 인천으로 전입한 청년 1인 가구 1,000명에게 5만 원 상당의 물품을 줘요.
+　
+────────────
+　
+■ 일자리·진로
+　
+· 구직활동수당 : 미취업 청년에게 월 50만 원을 최대 6개월 지급해요.
+　
+· 어학·자격증 응시료 : 연 1회 최대 10만 원, 5,000명 규모예요.
+　
+· 면접 정장 무료 대여는 5,200건 규모로 운영해요.
+　
+· 쉬고 있는 청년을 위한 인천형 갭이어 &#x27;인천 청년 미래찾기&#x27;를 50명 규모로 새로 시작해요.
+　
+· 구직 단념 청년 240명에게는 심층 상담과 참여수당을 지원해요.
+　
+────────────
+　
+■ 신청 전 체크
+　
+· 월세 지원은 부모와 세대 분리한 무주택 청년이 대상이고, 공공임대 거주자 등은 빠져요.
+　
+· 사업마다 2027년 모집 시기와 인원이 달라서 인천청년포털 공고를 봐야 해요.
+　
+· 소득·재산 기준과 중복 수혜 제한도 사업별로 달라요.
+　
+· 신청 전 복지로 자가진단이나 인천청년포털 안내를 먼저 확인해 보세요.
+　
+인천 청년 지원 가운데 올해 꼭 챙기고 싶은 건 무엇인가요?
+　
+댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gyeonggi-jiwo-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">부천·시흥·안산 LH·청약·임대 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="gyeonggi-jiwo-1">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="5" aria-label="5번 글로 이동">5</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-5" data-n="5" data-cafe="gyeonggi-jiwo-1">
+        <div class="card-head">
+          <span class="num">5</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="5" aria-label="5번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[시세] 부천·시흥·안산 11월 — 부천 5억 3,300만·안산 4억 2,500만</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="5">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="5">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-05-gyeonggi-jiwo-1.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-05-gyeonggi-jiwo-1.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [시세] 부천·시흥·안산 11월 — 부천 5억 3,300만·안산 4억 2,500만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-05-gyeonggi-jiwo-1.png" download="부천시흥안산-05-부천시흥안산11월.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">78줄 · 1,250자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)
+　
+2026년 11월 부천·시흥·안산 아파트 실거래를 정리했어요.
+부천 매매 중위는 5억 3,300만 원, 시흥 4억 725만 원, 안산 4억 2,500만 원이에요.
+세 도시 모두 10월보다 거래가 줄었어요.
+　
+────────────
+　
+■ 11월 부천 한눈에
+　
+· 매매 495건 · 평균 5억 2,876만 원 · 중위 5억 3,300만 원
+　
+· ㎡당 평균 751만 원
+　
+· 전세 436건 · 평균 3억 3,897만 원 · 중위 3억 원
+　
+· 월세 432건 · 평균 보증금 7,724만 원 · 월 64만 원
+　
+· 1년 전 11월 중위 5억 4,800만 원보다 2.7% 낮아요.
+　
+────────────
+　
+■ 부천 동별 매매
+　
+· 중동 157건 · 중위 5억 7,600만 원
+　
+· 상동 80건 · 중위 6억 6,125만 원
+　
+· 소사본동 41건 · 4억 7,000만 원
+　
+· 옥길동 31건 · 6억 7,500만 원
+　
+· 가장 비싼 거래는 중동 리첸시아중동 전용 151.09㎡ 16억 원이었어요.
+　
+────────────
+　
+■ 11월 시흥 한눈에
+　
+· 매매 410건 · 중위 4억 725만 원 · 평당 1,877만 원
+　
+· 전세 380건 · 중위 2억 8,000만 원
+　
+· 월세 392건
+　
+· 전세가율 73.3% (최근 6개월)
+　
+· 10월 매매 523건·4억 2,500만 원에서 22% 줄었어요.
+　
+────────────
+　
+■ 11월 안산 한눈에
+　
+· 매매 292건 · 평균 4억 4,543만 원 · 중위 4억 2,500만 원
+　
+· ㎡당 평균 638만 원 (평당 2,109만 원)
+　
+· 전세 336건 · 평균 2억 7,889만 원 · 중위 2억 8,000만 원
+　
+· 월세 252건 · 평균 보증금 5,697만 원 · 월 77만 원
+　
+· 전세가율 60.9% · 1년 전 중위 4억 4,800만 원보다 5.1% 낮아요.
+　
+· 11월 거래가 많은 단지는 그랑시티자이 230건(최근 5억 9,500만 원), 안산푸르지오브리파크 200건(5억 3,000만 원)이에요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 시흥·안산 숫자는 신고 기한(계약 후 30일)이 남아 있는 잠정 집계예요.
+　
+· 12월은 부천 매매 256건, 시흥 229건, 안산 173건으로 아직 집계 중이에요.
+　
+· 같은 단지라도 면적·층에 따라 가격 차이가 커요.
+　
+· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 확인하는 게 안전해요.
+　
+부천·시흥·안산 중 어느 동네 시세가 가장 궁금하신가요?
+댓글로 시와 동 이름을 남겨 주시면 다음 달에 더 자세히 정리할게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangseobanghwa">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">강서양천마포은평 지원금·생활비·서울페이</h2>
+          <span class="sec-count" data-cafe-count="gangseobanghwa">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="6" aria-label="6번 글로 이동">6</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-6" data-n="6" data-cafe="gangseobanghwa">
+        <div class="card-head">
+          <span class="num">6</span>
+          <span class="badge">🎁 생활할인·핫딜</span>
+          <label class="check"><input type="checkbox" data-check="6" aria-label="6번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[긴급] 서울 심야돌봄 1월 1일 연중 운영 — 시간당 2,000원</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="6">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="6">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-06-gangseobanghwa.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-06-gangseobanghwa.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 서울 심야돌봄 1월 1일 연중 운영 — 시간당 2,000원"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-06-gangseobanghwa.png" download="강서양천마포은평-06-서울심야돌봄1월1일연중운영.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">61줄 · 1,237자</span></summary>
+            <pre class="bodytext">※ 2026년 12월 서울시 안내 · 2027년 1월 1일부터 연중 운영
+　
+서울시가 밤 10시부터 다음 날 오전 6시까지 아이를 봐 주는 심야돌봄을 2027년 1월 1일부터 연중 운영해요.
+　
+지정 심야 전담기관을 이용하면 시간당 본인부담금이 2,000원이에요.
+　
+맞벌이 소상공인과 야간근로자 가정에 큰 도움이 될 제도예요.
+　
+────────────
+　
+■ 무엇이 달라지나
+　
+· 2026년 10월 시범 운영하던 심야돌봄이 2027년 1월 1일부터 한 해 내내 운영돼요.
+　
+· 이용 시간은 밤 10시부터 다음 날 오전 6시까지예요.
+　
+· 돌보미가 아이 집으로 찾아가 수면·야간생활 관리, 재우기와 깨우기, 준비된 식사와 간식 챙기기 등을 해요.
+　
+· 대상은 24개월 이상 12세 이하 자녀예요.
+　
+────────────
+　
+■ 요금과 한도
+　
+· 지정 심야 전담기관을 이용하면 시간당 2,000원이에요. 밤 10시부터 자정까지 2시간이면 4,000원, 새벽 2시부터 6시까지 4시간이면 8,000원이에요.
+　
+· 지원 한도는 자녀 1명 360만 원, 2명 540만 원이에요.
+　
+· 주간돌봄은 오전 6시부터 밤 10시까지이고 3개월 이상 12세 이하가 대상이에요. 기본 이용료의 3분의 2를 지원하고 3분의 1은 본인이 내요.
+　
+· 2027년부터는 국민기초생활보장 수급자와 법정 저소득 한부모가족 등은 한도 안에서 본인부담금까지 전액 지원받아요. 다만 이용 수수료는 본인이 내야 해요.
+　
+────────────
+　
+■ 누가 신청하나
+　
+· 서울에 살고 서울에서 일하는 소상공인 사업주와 상시근로자, 서울시 워라밸 포인트제 참여기업 상시근로자, 야간근로자가 대상이에요.
+　
+· 야간근로자는 밤 10시부터 오전 6시 사이에 월 4회 이상 정기적으로 일하는 사람이에요.
+　
+· 소득 기준은 없어요.
+　
+· 신청인과 자녀 모두 서울에 살고 같은 주소여야 해요. 서울시 밖으로 전출하면 서비스가 끝나요.
+　
+· 서울형 손주돌봄수당과는 중복으로 받을 수 없어요.
+　
+────────────
+　
+■ 신청 일정
+　
+· 2027년 1차 모집은 2026년 12월 1일부터 15일까지 진행돼 이미 마감됐어요.
+　
+· 선정 결과는 12월 23일 개별 안내돼요. 이용 기간은 2027년 1월 1일부터 12월 31일까지예요.
+　
+· 다음 모집은 탄생육아 몽땅정보통 공고에서 확인해요.
+　
+· 선정되면 제공기관을 한 곳 골라 회원가입을 하고 서비스를 신청해야 해요. 심야돌봄은 꼭 지정 전담기관을 골라야 시간당 2,000원이 적용돼요.
+　
+밤늦게까지 일하시는 부모님인가요?
+　
+다음 모집 일정이 궁금하면 댓글로 함께 챙겨 봐요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-yeongdeungpo-ji">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">서울 테니스 코트예약·레슨·조인 정보통</h2>
+          <span class="sec-count" data-cafe-count="yeongdeungpo-ji">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="7" aria-label="7번 글로 이동">7</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-7" data-n="7" data-cafe="yeongdeungpo-ji">
+        <div class="card-head">
+          <span class="num">7</span>
+          <span class="badge">📍 실내·스크린·구별 코트</span>
+          <label class="check"><input type="checkbox" data-check="7" aria-label="7번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[체크리스트] 겨울 실내 테니스 — 올림픽·양재·인재개발원 예약일 정리</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="7">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="7">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-07-yeongdeungpo-ji.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-07-yeongdeungpo-ji.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [체크리스트] 겨울 실내 테니스 — 올림픽·양재·인재개발원 예약일 정리"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-07-yeongdeungpo-ji.png" download="서울테니스-07-겨울실내테니스.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">56줄 · 917자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 시설 공지 확인 (겨울 운영 시간 별도)
+　
+찬 바람이 불면 실외 코트보다 실내 코트가 먼저 보여요.
+서울 실내 테니스 코트는 생각보다 적어서 예약 날짜를 미리 알아 두는 게 좋아요.
+겨울에 칠 수 있는 실내 코트 4곳과 예약 방법을 정리했어요.
+　
+────────────
+　
+■ 실내 코트 4곳
+　
+· 올림픽테니스장 실내 : 4면 (5~8번 코트) · 이용일 6일 전 오전 9시 · 1인 2시간까지
+　
+· 양재 매헌시민의숲 실내 : A~C 3면 · 네이버 예약 · 관리사무소에서 본인 확인
+　
+· 서울시인재개발원 : 인조잔디 · 1면 2시간 20,000원 · 월별 접수 선착순
+　
+· 다락원체육공원 : 클럽 우선 배정 뒤 남는 코트를 현장·전화로 대관
+　
+────────────
+　
+■ 예약 전 체크리스트
+　
+· 올림픽 실내는 남은 코트를 당일 현장 접수로도 받아요.
+　
+· 양재 실내는 예약자가 불참하면 다음 예약에 제한이 있을 수 있어요.
+　
+· 1인 1일 1면 2시간, 월 예약 횟수 제한이 시설마다 달라요.
+　
+· 서울시 공공서비스예약은 통합회원 가입과 휴대폰 본인확인이 먼저 필요해요.
+　
+· 예약 오픈 5분 전에 로그인해 두면 도움이 돼요.
+　
+────────────
+　
+■ 겨울 실외 코트 운영 시간
+　
+· 우장산테니스장 : 동절기 09:00~17:00 회차제
+　
+· 서울숲 테니스장 : 06:00~19:00
+　
+· 응봉공원 테니스장 : 07:00~19:00
+　
+· 실외 코트는 한파·강설 특보 때 휴장하거나 시간이 줄어들 수 있어요.
+　
+────────────
+　
+■ 준비할 때
+　
+· 실내 코트는 요금이 실외의 2~3배예요. 4명이면 1인당 부담을 나눠 계산해 보세요.
+　
+· 라켓·테니스화는 실내용(논마킹)을 쓰는 곳이 있어요.
+　
+· 요금과 운영 시간은 시설 공지가 바뀔 수 있으니 예약 전에 확인하세요.
+　
+겨울에 주로 치는 실내 코트가 있나요?
+댓글로 자주 가는 코트와 예약 팁을 나눠 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-yeongdeungpo-al">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">서울 파크골프 구장·예약·동반자 정보통</h2>
+          <span class="sec-count" data-cafe-count="yeongdeungpo-al">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="8" aria-label="8번 글로 이동">8</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-8" data-n="8" data-cafe="yeongdeungpo-al">
+        <div class="card-head">
+          <span class="num">8</span>
+          <span class="badge">⛳ 서울 구장·예약</span>
+          <label class="check"><input type="checkbox" data-check="8" aria-label="8번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[긴급] 1월 서울 파크골프 — 강남탄천 임시 운영·영등포 유료화</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="8">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="8">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-08-yeongdeungpo-al.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-08-yeongdeungpo-al.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 1월 서울 파크골프 — 강남탄천 임시 운영·영등포 유료화"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-08-yeongdeungpo-al.png" download="서울파크골프-08-1월서울파크골프.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">56줄 · 1,030자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2027년 1월 구장별 운영 안내 (공지 확인)
+　
+2027년 1월 서울 파크골프 일정이 구장별로 갈려요.
+강남탄천은 1~2월 임시 운영, 영등포 안양천은 1월 1일부터 유료로 바뀌어요.
+중랑구립은 3월까지 휴장이라 헛걸음하지 않도록 정리했어요.
+　
+────────────
+　
+■ 영등포 안양천 제1·2구장 (36홀)
+　
+· 2027년 1월 1일 시행 조례에 따라 1월 1일부터 유료로 바뀌어요.
+　
+· 요금은 150분 기준 1인당 영등포구민 3,000원 · 타 지역 주민 5,000원이에요.
+　
+· 1월 1일은 신정 휴장이에요.
+　
+· 1월 이용분 잔여 자리·취소분은 영등포구민 12월 24일, 타지역 주민 12월 25일 오전 8시부터 신청해요.
+　
+· 대표를 포함해 4명이 필요해요.
+　
+────────────
+　
+■ 강남탄천파크골프장 (27홀)
+　
+· 2027년 1~2월 화~일 09:00~17:00, 1~4부제로 임시 운영해요.
+　
+· 매주 월요일, 1월 1일, 2월 6~9일은 휴장이에요.
+　
+· 1월 이용분 1차 강남구민·성남시민 12월 18일 09시, 2차 강남구 직장인·학생 12월 22일, 3차 누구나 12월 24일 09시부터예요.
+　
+· 3~4월은 시설공사로 휴장 예정이에요.
+　
+· 요금은 1인 4,000원이고, 4명이 안 돼도 4인분을 내요.
+　
+────────────
+　
+■ 겨울에도 여는 곳
+　
+· 동작파크골프장 : 동절기 3부제 09:00~16:00 · 동작구민 2,000원 · 그 외 4,000원
+　
+· 서남물재생센터 (강서) : 4~12월 · 18홀 3,000원 · 65세 이상 50%
+　
+· 중랑물재생센터 : 4월 1일~12월 29일 무료 (추첨제)
+　
+────────────
+　
+■ 쉬는 곳
+　
+· 중랑구립파크골프장 : 9홀 추가 공사로 2026년 11월 2일~2027년 3월 전면 휴장
+　
+· 잠실파크골프장 : 2026년 11월 30일 시즌 종료, 동남권 개발로 이용 중단 예정
+　
+· 월드컵공원 제2구장 : 12월 13일 운영 종료, 다음 예약은 2027년 3월 예정
+　
+2027년 1월에 가장 먼저 가 보고 싶은 서울 구장은 어디인가요?
+댓글로 사는 구와 구장 이름을 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gimpo-jachwi-kk">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">김포·검단 자동차수리 견적·공임 가격정보공유</h2>
+          <span class="sec-count" data-cafe-count="gimpo-jachwi-kk">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="9" aria-label="9번 글로 이동">9</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-9" data-n="9" data-cafe="gimpo-jachwi-kk">
+        <div class="card-head">
+          <span class="num">9</span>
+          <span class="badge">🎨 판금·도색·외장</span>
+          <label class="check"><input type="checkbox" data-check="9" aria-label="9번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[저장용] 2027 자동차보험 — 경상환자 8주룰·향후치료비·견인비 바뀐다</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="9">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="9">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-09-gimpo-jachwi-kk.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-09-gimpo-jachwi-kk.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027 자동차보험 — 경상환자 8주룰·향후치료비·견인비 바뀐다"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-09-gimpo-jachwi-kk.png" download="김포검단자동차-09-2027자동차보험.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">54줄 · 1,040자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 제도 정리 (보험사 약관 확인)
+　
+사고 났을 때 보험 처리 기준이 2026년 하반기부터 바뀌고, 2027년에도 이어져요.
+경상환자 8주 초과 치료 심사와 향후치료비 개편은 이미 시행 중이에요.
+견인비와 스마트워치 보상 기준은 2027년 2분기 목표로 준비돼요.
+　
+────────────
+　
+■ 경상환자 8주룰 (시행 중)
+　
+· 염좌·단순 타박상 등 상해 12~14급 환자가 8주를 넘겨 치료받으려면 자동차손해배상진흥원의 전문의료인 검토를 거쳐요.
+　
+· 2026년 9월 10일 이후 발생한 사고부터 적용돼요.
+　
+· 골절·장기손상 등 1~11급 중상환자와 만 7세 이하 영유아, 임산부는 심사 대상에서 빠져요.
+　
+────────────
+　
+■ 향후치료비 개편 (시행 중)
+　
+· 2026년 9월 10일 개정 약관으로 체결되고 2026년 10월 25일 이후 보험기간이 시작된 계약부터 바뀌어요.
+　
+· 1~11급 중상환자는 장래 치료 필요성이 의학적으로 인정되면 지급해요.
+　
+· 12~14급 경상환자는 원칙적으로 향후치료비 대신 실제 발생한 치료비를 보장해요.
+　
+────────────
+　
+■ 2027년 준비 중인 약관 개선
+　
+· 금융감독원이 2026년 12월 7일 「보험약관 개선방안」을 발표했어요.
+　
+· 스마트워치를 소지품 보상 예시에 넣고, 사고로 직접 훼손된 경우만 보상해요.
+　
+· 대물배상 견인비는 사고 장소와 같은 시·군·구의 가까운 정비공장까지가 원칙이에요.
+　
+· 교통사고처리지원금은 합의서 제출처에 법원을 추가하고, 보험기간이 끝난 뒤 합의도 보상해요.
+　
+· 표준약관 개정은 2027년 2분기 시행 목표예요. 그 전 사고는 현재 약관이 기준이에요.
+　
+────────────
+　
+■ 미수선수리비를 고를 때
+　
+· 상대방 과실 사고의 대물배상에서는 미수선수리비(현금 보상)가 가능해요.
+　
+· 단독사고·내 일방과실 사고의 자차는 실제 수리가 원칙이에요.
+　
+· 미수선으로 처리하면 수리 기간이 없어서 렌트비는 보상되지 않아요.
+　
+· 금액이 납득되지 않으면 무리하게 합의하지 말고 실제 수리를 선택하세요.
+　
+사고 처리 중에 헷갈리는 보험 기준이 있으신가요?
+댓글로 사고 유형과 궁금한 점을 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gimposi-cheong">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">김포시 LH·GH 청약·임대·행복주택 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="gimposi-cheong">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="10" aria-label="10번 글로 이동">10</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-10" data-n="10" data-cafe="gimposi-cheong">
+        <div class="card-head">
+          <span class="num">10</span>
+          <span class="badge">🏠 김포 공공임대·매입임대</span>
+          <label class="check"><input type="checkbox" data-check="10" aria-label="10번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[저장용] 김포 행복주택 8개 단지 — 보증금 1,629만부터</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="10">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="10">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-10-gimposi-cheong.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-10-gimposi-cheong.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 김포 행복주택 8개 단지 — 보증금 1,629만부터"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-10-gimposi-cheong.png" download="김포시LHGH-10-김포행복주택8개단지.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">53줄 · 1,091자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 단지 정보 정리 (모집 일정 별도)
+　
+김포시에서 행복주택을 노리고 있다면 미리 단지별 보증금과 월세를 봐 두면 좋아요.
+　
+국토교통부 마이홈포털 공공임대 자료에서 김포 행복주택 8개 단지, 5,575세대를 정리했어요.
+　
+기본 임대조건이니 실제 계약 조건은 공고문과 호실에 따라 달라져요.
+　
+────────────
+　
+■ 한강신도시·구래·장기권
+　
+· 한가람마을(김포한강4로 564) 1,500세대 : 보증금 2,653만~4,572만 원 · 월 13만~22만 원
+　
+· 김포한강1단지(허산길 50) 443세대 : 보증금 2,440만~6,609만 원 · 월 11만~31만 원
+　
+· 김포장기11단지(김포한강3로237번길 33) 196세대 : 보증금 2,410만~5,278만 원 · 월 11만~25만 원
+　
+────────────
+　
+■ 양촌읍 양곡·학운권
+　
+· 김포양곡LH1단지(양곡2로80번길 61) 990세대 : 보증금 2,342만~4,870만 원 · 월 11만~24만 원
+　
+· 김포양곡LH2단지(양곡2로80번길 33) 1,134세대 : 보증금 2,652만~4,864만 원 · 월 13만~24만 원
+　
+· 곡촌마을(양곡4로197번길 11) 362세대 : 보증금 1,784만~4,825만 원 · 월 8만~24만 원
+　
+────────────
+　
+■ 통진읍 마송권
+　
+· 김포마송5단지(율마로438번길 51) 500세대 : 보증금 1,951만~5,309만 원 · 월 8만~23만 원
+　
+· 김포마송 LH6단지(율마로450번길 51) 450세대 : 보증금 1,629만~5,616만 원 · 월 11만~25만 원
+　
+────────────
+　
+■ 행복주택 기본 성격
+　
+· 대학생·청년·신혼부부·고령자·주거급여수급자 등에게 주변 시세의 60~80% 수준으로 공급해요.
+　
+· 거주기간은 대학생·청년 10년, 자녀가 있는 신혼부부 14년, 고령자·주거급여수급자 최대 20년이에요.
+　
+· 단지마다 계층별 자격과 모집 여부가 다르니 새 공고를 LH청약플러스에서 확인하세요.
+　
+· 보증금을 올리거나 낮춰 월세를 바꿀 수 있는 비율은 공고문 기준을 따라요.
+　
+· 예비입주자로 뽑히면 빈집이 생길 때 순번대로 계약해요.
+　
+김포에서 노려 보고 있는 행복주택 단지가 있으신가요?
+　
+동네 이름을 댓글로 남겨 주시면 함께 살펴볼게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-yeongdeungpogur">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">서울 서남권 LH·SH 청약·임대 알림방</h2>
+          <span class="sec-count" data-cafe-count="yeongdeungpogur">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="11" aria-label="11번 글로 이동">11</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-11" data-n="11" data-cafe="yeongdeungpogur">
+        <div class="card-head">
+          <span class="num">11</span>
+          <span class="badge">📋 청약·분양 정보</span>
+          <label class="check"><input type="checkbox" data-check="11" aria-label="11번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[긴급공고] 동작구 신혼부부 맞춤형 4세대 — 1월 4일 마감</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="11">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="11">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-11-yeongdeungpogur.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-11-yeongdeungpogur.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급공고] 동작구 신혼부부 맞춤형 4세대 — 1월 4일 마감"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-11-yeongdeungpogur.png" download="서울서남권-11-동작구신혼부부맞춤형4세대.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">63줄 · 1,265자</span></summary>
+            <pre class="bodytext">※ 2026년 12월 14일 동작구 공고 · 등기우편 접수 (2027년 1월 4일 소인까지)
+　
+동작구가 신혼부부 맞춤형 공공주택 재공급 4세대 입주자를 모집해요.
+　
+심쿵1호 2세대와 소살리토 상도 2세대예요.
+　
+등기우편으로만 받고, 2027년 1월 4일 소인이 찍힌 것까지 유효해요.
+　
+────────────
+　
+■ 집은 어디에
+　
+· 심쿵1호는 동작구 국사봉1길 209, 상도3동에 있어요. 전용 42.91㎡ 1세대와 49.90㎡ 1세대예요.
+　
+· 소살리토 상도는 동작구 성대로11길 48, 상도4동에 있어요. 전용 49.24㎡ 2세대예요.
+　
+· 두 곳 모두 투룸형 다세대주택이고 빌트인 가전은 없어요.
+　
+· 심쿵1호는 승강기가 없고, 소살리토 상도는 승강기가 1대 있어요.
+　
+────────────
+　
+■ 임대 조건
+　
+· 도시근로자 월평균소득의 50% 이하이면 보증금 2,025만~2,209만 원, 월 26만 4,000~28만 7,700원이에요.
+　
+· 50% 초과 70% 이하이면 보증금 3,377만~3,681만 원, 월 43만 9,900~47만 9,500원이에요.
+　
+· 월 임대료의 60%까지는 보증금으로 바꿀 수 있어요. 전환 이율은 6.7%예요.
+　
+· 공동관리비는 별도로 내요.
+　
+────────────
+　
+■ 신청 자격
+　
+· 공고일인 2026년 12월 14일 현재 서울에 주민등록이 있어야 해요.
+　
+· 무주택세대구성원이어야 해요.
+　
+· 혼인 7년 이내 신혼부부·예비신혼부부이거나 6세 이하 자녀를 둔 한부모가족이면 신청할 수 있어요.
+　
+· 가구 월평균소득이 도시근로자 월평균소득의 70% 이하이어야 해요. 1인 343만 2,027원, 2인 469만 3,016원, 3인 571만 7,900원, 4인 616만 1,541원이에요.
+　
+· 총자산 2억 4,500만 원, 자동차 4,542만 원 이하 기준도 공고문에 적혀 있어요.
+　
+────────────
+　
+■ 뽑는 방식과 일정
+　
+· 배점은 70점 만점이에요. 동작구 연속거주 5년 이상이면 20점, 혼인기간이나 자녀 나이 15점, 미성년 자녀 10점, 만 나이 10점, 소득 15점, 자동차 미보유 5점이에요.
+　
+· 동점이면 동작구 전입일이 빠른 사람, 그다음에 소득이 낮은 사람 순이에요.
+　
+· 접수는 2026년 12월 21일부터 2027년 1월 4일까지 동작구청 4층 주택과로 등기우편만 받아요.
+　
+· 발표는 2027년 3월 15일, 계약은 4월, 입주는 5~6월 예정이에요.
+　
+· 공동체주택이라 사전 교육과 입주민 총회 참여가 필수이고, 사전 교육에 빠지면 당첨이 취소돼요.
+　
+동작구에서 신혼부부 집을 알아보고 계셨나요?
+　
+서류 준비가 궁금하면 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-nam-yangjugul-3">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">남양주·구리 청약·임대 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="nam-yangjugul-3">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="12" aria-label="12번 글로 이동">12</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-12" data-n="12" data-cafe="nam-yangjugul-3">
+        <div class="card-head">
+          <span class="num">12</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="12" aria-label="12번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[시세] 남양주·구리 11월 — 남양주 4억 4,000만·구리 7억 8,000만</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="12">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="12">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-12-nam-yangjugul-3.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-12-nam-yangjugul-3.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [시세] 남양주·구리 11월 — 남양주 4억 4,000만·구리 7억 8,000만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-12-nam-yangjugul-3.png" download="남양주구리-12-남양주구리11월.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">76줄 · 1,410자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)
+　
+2026년 11월 남양주·구리 아파트 실거래를 정리했어요.
+남양주는 매매 중위 4억 4,000만 원, 구리는 7억 8,000만 원이에요.
+전세가율은 남양주 75.6%, 구리 56.1%로 차이가 커요.
+　
+────────────
+　
+■ 11월 남양주 한눈에
+　
+· 매매 605건 · 중위 4억 4,000만 원 · 평당 1,789만 원
+　
+· 전세 652건 · 중위 3억 3,000만 원
+　
+· 월세 807건 (전월세의 55%) · 중위 보증금 5,000만 원 · 월 30만 원
+　
+· 전세가율 75.6% (최근 6개월)
+　
+· 10월 매매 739건·4억 6,500만 원에서 거래와 가격이 함께 내려왔어요.
+　
+────────────
+　
+■ 남양주 단지별 전세가율 (최근 6개월)
+　
+· e편한세상평내메트로원 59.99㎡ : 매매 4억 9,450만 · 전세 3억 4,250만 · 69.3%
+　
+· 다산유승한내들센트럴 84.04㎡ : 10억 3,000만 · 6억 2,750만 · 60.9%
+　
+· 다산반도유보라메이플타운 82.20㎡ : 9억 7,500만 · 5억 5,000만 · 56.4%
+　
+· 부영사랑으로 진접읍 84.99㎡ : 3억 8,750만 · 3억 2,000만 · 82.6%
+　
+· 다산자연앤e편한세상3차 51.96㎡ : 7억 7,800만 · 4억 8,000만 · 61.7%
+　
+────────────
+　
+■ 11월 구리 한눈에
+　
+· 매매 109건 · 중위 7억 8,000만 원 · 평당 3,664만 원
+　
+· 전세 165건 · 중위 4억 4,200만 원
+　
+· 월세 139건 · 중위 보증금 1억 원 · 월 80만 원
+　
+· 전세가율 56.1% (최근 6개월, 195개 단지·면적 기준)
+　
+· 10월 매매 129건·중위 7억 8,000만 원과 비슷한 수준이에요.
+　
+────────────
+　
+■ 구리 단지별 전세가율 (최근 6개월)
+　
+· 갈매역아이파크 84.94㎡ : 매매 8억 8,700만 · 전세 5억 7,500만 · 64.8%
+　
+· 갈매6단지 84.96㎡ : 7억 4,500만 · 5억 3,750만 · 72.1%
+　
+· 한진 인창동 84.97㎡ : 6억 원 · 3억 7,800만 · 63.0%
+　
+· 구리갈매스타힐스 84.95㎡ : 7억 6,500만 · 4억 7,775만 · 62.5%
+　
+· 11월 최고 거래는 수택동 금호베스트빌 전용 162.76㎡ 19억 원이었어요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 11월은 신고 기한(계약 후 30일)이 남아 있는 잠정치예요.
+　
+· 12월은 남양주 매매 259건·전세 438건, 구리 매매 43건으로 아직 집계 중이에요.
+　
+· 전세가율이 80%를 넘는 단지는 보증금 회수 위험을 먼저 따져 보세요.
+　
+· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 직접 확인하세요.
+　
+남양주·구리에서 전세나 매매를 알아보는 단지가 있나요?
+댓글로 동네와 단지 이름을 남겨 주시면 함께 살펴볼게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-gangnamseocho-1">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">강남4구 LH·SH 청약·임대 알림방</h2>
+          <span class="sec-count" data-cafe-count="gangnamseocho-1">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="13" aria-label="13번 글로 이동">13</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-13" data-n="13" data-cafe="gangnamseocho-1">
+        <div class="card-head">
+          <span class="num">13</span>
+          <span class="badge">🔑 전세임대·주거비</span>
+          <label class="check"><input type="checkbox" data-check="13" aria-label="13번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[저장용] 2027 서울 임차보증금 대출이자 — 신혼 3억·4.5%</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="13">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="13">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-13-gangnamseocho-1.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-13-gangnamseocho-1.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027 서울 임차보증금 대출이자 — 신혼 3억·4.5%"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-13-gangnamseocho-1.png" download="강남4구-13-2027서울임차보증금대출이자.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">59줄 · 978자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2027년 예산 확정 기준 (신청 일정 별도)
+　
+서울시가 2027년 신혼부부와 청년의 임차보증금 대출이자 지원을 늘려요.
+　
+예산 758억 원으로, 신혼부부는 최대 3억 원, 청년은 최대 2억 원 대출까지 이자를 지원해요.
+　
+전세나 보증부월세로 이사 준비 중이라면 미리 봐 둘 만해요.
+　
+────────────
+　
+■ 신혼부부 지원
+　
+· 대출한도는 최대 3억 원이에요. 대출한도와 보증금의 90% 가운데 적은 금액이 적용돼요.
+　
+· 이자는 연 최대 4.5%까지 지원해요.
+　
+· 지원 기간은 최장 12년이에요.
+　
+· 세부 대상과 소득 기준은 서울시 공고에서 확인해야 해요.
+　
+────────────
+　
+■ 청년 지원
+　
+· 대출한도는 최대 2억 원이에요. 대출한도와 보증금의 90% 가운데 적은 금액이 적용돼요.
+　
+· 이자는 연 최대 3%까지 지원해요.
+　
+· 지원 기간은 최장 8년이에요.
+　
+· 청년 기준과 무주택 요건도 매년 공고를 확인해야 해요.
+　
+────────────
+　
+■ 함께 보는 2027 서울 주거비 지원
+　
+· 청년 부동산 중개보수·이사비는 34억 원을 넣어 1만 명에게 최대 40만 원을 지원해요.
+　
+· 청년월세 지원 대상은 2만 3,000명에서 3만 2,000명으로 늘고 예산은 1,262억 원이에요.
+　
+· 전세보증금 반환보증료는 무주택 임차인에게 최대 50만 원까지 지원해요(111억 원).
+　
+· 장기 전세보증금 무이자 대출은 최대 7,000만 원까지 지원해요(725억 원).
+　
+────────────
+　
+■ 준비할 것
+　
+· 임차보증금 대출이자 지원은 대출을 먼저 받은 뒤 신청하는 경우가 많아, 은행과 서울시 공고를 함께 봐야 해요.
+　
+· 전입신고와 확정일자를 먼저 챙겨야 대항력과 보증금 보호가 시작돼요.
+　
+· 다른 전세대출 사업과 중복해서 받을 수 있는지도 공고에서 확인하세요.
+　
+· 2027년 신청 기간과 대상 주택 기준은 서울주거포털에 올라오는 공고를 지켜봐야 해요.
+　
+서울 임차보증금 대출이자 지원, 받아 보실 계획인가요?
+　
+전세 계약 고민을 댓글로 남겨 주세요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-suwonyonginhwas">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">수원·용인·화성 LH·청약·임대 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="suwonyonginhwas">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="14" aria-label="14번 글로 이동">14</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-14" data-n="14" data-cafe="suwonyonginhwas">
+        <div class="card-head">
+          <span class="num">14</span>
+          <span class="badge">🎁 생활할인·동네 꿀팁</span>
+          <label class="check"><input type="checkbox" data-check="14" aria-label="14번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[저장용] 2027 경기도 생활정책 — 청년기본소득 30개 시군</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="14">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="14">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-14-suwonyonginhwas.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-14-suwonyonginhwas.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [저장용] 2027 경기도 생활정책 — 청년기본소득 30개 시군"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-14-suwonyonginhwas.png" download="수원용인화성-14-2027경기도생활정책.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">61줄 · 1,235자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2027년 시행 제도 정리 (신청 일정 별도)
+　
+경기도가 2027년 새해부터 달라지는 생활정책 7개 분야를 정리해 발표했어요.
+　
+청년기본소득 지급 지역이 30개 시군으로 늘고, 청소년 교통비는 경기패스로 합쳐져요.
+　
+수원·용인·화성에 사는 분들이라면 꼭 봐야 할 내용이에요.
+　
+────────────
+　
+■ 청년·교통
+　
+· 청년기본소득 : 고양시가 지급을 재개하면서 시행 지역이 29개에서 30개 시군으로 늘어요(성남시 제외).
+　
+· 요건을 갖춘 24세 청년에게 분기당 25만 원, 최대 100만 원을 지역화폐로 줘요.
+　
+· 청소년 대중교통비 지원은 2027년 1월 1일부터 The 경기패스(모두의카드)에 합쳐져요.
+　
+· 이용액의 20%를 돌려주는 정률형과 월 기준금액(일반형 6만 2,000원·플러스형 10만 원) 초과분을 돌려주는 정액형 가운데 환급액이 큰 방식이 자동 적용돼요.
+　
+· 환급액이 월 2만 원에 못 미치면 실제 이용액 범위에서 차액을 더 지원해요.
+　
+────────────
+　
+■ 돌봄·가족·취약계층
+　
+· 언제나 어린이집이 16곳에서 20곳으로 늘어요. 화성·오산은 365일 24시간, 평택·양평은 주말·공휴일 오전 7시 30분부터 자정까지 운영해요.
+　
+· 2027년 아동복지시설을 퇴소하는 자립준비청년에게 자립응원비 30만 원을 새로 줘요.
+　
+· 문화누리카드 지원 인원이 51만 3,404명에서 55만 8,183명으로 늘고, 가평·연천은 5만 원을 더해 연 20만 원을 줘요.
+　
+· 여성청소년 월경용품 지원 지역이 27개에서 29개 시군으로 확대돼요.
+　
+· 저소득장애인 의료비는 연 2회 합계 최대 200만 원, 보조기기는 3개 품목·연 200만 원으로 늘어요.
+　
+────────────
+　
+■ 보건·안전
+　
+· 경기 기후보장은 2027년 4월 11일부터 온열·한랭질환 진단금이 15만 원에서 20만 원으로 올라요.
+　
+· 사망보장 300만 원 항목에 특정감염병 10종이 추가돼요.
+　
+· 방문건강관리 대상자와 임산부의 입원비 지원 한도는 5일에서 10일로 늘어요.
+　
+· 재난취약계층 주택화재 안심보험의 가재도구 보상 한도는 700만 원에서 1,000만 원으로 올라요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 청년기본소득은 분기마다 본인이 직접 신청해야 받을 수 있어요.
+　
+· 2027년 세부 신청 일정과 지급 방식은 시·군 공고를 한 번 더 확인하세요.
+　
+· 경기도 정책 가운데 일부는 예산과 사정에 따라 달라질 수 있어요.
+　
+경기도 2027 생활정책 가운데 내가 받을 수 있는 건 무엇인가요?
+　
+댓글로 함께 확인해 볼게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-seongnambunda-2">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">성남·분당·광주 LH·청약·임대 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="seongnambunda-2">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="15" aria-label="15번 글로 이동">15</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-15" data-n="15" data-cafe="seongnambunda-2">
+        <div class="card-head">
+          <span class="num">15</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="15" aria-label="15번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[시세] 성남·분당·광주 11월 — 성남 중위 13억 9,500만·광주 4억 4,000만</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="15">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="15">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-15-seongnambunda-2.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-15-seongnambunda-2.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [시세] 성남·분당·광주 11월 — 성남 중위 13억 9,500만·광주 4억 4,000만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-15-seongnambunda-2.png" download="성남분당광주-15-성남분당광주11월.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">76줄 · 1,315자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)
+　
+2026년 11월 성남·광주 아파트 실거래를 국토교통부 공개 자료로 정리했어요.
+성남은 매매 중위 13억 9,500만 원, 광주는 4억 4,000만 원이에요.
+같은 달에도 전세가율이 45.7%와 71.7%로 크게 달라요.
+　
+────────────
+　
+■ 11월 성남 한눈에
+　
+· 매매 544건 · 평균 14억 6,735만 원 · 중위 13억 9,500만 원
+　
+· ㎡당 평균 2,008만 원 (평당 6,637만 원)
+　
+· 전세 880건 · 평균 6억 6,955만 원 · 중위 6억 5,000만 원
+　
+· 월세 908건 · 평균 보증금 2억 5,135만 원 · 월 103만 원
+　
+· 전세가율 45.7% (같은 달 매매 평균 대비)
+　
+────────────
+　
+■ 10월·1년 전과 비교하면
+　
+· 매매는 10월 430건에서 11월 544건으로 늘었어요.
+　
+· 매매 평균은 10월 14억 647만 원에서 14억 6,735만 원으로 올랐어요.
+　
+· 중위가는 10월 13억 5,000만 원에서 13억 9,500만 원으로 4,500만 원 높아졌어요.
+　
+· 1년 전 11월 중위 11억 8,000만 원보다 18.2% 높은 수준이에요.
+　
+· 가장 비싼 거래는 판교알파리움2단지 전용 142㎡ 38억 원이었어요.
+　
+────────────
+　
+■ 성남 동별 매매
+　
+· 정자동 74건 · 중위 17억 5,500만 원
+　
+· 야탑동 67건 · 중위 11억 7,500만 원
+　
+· 서현동 40건 · 중위 18억 4,000만 원
+　
+· 60㎡ 이하 246건 평균 11억 4,902만 원, 60~85㎡ 203건 15억 3,762만 원, 85㎡ 초과 98건 21억 2,028만 원이에요.
+　
+· 전세가율이 80%를 넘는 단지는 계약 전에 시세를 한 번 더 확인하세요.
+　
+────────────
+　
+■ 11월 경기 광주 한눈에
+　
+· 매매 245건 · 중위 4억 4,000만 원 · 평당 1,711만 원
+　
+· 전세 183건 · 중위 3억 5,000만 원
+　
+· 월세 155건 · 중위 보증금 5,000만 원 · 월 116만 원
+　
+· 전세가율 71.7% (최근 6개월, 349개 단지·면적 기준)
+　
+· 10월 매매 325건·4억 5,000만 원에서 거래와 가격이 함께 줄었어요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 11월은 신고 기한(계약 후 30일)이 남아 있어 잠정치예요.
+　
+· 12월 거래는 아직 신고가 계속 들어오는 중이에요.
+　
+· 공개 자료에는 동·호수가 나오지 않아요.
+　
+· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 꼭 확인하세요.
+　
+성남·분당·광주에서 요즘 보고 있는 매매·전세 단지가 있나요?
+댓글로 동네와 평수를 남겨 주시면 다음 달 시세 정리에 참고할게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-z22lc0">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">의정부·양주·포천 LH·청약·임대 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="z22lc0">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="16" aria-label="16번 글로 이동">16</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-16" data-n="16" data-cafe="z22lc0">
+        <div class="card-head">
+          <span class="num">16</span>
+          <span class="badge">📊 실거래가·전월세 시세</span>
+          <label class="check"><input type="checkbox" data-check="16" aria-label="16번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[시세] 의정부·양주·포천 11월 — 의정부 3억 3,250만·양주 3억 470만</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="16">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="16">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-16-z22lc0.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-16-z22lc0.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [시세] 의정부·양주·포천 11월 — 의정부 3억 3,250만·양주 3억 470만"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-16-z22lc0.png" download="의정부양주포천-16-의정부양주포천11월.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">78줄 · 1,234자</span></summary>
+            <pre class="bodytext">※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)
+　
+2026년 11월 의정부·양주·포천 아파트 실거래를 정리했어요.
+의정부 매매 중위는 3억 3,250만 원, 양주 3억 470만 원이에요.
+포천은 44건으로 거래가 적어 평균가 1억 9,937만 원으로 잡혀요.
+　
+────────────
+　
+■ 11월 의정부 한눈에
+　
+· 매매 396건 · 중위 3억 3,250만 원 · ㎡당 462만 원
+　
+· 전세 330건 · 중위 2억 8,000만 원
+　
+· 월세 432건
+　
+· 전세가율 76.1% (최근 6개월)
+　
+· 10월 매매 512건·3억 4,500만 원에서 줄었어요.
+　
+────────────
+　
+■ 의정부 동별 매매와 단지
+　
+· 신곡동 107건 · 평당 1,385만 원
+　
+· 호원동 85건 · 평당 1,682만 원
+　
+· 의정부동 60건 · 평당 2,163만 원
+　
+· 민락동 52건 · 1,538만 원 · 용현동 34건 · 1,751만 원
+　
+· 가장 비싼 거래는 용현동 탑석센트럴자이 전용 32평 9억 4,500만 원이었어요.
+　
+────────────
+　
+■ 11월 양주 한눈에
+　
+· 매매 198건 · 평균 3억 950만 원 · 중위 3억 470만 원
+　
+· 평당 1,326만 원
+　
+· 전세 158건 · 중위 2억 5,000만 원
+　
+· 전세가율 73.6% · 전세가격지수는 1년 전보다 8.07% 올랐어요.
+　
+· 10월 매매 301건에서 34% 줄었어요.
+　
+· 거래가 많은 곳은 옥정동 73건, 덕계동 33건, 삼숭동 24건이에요.
+　
+· 11월 거래가 많은 단지는 양주옥정린파밀리에 10건(평균 3억 8,060만 원)과 양주옥정신도시대방노블랜드더시그니처 8건(5억 4,688만 원)이에요.
+　
+────────────
+　
+■ 11월 포천 한눈에
+　
+· 매매 44건 · 평균 1억 9,937만 원 · 평당 879만 원
+　
+· 전세 23건 · 중앙값 1억 7,300만 원
+　
+· 10월 매매 65건에서 32% 줄었어요.
+　
+· 소흘읍 송우리 19건, 신읍동 7건, 어룡동 4건 순이에요.
+　
+· 포천금호어울림센트럴 4건(평균 4억 550만 원), 송천마을 4건(2억 3,725만 원)이 거래됐어요.
+　
+────────────
+　
+■ 확인할 점
+　
+· 의정부·양주·포천 수치는 신고 기한(계약 후 30일)이 남아 있어 잠정치예요.
+　
+· 거래가 적은 달·단지는 한두 건에 평균가가 크게 흔들려요.
+　
+· 계약 전 국토교통부 실거래가 공개 자료와 등기부등본을 반드시 확인하세요.
+　
+의정부·양주·포천에서 시세를 비교해 보는 단지가 있나요?
+댓글로 시와 단지 이름을 남겨 주시면 다음 정리에 넣어 드릴게요!</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    <section class="cafe-sec" id="sec-bucheonpei-sayo">
+      <div class="sec-head">
+        <div class="sec-top">
+          <h2 class="sec-title">부천페이 사용처·혜택·할인 쏙쏙</h2>
+          <span class="sec-count" data-cafe-count="bucheonpei-sayo">0 / 1편</span>
+        </div>
+        <div class="sec-chips"><button type="button" class="chip" data-jump="17" aria-label="17번 글로 이동">17</button><span class="sec-note">오늘 밤 1편 · 카드 1장</span></div>
+      </div>
+      <article class="card" id="card-17" data-n="17" data-cafe="bucheonpei-sayo">
+        <div class="card-head">
+          <span class="num">17</span>
+          <span class="badge">🎁 지원금정보</span>
+          <label class="check"><input type="checkbox" data-check="17" aria-label="17번 완료"><span>완료</span></label>
+        </div>
+        <div class="card-body">
+          <h3 class="title">[긴급] 소상공인 경영안정 바우처 25만 원 — 12월 31일 18시 마감</h3>
+          <div class="actions">
+            <button type="button" class="btn" data-copy="title" data-n="17">📋 제목 복사</button>
+            <button type="button" class="btn btn-primary" data-copy="body" data-n="17">📋 본문 복사</button>
+          </div>
+          <div class="imgrow">
+            <a class="thumb" href="assets/2026-12-27-tonight-1each/a1-17-bucheonpei-sayo.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="assets/2026-12-27-tonight-1each/a1-17-bucheonpei-sayo.png" width="1080" height="1080" loading="lazy" decoding="async" alt="대표 카드 이미지 — [긴급] 소상공인 경영안정 바우처 25만 원 — 12월 31일 18시 마감"></a>
+            <div class="imginfo">
+              <p class="imglabel">🖼️ 대표 카드 이미지 · 1080×1080 PNG</p>
+              <a class="btn btn-img" href="assets/2026-12-27-tonight-1each/a1-17-bucheonpei-sayo.png" download="부천페이-17-소상공인경영안정바우처25만원.png" data-save-img="1">⬇️ 이미지 저장</a>
+              <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
+            </div>
+          </div>
+          <details class="pv">
+            <summary>👁 본문 미리보기<span class="pv-meta">74줄 · 1,422자</span></summary>
+            <pre class="bodytext">※ 긴급 안내 · 2026년 12월 27일 기준 (예산 소진 시 조기 마감)
+　
+부천에서 가게를 하는 소상공인이라면
+12월 31일 오후 6시 전에 꼭 챙겨야 할 지원금이 있어요.
+　
+────────────
+　
+■ 소상공인 경영안정 바우처, 뭐예요?
+　
+· 영세 소상공인의 공과금·4대 보험료·차량연료비 같은 고정비 부담을 덜어 주려고 1개사당 25만 원 한도로 주는 바우처예요.
+　
+· 현금이 아니라 바우처로 주고, 정해진 곳에만 쓸 수 있어요.
+　
+· 원래 12월 18일까지였던 접수가 12월 31일(목) 오후 6시로 연장됐어요. 사용기한도 2027년 2월 26일(금)까지로 늘었어요.
+　
+────────────
+　
+■ 대상은 세 가지를 다 채워야 해요
+　
+· 2025년 연 매출액이 0원 초과 1억 400만 원 미만이에요.
+　
+· 2025년 12월 31일 이전에 개업한 사업체예요. 사업자등록증에 적힌 개업연월일이 기준이에요.
+　
+· 신청일 기준으로 휴업·폐업이 아닌 영업 중인 소상공인이에요.
+　
+· 2024년 이전에 개업했으면 국세청에 신고한 1년 매출액을 보고, 2025년에 개업했으면 개업 뒤 월평균 매출을 12개월로 환산해요.
+　
+· 유흥업, 담배 중개업, 도박기계·사행성업, 가상자산 매매·중개업처럼 소상공인 정책자금 제외 업종은 대상이 아니에요.
+　
+· 대표 한 명이 사업체를 여러 개 가지고 있으면 한 곳만 신청할 수 있어요.
+　
+────────────
+　
+■ 25만 원, 어디에 쓸 수 있나요?
+　
+· 공과금 : 전기(한국전력 등), 가스(도시가스·LPG), 상수도·하수도요금
+　
+· 4대 보험료 : 국민연금, 건강보험, 고용보험, 산재보험. 사업주 부담분과 사업주 본인 보험료 모두 돼요.
+　
+· 차량연료비 : 휘발유, 경유, 가스, 전기 등 연료 종류와 상관없어요.
+　
+· 전통시장 화재공제료
+　
+· 부천시 안내문에는 통신비도 함께 적혀 있어요. 실제 사용 가능 항목은 바우처 누리집에서 확인해 주세요.
+　
+────────────
+　
+■ 신청은 어떻게 하나요?
+　
+· 소상공인24 또는 소상공인 경영안정 바우처 누리집에서 온라인으로 신청해요.
+　
+· 국세청 과세정보로 요건을 판단하기 때문에 실물 서류는 따로 내지 않아도 돼요.
+　
+· 다만 면세사업자는 매출액 확인을 위해 매출증빙자료를 내야 할 수 있어요.
+　
+· 카드사 9곳(KB국민·농협·롯데·BC·삼성·신한·우리·하나·현대)과 연계돼 있어요.
+　
+· 신청할 때 전통시장 화재공제를 함께 신청하면 그 공제료만큼 빼고 남은 금액을 바우처로 받아요.
+　
+────────────
+　
+■ 12월 31일 전에 확인하세요
+　
+· 접수는 예산이 먼저 떨어지면 12월 31일 전이라도 끝날 수 있어요.
+　
+· 사용기한 2027년 2월 26일을 넘긴 잔액은 국고로 환수돼요.
+　
+· 보도에 따르면 2027년 예산에는 이 사업이 반영되지 않았어요.
+　
+· 부천시 새소식에도 12월 23일 수정 공고 안내가 올라와 있어요.
+　
+────────────
+　
+가게를 운영하시는 분, 이번 25만 원 놓치지 않으셨나요?</pre>
+          </details>
+        </div>
+        <p class="muted-done">✅ 올린 글로 표시했어요 — 체크를 풀면 다시 펼쳐져요.</p>
+      </article>
+    </section>
+    </div>
+    <details class="excluded">
+      <summary>ℹ️ 이 페이지 사용 안내 (1번 계정 전용 · 배지 · 카드 · 빈 줄)</summary>
+      <p><b>이 페이지는 1번 계정 전용이에요.</b> 당근 앱이 <b>1번 계정</b>으로 로그인돼 있는지 먼저 확인해 주세요. 다른 계정 페이지로 가는 링크는 맨 아래에만 있어요.</p>
+      <p><b>구성</b> : 2026-12-27(일) 밤 업로드용 · 카페 <b>17곳</b> × <b>1편</b> = <b>17편</b>. 카페마다 오늘 밤에 올릴 <b>미사용 비축 원고 1편</b>과 <b>클린 카드 1장</b>이에요.</p>
+      <p><b>게시판 배지</b>는 각 카페의 실제 게시판 이름과 이모지까지 똑같아요. 카페 글쓰기에서 같은 이름의 게시판을 골라 주세요.</p>
+      <p><b>카드 이미지</b> : 편당 대표 카드 1장(1080×1080 PNG, 총 17장). 카드에 내부 계정명·번호는 없어요. <b>⬇️ 이미지 저장</b> 버튼이 안 되면 사진을 길게 눌러 저장하세요.</p>
+      <p><b>빈 줄</b> : 본문 빈 줄은 당근 앱에서 뭉개지지 않도록 <b>전각 공백(　) 줄</b>로 들어 있어요. 📋 본문 복사 버튼을 누르면 그대로 복사돼요.</p>
+      <p><b>체크</b> : 올린 글은 <b>완료</b> 체크 → 카드가 흐리게 접혀요. 이 브라우저에 자동 저장돼요.</p>
+    </details>
+
+    <footer>
+      2026-12-27(일) 밤 · 당근 카페 1번 계정 · 오늘 밤 1편씩 17곳 · <a href="../">메인으로</a>
+      <div class="other-accts">다른 계정 복붙함 (실수로 다른 계정에 올리지 않게 주의): <a href="daangn-tonight-a2-2026-12-27.html">2번 계정</a> · <a href="daangn-tonight-a3-2026-12-27.html">3번 계정</a></div>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script id="copy-data" type="application/json">{"slug": "daangn-tonight-a1-2026-12-27", "title": "🥕 당근 카페 1번 계정 · 오늘 밤 1편씩 복붙함 · 17곳 · 2026-12-27", "date": "2026-12-27", "account": "1번", "storageKey": "daangn-tonight-20261227-a1-v1", "cafes": [{"key": "syopingmol-dail", "name": "퇴근 후 N잡 · 재택부업 · 부수입 정보통", "short": "퇴근 후 N잡", "total": 1, "first": 1, "last": 1}, {"key": "gimpo-jiwongeum", "name": "김포 지원금·생활비·김포페이·환급금 정보통", "short": "김포 지원금", "total": 1, "first": 2, "last": 2}, {"key": "gimpo-daengnyan", "name": "주말에 아이랑·실내 나들이 코스", "short": "주말에 아이랑", "total": 1, "first": 3, "last": 3}, {"key": "incheongeomdan", "name": "인천·검단·부평 iH·LH 청약·임대", "short": "인천·검단", "total": 1, "first": 4, "last": 4}, {"key": "gyeonggi-jiwo-1", "name": "부천·시흥·안산 LH·청약·임대 쏙쏙", "short": "부천·시흥·안산", "total": 1, "first": 5, "last": 5}, {"key": "gangseobanghwa", "name": "강서양천마포은평 지원금·생활비·서울페이", "short": "강서양천마포은평", "total": 1, "first": 6, "last": 6}, {"key": "yeongdeungpo-ji", "name": "서울 테니스 코트예약·레슨·조인 정보통", "short": "서울 테니스", "total": 1, "first": 7, "last": 7}, {"key": "yeongdeungpo-al", "name": "서울 파크골프 구장·예약·동반자 정보통", "short": "서울 파크골프", "total": 1, "first": 8, "last": 8}, {"key": "gimpo-jachwi-kk", "name": "김포·검단 자동차수리 견적·공임 가격정보공유", "short": "김포·검단 자동차", "total": 1, "first": 9, "last": 9}, {"key": "gimposi-cheong", "name": "김포시 LH·GH 청약·임대·행복주택 쏙쏙", "short": "김포시 LH·GH", "total": 1, "first": 10, "last": 10}, {"key": "yeongdeungpogur", "name": "서울 서남권 LH·SH 청약·임대 알림방", "short": "서울 서남권", "total": 1, "first": 11, "last": 11}, {"key": "nam-yangjugul-3", "name": "남양주·구리 청약·임대 쏙쏙", "short": "남양주·구리", "total": 1, "first": 12, "last": 12}, {"key": "gangnamseocho-1", "name": "강남4구 LH·SH 청약·임대 알림방", "short": "강남4구", "total": 1, "first": 13, "last": 13}, {"key": "suwonyonginhwas", "name": "수원·용인·화성 LH·청약·임대 쏙쏙", "short": "수원·용인·화성", "total": 1, "first": 14, "last": 14}, {"key": "seongnambunda-2", "name": "성남·분당·광주 LH·청약·임대 쏙쏙", "short": "성남·분당·광주", "total": 1, "first": 15, "last": 15}, {"key": "z22lc0", "name": "의정부·양주·포천 LH·청약·임대 쏙쏙", "short": "의정부·양주·포천", "total": 1, "first": 16, "last": 16}, {"key": "bucheonpei-sayo", "name": "부천페이 사용처·혜택·할인 쏙쏙", "short": "부천페이", "total": 1, "first": 17, "last": 17}], "items": [{"n": 1, "cafeKey": "syopingmol-dail", "cafe": "퇴근 후 N잡 · 재택부업 · 부수입 정보통", "board": "🧭 시작 전 체크리스트", "title": "[체크리스트] 부업 소득과 건강보험 — 피부양자 연 500만·2,000만 기준", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n부업을 시작하기 전에 가장 많이 걸리는 게 건강보험 피부양자 자격이에요.\n정해진 소득·재산 기준을 넘으면 지역가입자로 바뀌어 보험료가 붙어요.\n국민건강보험공단 기준을 숫자로 정리했어요.\n　\n────────────\n　\n■ 소득 요건\n　\n· 모든 소득을 합쳐 연 2,000만 원 이하여야 해요.\n　\n· 사업소득은 없어야 해요. 다만 사업자등록이 없으면 사업소득 연 500만 원 이하까지는 사업소득이 없는 것으로 봐요.\n　\n· 주택임대소득이 있으면 사업자등록이 없어도 제외돼요.\n　\n· 기혼자는 부부가 모두 이 요건을 충족해야 해요.\n　\n────────────\n　\n■ 재산 요건\n　\n· 재산세 과세표준 합이 5억 4,000만 원 이하면 돼요.\n　\n· 5억 4,000만 원을 넘고 9억 원 이하이면 연 소득 1,000만 원 이하일 때만 인정돼요.\n　\n· 형제자매는 재산세 과표 1억 8,000만 원 이하여야 해요.\n　\n· 재산 종류는 토지·건축물·주택·선박·항공기예요.\n　\n────────────\n　\n■ 부업자에게 중요한 부분\n　\n· 사업자등록 없이 3.3%를 떼고 받는 인적용역 소득은 연 500만 원까지 피부양자 자격이 유지돼요.\n　\n· 사업자등록을 내면 소득이 조금이라도 있으면 피부양자에서 빠질 수 있어요.\n　\n· 소득이 기준을 넘으면 그 소득이 생긴 달의 다음 달 말일이나 그 달 말일에 자격이 상실돼요.\n　\n· 2026년 지급분 3.3% 원천징수는 부업 소득에도 적용돼요.\n　\n────────────\n　\n■ 확인할 때\n　\n· 이 기준은 국민건강보험법 시행규칙 별표 기준이에요.\n　\n· 가족의 직장가입자 자격이 바뀌면 피부양자 요건도 다시 봐야 해요.\n　\n· 올 한 해 부업 소득이 500만 원을 넘을 것 같으면 미리 공단에 확인하세요.\n　\n지금 부업으로 3.3% 소득을 받고 계신가요?\n댓글로 어떤 부업인지와 월평균 금액을 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-01-syopingmol-dail.png", "imgName": "퇴근후N잡-01-부업소득과건강보험.png", "src": "post_01.txt"}, {"n": 2, "cafeKey": "gimpo-jiwongeum", "cafe": "김포 지원금·생활비·김포페이·환급금 정보통", "board": "🧾 제도정리", "title": "[환급] 2027 근로·자녀장려금 — 3월 15일 반기, 5월 정기", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n2027년에 신청하는 근로장려금과 자녀장려금 일정을 정리했어요.\n　\n2026년 소득분은 3월 반기와 5월 정기로 나뉘어 신청하고, 2027년 소득분부터는 기준이 올라가요.\n　\n내 소득과 재산이 어디에 해당하는지 미리 따져 두면 좋아요.\n　\n────────────\n　\n■ 2027년 신청 일정\n　\n· 2026년 하반기분 반기신청은 2027년 3월 1일부터 15일까지이고, 지급은 6월 30일까지예요.\n　\n· 2026년 귀속 정기신청은 2027년 5월 1일부터 31일까지이고, 지급은 9월 말까지예요.\n　\n· 정기신청을 놓치면 2027년 6월 2일부터 12월 1일까지 기한 후 신청을 할 수 있어요. 이때는 95%만 받아요.\n　\n· 반기신청은 근로소득만 있는 사람이 할 수 있고, 사업·종교인 소득이 있으면 5월 정기신청만 돼요.\n　\n────────────\n　\n■ 2026년 소득분 기준\n　\n· 근로장려금은 부부합산 총소득이 단독 2,200만 원, 홑벌이 3,200만 원, 맞벌이 4,400만 원 미만이어야 해요.\n　\n· 최대 지급액은 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원이에요.\n　\n· 자녀장려금은 18세 미만 부양자녀가 있고 부부합산 총소득 7,000만 원 미만, 재산 2억 4,000만 원 미만이면 받을 수 있어요.\n　\n· 자녀장려금은 자녀 1명당 최대 100만 원이고, 홑벌이는 총급여 2,100만 원·맞벌이는 2,500만 원 미만일 때 최대예요.\n　\n· 재산이 1억 7,000만 원 이상이면 50%만 받아요.\n　\n────────────\n　\n■ 2027년 소득분부터 오르는 기준\n　\n· 2027년 소득분부터 근로장려금 소득 기준은 단독 2,600만 원, 홑벌이 3,700만 원, 맞벌이 5,200만 원 미만으로 올라요.\n　\n· 최대 지급액도 단독 180만 원, 홑벌이 310만 원, 맞벌이 360만 원으로 오를 예정이에요.\n　\n· 다만 2027년 3월과 5월에 신청하는 2026년 소득분에는 종전 기준이 적용돼요.\n　\n· 새 기준이 처음 적용되는 건 2027년 9월 반기신청(2027년 상반기 소득)부터예요.\n　\n· 자녀장려금은 별도 반기 지급이 없고, 반기신청자라면 6월 정산 때 함께 받아요.\n　\n────────────\n　\n■ 신청 전 체크\n　\n· 반기신청자는 자녀장려금도 함께 신청한 것으로 처리돼요.\n　\n· 자녀세액공제와 중복해서 받으면 그만큼 차감돼요.\n　\n· 신청은 안내문 QR코드, 홈택스, ARS로 할 수 있고, 자동신청에 동의하면 다음 2년은 자동으로 신청돼요.\n　\n2027년 장려금, 내 가구는 얼마나 받을 수 있을까요?\n　\n소득 유형을 댓글로 남겨 주시면 함께 계산해 볼게요!", "img": "assets/2026-12-27-tonight-1each/a1-02-gimpo-jiwongeum.png", "imgName": "김포지원금-02-2027근로자녀장려금.png", "src": "post_03.txt"}, {"n": 3, "cafeKey": "gimpo-daengnyan", "cafe": "주말에 아이랑·실내 나들이 코스", "board": "🗓️ 주말 체험·예약 팁", "title": "[긴급] 한강 눈썰매장 12월 31일 개장 — 뚝섬·여의도 6,000원, 잠원은 쉼", "body": "※ 상시 안내 · 2026년 12월 27일 서울시 안내 기준\n　\n한강공원 눈썰매장 개장일이 12월 24일에서 12월 31일로 일주일 늦춰졌어요.\n인공눈을 만들 만큼 기온이 내려가지 않아서라고 해요.\n올겨울 한강 눈썰매장은 뚝섬과 여의도 두 곳만 열어요.\n　\n────────────\n　\n■ 개장 시간과 기간\n　\n· 운영 기간 : 2026년 12월 31일 ~ 2027년 2월 14일\n　\n· 운영 시간 : 매일 09:00 ~ 17:00 (주말·공휴일 포함, 휴무일 없음)\n　\n· 12:00 ~ 13:00는 슬로프 정비로 썰매를 쉬어요.\n　\n· 1월 1일~3일은 뚝섬만 밤 8시까지 연장 운영해요.\n　\n· 날씨에 따라 개장일이 또 바뀔 수 있어요.\n　\n────────────\n　\n■ 뚝섬과 여의도\n　\n· 뚝섬 한강공원 (광진) : 대형 80m + 어린이용 30m 슬로프 · 7호선 뚝섬유원지역 2번 출구 도보 5분\n　\n· 여의도 한강공원 (영등포) : 대형 90m 슬로프 · 9호선 국회의사당역 1번 출구 도보 15분\n　\n· 잠원 한강공원은 수영장 리모델링으로 이번 겨울 운영하지 않아요.\n　\n· 어린 자녀와 간다면 어린이 슬로프가 있는 뚝섬이 편해요.\n　\n────────────\n　\n■ 요금\n　\n· 1인 6,000원 (모든 연령)\n　\n· 36개월 미만 무료 (증빙서류 필요, 슬로프 이용 불가)\n　\n· 65세 이상·장애인 등은 50% 감면 (3,000원)\n　\n· 당일 한강버스 이용권을 보여 주면 50% 할인이 돼요.\n　\n· 감면은 증빙서류 원본을 보여 줘야 하고 휴대폰 캡처는 안 돼요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 미세먼지 비상저감조치나 초미세먼지 경보 때는 운영을 멈출 수 있어요.\n　\n· 자전거와 킥보드는 반입할 수 없어요.\n　\n· 놀이기구 이용료는 입장료와 별도예요.\n　\n겨울방학에 아이와 한강 눈썰매장에 갈 계획인가요?\n댓글로 아이 나이와 가고 싶은 곳을 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-03-gimpo-daengnyan.png", "imgName": "주말에아이랑-03-한강눈썰매장12월31일개장.png", "src": "post_01.txt"}, {"n": 4, "cafeKey": "incheongeomdan", "cafe": "인천·검단·부평 iH·LH 청약·임대", "board": "💸 지원금소식", "title": "[청년] 인천 청년 월세 20만·드림통장 720만", "body": "※ 상시 안내 · 제도 정리 (신청 일정 별도)\n　\n인천시가 2027년 청년정책을 주거·일자리·진로 세 갈래로 넓혔어요.\n　\n부모와 따로 사는 청년은 월세 지원을, 재직 청년은 통장 매칭을 받을 수 있어요.\n　\n새로 생긴 운전면허 교육비와 전입 웰컴키트도 눈에 띄어요.\n　\n────────────\n　\n■ 주거·자산 형성\n　\n· 월세 지원 : 부모와 따로 사는 18~39세 무주택 청년에게 월 최대 20만 원을 최대 24회 지원해요.\n　\n· 드림For청년통장 : 재직 청년이 3년간 매달 10만 원을 넣으면 시가 같은 금액을 보태 720만 원을 만들어 줘요.\n　\n· 드림For청년통장은 2027년 신규 300명을 뽑아요.\n　\n· 저소득 청년 운전면허 교육비 : 기초생활수급자·차상위 청년에게 최대 50만 원을 지원해요(100명 신규).\n　\n· 웰컴키트 : 다른 시·도에서 인천으로 전입한 청년 1인 가구 1,000명에게 5만 원 상당의 물품을 줘요.\n　\n────────────\n　\n■ 일자리·진로\n　\n· 구직활동수당 : 미취업 청년에게 월 50만 원을 최대 6개월 지급해요.\n　\n· 어학·자격증 응시료 : 연 1회 최대 10만 원, 5,000명 규모예요.\n　\n· 면접 정장 무료 대여는 5,200건 규모로 운영해요.\n　\n· 쉬고 있는 청년을 위한 인천형 갭이어 '인천 청년 미래찾기'를 50명 규모로 새로 시작해요.\n　\n· 구직 단념 청년 240명에게는 심층 상담과 참여수당을 지원해요.\n　\n────────────\n　\n■ 신청 전 체크\n　\n· 월세 지원은 부모와 세대 분리한 무주택 청년이 대상이고, 공공임대 거주자 등은 빠져요.\n　\n· 사업마다 2027년 모집 시기와 인원이 달라서 인천청년포털 공고를 봐야 해요.\n　\n· 소득·재산 기준과 중복 수혜 제한도 사업별로 달라요.\n　\n· 신청 전 복지로 자가진단이나 인천청년포털 안내를 먼저 확인해 보세요.\n　\n인천 청년 지원 가운데 올해 꼭 챙기고 싶은 건 무엇인가요?\n　\n댓글로 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-04-incheongeomdan.png", "imgName": "인천검단-04-인천청년월세20만드림통장720만.png", "src": "post_02.txt"}, {"n": 5, "cafeKey": "gyeonggi-jiwo-1", "cafe": "부천·시흥·안산 LH·청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[시세] 부천·시흥·안산 11월 — 부천 5억 3,300만·안산 4억 2,500만", "body": "※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)\n　\n2026년 11월 부천·시흥·안산 아파트 실거래를 정리했어요.\n부천 매매 중위는 5억 3,300만 원, 시흥 4억 725만 원, 안산 4억 2,500만 원이에요.\n세 도시 모두 10월보다 거래가 줄었어요.\n　\n────────────\n　\n■ 11월 부천 한눈에\n　\n· 매매 495건 · 평균 5억 2,876만 원 · 중위 5억 3,300만 원\n　\n· ㎡당 평균 751만 원\n　\n· 전세 436건 · 평균 3억 3,897만 원 · 중위 3억 원\n　\n· 월세 432건 · 평균 보증금 7,724만 원 · 월 64만 원\n　\n· 1년 전 11월 중위 5억 4,800만 원보다 2.7% 낮아요.\n　\n────────────\n　\n■ 부천 동별 매매\n　\n· 중동 157건 · 중위 5억 7,600만 원\n　\n· 상동 80건 · 중위 6억 6,125만 원\n　\n· 소사본동 41건 · 4억 7,000만 원\n　\n· 옥길동 31건 · 6억 7,500만 원\n　\n· 가장 비싼 거래는 중동 리첸시아중동 전용 151.09㎡ 16억 원이었어요.\n　\n────────────\n　\n■ 11월 시흥 한눈에\n　\n· 매매 410건 · 중위 4억 725만 원 · 평당 1,877만 원\n　\n· 전세 380건 · 중위 2억 8,000만 원\n　\n· 월세 392건\n　\n· 전세가율 73.3% (최근 6개월)\n　\n· 10월 매매 523건·4억 2,500만 원에서 22% 줄었어요.\n　\n────────────\n　\n■ 11월 안산 한눈에\n　\n· 매매 292건 · 평균 4억 4,543만 원 · 중위 4억 2,500만 원\n　\n· ㎡당 평균 638만 원 (평당 2,109만 원)\n　\n· 전세 336건 · 평균 2억 7,889만 원 · 중위 2억 8,000만 원\n　\n· 월세 252건 · 평균 보증금 5,697만 원 · 월 77만 원\n　\n· 전세가율 60.9% · 1년 전 중위 4억 4,800만 원보다 5.1% 낮아요.\n　\n· 11월 거래가 많은 단지는 그랑시티자이 230건(최근 5억 9,500만 원), 안산푸르지오브리파크 200건(5억 3,000만 원)이에요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 시흥·안산 숫자는 신고 기한(계약 후 30일)이 남아 있는 잠정 집계예요.\n　\n· 12월은 부천 매매 256건, 시흥 229건, 안산 173건으로 아직 집계 중이에요.\n　\n· 같은 단지라도 면적·층에 따라 가격 차이가 커요.\n　\n· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 확인하는 게 안전해요.\n　\n부천·시흥·안산 중 어느 동네 시세가 가장 궁금하신가요?\n댓글로 시와 동 이름을 남겨 주시면 다음 달에 더 자세히 정리할게요!", "img": "assets/2026-12-27-tonight-1each/a1-05-gyeonggi-jiwo-1.png", "imgName": "부천시흥안산-05-부천시흥안산11월.png", "src": "post_01.txt"}, {"n": 6, "cafeKey": "gangseobanghwa", "cafe": "강서양천마포은평 지원금·생활비·서울페이", "board": "🎁 생활할인·핫딜", "title": "[긴급] 서울 심야돌봄 1월 1일 연중 운영 — 시간당 2,000원", "body": "※ 2026년 12월 서울시 안내 · 2027년 1월 1일부터 연중 운영\n　\n서울시가 밤 10시부터 다음 날 오전 6시까지 아이를 봐 주는 심야돌봄을 2027년 1월 1일부터 연중 운영해요.\n　\n지정 심야 전담기관을 이용하면 시간당 본인부담금이 2,000원이에요.\n　\n맞벌이 소상공인과 야간근로자 가정에 큰 도움이 될 제도예요.\n　\n────────────\n　\n■ 무엇이 달라지나\n　\n· 2026년 10월 시범 운영하던 심야돌봄이 2027년 1월 1일부터 한 해 내내 운영돼요.\n　\n· 이용 시간은 밤 10시부터 다음 날 오전 6시까지예요.\n　\n· 돌보미가 아이 집으로 찾아가 수면·야간생활 관리, 재우기와 깨우기, 준비된 식사와 간식 챙기기 등을 해요.\n　\n· 대상은 24개월 이상 12세 이하 자녀예요.\n　\n────────────\n　\n■ 요금과 한도\n　\n· 지정 심야 전담기관을 이용하면 시간당 2,000원이에요. 밤 10시부터 자정까지 2시간이면 4,000원, 새벽 2시부터 6시까지 4시간이면 8,000원이에요.\n　\n· 지원 한도는 자녀 1명 360만 원, 2명 540만 원이에요.\n　\n· 주간돌봄은 오전 6시부터 밤 10시까지이고 3개월 이상 12세 이하가 대상이에요. 기본 이용료의 3분의 2를 지원하고 3분의 1은 본인이 내요.\n　\n· 2027년부터는 국민기초생활보장 수급자와 법정 저소득 한부모가족 등은 한도 안에서 본인부담금까지 전액 지원받아요. 다만 이용 수수료는 본인이 내야 해요.\n　\n────────────\n　\n■ 누가 신청하나\n　\n· 서울에 살고 서울에서 일하는 소상공인 사업주와 상시근로자, 서울시 워라밸 포인트제 참여기업 상시근로자, 야간근로자가 대상이에요.\n　\n· 야간근로자는 밤 10시부터 오전 6시 사이에 월 4회 이상 정기적으로 일하는 사람이에요.\n　\n· 소득 기준은 없어요.\n　\n· 신청인과 자녀 모두 서울에 살고 같은 주소여야 해요. 서울시 밖으로 전출하면 서비스가 끝나요.\n　\n· 서울형 손주돌봄수당과는 중복으로 받을 수 없어요.\n　\n────────────\n　\n■ 신청 일정\n　\n· 2027년 1차 모집은 2026년 12월 1일부터 15일까지 진행돼 이미 마감됐어요.\n　\n· 선정 결과는 12월 23일 개별 안내돼요. 이용 기간은 2027년 1월 1일부터 12월 31일까지예요.\n　\n· 다음 모집은 탄생육아 몽땅정보통 공고에서 확인해요.\n　\n· 선정되면 제공기관을 한 곳 골라 회원가입을 하고 서비스를 신청해야 해요. 심야돌봄은 꼭 지정 전담기관을 골라야 시간당 2,000원이 적용돼요.\n　\n밤늦게까지 일하시는 부모님인가요?\n　\n다음 모집 일정이 궁금하면 댓글로 함께 챙겨 봐요!", "img": "assets/2026-12-27-tonight-1each/a1-06-gangseobanghwa.png", "imgName": "강서양천마포은평-06-서울심야돌봄1월1일연중운영.png", "src": "post_02.txt"}, {"n": 7, "cafeKey": "yeongdeungpo-ji", "cafe": "서울 테니스 코트예약·레슨·조인 정보통", "board": "📍 실내·스크린·구별 코트", "title": "[체크리스트] 겨울 실내 테니스 — 올림픽·양재·인재개발원 예약일 정리", "body": "※ 상시 안내 · 시설 공지 확인 (겨울 운영 시간 별도)\n　\n찬 바람이 불면 실외 코트보다 실내 코트가 먼저 보여요.\n서울 실내 테니스 코트는 생각보다 적어서 예약 날짜를 미리 알아 두는 게 좋아요.\n겨울에 칠 수 있는 실내 코트 4곳과 예약 방법을 정리했어요.\n　\n────────────\n　\n■ 실내 코트 4곳\n　\n· 올림픽테니스장 실내 : 4면 (5~8번 코트) · 이용일 6일 전 오전 9시 · 1인 2시간까지\n　\n· 양재 매헌시민의숲 실내 : A~C 3면 · 네이버 예약 · 관리사무소에서 본인 확인\n　\n· 서울시인재개발원 : 인조잔디 · 1면 2시간 20,000원 · 월별 접수 선착순\n　\n· 다락원체육공원 : 클럽 우선 배정 뒤 남는 코트를 현장·전화로 대관\n　\n────────────\n　\n■ 예약 전 체크리스트\n　\n· 올림픽 실내는 남은 코트를 당일 현장 접수로도 받아요.\n　\n· 양재 실내는 예약자가 불참하면 다음 예약에 제한이 있을 수 있어요.\n　\n· 1인 1일 1면 2시간, 월 예약 횟수 제한이 시설마다 달라요.\n　\n· 서울시 공공서비스예약은 통합회원 가입과 휴대폰 본인확인이 먼저 필요해요.\n　\n· 예약 오픈 5분 전에 로그인해 두면 도움이 돼요.\n　\n────────────\n　\n■ 겨울 실외 코트 운영 시간\n　\n· 우장산테니스장 : 동절기 09:00~17:00 회차제\n　\n· 서울숲 테니스장 : 06:00~19:00\n　\n· 응봉공원 테니스장 : 07:00~19:00\n　\n· 실외 코트는 한파·강설 특보 때 휴장하거나 시간이 줄어들 수 있어요.\n　\n────────────\n　\n■ 준비할 때\n　\n· 실내 코트는 요금이 실외의 2~3배예요. 4명이면 1인당 부담을 나눠 계산해 보세요.\n　\n· 라켓·테니스화는 실내용(논마킹)을 쓰는 곳이 있어요.\n　\n· 요금과 운영 시간은 시설 공지가 바뀔 수 있으니 예약 전에 확인하세요.\n　\n겨울에 주로 치는 실내 코트가 있나요?\n댓글로 자주 가는 코트와 예약 팁을 나눠 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-07-yeongdeungpo-ji.png", "imgName": "서울테니스-07-겨울실내테니스.png", "src": "post_02.txt"}, {"n": 8, "cafeKey": "yeongdeungpo-al", "cafe": "서울 파크골프 구장·예약·동반자 정보통", "board": "⛳ 서울 구장·예약", "title": "[긴급] 1월 서울 파크골프 — 강남탄천 임시 운영·영등포 유료화", "body": "※ 상시 안내 · 2027년 1월 구장별 운영 안내 (공지 확인)\n　\n2027년 1월 서울 파크골프 일정이 구장별로 갈려요.\n강남탄천은 1~2월 임시 운영, 영등포 안양천은 1월 1일부터 유료로 바뀌어요.\n중랑구립은 3월까지 휴장이라 헛걸음하지 않도록 정리했어요.\n　\n────────────\n　\n■ 영등포 안양천 제1·2구장 (36홀)\n　\n· 2027년 1월 1일 시행 조례에 따라 1월 1일부터 유료로 바뀌어요.\n　\n· 요금은 150분 기준 1인당 영등포구민 3,000원 · 타 지역 주민 5,000원이에요.\n　\n· 1월 1일은 신정 휴장이에요.\n　\n· 1월 이용분 잔여 자리·취소분은 영등포구민 12월 24일, 타지역 주민 12월 25일 오전 8시부터 신청해요.\n　\n· 대표를 포함해 4명이 필요해요.\n　\n────────────\n　\n■ 강남탄천파크골프장 (27홀)\n　\n· 2027년 1~2월 화~일 09:00~17:00, 1~4부제로 임시 운영해요.\n　\n· 매주 월요일, 1월 1일, 2월 6~9일은 휴장이에요.\n　\n· 1월 이용분 1차 강남구민·성남시민 12월 18일 09시, 2차 강남구 직장인·학생 12월 22일, 3차 누구나 12월 24일 09시부터예요.\n　\n· 3~4월은 시설공사로 휴장 예정이에요.\n　\n· 요금은 1인 4,000원이고, 4명이 안 돼도 4인분을 내요.\n　\n────────────\n　\n■ 겨울에도 여는 곳\n　\n· 동작파크골프장 : 동절기 3부제 09:00~16:00 · 동작구민 2,000원 · 그 외 4,000원\n　\n· 서남물재생센터 (강서) : 4~12월 · 18홀 3,000원 · 65세 이상 50%\n　\n· 중랑물재생센터 : 4월 1일~12월 29일 무료 (추첨제)\n　\n────────────\n　\n■ 쉬는 곳\n　\n· 중랑구립파크골프장 : 9홀 추가 공사로 2026년 11월 2일~2027년 3월 전면 휴장\n　\n· 잠실파크골프장 : 2026년 11월 30일 시즌 종료, 동남권 개발로 이용 중단 예정\n　\n· 월드컵공원 제2구장 : 12월 13일 운영 종료, 다음 예약은 2027년 3월 예정\n　\n2027년 1월에 가장 먼저 가 보고 싶은 서울 구장은 어디인가요?\n댓글로 사는 구와 구장 이름을 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-08-yeongdeungpo-al.png", "imgName": "서울파크골프-08-1월서울파크골프.png", "src": "post_01.txt"}, {"n": 9, "cafeKey": "gimpo-jachwi-kk", "cafe": "김포·검단 자동차수리 견적·공임 가격정보공유", "board": "🎨 판금·도색·외장", "title": "[저장용] 2027 자동차보험 — 경상환자 8주룰·향후치료비·견인비 바뀐다", "body": "※ 상시 안내 · 제도 정리 (보험사 약관 확인)\n　\n사고 났을 때 보험 처리 기준이 2026년 하반기부터 바뀌고, 2027년에도 이어져요.\n경상환자 8주 초과 치료 심사와 향후치료비 개편은 이미 시행 중이에요.\n견인비와 스마트워치 보상 기준은 2027년 2분기 목표로 준비돼요.\n　\n────────────\n　\n■ 경상환자 8주룰 (시행 중)\n　\n· 염좌·단순 타박상 등 상해 12~14급 환자가 8주를 넘겨 치료받으려면 자동차손해배상진흥원의 전문의료인 검토를 거쳐요.\n　\n· 2026년 9월 10일 이후 발생한 사고부터 적용돼요.\n　\n· 골절·장기손상 등 1~11급 중상환자와 만 7세 이하 영유아, 임산부는 심사 대상에서 빠져요.\n　\n────────────\n　\n■ 향후치료비 개편 (시행 중)\n　\n· 2026년 9월 10일 개정 약관으로 체결되고 2026년 10월 25일 이후 보험기간이 시작된 계약부터 바뀌어요.\n　\n· 1~11급 중상환자는 장래 치료 필요성이 의학적으로 인정되면 지급해요.\n　\n· 12~14급 경상환자는 원칙적으로 향후치료비 대신 실제 발생한 치료비를 보장해요.\n　\n────────────\n　\n■ 2027년 준비 중인 약관 개선\n　\n· 금융감독원이 2026년 12월 7일 「보험약관 개선방안」을 발표했어요.\n　\n· 스마트워치를 소지품 보상 예시에 넣고, 사고로 직접 훼손된 경우만 보상해요.\n　\n· 대물배상 견인비는 사고 장소와 같은 시·군·구의 가까운 정비공장까지가 원칙이에요.\n　\n· 교통사고처리지원금은 합의서 제출처에 법원을 추가하고, 보험기간이 끝난 뒤 합의도 보상해요.\n　\n· 표준약관 개정은 2027년 2분기 시행 목표예요. 그 전 사고는 현재 약관이 기준이에요.\n　\n────────────\n　\n■ 미수선수리비를 고를 때\n　\n· 상대방 과실 사고의 대물배상에서는 미수선수리비(현금 보상)가 가능해요.\n　\n· 단독사고·내 일방과실 사고의 자차는 실제 수리가 원칙이에요.\n　\n· 미수선으로 처리하면 수리 기간이 없어서 렌트비는 보상되지 않아요.\n　\n· 금액이 납득되지 않으면 무리하게 합의하지 말고 실제 수리를 선택하세요.\n　\n사고 처리 중에 헷갈리는 보험 기준이 있으신가요?\n댓글로 사고 유형과 궁금한 점을 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-09-gimpo-jachwi-kk.png", "imgName": "김포검단자동차-09-2027자동차보험.png", "src": "post_01.txt"}, {"n": 10, "cafeKey": "gimposi-cheong", "cafe": "김포시 LH·GH 청약·임대·행복주택 쏙쏙", "board": "🏠 김포 공공임대·매입임대", "title": "[저장용] 김포 행복주택 8개 단지 — 보증금 1,629만부터", "body": "※ 상시 안내 · 단지 정보 정리 (모집 일정 별도)\n　\n김포시에서 행복주택을 노리고 있다면 미리 단지별 보증금과 월세를 봐 두면 좋아요.\n　\n국토교통부 마이홈포털 공공임대 자료에서 김포 행복주택 8개 단지, 5,575세대를 정리했어요.\n　\n기본 임대조건이니 실제 계약 조건은 공고문과 호실에 따라 달라져요.\n　\n────────────\n　\n■ 한강신도시·구래·장기권\n　\n· 한가람마을(김포한강4로 564) 1,500세대 : 보증금 2,653만~4,572만 원 · 월 13만~22만 원\n　\n· 김포한강1단지(허산길 50) 443세대 : 보증금 2,440만~6,609만 원 · 월 11만~31만 원\n　\n· 김포장기11단지(김포한강3로237번길 33) 196세대 : 보증금 2,410만~5,278만 원 · 월 11만~25만 원\n　\n────────────\n　\n■ 양촌읍 양곡·학운권\n　\n· 김포양곡LH1단지(양곡2로80번길 61) 990세대 : 보증금 2,342만~4,870만 원 · 월 11만~24만 원\n　\n· 김포양곡LH2단지(양곡2로80번길 33) 1,134세대 : 보증금 2,652만~4,864만 원 · 월 13만~24만 원\n　\n· 곡촌마을(양곡4로197번길 11) 362세대 : 보증금 1,784만~4,825만 원 · 월 8만~24만 원\n　\n────────────\n　\n■ 통진읍 마송권\n　\n· 김포마송5단지(율마로438번길 51) 500세대 : 보증금 1,951만~5,309만 원 · 월 8만~23만 원\n　\n· 김포마송 LH6단지(율마로450번길 51) 450세대 : 보증금 1,629만~5,616만 원 · 월 11만~25만 원\n　\n────────────\n　\n■ 행복주택 기본 성격\n　\n· 대학생·청년·신혼부부·고령자·주거급여수급자 등에게 주변 시세의 60~80% 수준으로 공급해요.\n　\n· 거주기간은 대학생·청년 10년, 자녀가 있는 신혼부부 14년, 고령자·주거급여수급자 최대 20년이에요.\n　\n· 단지마다 계층별 자격과 모집 여부가 다르니 새 공고를 LH청약플러스에서 확인하세요.\n　\n· 보증금을 올리거나 낮춰 월세를 바꿀 수 있는 비율은 공고문 기준을 따라요.\n　\n· 예비입주자로 뽑히면 빈집이 생길 때 순번대로 계약해요.\n　\n김포에서 노려 보고 있는 행복주택 단지가 있으신가요?\n　\n동네 이름을 댓글로 남겨 주시면 함께 살펴볼게요!", "img": "assets/2026-12-27-tonight-1each/a1-10-gimposi-cheong.png", "imgName": "김포시LHGH-10-김포행복주택8개단지.png", "src": "post_03.txt"}, {"n": 11, "cafeKey": "yeongdeungpogur", "cafe": "서울 서남권 LH·SH 청약·임대 알림방", "board": "📋 청약·분양 정보", "title": "[긴급공고] 동작구 신혼부부 맞춤형 4세대 — 1월 4일 마감", "body": "※ 2026년 12월 14일 동작구 공고 · 등기우편 접수 (2027년 1월 4일 소인까지)\n　\n동작구가 신혼부부 맞춤형 공공주택 재공급 4세대 입주자를 모집해요.\n　\n심쿵1호 2세대와 소살리토 상도 2세대예요.\n　\n등기우편으로만 받고, 2027년 1월 4일 소인이 찍힌 것까지 유효해요.\n　\n────────────\n　\n■ 집은 어디에\n　\n· 심쿵1호는 동작구 국사봉1길 209, 상도3동에 있어요. 전용 42.91㎡ 1세대와 49.90㎡ 1세대예요.\n　\n· 소살리토 상도는 동작구 성대로11길 48, 상도4동에 있어요. 전용 49.24㎡ 2세대예요.\n　\n· 두 곳 모두 투룸형 다세대주택이고 빌트인 가전은 없어요.\n　\n· 심쿵1호는 승강기가 없고, 소살리토 상도는 승강기가 1대 있어요.\n　\n────────────\n　\n■ 임대 조건\n　\n· 도시근로자 월평균소득의 50% 이하이면 보증금 2,025만~2,209만 원, 월 26만 4,000~28만 7,700원이에요.\n　\n· 50% 초과 70% 이하이면 보증금 3,377만~3,681만 원, 월 43만 9,900~47만 9,500원이에요.\n　\n· 월 임대료의 60%까지는 보증금으로 바꿀 수 있어요. 전환 이율은 6.7%예요.\n　\n· 공동관리비는 별도로 내요.\n　\n────────────\n　\n■ 신청 자격\n　\n· 공고일인 2026년 12월 14일 현재 서울에 주민등록이 있어야 해요.\n　\n· 무주택세대구성원이어야 해요.\n　\n· 혼인 7년 이내 신혼부부·예비신혼부부이거나 6세 이하 자녀를 둔 한부모가족이면 신청할 수 있어요.\n　\n· 가구 월평균소득이 도시근로자 월평균소득의 70% 이하이어야 해요. 1인 343만 2,027원, 2인 469만 3,016원, 3인 571만 7,900원, 4인 616만 1,541원이에요.\n　\n· 총자산 2억 4,500만 원, 자동차 4,542만 원 이하 기준도 공고문에 적혀 있어요.\n　\n────────────\n　\n■ 뽑는 방식과 일정\n　\n· 배점은 70점 만점이에요. 동작구 연속거주 5년 이상이면 20점, 혼인기간이나 자녀 나이 15점, 미성년 자녀 10점, 만 나이 10점, 소득 15점, 자동차 미보유 5점이에요.\n　\n· 동점이면 동작구 전입일이 빠른 사람, 그다음에 소득이 낮은 사람 순이에요.\n　\n· 접수는 2026년 12월 21일부터 2027년 1월 4일까지 동작구청 4층 주택과로 등기우편만 받아요.\n　\n· 발표는 2027년 3월 15일, 계약은 4월, 입주는 5~6월 예정이에요.\n　\n· 공동체주택이라 사전 교육과 입주민 총회 참여가 필수이고, 사전 교육에 빠지면 당첨이 취소돼요.\n　\n동작구에서 신혼부부 집을 알아보고 계셨나요?\n　\n서류 준비가 궁금하면 댓글로 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-11-yeongdeungpogur.png", "imgName": "서울서남권-11-동작구신혼부부맞춤형4세대.png", "src": "post_02.txt"}, {"n": 12, "cafeKey": "nam-yangjugul-3", "cafe": "남양주·구리 청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[시세] 남양주·구리 11월 — 남양주 4억 4,000만·구리 7억 8,000만", "body": "※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)\n　\n2026년 11월 남양주·구리 아파트 실거래를 정리했어요.\n남양주는 매매 중위 4억 4,000만 원, 구리는 7억 8,000만 원이에요.\n전세가율은 남양주 75.6%, 구리 56.1%로 차이가 커요.\n　\n────────────\n　\n■ 11월 남양주 한눈에\n　\n· 매매 605건 · 중위 4억 4,000만 원 · 평당 1,789만 원\n　\n· 전세 652건 · 중위 3억 3,000만 원\n　\n· 월세 807건 (전월세의 55%) · 중위 보증금 5,000만 원 · 월 30만 원\n　\n· 전세가율 75.6% (최근 6개월)\n　\n· 10월 매매 739건·4억 6,500만 원에서 거래와 가격이 함께 내려왔어요.\n　\n────────────\n　\n■ 남양주 단지별 전세가율 (최근 6개월)\n　\n· e편한세상평내메트로원 59.99㎡ : 매매 4억 9,450만 · 전세 3억 4,250만 · 69.3%\n　\n· 다산유승한내들센트럴 84.04㎡ : 10억 3,000만 · 6억 2,750만 · 60.9%\n　\n· 다산반도유보라메이플타운 82.20㎡ : 9억 7,500만 · 5억 5,000만 · 56.4%\n　\n· 부영사랑으로 진접읍 84.99㎡ : 3억 8,750만 · 3억 2,000만 · 82.6%\n　\n· 다산자연앤e편한세상3차 51.96㎡ : 7억 7,800만 · 4억 8,000만 · 61.7%\n　\n────────────\n　\n■ 11월 구리 한눈에\n　\n· 매매 109건 · 중위 7억 8,000만 원 · 평당 3,664만 원\n　\n· 전세 165건 · 중위 4억 4,200만 원\n　\n· 월세 139건 · 중위 보증금 1억 원 · 월 80만 원\n　\n· 전세가율 56.1% (최근 6개월, 195개 단지·면적 기준)\n　\n· 10월 매매 129건·중위 7억 8,000만 원과 비슷한 수준이에요.\n　\n────────────\n　\n■ 구리 단지별 전세가율 (최근 6개월)\n　\n· 갈매역아이파크 84.94㎡ : 매매 8억 8,700만 · 전세 5억 7,500만 · 64.8%\n　\n· 갈매6단지 84.96㎡ : 7억 4,500만 · 5억 3,750만 · 72.1%\n　\n· 한진 인창동 84.97㎡ : 6억 원 · 3억 7,800만 · 63.0%\n　\n· 구리갈매스타힐스 84.95㎡ : 7억 6,500만 · 4억 7,775만 · 62.5%\n　\n· 11월 최고 거래는 수택동 금호베스트빌 전용 162.76㎡ 19억 원이었어요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 11월은 신고 기한(계약 후 30일)이 남아 있는 잠정치예요.\n　\n· 12월은 남양주 매매 259건·전세 438건, 구리 매매 43건으로 아직 집계 중이에요.\n　\n· 전세가율이 80%를 넘는 단지는 보증금 회수 위험을 먼저 따져 보세요.\n　\n· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 직접 확인하세요.\n　\n남양주·구리에서 전세나 매매를 알아보는 단지가 있나요?\n댓글로 동네와 단지 이름을 남겨 주시면 함께 살펴볼게요!", "img": "assets/2026-12-27-tonight-1each/a1-12-nam-yangjugul-3.png", "imgName": "남양주구리-12-남양주구리11월.png", "src": "post_01.txt"}, {"n": 13, "cafeKey": "gangnamseocho-1", "cafe": "강남4구 LH·SH 청약·임대 알림방", "board": "🔑 전세임대·주거비", "title": "[저장용] 2027 서울 임차보증금 대출이자 — 신혼 3억·4.5%", "body": "※ 상시 안내 · 2027년 예산 확정 기준 (신청 일정 별도)\n　\n서울시가 2027년 신혼부부와 청년의 임차보증금 대출이자 지원을 늘려요.\n　\n예산 758억 원으로, 신혼부부는 최대 3억 원, 청년은 최대 2억 원 대출까지 이자를 지원해요.\n　\n전세나 보증부월세로 이사 준비 중이라면 미리 봐 둘 만해요.\n　\n────────────\n　\n■ 신혼부부 지원\n　\n· 대출한도는 최대 3억 원이에요. 대출한도와 보증금의 90% 가운데 적은 금액이 적용돼요.\n　\n· 이자는 연 최대 4.5%까지 지원해요.\n　\n· 지원 기간은 최장 12년이에요.\n　\n· 세부 대상과 소득 기준은 서울시 공고에서 확인해야 해요.\n　\n────────────\n　\n■ 청년 지원\n　\n· 대출한도는 최대 2억 원이에요. 대출한도와 보증금의 90% 가운데 적은 금액이 적용돼요.\n　\n· 이자는 연 최대 3%까지 지원해요.\n　\n· 지원 기간은 최장 8년이에요.\n　\n· 청년 기준과 무주택 요건도 매년 공고를 확인해야 해요.\n　\n────────────\n　\n■ 함께 보는 2027 서울 주거비 지원\n　\n· 청년 부동산 중개보수·이사비는 34억 원을 넣어 1만 명에게 최대 40만 원을 지원해요.\n　\n· 청년월세 지원 대상은 2만 3,000명에서 3만 2,000명으로 늘고 예산은 1,262억 원이에요.\n　\n· 전세보증금 반환보증료는 무주택 임차인에게 최대 50만 원까지 지원해요(111억 원).\n　\n· 장기 전세보증금 무이자 대출은 최대 7,000만 원까지 지원해요(725억 원).\n　\n────────────\n　\n■ 준비할 것\n　\n· 임차보증금 대출이자 지원은 대출을 먼저 받은 뒤 신청하는 경우가 많아, 은행과 서울시 공고를 함께 봐야 해요.\n　\n· 전입신고와 확정일자를 먼저 챙겨야 대항력과 보증금 보호가 시작돼요.\n　\n· 다른 전세대출 사업과 중복해서 받을 수 있는지도 공고에서 확인하세요.\n　\n· 2027년 신청 기간과 대상 주택 기준은 서울주거포털에 올라오는 공고를 지켜봐야 해요.\n　\n서울 임차보증금 대출이자 지원, 받아 보실 계획인가요?\n　\n전세 계약 고민을 댓글로 남겨 주세요!", "img": "assets/2026-12-27-tonight-1each/a1-13-gangnamseocho-1.png", "imgName": "강남4구-13-2027서울임차보증금대출이자.png", "src": "post_03.txt"}, {"n": 14, "cafeKey": "suwonyonginhwas", "cafe": "수원·용인·화성 LH·청약·임대 쏙쏙", "board": "🎁 생활할인·동네 꿀팁", "title": "[저장용] 2027 경기도 생활정책 — 청년기본소득 30개 시군", "body": "※ 상시 안내 · 2027년 시행 제도 정리 (신청 일정 별도)\n　\n경기도가 2027년 새해부터 달라지는 생활정책 7개 분야를 정리해 발표했어요.\n　\n청년기본소득 지급 지역이 30개 시군으로 늘고, 청소년 교통비는 경기패스로 합쳐져요.\n　\n수원·용인·화성에 사는 분들이라면 꼭 봐야 할 내용이에요.\n　\n────────────\n　\n■ 청년·교통\n　\n· 청년기본소득 : 고양시가 지급을 재개하면서 시행 지역이 29개에서 30개 시군으로 늘어요(성남시 제외).\n　\n· 요건을 갖춘 24세 청년에게 분기당 25만 원, 최대 100만 원을 지역화폐로 줘요.\n　\n· 청소년 대중교통비 지원은 2027년 1월 1일부터 The 경기패스(모두의카드)에 합쳐져요.\n　\n· 이용액의 20%를 돌려주는 정률형과 월 기준금액(일반형 6만 2,000원·플러스형 10만 원) 초과분을 돌려주는 정액형 가운데 환급액이 큰 방식이 자동 적용돼요.\n　\n· 환급액이 월 2만 원에 못 미치면 실제 이용액 범위에서 차액을 더 지원해요.\n　\n────────────\n　\n■ 돌봄·가족·취약계층\n　\n· 언제나 어린이집이 16곳에서 20곳으로 늘어요. 화성·오산은 365일 24시간, 평택·양평은 주말·공휴일 오전 7시 30분부터 자정까지 운영해요.\n　\n· 2027년 아동복지시설을 퇴소하는 자립준비청년에게 자립응원비 30만 원을 새로 줘요.\n　\n· 문화누리카드 지원 인원이 51만 3,404명에서 55만 8,183명으로 늘고, 가평·연천은 5만 원을 더해 연 20만 원을 줘요.\n　\n· 여성청소년 월경용품 지원 지역이 27개에서 29개 시군으로 확대돼요.\n　\n· 저소득장애인 의료비는 연 2회 합계 최대 200만 원, 보조기기는 3개 품목·연 200만 원으로 늘어요.\n　\n────────────\n　\n■ 보건·안전\n　\n· 경기 기후보장은 2027년 4월 11일부터 온열·한랭질환 진단금이 15만 원에서 20만 원으로 올라요.\n　\n· 사망보장 300만 원 항목에 특정감염병 10종이 추가돼요.\n　\n· 방문건강관리 대상자와 임산부의 입원비 지원 한도는 5일에서 10일로 늘어요.\n　\n· 재난취약계층 주택화재 안심보험의 가재도구 보상 한도는 700만 원에서 1,000만 원으로 올라요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 청년기본소득은 분기마다 본인이 직접 신청해야 받을 수 있어요.\n　\n· 2027년 세부 신청 일정과 지급 방식은 시·군 공고를 한 번 더 확인하세요.\n　\n· 경기도 정책 가운데 일부는 예산과 사정에 따라 달라질 수 있어요.\n　\n경기도 2027 생활정책 가운데 내가 받을 수 있는 건 무엇인가요?\n　\n댓글로 함께 확인해 볼게요!", "img": "assets/2026-12-27-tonight-1each/a1-14-suwonyonginhwas.png", "imgName": "수원용인화성-14-2027경기도생활정책.png", "src": "post_01.txt"}, {"n": 15, "cafeKey": "seongnambunda-2", "cafe": "성남·분당·광주 LH·청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[시세] 성남·분당·광주 11월 — 성남 중위 13억 9,500만·광주 4억 4,000만", "body": "※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)\n　\n2026년 11월 성남·광주 아파트 실거래를 국토교통부 공개 자료로 정리했어요.\n성남은 매매 중위 13억 9,500만 원, 광주는 4억 4,000만 원이에요.\n같은 달에도 전세가율이 45.7%와 71.7%로 크게 달라요.\n　\n────────────\n　\n■ 11월 성남 한눈에\n　\n· 매매 544건 · 평균 14억 6,735만 원 · 중위 13억 9,500만 원\n　\n· ㎡당 평균 2,008만 원 (평당 6,637만 원)\n　\n· 전세 880건 · 평균 6억 6,955만 원 · 중위 6억 5,000만 원\n　\n· 월세 908건 · 평균 보증금 2억 5,135만 원 · 월 103만 원\n　\n· 전세가율 45.7% (같은 달 매매 평균 대비)\n　\n────────────\n　\n■ 10월·1년 전과 비교하면\n　\n· 매매는 10월 430건에서 11월 544건으로 늘었어요.\n　\n· 매매 평균은 10월 14억 647만 원에서 14억 6,735만 원으로 올랐어요.\n　\n· 중위가는 10월 13억 5,000만 원에서 13억 9,500만 원으로 4,500만 원 높아졌어요.\n　\n· 1년 전 11월 중위 11억 8,000만 원보다 18.2% 높은 수준이에요.\n　\n· 가장 비싼 거래는 판교알파리움2단지 전용 142㎡ 38억 원이었어요.\n　\n────────────\n　\n■ 성남 동별 매매\n　\n· 정자동 74건 · 중위 17억 5,500만 원\n　\n· 야탑동 67건 · 중위 11억 7,500만 원\n　\n· 서현동 40건 · 중위 18억 4,000만 원\n　\n· 60㎡ 이하 246건 평균 11억 4,902만 원, 60~85㎡ 203건 15억 3,762만 원, 85㎡ 초과 98건 21억 2,028만 원이에요.\n　\n· 전세가율이 80%를 넘는 단지는 계약 전에 시세를 한 번 더 확인하세요.\n　\n────────────\n　\n■ 11월 경기 광주 한눈에\n　\n· 매매 245건 · 중위 4억 4,000만 원 · 평당 1,711만 원\n　\n· 전세 183건 · 중위 3억 5,000만 원\n　\n· 월세 155건 · 중위 보증금 5,000만 원 · 월 116만 원\n　\n· 전세가율 71.7% (최근 6개월, 349개 단지·면적 기준)\n　\n· 10월 매매 325건·4억 5,000만 원에서 거래와 가격이 함께 줄었어요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 11월은 신고 기한(계약 후 30일)이 남아 있어 잠정치예요.\n　\n· 12월 거래는 아직 신고가 계속 들어오는 중이에요.\n　\n· 공개 자료에는 동·호수가 나오지 않아요.\n　\n· 계약 전에는 국토교통부 실거래가 공개 자료와 등기부등본을 꼭 확인하세요.\n　\n성남·분당·광주에서 요즘 보고 있는 매매·전세 단지가 있나요?\n댓글로 동네와 평수를 남겨 주시면 다음 달 시세 정리에 참고할게요!", "img": "assets/2026-12-27-tonight-1each/a1-15-seongnambunda-2.png", "imgName": "성남분당광주-15-성남분당광주11월.png", "src": "post_01.txt"}, {"n": 16, "cafeKey": "z22lc0", "cafe": "의정부·양주·포천 LH·청약·임대 쏙쏙", "board": "📊 실거래가·전월세 시세", "title": "[시세] 의정부·양주·포천 11월 — 의정부 3억 3,250만·양주 3억 470만", "body": "※ 상시 안내 · 2026년 11월 실거래 기준 (12월은 집계 중)\n　\n2026년 11월 의정부·양주·포천 아파트 실거래를 정리했어요.\n의정부 매매 중위는 3억 3,250만 원, 양주 3억 470만 원이에요.\n포천은 44건으로 거래가 적어 평균가 1억 9,937만 원으로 잡혀요.\n　\n────────────\n　\n■ 11월 의정부 한눈에\n　\n· 매매 396건 · 중위 3억 3,250만 원 · ㎡당 462만 원\n　\n· 전세 330건 · 중위 2억 8,000만 원\n　\n· 월세 432건\n　\n· 전세가율 76.1% (최근 6개월)\n　\n· 10월 매매 512건·3억 4,500만 원에서 줄었어요.\n　\n────────────\n　\n■ 의정부 동별 매매와 단지\n　\n· 신곡동 107건 · 평당 1,385만 원\n　\n· 호원동 85건 · 평당 1,682만 원\n　\n· 의정부동 60건 · 평당 2,163만 원\n　\n· 민락동 52건 · 1,538만 원 · 용현동 34건 · 1,751만 원\n　\n· 가장 비싼 거래는 용현동 탑석센트럴자이 전용 32평 9억 4,500만 원이었어요.\n　\n────────────\n　\n■ 11월 양주 한눈에\n　\n· 매매 198건 · 평균 3억 950만 원 · 중위 3억 470만 원\n　\n· 평당 1,326만 원\n　\n· 전세 158건 · 중위 2억 5,000만 원\n　\n· 전세가율 73.6% · 전세가격지수는 1년 전보다 8.07% 올랐어요.\n　\n· 10월 매매 301건에서 34% 줄었어요.\n　\n· 거래가 많은 곳은 옥정동 73건, 덕계동 33건, 삼숭동 24건이에요.\n　\n· 11월 거래가 많은 단지는 양주옥정린파밀리에 10건(평균 3억 8,060만 원)과 양주옥정신도시대방노블랜드더시그니처 8건(5억 4,688만 원)이에요.\n　\n────────────\n　\n■ 11월 포천 한눈에\n　\n· 매매 44건 · 평균 1억 9,937만 원 · 평당 879만 원\n　\n· 전세 23건 · 중앙값 1억 7,300만 원\n　\n· 10월 매매 65건에서 32% 줄었어요.\n　\n· 소흘읍 송우리 19건, 신읍동 7건, 어룡동 4건 순이에요.\n　\n· 포천금호어울림센트럴 4건(평균 4억 550만 원), 송천마을 4건(2억 3,725만 원)이 거래됐어요.\n　\n────────────\n　\n■ 확인할 점\n　\n· 의정부·양주·포천 수치는 신고 기한(계약 후 30일)이 남아 있어 잠정치예요.\n　\n· 거래가 적은 달·단지는 한두 건에 평균가가 크게 흔들려요.\n　\n· 계약 전 국토교통부 실거래가 공개 자료와 등기부등본을 반드시 확인하세요.\n　\n의정부·양주·포천에서 시세를 비교해 보는 단지가 있나요?\n댓글로 시와 단지 이름을 남겨 주시면 다음 정리에 넣어 드릴게요!", "img": "assets/2026-12-27-tonight-1each/a1-16-z22lc0.png", "imgName": "의정부양주포천-16-의정부양주포천11월.png", "src": "post_01.txt"}, {"n": 17, "cafeKey": "bucheonpei-sayo", "cafe": "부천페이 사용처·혜택·할인 쏙쏙", "board": "🎁 지원금정보", "title": "[긴급] 소상공인 경영안정 바우처 25만 원 — 12월 31일 18시 마감", "body": "※ 긴급 안내 · 2026년 12월 27일 기준 (예산 소진 시 조기 마감)\n　\n부천에서 가게를 하는 소상공인이라면\n12월 31일 오후 6시 전에 꼭 챙겨야 할 지원금이 있어요.\n　\n────────────\n　\n■ 소상공인 경영안정 바우처, 뭐예요?\n　\n· 영세 소상공인의 공과금·4대 보험료·차량연료비 같은 고정비 부담을 덜어 주려고 1개사당 25만 원 한도로 주는 바우처예요.\n　\n· 현금이 아니라 바우처로 주고, 정해진 곳에만 쓸 수 있어요.\n　\n· 원래 12월 18일까지였던 접수가 12월 31일(목) 오후 6시로 연장됐어요. 사용기한도 2027년 2월 26일(금)까지로 늘었어요.\n　\n────────────\n　\n■ 대상은 세 가지를 다 채워야 해요\n　\n· 2025년 연 매출액이 0원 초과 1억 400만 원 미만이에요.\n　\n· 2025년 12월 31일 이전에 개업한 사업체예요. 사업자등록증에 적힌 개업연월일이 기준이에요.\n　\n· 신청일 기준으로 휴업·폐업이 아닌 영업 중인 소상공인이에요.\n　\n· 2024년 이전에 개업했으면 국세청에 신고한 1년 매출액을 보고, 2025년에 개업했으면 개업 뒤 월평균 매출을 12개월로 환산해요.\n　\n· 유흥업, 담배 중개업, 도박기계·사행성업, 가상자산 매매·중개업처럼 소상공인 정책자금 제외 업종은 대상이 아니에요.\n　\n· 대표 한 명이 사업체를 여러 개 가지고 있으면 한 곳만 신청할 수 있어요.\n　\n────────────\n　\n■ 25만 원, 어디에 쓸 수 있나요?\n　\n· 공과금 : 전기(한국전력 등), 가스(도시가스·LPG), 상수도·하수도요금\n　\n· 4대 보험료 : 국민연금, 건강보험, 고용보험, 산재보험. 사업주 부담분과 사업주 본인 보험료 모두 돼요.\n　\n· 차량연료비 : 휘발유, 경유, 가스, 전기 등 연료 종류와 상관없어요.\n　\n· 전통시장 화재공제료\n　\n· 부천시 안내문에는 통신비도 함께 적혀 있어요. 실제 사용 가능 항목은 바우처 누리집에서 확인해 주세요.\n　\n────────────\n　\n■ 신청은 어떻게 하나요?\n　\n· 소상공인24 또는 소상공인 경영안정 바우처 누리집에서 온라인으로 신청해요.\n　\n· 국세청 과세정보로 요건을 판단하기 때문에 실물 서류는 따로 내지 않아도 돼요.\n　\n· 다만 면세사업자는 매출액 확인을 위해 매출증빙자료를 내야 할 수 있어요.\n　\n· 카드사 9곳(KB국민·농협·롯데·BC·삼성·신한·우리·하나·현대)과 연계돼 있어요.\n　\n· 신청할 때 전통시장 화재공제를 함께 신청하면 그 공제료만큼 빼고 남은 금액을 바우처로 받아요.\n　\n────────────\n　\n■ 12월 31일 전에 확인하세요\n　\n· 접수는 예산이 먼저 떨어지면 12월 31일 전이라도 끝날 수 있어요.\n　\n· 사용기한 2027년 2월 26일을 넘긴 잔액은 국고로 환수돼요.\n　\n· 보도에 따르면 2027년 예산에는 이 사업이 반영되지 않았어요.\n　\n· 부천시 새소식에도 12월 23일 수정 공고 안내가 올라와 있어요.\n　\n────────────\n　\n가게를 운영하시는 분, 이번 25만 원 놓치지 않으셨나요?", "img": "assets/2026-12-27-tonight-1each/a1-17-bucheonpei-sayo.png", "imgName": "부천페이-17-소상공인경영안정바우처25만원.png", "src": "post_01.txt"}]}</script>
+  <script>
+  (function () {
+    "use strict";
+    var DATA = JSON.parse(document.getElementById('copy-data').textContent);
+    var ITEMS = DATA.items;
+    var CAFES = DATA.cafes || [];
+    var BY_N = {};
+    ITEMS.forEach(function (a) { BY_N[String(a.n)] = a; });
+    var KEY = DATA.storageKey || ('daangn-copy-' + DATA.slug + '-v1');
+    var done = {};
+    try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    }
+    function isDone(n) { return !!done[String(n)]; }
+
+    function refresh() {
+      var cnt = 0;
+      var byCafe = {};
+      ITEMS.forEach(function (a) {
+        var n = String(a.n);
+        var on = isDone(n);
+        if (on) { cnt++; byCafe[a.cafeKey] = (byCafe[a.cafeKey] || 0) + 1; }
+        var card = document.getElementById('card-' + n);
+        if (card) card.classList.toggle('done', on);
+        var cb = document.querySelector('input[data-check="' + n + '"]');
+        if (cb) cb.checked = on;
+        var chip = document.querySelector('button[data-jump="' + n + '"]');
+        if (chip) {
+          chip.classList.toggle('done', on);
+          chip.textContent = on ? '✓' : n;
+        }
+      });
+      CAFES.forEach(function (c) {
+        var d = byCafe[c.key] || 0;
+        var full = d === c.total && c.total > 0;
+        var cchip = document.querySelector('button[data-jump-cafe="' + c.key + '"]');
+        if (cchip) {
+          cchip.classList.toggle('done', full);
+          var num = cchip.querySelector('.cnum');
+          if (num) num.textContent = (full ? '✓ ' : '') + d + '/' + c.total;
+        }
+        var cc = document.querySelector('[data-cafe-count="' + c.key + '"]');
+        if (cc) cc.textContent = (full ? '✅ ' : '') + d + ' / ' + c.total + '편';
+      });
+      var total = ITEMS.length;
+      var pct = total ? Math.round(cnt * 100 / total) : 0;
+      var fill = document.getElementById('barfill');
+      if (fill) fill.style.width = pct + '%';
+      var bar = document.getElementById('bar');
+      if (bar) bar.setAttribute('aria-valuenow', String(cnt));
+      document.getElementById('count').textContent = cnt + ' / ' + total + '편 완료';
+      document.getElementById('topcount').textContent = cnt + ' / ' + total;
+      if (cnt === total && total > 0) {
+        document.getElementById('count').textContent = '🎉 ' + total + '편 모두 올렸어요!';
+      }
+    }
+
+    var toastTimer;
+    function toast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2100);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      });
+    }
+
+    // 당근 앱 붙여넣기에서 빈 줄이 사라지지 않도록, 빈 줄 자리에 전각 공백(U+3000) 한 글자를 넣습니다.
+    function keepBlank(text) {
+      var lines = String(text).split('\n');
+      for (var i = 1; i < lines.length - 1; i++) {
+        if (/^[ \t]*$/.test(lines[i])) lines[i] = '\u3000';
+      }
+      return lines.join('\n');
+    }
+
+    function flash(btn, label) {
+      if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+      btn.classList.add('done');
+      btn.textContent = label;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = btn.getAttribute('data-label');
+      }, 1800);
+    }
+
+    function saveFile(link, btn) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'card.png';
+      function trigger(href, revoke) {
+        var a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+      }
+      function ok() {
+        flash(btn, '✅ 저장 완료!');
+        toast('🖼️ 이미지 저장 완료 — 다운로드 폴더의 ' + name);
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        trigger(URL.createObjectURL(blob), true);
+        ok();
+      }).catch(function () {
+        try { trigger(url, false); ok(); }
+        catch (e) { toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); }
+      });
+    }
+
+    document.addEventListener('change', function (e) {
+      var cb = e.target.closest('input[data-check]');
+      if (!cb) return;
+      var n = cb.getAttribute('data-check');
+      if (cb.checked) done[n] = true; else delete done[n];
+      save();
+      refresh();
+      if (cb.checked) toast('✅ ' + n + '번 완료 체크 — 다음 카페로 넘어가세요');
+    });
+
+    document.addEventListener('click', function (e) {
+      var reset = e.target.closest('#resetBtn');
+      if (reset) {
+        done = {};
+        save();
+        refresh();
+        toast('전체 체크를 해제했어요');
+        return;
+      }
+      var cchip = e.target.closest('button[data-jump-cafe]');
+      if (cchip) {
+        var sec = document.getElementById('sec-' + cchip.getAttribute('data-jump-cafe'));
+        if (sec) {
+          sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          sec.classList.add('flash');
+          setTimeout(function () { sec.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var chip = e.target.closest('button[data-jump]');
+      if (chip) {
+        var c = document.getElementById('card-' + chip.getAttribute('data-jump'));
+        if (c) {
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          c.classList.add('flash');
+          setTimeout(function () { c.classList.remove('flash'); }, 1200);
+        }
+        return;
+      }
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink);
+        return;
+      }
+      var btn = e.target.closest('button[data-copy]');
+      if (!btn) return;
+      var a = BY_N[btn.getAttribute('data-n')];
+      if (!a) return;
+      var kind = btn.getAttribute('data-copy');
+      var text = kind === 'title' ? a.title : keepBlank(a.body);
+      copyText(text).then(function () {
+        flash(btn, '복사됨! ✅');
+        toast(kind === 'title' ? '📋 제목 복사 완료 — 제목 칸에 길게 눌러 붙여넣기' : '📋 본문 복사 완료 — 본문 칸에 길게 눌러 붙여넣기');
+      }).catch(function () {
+        toast('복사가 막혔어요. 본문 미리보기를 펼쳐 직접 선택해 복사해 주세요');
+      });
+    });
+
+    if (done && Object.keys(done).length) toast('이전에 체크한 기록을 불러왔어요');
+    refresh();
+  })();
+</script>
+</body>
+</html>
