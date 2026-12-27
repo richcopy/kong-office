@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="쇼다마(쇼핑몰 다이렉트 마스터) 메인 페이지 디자인 시안 — 무료특강·실전 도구·수강생 후기 레이아웃 미리보기">
+<title>쇼다마 | 쇼핑몰 다이렉트 마스터 — 이커머스 실전 강의</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --navy: #0f172a;
+    --navy-700: #1e293b;
+    --blue: #2563eb;
+    --blue-700: #1d4ed8;
+    --blue-50: #eff6ff;
+    --blue-100: #dbeafe;
+    --amber: #f59e0b;
+    --amber-700: #b45309;
+    --amber-50: #fffbeb;
+    --amber-100: #fef3c7;
+    --text: #0f172a;
+    --sub: #475569;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --line-strong: #cbd5e1;
+    --bg: #ffffff;
+    --bg-soft: #f8fafc;
+    --max: 1120px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 86px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-size: 16px; line-height: 1.65; letter-spacing: -0.01em; word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; }
+  svg { display: block; }
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- 시안 안내 스트립 ---------- */
+  .preview-strip { background: var(--navy); color: #cbd5e1; font-size: 12.5px; font-weight: 600; letter-spacing: 0; }
+  .preview-strip .container { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 36px; padding-top: 6px; padding-bottom: 6px; text-align: center; flex-wrap: wrap; }
+  .preview-strip b { color: #fcd34d; font-weight: 800; }
+
+  /* ---------- 상단 고정 내비 ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: saturate(180%) blur(14px); backdrop-filter: saturate(180%) blur(14px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+    transition: box-shadow 0.2s ease;
+  }
+  .site-header.scrolled { box-shadow: 0 10px 28px -16px rgba(15, 23, 42, 0.28); }
+  .nav-in { display: flex; align-items: center; gap: 24px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .brand-mark {
+    width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+    background: linear-gradient(135deg, #2563eb 0%, #0f172a 100%);
+    display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 17px; letter-spacing: -0.04em;
+    box-shadow: 0 6px 14px -6px rgba(37, 99, 235, 0.6);
+  }
+  .brand-name { font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: var(--navy); white-space: nowrap; line-height: 1; }
+  .brand-divider { width: 1px; height: 16px; background: var(--line-strong); }
+  .brand-sub { font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .nav-links { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+  .nav-links a { padding: 8px 14px; border-radius: 10px; font-size: 15px; font-weight: 700; color: #334155; transition: color 0.15s, background 0.15s; white-space: nowrap; }
+  .nav-links a:hover { color: var(--blue); background: var(--blue-50); }
+  .nav-cta { height: 42px; padding: 0 18px; font-size: 14.5px; border-radius: 12px; margin-left: 6px; }
+  .nav-toggle {
+    display: none; width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); background: #fff;
+    align-items: center; justify-content: center; flex-direction: column; gap: 5px; margin-left: auto; padding: 0;
+  }
+  .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--navy); border-radius: 2px; transition: transform 0.2s, opacity 0.2s; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mobile-menu { display: none; }
+
+  /* ---------- 버튼 ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    height: 52px; padding: 0 26px; border-radius: 14px; border: 0;
+    font-size: 16px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn svg { width: 18px; height: 18px; }
+  .btn-lg { height: 56px; padding: 0 30px; font-size: 17px; border-radius: 15px; }
+  .btn-small { height: 44px; padding: 0 16px; font-size: 14px; border-radius: 12px; }
+  .btn-block { width: 100%; }
+  .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 14px 26px -12px rgba(37, 99, 235, 0.7); }
+  .btn-primary:hover { background: var(--blue-700); transform: translateY(-2px); box-shadow: 0 18px 30px -12px rgba(37, 99, 235, 0.75); }
+  .btn-ghost { background: #fff; color: var(--navy); border: 1.5px solid var(--line-strong); }
+  .btn-ghost:hover { border-color: var(--navy); background: var(--bg-soft); transform: translateY(-2px); }
+  .btn-outline { background: #fff; color: var(--blue-700); border: 1.5px solid var(--blue-100); }
+  .btn-outline:hover { background: var(--blue-50); border-color: var(--blue); transform: translateY(-2px); }
+  .btn-amber { background: var(--amber); color: #111827; box-shadow: 0 14px 28px -12px rgba(245, 158, 11, 0.65); }
+  .btn-amber:hover { background: #fbbf24; transform: translateY(-2px); }
+  .btn:focus-visible, .nav-toggle:focus-visible, .nav-links a:focus-visible, .mobile-menu a:focus-visible { outline: 3px solid rgba(37, 99, 235, 0.45); outline-offset: 2px; }
+
+  /* ---------- 히어로 ---------- */
+  .hero {
+    position: relative; overflow: hidden; padding: 88px 0 78px;
+    background:
+      radial-gradient(900px 480px at 86% -12%, rgba(37, 99, 235, 0.13), transparent 62%),
+      radial-gradient(720px 420px at -4% 18%, rgba(245, 158, 11, 0.11), transparent 62%),
+      #ffffff;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 72% at 50% 30%, #000 25%, transparent 74%);
+    mask-image: radial-gradient(ellipse 80% 72% at 50% 30%, #000 25%, transparent 74%);
+  }
+  .hero-in { position: relative; text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px;
+    background: var(--blue-50); border: 1px solid var(--blue-100); color: var(--blue-700);
+    font-size: 13.5px; font-weight: 800; letter-spacing: -0.01em;
+  }
+  .hero-eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18); }
+  .hero h1 {
+    margin: 24px 0 0; max-width: 920px;
+    font-size: clamp(30px, 5.4vw, 60px); line-height: 1.22; font-weight: 900; letter-spacing: -0.045em; color: var(--navy);
+  }
+  .hero h1 .hl { position: relative; display: inline-block; color: var(--blue); z-index: 0; white-space: nowrap; }
+  .hero h1 .hl::after {
+    content: ""; position: absolute; left: -2%; right: -2%; bottom: 5%; height: 30%; z-index: -1;
+    background: rgba(245, 158, 11, 0.38); border-radius: 6px; transform: rotate(-0.6deg);
+  }
+  .hero-lead { margin: 22px 0 0; max-width: 660px; font-size: 18px; line-height: 1.75; color: var(--sub); font-weight: 500; }
+  .hero-lead b { color: var(--navy); font-weight: 800; }
+  .hero-actions { margin-top: 34px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .hero-trust { margin: 24px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .hero-trust span { display: inline-flex; align-items: center; gap: 6px; }
+  .hero-trust svg { width: 16px; height: 16px; color: var(--blue); flex-shrink: 0; }
+
+  .stats { margin-top: 58px; width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; }
+  .stat {
+    position: relative; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 18px;
+    padding: 26px 22px 22px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 18px 36px -26px rgba(15, 23, 42, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .stat:hover { transform: translateY(-4px); border-color: #bfdbfe; box-shadow: 0 26px 46px -26px rgba(37, 99, 235, 0.38); }
+  .stat::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--blue), #60a5fa); }
+  .stat:nth-child(2)::before { background: linear-gradient(90deg, var(--amber), #fbbf24); }
+  .stat:nth-child(3)::before { background: linear-gradient(90deg, #0ea5e9, #38bdf8); }
+  .stat:nth-child(4)::before { background: linear-gradient(90deg, var(--navy), #475569); }
+  .stat-num { font-size: 30px; font-weight: 900; letter-spacing: -0.04em; color: var(--navy); line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .stat-label { margin-top: 8px; font-size: 14px; font-weight: 700; color: #334155; line-height: 1.45; }
+
+  /* ---------- 섹션 공통 ---------- */
+  .section { position: relative; padding: 92px 0; }
+  .section-soft { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .section-head { margin-bottom: 36px; display: flex; flex-direction: column; gap: 10px; }
+  .section-head-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; }
+  .section-head-row > div { display: flex; flex-direction: column; gap: 10px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.09em; color: var(--blue); text-transform: uppercase; }
+  .eyebrow::before { content: ""; width: 18px; height: 2px; background: var(--blue); border-radius: 2px; }
+  .section-title { margin: 0; font-size: clamp(26px, 3.2vw, 36px); font-weight: 900; letter-spacing: -0.04em; color: var(--navy); line-height: 1.3; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .section-desc { margin: 0; font-size: 16px; color: var(--sub); font-weight: 500; line-height: 1.7; max-width: 700px; }
+  .section-desc b { color: var(--navy); font-weight: 800; }
+
+  .live-pill {
+    display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border-radius: 999px;
+    background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 11.5px; font-weight: 900; letter-spacing: 0.07em;
+  }
+  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #ef4444; animation: pulse 1.4s ease-in-out infinite; }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.5); }
+    50% { box-shadow: 0 0 0 6px rgba(239, 68, 68, 0); }
+  }
+
+  /* ---------- 무료강의 카드 ---------- */
+  .lecture-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .lecture-card {
+    position: relative; display: flex; flex-direction: column; overflow: hidden; cursor: pointer;
+    background: #fff; border: 1px solid var(--line); border-radius: 20px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .lecture-card:hover { transform: translateY(-6px); border-color: #bfdbfe; box-shadow: 0 28px 52px -26px rgba(15, 23, 42, 0.42); }
+  .lecture-thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden; color: #fff; }
+  .lecture-thumb::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(120% 95% at 86% 8%, rgba(255, 255, 255, 0.3), transparent 56%),
+                linear-gradient(160deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 42%);
+  }
+  .th-g1 { background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%); }
+  .th-g2 { background: linear-gradient(135deg, #0f766e 0%, #0f172a 100%); }
+  .th-g3 { background: linear-gradient(135deg, #b45309 0%, #7c2d12 55%, #0f172a 100%); }
+  .th-g4 { background: linear-gradient(135deg, #6d28d9 0%, #1e1b4b 100%); }
+  .lecture-idx { position: absolute; right: 12px; bottom: -16px; font-size: 88px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: rgba(255, 255, 255, 0.16); pointer-events: none; font-variant-numeric: tabular-nums; }
+  .lecture-tags { position: absolute; top: 12px; left: 12px; right: 12px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; pointer-events: none; }
+  .tag-free { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; background: #fff; color: var(--navy); font-size: 11.5px; font-weight: 900; letter-spacing: -0.01em; }
+  .tag-cat { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.24); color: #fff; font-size: 11.5px; font-weight: 700; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+  .lecture-play {
+    position: absolute; left: 50%; top: 50%; z-index: 2; transform: translate(-50%, -50%); pointer-events: none;
+    width: 54px; height: 54px; border-radius: 50%; background: rgba(255, 255, 255, 0.95);
+    display: grid; place-items: center; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.5);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+  .lecture-play svg { width: 20px; height: 20px; margin-left: 3px; color: var(--blue); }
+  .lecture-card:hover .lecture-play { transform: translate(-50%, -50%) scale(1.1); box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.16), 0 14px 28px -8px rgba(0, 0, 0, 0.55); }
+  .lecture-body { flex: 1; display: flex; flex-direction: column; padding: 20px 20px 18px; }
+  .lecture-kicker { font-size: 12.5px; font-weight: 800; color: var(--blue); }
+  .lecture-title { margin: 8px 0 0; font-size: 17px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.46; color: var(--navy); }
+  .lecture-desc { margin: 10px 0 0; font-size: 13.5px; line-height: 1.65; color: var(--muted); font-weight: 500; }
+  .lecture-foot { margin-top: auto; padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .free-chip { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 8px; background: var(--blue-50); color: var(--blue-700); font-size: 12.5px; font-weight: 800; }
+  .lecture-link {
+    position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 4px;
+    border: 0; background: none; padding: 4px 0; font-size: 14px; font-weight: 800; color: var(--blue); letter-spacing: -0.02em;
+  }
+  .lecture-link svg { width: 15px; height: 15px; transition: transform 0.15s ease; }
+  .lecture-card:hover .lecture-link svg { transform: translateX(3px); }
+  .lecture-link::after { content: ""; position: absolute; inset: -1200px; border-radius: 20px; }
+  .lecture-link:focus-visible { outline: none; }
+  .lecture-link:focus-visible::after { outline: 3px solid rgba(37, 99, 235, 0.5); outline-offset: 2px; border-radius: 20px; }
+
+  /* ---------- 실전 도구 ---------- */
+  .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .tool-card {
+    display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 26px 24px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .tool-card:hover { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: 0 26px 46px -28px rgba(15, 23, 42, 0.38); }
+  .tool-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .tool-icon { width: 54px; height: 54px; border-radius: 15px; display: grid; place-items: center; font-size: 26px; line-height: 1; background: var(--blue-50); border: 1px solid var(--blue-100); }
+  .tool-card:nth-child(2) .tool-icon { background: var(--amber-50); border-color: var(--amber-100); }
+  .tool-card:nth-child(3) .tool-icon { background: #f0fdfa; border-color: #ccfbf1; }
+  .tool-badge { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--amber-50); border: 1px solid var(--amber-100); color: var(--amber-700); font-size: 12px; font-weight: 800; white-space: nowrap; }
+  .tool-title { margin: 20px 0 0; font-size: 21px; font-weight: 900; letter-spacing: -0.035em; color: var(--navy); line-height: 1.35; }
+  .tool-desc { margin: 8px 0 0; font-size: 14.5px; line-height: 1.7; color: var(--sub); font-weight: 500; }
+  .tool-list { margin: 18px 0 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .tool-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; font-weight: 600; color: #334155; }
+  .tool-list svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 2px; color: var(--blue); }
+  .tool-card .btn { margin-top: auto; }
+  .tools-note { margin: 22px 0 0; text-align: center; font-size: 13.5px; color: var(--muted); font-weight: 500; }
+
+  /* ---------- 수강생 후기 (마퀴) ---------- */
+  .reviews { overflow: hidden; }
+  .reviews .section-head { margin-bottom: 30px; }
+  .review-notice { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 10px; background: var(--amber-50); border: 1px solid var(--amber-100); color: #92400e; font-size: 12.5px; font-weight: 800; line-height: 1.4; }
+  .marquee {
+    position: relative; overflow: hidden; padding: 6px 0;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
+  }
+  .marquee + .marquee { margin-top: 18px; }
+  .marquee-track { display: flex; width: max-content; animation: marqueeL 52s linear infinite; will-change: transform; }
+  .marquee.reverse .marquee-track { animation: marqueeR 60s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee-group { display: flex; gap: 18px; padding-right: 18px; flex-shrink: 0; }
+  @keyframes marqueeL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes marqueeR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  .review-card {
+    flex: 0 0 360px; width: 360px; display: flex; flex-direction: column; gap: 12px;
+    background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 22px 20px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 14px 30px -24px rgba(15, 23, 42, 0.28);
+  }
+  .rv-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rv-chip { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 9px; border-radius: 7px; font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.35; }
+  .rv-chip.sample { background: var(--navy); color: #fff; }
+  .rv-chip.note { background: var(--amber-100); color: #92400e; }
+  .rv-quote { font-family: Georgia, "Times New Roman", serif; font-size: 38px; line-height: 0.6; font-weight: 900; color: var(--blue-100); height: 20px; }
+  .rv-title { margin: 0; font-size: 16.5px; font-weight: 800; letter-spacing: -0.025em; color: var(--navy); line-height: 1.45; }
+  .rv-body { margin: 0; font-size: 14px; line-height: 1.72; color: var(--sub); font-weight: 500; }
+  .rv-person { margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--line); display: flex; align-items: center; gap: 10px; }
+  .rv-avatar { width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; display: grid; place-items: center; font-size: 14px; font-weight: 900; color: var(--blue-700); background: var(--blue-50); border: 1px solid var(--blue-100); }
+  .rv-name { font-size: 13.5px; font-weight: 800; color: var(--navy); line-height: 1.35; }
+  .rv-meta { font-size: 12px; color: var(--muted); font-weight: 500; line-height: 1.35; }
+
+  /* ---------- 하단 CTA 배너 ---------- */
+  .cta-wrap { padding: 8px 0 96px; }
+  .cta-banner {
+    position: relative; overflow: hidden; border-radius: 26px; padding: 54px 56px;
+    display: flex; align-items: center; justify-content: space-between; gap: 32px 40px; flex-wrap: wrap;
+    background: linear-gradient(120deg, #0f172a 0%, #172554 46%, #1d4ed8 100%); color: #fff;
+    box-shadow: 0 34px 64px -32px rgba(15, 23, 42, 0.65);
+  }
+  .cta-banner::before { content: ""; position: absolute; right: -120px; top: -150px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 158, 11, 0.35), transparent 62%); pointer-events: none; }
+  .cta-banner::after { content: ""; position: absolute; left: 30%; bottom: -190px; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle, rgba(59, 130, 246, 0.42), transparent 62%); pointer-events: none; }
+  .cta-copy { position: relative; z-index: 1; max-width: 600px; }
+  .cta-tag { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(245, 158, 11, 0.5); color: #fcd34d; font-size: 12px; font-weight: 800; letter-spacing: 0.07em; }
+  .cta-title { margin: 14px 0 0; font-size: clamp(26px, 3.4vw, 36px); font-weight: 900; letter-spacing: -0.04em; line-height: 1.3; color: #fff; }
+  .cta-desc { margin: 10px 0 0; font-size: 15.5px; line-height: 1.72; color: #cbd5e1; font-weight: 500; }
+  .cta-action { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .cta-small { font-size: 12.5px; color: #94a3b8; font-weight: 500; }
+
+  /* ---------- 푸터 ---------- */
+  .site-footer { background: #0f172a; color: #94a3b8; padding: 46px 0 40px; }
+  .footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
+  .footer-brand { display: flex; flex-direction: column; gap: 10px; }
+  .footer-brand .brand { gap: 10px; }
+  .footer-brand .brand-mark { background: linear-gradient(135deg, #3b82f6, #1e293b); box-shadow: none; }
+  .footer-brand .brand-name { color: #fff; }
+  .footer-tagline { margin: 0; font-size: 14.5px; font-weight: 700; color: #e2e8f0; }
+  .footer-desc { margin: 0; font-size: 13px; color: #94a3b8; line-height: 1.72; max-width: 480px; font-weight: 500; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 13.5px; font-weight: 600; padding-top: 6px; }
+  .footer-links a { color: #cbd5e1; transition: color 0.15s; }
+  .footer-links a:hover { color: #fff; }
+  .footer-bottom { margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(148, 163, 184, 0.2); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: #64748b; font-weight: 500; line-height: 1.6; }
+  .footer-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35); color: #fcd34d; font-weight: 800; font-size: 11.5px; white-space: nowrap; }
+
+  /* ---------- 신청 모달 ---------- */
+  .modal-backdrop {
+    position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px;
+    background: rgba(15, 23, 42, 0.6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0.2s ease;
+  }
+  .modal-backdrop.open { opacity: 1; visibility: visible; }
+  .modal {
+    position: relative; width: min(480px, 100%); max-height: calc(100vh - 40px); overflow: auto;
+    background: #fff; border-radius: 24px; padding: 30px 28px 24px;
+    box-shadow: 0 40px 90px -20px rgba(15, 23, 42, 0.6);
+    transform: translateY(16px) scale(0.97); transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  }
+  .modal-backdrop.open .modal { transform: translateY(0) scale(1); }
+  .modal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: #f1f5f9; color: #475569; font-size: 20px; line-height: 1; display: grid; place-items: center; padding: 0; transition: background 0.15s, color 0.15s; }
+  .modal-close:hover { background: #e2e8f0; color: var(--navy); }
+  .modal-badge { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--blue-50); border: 1px solid var(--blue-100); color: var(--blue-700); font-size: 12px; font-weight: 800; }
+  .modal-title { margin: 12px 0 0; padding-right: 30px; font-size: 22px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.4; color: var(--navy); }
+  .modal-desc { margin: 8px 0 0; font-size: 14px; line-height: 1.65; color: var(--muted); font-weight: 500; }
+  .modal form { margin-top: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 13px; font-weight: 800; color: #334155; }
+  .field label small { font-weight: 600; color: var(--muted); margin-left: 4px; font-size: 12px; }
+  .field input, .field select {
+    width: 100%; height: 50px; padding: 0 14px; border: 1.5px solid var(--line-strong); border-radius: 13px;
+    font: inherit; font-size: 15px; font-weight: 600; color: var(--navy); background-color: #fff; outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .field select {
+    -webkit-appearance: none; appearance: none; padding-right: 40px; cursor: pointer;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>");
+    background-repeat: no-repeat; background-position: right 14px center; background-size: 16px 16px;
+  }
+  .field input::placeholder { color: #94a3b8; font-weight: 500; }
+  .field input:focus, .field select:focus { border-color: var(--blue); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14); }
+  .field input.invalid { border-color: #ef4444; box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12); }
+  .field-error { display: none; font-size: 12.5px; font-weight: 700; color: #dc2626; }
+  .field-error.show { display: block; }
+  .modal-submit { height: 52px; width: 100%; margin-top: 4px; }
+  .modal-note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; text-align: center; font-weight: 500; }
+  .modal-note b { color: var(--amber-700); font-weight: 800; }
+
+  /* ---------- 토스트 ---------- */
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; z-index: 200; max-width: calc(100vw - 32px);
+    transform: translate(-50%, 14px); opacity: 0; pointer-events: none;
+    display: flex; align-items: center; gap: 8px; text-align: left;
+    background: var(--navy); color: #fff; padding: 13px 20px; border-radius: 999px;
+    font-size: 14px; font-weight: 700; letter-spacing: -0.01em;
+    box-shadow: 0 22px 44px -12px rgba(15, 23, 42, 0.65);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+  }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+  .toast-dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; flex-shrink: 0; }
+
+  /* ---------- 반응형 ---------- */
+  @media (max-width: 1020px) {
+    .lecture-grid { grid-template-columns: repeat(2, 1fr); }
+    .tools-grid { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 980px) {
+    .nav-links, .nav-in > .nav-cta { display: none; }
+    .nav-toggle { display: flex; }
+    .brand-divider, .brand-sub { display: none; }
+    .mobile-menu {
+      display: block; position: absolute; left: 0; right: 0; top: 100%;
+      background: #fff; border-bottom: 1px solid var(--line);
+      box-shadow: 0 26px 44px -22px rgba(15, 23, 42, 0.32);
+      padding: 8px 24px 20px; opacity: 0; visibility: hidden; transform: translateY(-8px);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    }
+    .mobile-menu.open { opacity: 1; visibility: visible; transform: translateY(0); }
+    .mobile-menu a:not(.btn) { display: flex; align-items: center; justify-content: space-between; padding: 14px 4px; border-bottom: 1px solid #f1f5f9; font-size: 16px; font-weight: 700; color: #1e293b; }
+    .mobile-menu a:not(.btn)::after { content: "→"; color: #94a3b8; font-weight: 700; }
+    .mobile-menu .btn { margin-top: 14px; width: 100%; height: 50px; }
+  }
+  @media (max-width: 760px) {
+    .container { padding: 0 18px; }
+    .br-desk { display: none; }
+    .section { padding: 68px 0; }
+    .hero { padding: 56px 0 58px; }
+    .hero-lead { font-size: 16px; margin-top: 18px; }
+    .hero-actions { width: 100%; max-width: 380px; margin-top: 28px; }
+    .hero-actions .btn { width: 100%; }
+    .hero-trust { font-size: 12.5px; gap: 6px 14px; margin-top: 20px; }
+    .stats { margin-top: 42px; }
+    .section-head { margin-bottom: 28px; }
+    .section-desc { font-size: 15px; }
+    .cta-wrap { padding: 4px 0 72px; }
+    .cta-banner { padding: 36px 24px; border-radius: 22px; }
+    .cta-action { width: 100%; }
+    .cta-action .btn { width: 100%; }
+    .modal { padding: 26px 20px 20px; border-radius: 20px; }
+    .modal-title { font-size: 20px; }
+    .review-card { flex-basis: min(340px, 82vw); width: min(340px, 82vw); }
+  }
+  @media (max-width: 560px) {
+    .nav-in { height: 60px; }
+    .brand-name { font-size: 19px; }
+    .lecture-grid { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .stat { padding: 20px 16px 16px; border-radius: 16px; }
+    .stat-num { font-size: 25px; }
+    .stat-label { font-size: 13px; margin-top: 6px; }
+    .preview-strip .container { font-size: 11.5px; gap: 5px; line-height: 1.5; }
+    .hero-eyebrow { font-size: 12px; padding: 7px 13px; }
+    .tool-card { padding: 24px 20px 20px; }
+    .mobile-menu { padding: 8px 18px 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .marquee-track { animation: none !important; }
+    .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+    .live-dot { animation: none; }
+    * { transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview-strip" role="note">
+  <div class="container">
+    <span>🎨 디자인 <b>시안 미리보기</b> — 실제 신청·결제·전송 기능은 연결되지 않았습니다</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-in">
+    <a class="brand" href="#top" aria-label="쇼다마 홈으로">
+      <span class="brand-mark" aria-hidden="true">쇼</span>
+      <span class="brand-name">쇼다마</span>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="brand-sub">쇼핑몰 다이렉트 마스터</span>
+    </a>
+
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <a href="#lectures">무료강의</a>
+      <a href="#tools">실전도구</a>
+      <a href="#reviews">수강후기</a>
+    </nav>
+
+    <button class="btn btn-primary nav-cta" type="button" data-open-apply>무료특강 신청</button>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#lectures">무료강의</a>
+    <a href="#tools">실전도구</a>
+    <a href="#reviews">수강후기</a>
+    <button class="btn btn-primary" type="button" data-open-apply>무료특강 신청</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= 히어로 ================= -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-in">
+      <span class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>이커머스 실전 강의 · 쇼핑몰 다이렉트 마스터</span>
+
+      <h1 id="heroTitle">감으로 파는 쇼핑몰은 끝,<br><span class="hl">숫자로 남는</span> 이커머스.</h1>
+
+      <p class="hero-lead">1688 소싱부터 <b>마진 계산</b>, <b>로켓그로스 입점</b>, <b>광고 ROAS</b>, <b>CS 응대</b>까지 —<br class="br-desk"> 실제 셀러가 매일 쓰는 숫자와 절차를 무료특강으로 먼저 확인하세요.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#lectures">
+          무료 특강 바로 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg>
+          카페 바로가기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-trust" aria-label="쇼다마 안내">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>2023년부터 이어온 실전 강의</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>네이버 카페 '쇼핑몰 다이렉트 마스터' 운영</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>소수 정예 1:1 밀착 코칭</span>
+      </div>
+
+      <!-- 신뢰 지표 4칸 (실제 사실만) -->
+      <div class="stats" role="list" aria-label="쇼다마 주요 지표">
+        <div class="stat" role="listitem">
+          <div class="stat-num">약 2,800명</div>
+          <div class="stat-label">네이버 카페 회원</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat-num">9종+</div>
+          <div class="stat-label">실전 무료 워크시트·노트</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat-num">26편+</div>
+          <div class="stat-label">1기~ 누적 실전 노하우 칼럼</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat-num">1:1</div>
+          <div class="stat-label">소수 정예 밀착 코칭</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 실시간 BEST 무료강의 ================= -->
+  <section class="section section-soft" id="lectures" aria-labelledby="lecturesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Free Lectures</span>
+        <h2 class="section-title" id="lecturesTitle"><span class="live-pill"><span class="live-dot" aria-hidden="true"></span>LIVE</span>실시간 BEST 무료강의</h2>
+        <p class="section-desc">나에게 딱 맞는 강의를 무료강의로 먼저 확인해 보세요. 실제 셀러가 매일 쓰는 숫자와 절차를 짧고 선명하게 정리했습니다.</p>
+      </div>
+
+      <div class="lecture-grid">
+
+        <!-- ① -->
+        <article class="lecture-card">
+          <div class="lecture-thumb th-g1">
+            <span class="lecture-idx" aria-hidden="true">01</span>
+            <div class="lecture-tags">
+              <span class="tag-free">무료특강</span>
+              <span class="tag-cat">소싱 · 마진</span>
+            </div>
+            <span class="lecture-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></span>
+          </div>
+          <div class="lecture-body">
+            <span class="lecture-kicker">소싱 · 마진</span>
+            <h3 class="lecture-title">[무료특강] 1688에서 같은 상품 찾고 마진 10분 만에 계산하는 법</h3>
+            <p class="lecture-desc">사입가·배송비·수수료·광고비까지 넣으면 진짜 남는 마진은 달라집니다. 같은 상품을 더 싸게 찾는 검색식부터.</p>
+            <div class="lecture-foot">
+              <span class="free-chip">무료</span>
+              <button class="lecture-link" type="button" data-open-lecture="[무료특강] 1688에서 같은 상품 찾고 마진 10분 만에 계산하는 법">
+                무료 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ② -->
+        <article class="lecture-card">
+          <div class="lecture-thumb th-g2">
+            <span class="lecture-idx" aria-hidden="true">02</span>
+            <div class="lecture-tags">
+              <span class="tag-free">무료특강</span>
+              <span class="tag-cat">등록 · 리스크</span>
+            </div>
+            <span class="lecture-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></span>
+          </div>
+          <div class="lecture-body">
+            <span class="lecture-kicker">등록 · 리스크 점검</span>
+            <h3 class="lecture-title">[무료특강] 등록 버튼 누르기 전, 손해 막는 자체 점검 10문항</h3>
+            <p class="lecture-desc">상세페이지·인증·표시광고·배송 조건까지 — 등록 직전 10가지만 확인하면 반품과 신고 리스크를 줄일 수 있습니다.</p>
+            <div class="lecture-foot">
+              <span class="free-chip">무료</span>
+              <button class="lecture-link" type="button" data-open-lecture="[무료특강] 등록 버튼 누르기 전, 손해 막는 자체 점검 10문항">
+                무료 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ③ -->
+        <article class="lecture-card">
+          <div class="lecture-thumb th-g3">
+            <span class="lecture-idx" aria-hidden="true">03</span>
+            <div class="lecture-tags">
+              <span class="tag-free">무료특강</span>
+              <span class="tag-cat">광고 · CS</span>
+            </div>
+            <span class="lecture-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></span>
+          </div>
+          <div class="lecture-body">
+            <span class="lecture-kicker">광고 · CS</span>
+            <h3 class="lecture-title">[무료특강] 광고비 안 새는 손익분기 ROAS &amp; CS 응대 템플릿</h3>
+            <p class="lecture-desc">내 상품의 손익분기 ROAS를 먼저 정하고 광고를 켜는 법, 반품·리뷰 응대까지 한 번에 정리합니다.</p>
+            <div class="lecture-foot">
+              <span class="free-chip">무료</span>
+              <button class="lecture-link" type="button" data-open-lecture="[무료특강] 광고비 안 새는 손익분기 ROAS &amp; CS 응대 템플릿">
+                무료 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ④ -->
+        <article class="lecture-card">
+          <div class="lecture-thumb th-g4">
+            <span class="lecture-idx" aria-hidden="true">04</span>
+            <div class="lecture-tags">
+              <span class="tag-free">무료특강</span>
+              <span class="tag-cat">입점 로드맵</span>
+            </div>
+            <span class="lecture-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></span>
+          </div>
+          <div class="lecture-body">
+            <span class="lecture-kicker">입점 로드맵</span>
+            <h3 class="lecture-title">[무료특강] 직장인 퇴근 후 하루 1시간, 첫 로켓그로스 입점 로드맵</h3>
+            <p class="lecture-desc">퇴근 후 하루 1시간으로 준비하는 첫 입점 순서 — 상품 선정부터 서류·등록·첫 주문까지 로드맵으로 정리.</p>
+            <div class="lecture-foot">
+              <span class="free-chip">무료</span>
+              <button class="lecture-link" type="button" data-open-lecture="[무료특강] 직장인 퇴근 후 하루 1시간, 첫 로켓그로스 입점 로드맵">
+                무료 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 바로 받아가는 실전 도구 ================= -->
+  <section class="section" id="tools" aria-labelledby="toolsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Free Tools</span>
+        <h2 class="section-title" id="toolsTitle">바로 받아가는 실전 도구</h2>
+        <p class="section-desc">무료특강에서 다룬 내용을 그대로 옮긴 <b>PDF·체크리스트 3종</b>. 네이버 카페 '쇼핑몰 다이렉트 마스터'에서 무료로 받아 가세요.</p>
+      </div>
+
+      <div class="tools-grid">
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">🧮</span>
+            <span class="tool-badge">무료 PDF</span>
+          </div>
+          <h3 class="tool-title">손익분기·ROAS 계산기</h3>
+          <p class="tool-desc">사입가·수수료·배송비·광고비를 넣으면 손익분기 ROAS와 남는 마진이 한눈에 보입니다.</p>
+          <ul class="tool-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>손익분기 ROAS 자동 계산</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>상품별 마진 한눈에 정리</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>광고 켜기 전 기준 잡기</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">
+            카페에서 받기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">✅</span>
+            <span class="tool-badge">무료 PDF</span>
+          </div>
+          <h3 class="tool-title">등록 전 점검 10문항</h3>
+          <p class="tool-desc">등록 버튼을 누르기 전, 손해를 막는 자체 점검 체크리스트 10문항.</p>
+          <ul class="tool-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>상세페이지 필수 표시 점검</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>표시광고·인증 리스크 확인</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>반품·배송 조건 미리 정리</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">
+            카페에서 받기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">💬</span>
+            <span class="tool-badge">무료 PDF</span>
+          </div>
+          <h3 class="tool-title">CS·반품·리뷰 응대 템플릿 7종</h3>
+          <p class="tool-desc">반품·교환·배송 지연부터 악플 리뷰까지, 상황별 응대 문구 7종을 그대로 복붙해 쓰세요.</p>
+          <ul class="tool-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>상황별 복붙용 문구 7종</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>반품·교환 응대 흐름</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>리뷰·악플 대응 멘트</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">
+            카페에서 받기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+      </div>
+
+      <p class="tools-note">※ 실전 도구 3종은 네이버 카페 '쇼핑몰 다이렉트 마스터'에서 무료로 받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= 수강생 후기 (시안 예시) ================= -->
+  <section class="section section-soft reviews" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head-row">
+          <div>
+            <span class="eyebrow">Reviews</span>
+            <h2 class="section-title" id="reviewsTitle">수강생 후기</h2>
+            <p class="section-desc">수강생이 직접 남긴 이야기를 담을 자리입니다. 지금 보이는 카드는 레이아웃 확인용 <b>시안 예시</b>이며, 실제 수강생 후기로 교체 예정입니다.</p>
+          </div>
+          <span class="review-notice">⚠ [예시] 실제 수강생 후기로 교체 예정</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1행 -->
+    <div class="marquee" aria-label="수강생 후기 시안 예시 카드 1행">
+      <div class="marquee-track">
+        <div class="marquee-group">
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">후기 제목이 들어갈 자리</h3>
+            <p class="rv-body">실제 수강생 후기 본문으로 교체될 영역입니다. 강의에서 도움이 된 점과 달라진 점을 수강생의 말 그대로 옮겨 적습니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 전·후 달라진 점 자리</h3>
+            <p class="rv-body">수강생이 직접 남긴 후기 원문이 들어갈 자리입니다. 현재 문장은 예시이며 실제 수강생의 후기가 아닙니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">강의에서 좋았던 점 자리</h3>
+            <p class="rv-body">실제 수강생 후기의 제목과 본문으로 교체 예정입니다. 별점·수치·성과 표현은 실제 후기로 확인된 것만 표기합니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">후기 제목이 들어갈 자리</h3>
+            <p class="rv-body">실제 수강생 후기 본문으로 교체될 영역입니다. 강의에서 도움이 된 점과 달라진 점을 수강생의 말 그대로 옮겨 적습니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 전·후 달라진 점 자리</h3>
+            <p class="rv-body">수강생이 직접 남긴 후기 원문이 들어갈 자리입니다. 현재 문장은 예시이며 실제 수강생의 후기가 아닙니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">강의에서 좋았던 점 자리</h3>
+            <p class="rv-body">실제 수강생 후기의 제목과 본문으로 교체 예정입니다. 별점·수치·성과 표현은 실제 후기로 확인된 것만 표기합니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- 2행 (역방향) -->
+    <div class="marquee reverse" aria-label="수강생 후기 시안 예시 카드 2행">
+      <div class="marquee-track">
+        <div class="marquee-group">
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 계기·고민 자리</h3>
+            <p class="rv-body">수강을 결심한 계기나 해결하고 싶었던 고민을 적는 자리입니다. 실제 수강생 후기로 교체될 때 이 안내 문구는 삭제합니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 후 첫 행동 자리</h3>
+            <p class="rv-body">강의를 듣고 바로 해 본 것, 도움이 된 실습·자료 이야기가 들어갈 자리입니다. 현재 문장은 예시입니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">한 줄 추천 자리</h3>
+            <p class="rv-body">누구에게 추천하고 싶은지 한 줄 후기가 들어갈 자리입니다. 실제 수강생의 말로 교체 예정입니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 계기·고민 자리</h3>
+            <p class="rv-body">수강을 결심한 계기나 해결하고 싶었던 고민을 적는 자리입니다. 실제 수강생 후기로 교체될 때 이 안내 문구는 삭제합니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">수강 후 첫 행동 자리</h3>
+            <p class="rv-body">강의를 듣고 바로 해 본 것, 도움이 된 실습·자료 이야기가 들어갈 자리입니다. 현재 문장은 예시입니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">실제 후기 확인 후 반영</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="rv-badges">
+              <span class="rv-chip sample">[시안 예시]</span>
+              <span class="rv-chip note">[예시] 실제 수강생 후기로 교체 예정</span>
+            </div>
+            <div class="rv-quote" aria-hidden="true">“</div>
+            <h3 class="rv-title">한 줄 추천 자리</h3>
+            <p class="rv-body">누구에게 추천하고 싶은지 한 줄 후기가 들어갈 자리입니다. 실제 수강생의 말로 교체 예정입니다.</p>
+            <div class="rv-person">
+              <span class="rv-avatar" aria-hidden="true">○</span>
+              <div>
+                <div class="rv-name">수강생 ○○○</div>
+                <div class="rv-meta">기수·지역은 후기 확정 시 표기</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 하단 CTA 배너 ================= -->
+  <section class="cta-wrap" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-copy">
+          <span class="cta-tag">NEXT FREE LECTURE</span>
+          <h2 class="cta-title" id="ctaTitle">다음 무료 특강 알림 받기</h2>
+          <p class="cta-desc">이름과 연락처만 남겨 주시면, 다음 무료 특강이 열릴 때 가장 먼저 안내해 드립니다.</p>
+        </div>
+        <div class="cta-action">
+          <button class="btn btn-amber btn-lg" type="button" data-open-alert>
+            알림 신청하기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <span class="cta-small">※ 시안 미리보기 — 실제 전송·저장은 되지 않습니다</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= 푸터 ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">쇼</span>
+          <span class="brand-name">쇼다마</span>
+        </div>
+        <p class="footer-tagline">쇼다마 · 이 맛에 쇼핑몰 한다(이맛쇼)</p>
+        <p class="footer-desc">쇼핑몰 다이렉트 마스터 — 감이 아니라 숫자로 판매하는 이커머스 실전 강의와 네이버 카페 '쇼핑몰 다이렉트 마스터'를 운영합니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="푸터 메뉴">
+        <a href="#lectures">무료강의</a>
+        <a href="#tools">실전도구</a>
+        <a href="#reviews">수강후기</a>
+        <a href="https://cafe.naver.com/emshow" target="_blank" rel="noopener">네이버 카페 ↗</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 쇼다마 · 쇼핑몰 다이렉트 마스터. 본 페이지는 디자인 시안 미리보기이며 실제 신청·결제 기능은 연결되어 있지 않습니다.</span>
+      <span class="footer-badge">시안 미리보기</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= 신청 모달 ================= -->
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal-close" type="button" aria-label="닫기">×</button>
+    <span class="modal-badge" id="modalBadge">무료특강 신청</span>
+    <h2 class="modal-title" id="modalTitle">무료특강 신청</h2>
+    <p class="modal-desc" id="modalDesc">관심 있는 무료특강을 먼저 만나보세요. 이름과 연락처를 남겨 주시면 시청 방법을 안내해 드립니다.</p>
+
+    <form id="applyForm" novalidate>
+      <div class="field">
+        <label for="fName">이름</label>
+        <input id="fName" name="name" type="text" autocomplete="name" placeholder="이름을 입력해 주세요" maxlength="30">
+        <span class="field-error" id="fNameErr">이름을 입력해 주세요.</span>
+      </div>
+
+      <div class="field">
+        <label for="fPhone">연락처</label>
+        <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="20">
+        <span class="field-error" id="fPhoneErr">연락처를 숫자로 입력해 주세요. (예: 010-0000-0000)</span>
+      </div>
+
+      <div class="field">
+        <label for="fTopic">관심 주제 <small>(선택)</small></label>
+        <select id="fTopic" name="topic">
+          <option value="">관심 주제를 골라 주세요</option>
+          <option value="sourcing">1688 소싱 · 마진 계산</option>
+          <option value="check">등록 전 점검 10문항</option>
+          <option value="roas">광고 ROAS · CS 응대</option>
+          <option value="roadmap">로켓그로스 입점 로드맵</option>
+          <option value="unknown">잘 모르겠어요 — 추천해 주세요</option>
+        </select>
+      </div>
+
+      <button class="btn btn-primary modal-submit" id="modalSubmit" type="submit">무료특강 신청하기</button>
+    </form>
+
+    <p class="modal-note"><b>시안 미리보기</b>입니다. 입력한 내용은 어디에도 전송·저장되지 않습니다.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var header = document.getElementById('siteHeader');
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mobileMenu');
+
+  function onScroll() {
+    if (window.scrollY > 8) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', '메뉴 열기');
+    menu.classList.remove('open');
+  }
+  toggle.addEventListener('click', function () {
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? '메뉴 열기' : '메뉴 닫기');
+    menu.classList.toggle('open', !open);
+  });
+  Array.prototype.forEach.call(menu.querySelectorAll('a'), function (a) {
+    a.addEventListener('click', closeMenu);
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = '';
+    var dot = document.createElement('span');
+    dot.className = 'toast-dot';
+    var text = document.createElement('span');
+    text.textContent = msg;
+    toastEl.appendChild(dot);
+    toastEl.appendChild(text);
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 3000);
+  }
+
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalBadge = document.getElementById('modalBadge');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var submitBtn = document.getElementById('modalSubmit');
+  var form = document.getElementById('applyForm');
+  var nameInput = document.getElementById('fName');
+  var phoneInput = document.getElementById('fPhone');
+  var nameErr = document.getElementById('fNameErr');
+  var phoneErr = document.getElementById('fPhoneErr');
+  var lastFocus = null;
+
+  function clearErrors() {
+    nameInput.classList.remove('invalid');
+    phoneInput.classList.remove('invalid');
+    nameErr.classList.remove('show');
+    phoneErr.classList.remove('show');
+  }
+
+  function openModal(opts) {
+    lastFocus = document.activeElement;
+    modalBadge.textContent = opts.badge;
+    modalTitle.textContent = opts.title;
+    modalDesc.textContent = opts.desc;
+    submitBtn.textContent = opts.submit;
+    form.reset();
+    clearErrors();
+    backdrop.classList.add('open');
+    backdrop.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { nameInput.focus(); }, 140);
+  }
+
+  function closeModal() {
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-lecture]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var lectureTitle = btn.getAttribute('data-open-lecture');
+      openModal({
+        badge: '무료특강 신청',
+        title: lectureTitle,
+        desc: '무료특강 시청 안내를 받을 수 있도록 이름과 연락처를 남겨 주세요.',
+        submit: '무료특강 신청하기'
+      });
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-apply]'), function (btn) {
+    btn.addEventListener('click', function () {
+      closeMenu();
+      openModal({
+        badge: '무료특강 신청',
+        title: '무료특강 신청',
+        desc: '관심 있는 무료특강을 먼저 만나보세요. 이름과 연락처를 남겨 주시면 시청 방법을 안내해 드립니다.',
+        submit: '무료특강 신청하기'
+      });
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-alert]'), function (btn) {
+    btn.addEventListener('click', function () {
+      closeMenu();
+      openModal({
+        badge: '알림 신청',
+        title: '다음 무료 특강 알림 받기',
+        desc: '새 무료 특강이 열리면 이름과 연락처를 남겨 주신 분께 가장 먼저 안내해 드립니다.',
+        submit: '알림 신청하기'
+      });
+    });
+  });
+
+  backdrop.querySelector('.modal-close').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function (e) {
+    if (e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && backdrop.classList.contains('open')) closeModal();
+  });
+
+  Array.prototype.forEach.call([nameInput, phoneInput], function (inp) {
+    inp.addEventListener('input', function () {
+      inp.classList.remove('invalid');
+      var err = inp.parentNode.querySelector('.field-error');
+      if (err) err.classList.remove('show');
+    });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearErrors();
+    var ok = true;
+    if (!nameInput.value.trim()) {
+      nameInput.classList.add('invalid');
+      nameErr.classList.add('show');
+      ok = false;
+    }
+    var digits = phoneInput.value.replace(/[^0-9]/g, '');
+    if (digits.length < 9) {
+      phoneInput.classList.add('invalid');
+      phoneErr.classList.add('show');
+      ok = false;
+    }
+    if (!ok) {
+      if (!nameInput.value.trim()) nameInput.focus();
+      else phoneInput.focus();
+      return;
+    }
+    var who = nameInput.value.trim();
+    closeModal();
+    toast(who + '님, 신청 접수 완료! — 시안 미리보기라 실제 전송은 되지 않았습니다');
+  });
+})();
+</script>
+
+</body>
+</html>
