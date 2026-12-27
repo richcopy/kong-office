@@ -391,6 +391,14 @@
   .cohort-pill.hot { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
   .cohort-pill.closed { background: var(--navy); color: #fff; border: 1px solid var(--navy); font-weight: 900; }
   .cohort-note { margin: 0; padding: 6px 32px 24px; font-size: 13px; color: var(--muted); font-weight: 500; }
+  .cohort-loc { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: -0.01em; line-height: 1.45; }
+  .cohort-card.is-live { grid-column: 1 / -1; background: linear-gradient(180deg, #f8fbff 0%, #eff6ff 100%); border-color: #bfdbfe; }
+  .cohort-card.is-live::before { background: var(--amber); }
+  .cohort-card.is-live .cohort-name { font-size: 21px; }
+  .cohort-card.is-live .cohort-name em { color: #b45309; }
+  .cohort-card.is-live .cohort-pill { background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
+  .cohort-card.is-live .cohort-date { white-space: normal; }
+  .cohort-card.is-live .cohort-loc { font-size: 13.5px; }
 
   /* ---------- 반응형 ---------- */
   @media (max-width: 1020px) {
@@ -560,7 +568,7 @@
           <div class="section-head">
             <span class="eyebrow">Jan 2027 · Cohort</span>
             <h2 class="section-title" id="cohortTitle">2027년 1월 개강 일정</h2>
-            <p class="section-desc">매주 1회 10:00~18:00 (총 4회 구성) · <b>반별 정원 5명</b> 소수 정예입니다. 잔여석은 카카오톡 채널에서 바로 확인해 드립니다.</p>
+            <p class="section-desc">오프라인 4개 반은 매주 1회 10:00~18:00(총 4회) · <b>반별 정원 5명</b> 소수 정예, 온라인 실시간 LIVE 반은 매주 목요일 19:30~22:30(총 4회)입니다. 잔여석은 카카오톡 채널에서 바로 확인해 드립니다.</p>
           </div>
           <div class="early-strip" aria-label="얼리버드 20만 원 할인 마감 안내">
             <span class="early-tag">얼리버드 20만 원 할인</span>
@@ -572,21 +580,30 @@
           <article class="cohort-card">
             <div class="cohort-row"><div class="cohort-name"><b>서울반</b><em>토</em></div><span class="cohort-pill hot">잔여 1석</span></div>
             <div class="cohort-date">1/9, 16, 23, 30</div>
+            <div class="cohort-loc">서울 여의도 인근</div>
           </article>
           <article class="cohort-card is-closed">
             <div class="cohort-row"><div class="cohort-name"><b>부산반</b><em>일</em></div><span class="cohort-pill closed">마감</span></div>
             <div class="cohort-date">1/10, 17, 24, 31</div>
+            <div class="cohort-loc">부산 서면역 인근</div>
           </article>
           <article class="cohort-card">
             <div class="cohort-row"><div class="cohort-name"><b>부산반</b><em>월</em></div><span class="cohort-pill hot">잔여 1석</span></div>
             <div class="cohort-date">1/11, 18, 25, 2/1</div>
+            <div class="cohort-loc">부산 서면역 인근</div>
           </article>
           <article class="cohort-card">
             <div class="cohort-row"><div class="cohort-name"><b>김포반</b><em>수</em></div><span class="cohort-pill hot">잔여 1석</span></div>
             <div class="cohort-date">1/13, 20, 27, 2/3</div>
+            <div class="cohort-loc">김포 구래역 인근</div>
+          </article>
+          <article class="cohort-card is-live">
+            <div class="cohort-row"><div class="cohort-name"><b>온라인 실시간 LIVE 반</b><em>목요일</em></div><span class="cohort-pill">모집 중</span></div>
+            <div class="cohort-date">1/14, 21, 28, 2/4 · 매주 목요일 19:30~22:30</div>
+            <div class="cohort-loc">온라인 실시간 LIVE · 회당 3시간 · 총 4주(12시간) · 전국 어디서나 수강</div>
           </article>
         </div>
-        <p class="cohort-note">※ 일정과 수강료는 모집 상황에 따라 변경될 수 있습니다.</p>
+        <p class="cohort-note">※ 일정과 수강료는 모집 상황에 따라 변경될 수 있습니다.<br>※ 1:1 오프라인·온라인 코칭 희망 시 별도 문의</p>
       </div>
     </div>
   </section>
