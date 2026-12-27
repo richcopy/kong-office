@@ -198,6 +198,33 @@
   .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
   .kw { margin: 8px 0 0; font-size: 12px; color: var(--text-sub); word-break: break-word; }
 
+  /* 대표 이미지 카드 */
+  .btn-img {
+    background: var(--cafe-soft); border-color: var(--cafe-line); color: #92400e;
+    box-shadow: 0 6px 16px -12px rgba(180, 83, 9, .75);
+  }
+  .btn-img:hover { border-color: var(--cafe); color: var(--cafe); }
+  .btn-img.done, .btn-img.done:hover { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); box-shadow: none; }
+  .btn-big { padding: 9px 16px; font-size: 14px; }
+  .cover-row {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 10px; padding: 12px;
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+  }
+  .cover-thumb {
+    flex: 0 0 auto; width: 232px; max-width: 100%; aspect-ratio: 3 / 2;
+    display: block; overflow: hidden; border-radius: 10px;
+    border: 1px solid var(--border); background: #fff;
+    transition: border-color .15s ease;
+  }
+  .cover-thumb:hover { border-color: var(--cafe); }
+  .cover-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cover-info { flex: 1 1 260px; min-width: 0; }
+  .cover-label { margin: 0 0 3px; font-size: 12px; font-weight: 800; color: var(--cafe); }
+  .cover-name { margin: 0 0 9px; font-size: 12.5px; font-weight: 700; color: #4b5563; word-break: break-all; }
+  .cover-note { margin: 8px 0 0; font-size: 11.5px; color: var(--text-sub); line-height: 1.6; word-break: keep-all; }
+  .cover-note b { color: #374151; font-weight: 800; }
+
   /* PDF 목록 */
   .filelist { list-style: none; margin: 12px 0 0; padding: 0; }
   .filelist li {
@@ -440,11 +467,22 @@ AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
   <!-- ================= 섹션 4 ================= -->
   <section class="art" id="sec4">
     <div class="art-head"><span class="num">4</span><h2>공개 게시판 맛보기 글 3편 — AI 에이전트 · 셀러 활용 꿀팁</h2></div>
-    <p class="lead">네이버 검색 유입용 짧은 실전 AI 셀러 팁 3편이에요. <b>제목 복사 → 제목 칸</b>, <b>본문 서식 그대로 복사 → 본문 칸</b>에 붙여넣고 순서대로 발행하세요. (공개 글 3편에는 내부 용어 0건 · 문단 사이 빈 줄 유지)</p>
+    <p class="lead">네이버 검색 유입용 짧은 실전 AI 셀러 팁 3편이에요. <b>🖼️ 대표 이미지 바로 저장</b>으로 PNG를 받아 카페 글쓰기 <b>사진 첨부</b>로 올리고, <b>제목 복사 → 제목 칸</b>, <b>본문 서식 그대로 복사 → 본문 칸</b>에 붙여넣어 순서대로 발행하세요. (공개 글 3편에는 내부 용어 0건 · 문단 사이 빈 줄 유지 · 대표 이미지 1080×720 PNG)</p>
   <article class="post" id="post-p1">
     <div class="post-head">
       <span class="num">1</span>
       <span class="post-label">재고·발주 점검</span>
+    </div>
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-27-shodama-revival/taste-01.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-27-shodama-revival/taste-01.png" width="1080" height="720" alt="대표 이미지 — 재고·발주 품절 위험 3분 점검 (AI 에이전트 꿀팁)">
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">쇼다마-맛보기-01-재고발주-품절위험-3분점검-대표-2026-12-27.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-27-shodama-revival/taste-01.png" download="쇼다마-맛보기-01-재고발주-품절위험-3분점검-대표-2026-12-27.png" data-save-img="post-p1-img">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 <b>사진 첨부</b>로 올려 주세요.</p>
+      </div>
     </div>
     <div class="ttl-row">
       <div class="ttl" id="p1-title">[실전 팁] 재고·발주 품절 위험 3분 점검 — AI 셀러 쇼핑몰자동화 첫 단계 (스마트스토어·쿠팡)</div>
@@ -466,6 +504,17 @@ AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
       <span class="num">2</span>
       <span class="post-label">CS·리뷰 응대</span>
     </div>
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-27-shodama-revival/taste-02.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-27-shodama-revival/taste-02.png" width="1080" height="720" alt="대표 이미지 — CS 문의·리뷰 답장 3분 AI 응대 순서 (AI 에이전트 꿀팁)">
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">쇼다마-맛보기-02-CS문의-리뷰답장-3분-AI응대-순서-대표-2026-12-27.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-27-shodama-revival/taste-02.png" download="쇼다마-맛보기-02-CS문의-리뷰답장-3분-AI응대-순서-대표-2026-12-27.png" data-save-img="post-p2-img">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 <b>사진 첨부</b>로 올려 주세요.</p>
+      </div>
+    </div>
     <div class="ttl-row">
       <div class="ttl" id="p2-title">[실전 팁] CS 문의·리뷰 답장 3분 만에 끝내는 AI 응대 순서 — 반품·배송 지연·악플 리뷰까지 (쇼핑몰자동화)</div>
       <button type="button" class="btn btn-sm" data-copy-el="p2-title">📋 제목 복사</button>
@@ -485,6 +534,17 @@ AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
     <div class="post-head">
       <span class="num">3</span>
       <span class="post-label">손익분기 ROAS</span>
+    </div>
+    <div class="cover-row">
+      <a class="cover-thumb" href="assets/2026-12-27-shodama-revival/taste-03.png" target="_blank" rel="noopener" title="대표 이미지 원본 보기">
+        <img src="assets/2026-12-27-shodama-revival/taste-03.png" width="1080" height="720" alt="대표 이미지 — 광고 켜기 전 30초 손익분기 ROAS (AI 에이전트 꿀팁)">
+      </a>
+      <div class="cover-info">
+        <p class="cover-label">🖼️ 대표 이미지 · 1080×720 PNG</p>
+        <p class="cover-name">쇼다마-맛보기-03-광고켜기전-30초-손익분기-ROAS-대표-2026-12-27.png</p>
+        <a class="btn btn-img btn-big" href="assets/2026-12-27-shodama-revival/taste-03.png" download="쇼다마-맛보기-03-광고켜기전-30초-손익분기-ROAS-대표-2026-12-27.png" data-save-img="post-p3-img">🖼️ 대표 이미지 바로 저장</a>
+        <p class="cover-note">버튼을 누르면 새 탭 없이 바로 PNG 파일로 저장돼요(안 되면 버튼을 길게 눌러 저장). 카페 글쓰기에서 <b>사진 첨부</b>로 올려 주세요.</p>
+      </div>
     </div>
     <div class="ttl-row">
       <div class="ttl" id="p3-title">[실전 팁] 광고 켜기 전 30초 — 손익분기 ROAS로 광고비 상한 잡는 법 (스마트스토어·쿠팡 셀러)</div>
@@ -548,6 +608,45 @@ AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
       }, 2000);
     }
 
+    function saveFile(link, btn, icon, okLabel) {
+      var url = link.getAttribute('href');
+      var name = link.getAttribute('download') || 'file';
+      function trigger(downloadUrl, revoke) {
+        var a = document.createElement('a');
+        a.href = downloadUrl;
+        a.download = name;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (revoke) setTimeout(function () { URL.revokeObjectURL(downloadUrl); }, 4000);
+      }
+      function ok() {
+        flash(btn, okLabel);
+        toast(icon + ' 저장 완료 — 다운로드 폴더의 ' + name + ' 파일을 확인하세요');
+      }
+      if (!window.fetch || !window.URL || !URL.createObjectURL) {
+        try { trigger(url, false); ok(); } catch (e) { link.click(); }
+        return;
+      }
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.blob();
+      }).then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        trigger(obj, true);
+        ok();
+      }).catch(function () {
+        try {
+          trigger(url, false);
+          ok();
+        } catch (e) {
+          toast('저장이 막혔어요. 버튼을 길게 눌러 새 탭으로 열어 저장해 주세요');
+        }
+      });
+    }
+
     function copyRich(el, btn) {
       var html = el.innerHTML.trim();
       var plain = el.innerText.replace(/\n{3,}/g, '\n\n').trim();
@@ -583,6 +682,12 @@ AI_쇼핑몰_왕초보_첫주문_가이드_쇼다마.pdf</pre>
     }
 
     document.addEventListener('click', function (e) {
+      var imgLink = e.target.closest('a[data-save-img]');
+      if (imgLink) {
+        e.preventDefault();
+        saveFile(imgLink, imgLink, '🖼️', '✅ 저장 완료!');
+        return;
+      }
       var rb = e.target.closest('button[data-rich-el]');
       if (rb) {
         var rel = document.getElementById(rb.getAttribute('data-rich-el'));
