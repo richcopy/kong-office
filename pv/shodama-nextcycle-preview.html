@@ -367,11 +367,37 @@
   .toast.on { opacity: 1; transform: translate(-50%, 0); }
   .toast-dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; flex-shrink: 0; }
 
+  /* ---------- 2027년 1월 개강 일정 · 얼리버드 (v3.4) ---------- */
+  .cohort { padding: 8px 0 92px; }
+  .cohort-box { border: 1px solid var(--line); border-radius: 26px; background: #fff; box-shadow: 0 26px 52px -32px rgba(15, 23, 42, 0.32); overflow: hidden; }
+  .cohort-top { display: flex; align-items: center; justify-content: space-between; gap: 18px 28px; flex-wrap: wrap; padding: 28px 32px 24px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+  .cohort-top .section-head { margin: 0; }
+  .early-strip { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 18px 22px; border-radius: 18px; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; box-shadow: 0 18px 34px -20px rgba(15, 23, 42, 0.7); }
+  .early-tag { display: inline-flex; align-items: center; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--amber); color: #111827; font-size: 12.5px; font-weight: 900; letter-spacing: -0.01em; }
+  .early-main { font-size: 24px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.25; white-space: nowrap; }
+  .early-sub { font-size: 13px; font-weight: 600; color: #c7d2fe; }
+  .cohort-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 24px 32px 10px; }
+  .cohort-card { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 20px 18px 18px 22px; border-radius: 18px; border: 1px solid var(--line); background: #fff; }
+  .cohort-card::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 4px; border-radius: 0 4px 4px 0; background: var(--blue); }
+  .cohort-card.is-closed { background: #f8fafc; border-color: var(--line); }
+  .cohort-card.is-closed::before { background: #94a3b8; }
+  .cohort-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .cohort-name { display: flex; align-items: baseline; gap: 6px; font-size: 20px; font-weight: 900; letter-spacing: -0.03em; color: var(--navy); white-space: nowrap; line-height: 1.2; }
+  .cohort-name em { font-style: normal; font-size: 15px; font-weight: 800; color: var(--blue); }
+  .cohort-card.is-closed .cohort-name, .cohort-card.is-closed .cohort-name em { color: #94a3b8; }
+  .cohort-date { font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em; color: var(--navy); white-space: nowrap; line-height: 1.45; }
+  .cohort-card.is-closed .cohort-date { color: #94a3b8; }
+  .cohort-pill { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; font-size: 13.5px; font-weight: 800; white-space: nowrap; }
+  .cohort-pill.hot { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+  .cohort-pill.closed { background: var(--navy); color: #fff; border: 1px solid var(--navy); font-weight: 900; }
+  .cohort-note { margin: 0; padding: 6px 32px 24px; font-size: 13px; color: var(--muted); font-weight: 500; }
+
   /* ---------- 반응형 ---------- */
   @media (max-width: 1020px) {
     .lecture-grid { grid-template-columns: repeat(2, 1fr); }
     .tools-grid { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
     .stats { grid-template-columns: repeat(2, 1fr); }
+    .cohort-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 980px) {
     .nav-links, .nav-in > .nav-cta { display: none; }
@@ -408,11 +434,17 @@
     .modal { padding: 26px 20px 20px; border-radius: 20px; }
     .modal-title { font-size: 20px; }
     .review-card { flex-basis: min(340px, 82vw); width: min(340px, 82vw); }
+    .cohort { padding: 4px 0 68px; }
+    .cohort-top { padding: 22px 20px 20px; }
+    .cohort-grid { padding: 18px 20px 8px; gap: 12px; }
+    .cohort-note { padding: 6px 20px 20px; }
+    .early-main { font-size: 21px; }
   }
   @media (max-width: 560px) {
     .nav-in { height: 60px; }
     .brand-name { font-size: 19px; }
     .lecture-grid { grid-template-columns: 1fr; }
+    .cohort-grid { grid-template-columns: 1fr; }
     .stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .stat { padding: 20px 16px 16px; border-radius: 16px; }
     .stat-num { font-size: 25px; }
@@ -516,6 +548,45 @@
           <div class="stat-num">1:1</div>
           <div class="stat-label">소수 정예 밀착 코칭</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2027년 1월 개강 일정 · 얼리버드 (v3.4) ================= -->
+  <section class="cohort" id="cohort" aria-labelledby="cohortTitle">
+    <div class="container">
+      <div class="cohort-box">
+        <div class="cohort-top">
+          <div class="section-head">
+            <span class="eyebrow">Jan 2027 · Cohort</span>
+            <h2 class="section-title" id="cohortTitle">2027년 1월 개강 일정</h2>
+            <p class="section-desc">매주 1회 10:00~18:00 (총 4회 구성) · <b>반별 정원 5명</b> 소수 정예입니다. 잔여석은 카카오톡 채널에서 바로 확인해 드립니다.</p>
+          </div>
+          <div class="early-strip" aria-label="얼리버드 20만 원 할인 마감 안내">
+            <span class="early-tag">얼리버드 20만 원 할인</span>
+            <span class="early-main">12월 31일(목) 마감</span>
+            <span class="early-sub">정가에서 20만 원 ↓ · 최대 11.8% 할인</span>
+          </div>
+        </div>
+        <div class="cohort-grid">
+          <article class="cohort-card">
+            <div class="cohort-row"><div class="cohort-name"><b>서울반</b><em>토</em></div><span class="cohort-pill hot">잔여 1석</span></div>
+            <div class="cohort-date">1/9, 16, 23, 30</div>
+          </article>
+          <article class="cohort-card is-closed">
+            <div class="cohort-row"><div class="cohort-name"><b>부산반</b><em>일</em></div><span class="cohort-pill closed">마감</span></div>
+            <div class="cohort-date">1/10, 17, 24, 31</div>
+          </article>
+          <article class="cohort-card">
+            <div class="cohort-row"><div class="cohort-name"><b>부산반</b><em>월</em></div><span class="cohort-pill hot">잔여 1석</span></div>
+            <div class="cohort-date">1/11, 18, 25, 2/1</div>
+          </article>
+          <article class="cohort-card">
+            <div class="cohort-row"><div class="cohort-name"><b>김포반</b><em>수</em></div><span class="cohort-pill hot">잔여 1석</span></div>
+            <div class="cohort-date">1/13, 20, 27, 2/3</div>
+          </article>
+        </div>
+        <p class="cohort-note">※ 일정과 수강료는 모집 상황에 따라 변경될 수 있습니다.</p>
       </div>
     </div>
   </section>
