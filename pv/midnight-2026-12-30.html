@@ -3720,7 +3720,7 @@
       var p = sb.getAttribute('data-copy-setup').split(':');
       var s = SETUPS[p[0]];
       if (!s) return;
-      var text = s[p[1]];
+      var text = p[1] === 'boards' ? s.boardsText : s[p[1]];
       if (typeof text !== 'string') return;
       var lab = SETUP_LABEL[p[1]] || '세팅';
       copyText(text).then(function () {
