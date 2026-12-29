@@ -1774,7 +1774,7 @@ LH 경기북부지역본부가 2026년 3차 청년 매입임대 77호를 공고�
   var state = { acct: 'a1', city: 'all' };
   try {
     var st = JSON.parse(sessionStorage.getItem(KEY + '-view') || 'null');
-    if (st && st.acct) { state.acct = st.acct; state.city = st.city || 'all'; }
+    if (st && st.acct) { state.acct = 'a1'; state.city = st.city || 'all'; }
   } catch (e) {}
   function saveState() { try { sessionStorage.setItem(KEY + '-view', JSON.stringify(state)); } catch (e) {} }
 
