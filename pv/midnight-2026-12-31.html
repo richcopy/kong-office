@@ -226,6 +226,10 @@
   .actions .btn { flex: none; min-height: 42px; padding: 6px 4px; font-size: 12.5px; border-radius: 10px; }
   .actions .btn-img { width: auto; background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-dark); }
   .actions .btn-img.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .actions .btn-copyimg { grid-column: 1 / -1; }
+  .btn-copyimg { width: 100%; background: #fff7ed; border-color: #f59e0b; color: #92400e; }
+  .profinfo .btn-copyimg { margin-top: 6px; }
+  .btn-copyimg.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
   @media (max-width: 400px) { .actions .btn { font-size: 11px; } .pricetag { font-size: 10.5px; padding: 1px 6px; } }
 </style>
 </head>
@@ -261,6 +265,7 @@
         <li>카드의 <b>게시판 배지</b>와 같은 게시판을 고르고 <b>📋 제목 복사</b> → 제목 칸에 <b>길게 눌러 붙여넣기</b>.</li>
         <li><b>📋 본문 복사</b> → 본문 칸에 <b>길게 눌러 붙여넣기</b> (줄바꿈·빈 줄 그대로 들어가요).</li>
         <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기에서 <b>사진 첨부</b>로 올려요. (버튼이 안 되면 사진을 길게 눌러 저장)</li>
+        <li>PC에서는 카드의 <b>📋 이미지 복사</b> → 당근 글쓰기에서 <b>Ctrl+V</b>로 바로 붙여넣어요. (개설 세팅 박스의 <b>📋 대표사진 복사</b>도 같은 방법 · 버튼이 안 되면 우클릭 → 이미지 복사)</li>
         <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀 헷갈리지 않아요. (브라우저에 자동 저장)</li>
         <li><b>위에서부터 차례로 올리세요.</b> 맨 아래(제일 싼 임팩트 글)가 카페 맨 위에 떠요! 가격대 배지: <span class="pricetag pt-a">💰 8~10천원대</span> → <span class="pricetag pt-b">💰 5~7천원대</span> → <span class="pricetag pt-c">💰 5천원 이하</span> → <span class="pricetag pt-d">🆓 무료·반값</span></li>
       </ol>
@@ -301,6 +306,7 @@
               <div class="profinfo">
                 <p class="imglabel">🖼 대표사진 · 800×800 PNG</p>
                 <a class="btn btn-img" href="midnight-2026-12-31/ansan/profile.png" download="안산거지맵-대표사진.png" data-save-img="ansan-profile">⬇️ 대표사진 저장</a>
+                <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/profile.png">📋 대표사진 복사</button>
                 <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
               </div>
             </div>
@@ -354,6 +360,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-01">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-01">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_14.png" download="안산거지맵-01-안산돈까스4곳6900원부터1만원까지가격비.png" data-save-img="ansan-01">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_14.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_14.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_14.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 돈까스 4곳 — 6,900원부터 1만원까지 가격 비교"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -421,6 +428,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-02">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-02">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_16.png" download="안산거지맵-02-안산고기족발1만원이하4곳미니족7000냉삼.png" data-save-img="ansan-02">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_16.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_16.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_16.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 고기·족발 1만원 이하 4곳 — 미니족 7,000·냉삼 9,900"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -491,6 +499,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-03">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-03">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_19.png" download="안산거지맵-03-안산한끼예산4지선다①3천5천②5천7천③7.png" data-save-img="ansan-03">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_19.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_19.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_19.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 한 끼 예산 4지선다 — ①3천~5천 ②5천~7천 ③7천~9천 ④9천~1만"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -560,6 +569,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-04">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-04">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_20.png" download="안산거지맵-04-안산한끼고민동네예산메뉴3단어만달면맞춤3곳.png" data-save-img="ansan-04">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_20.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_20.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_20.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 한 끼 고민 — 동네·예산·메뉴 3단어만 달면 맞춤 3곳 답변!"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -638,6 +648,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-05">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-05">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_04.png" download="안산거지맵-05-안산동네4지선다고잔한대앞본오선부중어디사세.png" data-save-img="ansan-05">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_04.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 동네 4지선다 — 고잔·한대앞·본오·선부 중 어디 사세요?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -701,6 +712,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-06">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-06">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_08.png" download="안산거지맵-06-선부월피5천9900원한끼5곳돈까스칼국수짜.png" data-save-img="ansan-06">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_08.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 선부·월피 5천~9,900원 한 끼 5곳 — 돈까스·칼국수·짜장·통닭"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -773,6 +785,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-07">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-07">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_03.png" download="안산거지맵-07-안산거지맵첫인사동네예산메뉴딱3단어로남겨주.png" data-save-img="ansan-07">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_03.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산거지맵 첫 인사 — 동네·예산·메뉴 딱 3단어로 남겨 주세요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -840,6 +853,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-08">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-08">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_07.png" download="안산거지맵-08-본오상록수4천9천원한끼5곳김치찌개4000.png" data-save-img="ansan-08">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_07.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 본오·상록수 4천~9천원 한 끼 5곳 — 김치찌개 4,000원부터"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -913,6 +927,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-09">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-09">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_11.png" download="안산거지맵-09-안산국밥해장국8곳순대국9000설렁탕900.png" data-save-img="ansan-09">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_11.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_11.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_11.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 국밥·해장국 8곳 — 순대국 9,000·설렁탕 9,000 기준"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -993,6 +1008,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-10">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-10">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_15.png" download="안산거지맵-10-안산냉면3곳5000원부터9000원까지가격.png" data-save-img="ansan-10">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_15.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_15.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_15.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 냉면 3곳 — 5,000원부터 9,000원까지 가격 비교"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1061,6 +1077,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-11">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-11">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_10.png" download="안산거지맵-11-안산한식뷔페4곳70008500원에밥찌개마.png" data-save-img="ansan-11">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_10.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 한식뷔페 4곳 — 7,000~8,500원에 밥·찌개 마음껏"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1133,6 +1150,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-12">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-12">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_01.png" download="안산거지맵-12-안산거지맵첫오픈안내게시판5개이용약속3가지.png" data-save-img="ansan-12">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_01.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산거지맵 첫 오픈 안내 — 게시판 5개·이용 약속 3가지"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1198,6 +1216,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-13">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-13">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_02.png" download="안산거지맵-13-안산거지맵가격기준공지5천8천원한끼만소개하.png" data-save-img="ansan-13">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_02.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산거지맵 가격 기준 공지 — 5천~8천원 한 끼만 소개하는 3가지 이유"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1257,6 +1276,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-14">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-14">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_06.png" download="안산거지맵-14-한대앞사동5천8천원한끼8곳백반국밥냉면분식.png" data-save-img="ansan-14">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_06.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 한대앞·사동 5천~8천원 한 끼 8곳 — 백반·국밥·냉면·분식"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1337,6 +1357,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-15">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-15">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_09.png" download="안산거지맵-15-안산중식4곳짜장5000원부터짬뽕8000원.png" data-save-img="ansan-15">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_09.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 중식 4곳 — 짜장 5,000원부터 짬뽕 8,000원까지"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1407,6 +1428,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-16">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-16">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_12.png" download="안산거지맵-16-안산찌개청국장8곳70008000원에밥든든.png" data-save-img="ansan-16">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_12.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_12.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_12.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 찌개·청국장 8곳 — 7,000~8,000원에 밥 든든한 집"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1487,6 +1509,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-17">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-17">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_05.png" download="안산거지맵-17-고잔중앙7천원이하한끼8곳김밥만두국수찌개.png" data-save-img="ansan-17">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_05.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 고잔·중앙 7천원 이하 한 끼 8곳 — 김밥·만두·국수·찌개"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1565,6 +1588,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-18">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-18">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_17.png" download="안산거지맵-18-이번주득템한줄제보5000원이하한끼6곳처럼.png" data-save-img="ansan-18">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_17.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_17.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_17.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 이번 주 득템 한 줄 제보 — 5,000원 이하 한 끼 6곳처럼 남겨 주세요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1632,6 +1656,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-19">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-19">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_13.png" download="안산거지맵-19-안산분식김밥6곳2500원김밥부터떡볶이40.png" data-save-img="ansan-19">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_13.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_13.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_13.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 안산 분식·김밥 6곳 — 2,500원 김밥부터 떡볶이 4,000원까지"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1706,6 +1731,7 @@
               <button type="button" class="btn" data-copy="title" data-id="ansan-20">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="ansan-20">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/ansan/card_18.png" download="안산거지맵-20-동네무료반값꿀팁제보함안산무료반값정보1줄로.png" data-save-img="ansan-20">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/ansan/card_18.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/ansan/card_18.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/ansan/card_18.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 동네 무료·반값·꿀팁 제보함 — 안산 무료·반값 정보 1줄로 공유해요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1789,6 +1815,7 @@
               <div class="profinfo">
                 <p class="imglabel">🖼 대표사진 · 800×800 PNG</p>
                 <a class="btn btn-img" href="midnight-2026-12-31/gimhae/profile.png" download="김해거지맵-대표사진.png" data-save-img="gimhae-profile">⬇️ 대표사진 저장</a>
+                <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/profile.png">📋 대표사진 복사</button>
                 <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
               </div>
             </div>
@@ -1851,6 +1878,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-01">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-01">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K14.png" download="김해거지맵-01-어방35009000원고기시락국돈까스3곳고.png" data-save-img="gimhae-01">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K14.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K14.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K14.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 어방 3,500~9,000원 고기·시락국·돈까스 3곳 — 고기 3,500원부터"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1889,6 +1917,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-02">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-02">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K15.png" download="김해거지맵-02-장유70009000원찌개국밥돈까스막창4곳.png" data-save-img="gimhae-02">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K15.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K15.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K15.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 장유 7,000~9,000원 찌개·국밥·돈까스·막창 4곳 — 오늘 뭐 먹지?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1925,6 +1954,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-03">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-03">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K20.png" download="김해거지맵-03-내상황3단어만적으면맞는밥집추천동네메뉴예산.png" data-save-img="gimhae-03">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K20.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K20.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K20.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 내 상황 3단어만 적으면 맞는 밥집 추천 — 동네 / 메뉴 / 예산"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -1965,6 +1995,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-04">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-04">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K01.png" download="김해거지맵-04-김해거지맵이용안내58천원한끼내외장유삼계구.png" data-save-img="gimhae-04">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K01.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 김해거지맵 이용 안내 — 5~8천원 한 끼, 내외·장유·삼계·구산 밥값 지도"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2015,6 +2046,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-05">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-05">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K03.png" download="김해거지맵-05-삼계동칼국수8000원김밥3500원삼계58.png" data-save-img="gimhae-05">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K03.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [삼계동] 칼국수 8,000원·김밥 3,500원 — 삼계 5~8천원 한 끼 7곳"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2055,6 +2087,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-06">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-06">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K04.png" download="김해거지맵-06-구산동두루치기8000원밀면5000원구산점.png" data-save-img="gimhae-06">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K04.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [구산동] 두루치기 8,000원·밀면 5,000원 — 구산 점심 3단어로 찾기"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2100,6 +2133,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-07">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-07">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K05.png" download="김해거지맵-07-부원동추어탕7000원오늘의정식8000원부.png" data-save-img="gimhae-07">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K05.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [부원동] 추어탕 7,000원·오늘의정식 8,000원 — 부원동 골목 숨은 가격"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2143,6 +2177,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-08">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-08">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K07.png" download="김해거지맵-08-김해점심국밥정식칼국수두루치기8000원대든.png" data-save-img="gimhae-08">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K07.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [김해 점심] 국밥·정식·칼국수·두루치기 — 8,000원대 든든 한 끼 4지선다"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2185,6 +2220,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-09">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-09">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K09.png" download="김해거지맵-09-제보집이름메뉴가격3단어면끝김해58천원한끼.png" data-save-img="gimhae-09">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K09.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [제보] 집 이름·메뉴·가격 3단어면 끝 — 김해 5~8천원 한 끼 보여 주세요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2235,6 +2271,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-10">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-10">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K10.png" download="김해거지맵-10-자유수다김해직장인학생점심4지선다오늘은국밥.png" data-save-img="gimhae-10">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K10.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [자유수다] 김해 직장인·학생 점심 4지선다 — 오늘은 국밥? 국수? 중식?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2278,6 +2315,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-11">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-11">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K11.png" download="김해거지맵-11-김해거지맵첫가입인사동네와58천원최애메뉴한.png" data-save-img="gimhae-11">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K11.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K11.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K11.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 김해거지맵 첫 가입인사 — 동네와 5~8천 원 최애 메뉴 한 줄만 남겨 주세요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2320,6 +2358,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-12">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-12">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K13.png" download="김해거지맵-12-장유짜장면4500원부터중식4곳가격비교.png" data-save-img="gimhae-12">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K13.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K13.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K13.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 장유 짜장면 4,500원부터 — 중식 4곳 가격 비교"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2358,6 +2397,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-13">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-13">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K16.png" download="김해거지맵-13-진영주촌진례30008000원국수돈까스분식.png" data-save-img="gimhae-13">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K16.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K16.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K16.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 진영·주촌·진례 3,000~8,000원 국수·돈까스·분식 5곳 — 장유 옆 동네"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2394,6 +2434,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-14">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-14">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K19.png" download="김해거지맵-14-이번주장유율하진영어방58천원득템인증함사진.png" data-save-img="gimhae-14">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K19.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K19.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K19.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 이번 주 장유·율하·진영·어방 5~8천 원 득템 인증함 — 사진+가격 한 줄"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2437,6 +2478,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-15">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-15">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K06.png" download="김해거지맵-15-내덕동짜장면4500원한식뷔페7000원장유.png" data-save-img="gimhae-15">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K06.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [내덕동] 짜장면 4,500원·한식뷔페 7,000원 — 장유 내덕 5~7천원 4곳"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2480,6 +2522,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-16">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-16">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K12.png" download="김해거지맵-16-율하장유39007000원국수국밥4곳오늘점.png" data-save-img="gimhae-16">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K12.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K12.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K12.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 율하·장유 3,900~7,000원 국수·국밥 4곳 — 오늘 점심 어디 가세요?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2517,6 +2560,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-17">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-17">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K18.png" download="김해거지맵-17-7000원딱맞는장유율하진영한끼4곳만원안쓰.png" data-save-img="gimhae-17">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K18.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K18.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K18.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 7,000원 딱 맞는 장유·율하·진영 한 끼 4곳 — 만원 안 쓰고 든든하게"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2553,6 +2597,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-18">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-18">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K02.png" download="김해거지맵-18-내외부원소고기국밥5000원잔치국수5000.png" data-save-img="gimhae-18">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K02.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [내외·부원] 소고기국밥 5,000원·잔치국수 5,000원 — 5천원대 점심 4지선다"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2595,6 +2640,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-19">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-19">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K17.png" download="김해거지맵-19-김해5000원이하4곳토스트3000원시락국.png" data-save-img="gimhae-19">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K17.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K17.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K17.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 김해 5,000원 이하 4곳 — 토스트 3,000원·시락국밥 3,900원"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2631,6 +2677,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gimhae-20">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gimhae-20">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gimhae/K08.png" download="김해거지맵-20-김해한끼자장면4000원김밥3500원4천원.png" data-save-img="gimhae-20">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gimhae/K08.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gimhae/K08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gimhae/K08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [김해 한 끼] 자장면 4,000원·김밥 3,500원 — 4천원대 점심 골목"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2684,6 +2731,7 @@
               <div class="profinfo">
                 <p class="imglabel">🖼 대표사진 · 800×800 PNG</p>
                 <a class="btn btn-img" href="midnight-2026-12-31/gangdong/profile.png" download="강동거지맵-대표사진.png" data-save-img="gangdong-profile">⬇️ 대표사진 저장</a>
+                <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/profile.png">📋 대표사진 복사</button>
                 <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
               </div>
             </div>
@@ -2732,6 +2780,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-01">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-01">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_01.png" download="강동거지맵-01-공지강동거지맵첫공지천호암사길동둔촌명일고덕.png" data-save-img="gangdong-01">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_01.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_01.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_01.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — [공지] 강동거지맵 첫 공지 — 천호·암사·길동·둔촌·명일·고덕·성내 한 끼 지도"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2809,6 +2858,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-02">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-02">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_06.png" download="강동거지맵-02-강동한끼3단어로찾아드려요동네예산메뉴만댓글.png" data-save-img="gangdong-02">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_06.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_06.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_06.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 한 끼 3단어로 찾아드려요 — 동네·예산·메뉴만 댓글로 알려 주세요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2870,6 +2920,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-03">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-03">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_07.png" download="강동거지맵-03-강동8천원1만원한끼한줄제보금마루고향국시부.png" data-save-img="gangdong-03">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_07.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_07.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_07.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 8천원~1만원 한 끼 한 줄 제보 — 금마루·고향국시·부부식당 어땠나요?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2937,6 +2988,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-04">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-04">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_02.png" download="강동거지맵-04-강동거지맵가입인사사는동네최애메뉴한끼예산3.png" data-save-img="gangdong-04">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_02.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_02.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_02.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동거지맵 가입인사 — 사는 동네·최애 메뉴·한 끼 예산 3단어로 인사해요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -2998,6 +3050,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-05">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-05">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_08.png" download="강동거지맵-05-강동7천원대착한가격업소4선①다인②면사무소.png" data-save-img="gangdong-05">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_08.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_08.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_08.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 7천원대 착한가격업소 4선 — ①다인 ②면사무소 ③코끼리식당 ④서울진우동덮밥"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3061,6 +3114,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-06">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-06">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_03.png" download="강동거지맵-06-강동6천원7천원한끼한줄제보천호성내명일길동.png" data-save-img="gangdong-06">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_03.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_03.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_03.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 6천원~7천원 한 끼 한 줄 제보 — 천호·성내·명일·길동 어디서 드세요?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3126,6 +3180,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-07">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-07">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_04.png" download="강동거지맵-07-강동6천원대한끼4선투표①뚝배기해장국②전주.png" data-save-img="gangdong-07">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_04.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_04.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_04.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 6천원대 한 끼 4선 투표 — ①뚝배기해장국 ②전주식당 ③강동집 ④미소분식"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3191,6 +3246,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-08">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-08">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_10.png" download="강동거지맵-08-강동착한가격업소다녀온후기한줄제보어느동네몇.png" data-save-img="gangdong-08">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_10.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_10.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_10.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 착한가격업소 다녀온 후기 한 줄 제보 — 어느 동네 몇 원짜리 드셨나요?"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3256,6 +3312,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-09">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-09">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_05.png" download="강동거지맵-09-강동무료반값꿀팁제보함도서관체육시설시장아는.png" data-save-img="gangdong-09">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_05.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_05.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_05.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 무료·반값 꿀팁 제보함 — 도서관·체육 시설·시장 아는 곳 3줄로 남겨요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3321,6 +3378,7 @@
               <button type="button" class="btn" data-copy="title" data-id="gangdong-10">📋 제목 복사</button>
               <button type="button" class="btn btn-primary" data-copy="body" data-id="gangdong-10">📋 본문 복사</button>
               <a class="btn btn-img" href="midnight-2026-12-31/gangdong/card_09.png" download="강동거지맵-10-강동장보기마감할인꿀팁제보함시장마트떨이시간.png" data-save-img="gangdong-10">⬇️ 이미지 저장</a>
+              <button type="button" class="btn btn-copyimg" data-copy-img="midnight-2026-12-31/gangdong/card_09.png">📋 이미지 복사</button>
             </div>
             <a class="cardimg" href="midnight-2026-12-31/gangdong/card_09.png" target="_blank" rel="noopener" title="카드 이미지 원본 열기 (길게 눌러 저장)"><img src="midnight-2026-12-31/gangdong/card_09.png" width="1080" height="1080" loading="lazy" decoding="async" alt="카드 이미지 — 강동 장보기·마감 할인 꿀팁 제보함 — 시장·마트 떨이 시간 3줄로 공유해요"></a>
             <p class="imgnote">버튼이 안 되면 사진을 <b>길게 눌러</b> '이미지 저장'을 누르세요.</p>
@@ -3581,6 +3639,78 @@
     });
   }
 
+  function copyImage(url, btn) {
+    function fail() { toast('우클릭 → 이미지 복사를 써 주세요'); }
+    function succeed() {
+      flash(btn, '복사됨! ✅');
+      toast('이미지 복사 완료! 당근 창에서 Ctrl+V');
+    }
+    if (!window.isSecureContext || !navigator.clipboard || !navigator.clipboard.write || !window.ClipboardItem) {
+      fail();
+      return;
+    }
+    function toPngBlob(blob) {
+      return new Promise(function (resolve, reject) {
+        function draw(src, w, h) {
+          try {
+            var canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            var ctx = canvas.getContext('2d');
+            ctx.drawImage(src, 0, 0, w, h);
+            if (canvas.toBlob) {
+              canvas.toBlob(function (out) {
+                if (out) resolve(out); else reject(new Error('toBlob failed'));
+              }, 'image/png');
+            } else {
+              var dataUrl = canvas.toDataURL('image/png');
+              var bin = atob(dataUrl.split(',')[1]);
+              var arr = new Uint8Array(bin.length);
+              for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+              resolve(new Blob([arr], { type: 'image/png' }));
+            }
+          } catch (e) { reject(e); }
+        }
+        function loadViaImage() {
+          var objUrl = URL.createObjectURL(blob);
+          var img = new Image();
+          img.onload = function () {
+            var w = img.naturalWidth || img.width, h = img.naturalHeight || img.height;
+            draw(img, w, h);
+            URL.revokeObjectURL(objUrl);
+          };
+          img.onerror = function () { URL.revokeObjectURL(objUrl); reject(new Error('image load failed')); };
+          img.src = objUrl;
+        }
+        if (window.createImageBitmap) {
+          createImageBitmap(blob).then(function (bmp) {
+            draw(bmp, bmp.width, bmp.height);
+            if (bmp.close) bmp.close();
+          }, loadViaImage);
+        } else {
+          loadViaImage();
+        }
+      });
+    }
+    var pngPromise = fetch(url).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.blob();
+    }).then(toPngBlob);
+    pngPromise.catch(function () {});
+    function writeWith(data) {
+      return navigator.clipboard.write([new ClipboardItem({ 'image/png': data })]);
+    }
+    try {
+      writeWith(pngPromise).then(succeed, function () {
+        pngPromise.then(function (blob) {
+          return writeWith(blob);
+        }).then(succeed, fail);
+      });
+    } catch (e) {
+      fail();
+    }
+  }
+
   document.addEventListener('change', function (e) {
     var cb = e.target.closest ? e.target.closest('input[data-check]') : null;
     if (!cb) return;
@@ -3618,6 +3748,12 @@
     if (imgLink) {
       e.preventDefault();
       saveFile(imgLink, imgLink);
+      return;
+    }
+    var copyImgBtn = e.target.closest ? e.target.closest('button[data-copy-img]') : null;
+    if (copyImgBtn) {
+      e.preventDefault();
+      copyImage(copyImgBtn.getAttribute('data-copy-img'), copyImgBtn);
       return;
     }
     var sb = e.target.closest ? e.target.closest('button[data-copy-setup]') : null;

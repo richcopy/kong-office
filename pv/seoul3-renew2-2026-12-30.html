@@ -101,6 +101,9 @@
   .btn.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
   .btn-primary.done{background:var(--ok);color:#fff}
   .btn-img.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+  .actions .btn-copyimg{grid-column:1/-1}
+  .btn-copyimg{background:#fff7ed;border-color:#f59e0b;color:#92400e}
+  .btn-copyimg.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
 
   details.pv{margin-top:4px}
   details.pv summary{cursor:pointer;padding:5px 1px 2px;font-size:11.5px;font-weight:800;color:#6b7280;list-style:none;display:flex;align-items:center;gap:5px}
@@ -201,6 +204,7 @@
           <li>카페 이름 아래 <b>🥕 당근 카페 열기</b>를 누르면 그 카페로 바로 가요. 카드 <b>게시판 배지</b>와 같은 게시판을 고르고 <b>📋 제목 복사</b> → 제목 칸에 길게 눌러 붙여넣기.</li>
           <li><b>📋 본문 복사</b> → 본문 칸에 길게 눌러붙여넣기 (줄바꿈·빈 줄 그대로).</li>
           <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기 <b>사진 첨부</b>로 올려요. (버튼이 안 되면 작은 썸네일을 길게 눌러 저장)</li>
+          <li>PC에서는 카드의 <b>📋 이미지 복사</b> → 당근 글쓰기에서 <b>Ctrl+V</b>로 바로 붙여넣어요. (버튼이 안 되면 우클릭 → 이미지 복사)</li>
           <li>올린 글은 <b>올림</b> 체크 → 카드가 흐리게 접혀요. (이 브라우저에 자동 저장 · 다른 복붙함과 체크 따로 저장)</li>
           <li><b>관악·송파·강서는 위에서부터 차례로 올리세요.</b> 맨 아래(제일 싼 임팩트 글)가 카페 맨 위에 떠요! 가격대 배지: <span class="pricetag pt-a">💰 8~10천원대</span> → <span class="pricetag pt-b">💰 5~7천원대</span> → <span class="pricetag pt-c">💰 5천원 이하</span> → <span class="pricetag pt-d">🆓 무료·반값</span></li>
         </ol>
@@ -242,7 +246,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#1</span><span class="badge">🚐 셔틀·출퇴근 노선</span><label class="check"><input type="checkbox" data-check="coupang-01" aria-label="인천14센터 오후조 셔틀 출발시간 — 16:20부터 17:12, 주간조와 달라요 1번 올림"><span>올림</span></label></div>
               <h3 class="title">인천14센터 오후조 셔틀 출발시간 — 16:20부터 17:12, 주간조와 달라요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/01.png" download="쿠팡-01-인천14센터오후조셔틀출발시간162.png" data-save-img="coupang-01">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/01.png" download="쿠팡-01-인천14센터오후조셔틀출발시간162.png" data-save-img="coupang-01">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/01.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">73줄 · 1039자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (인천14센터 오후조 셔틀 노선 안내 기준)
@@ -325,7 +329,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#2</span><span class="badge">🚐 셔틀·출퇴근 노선</span><label class="check"><input type="checkbox" data-check="coupang-02" aria-label="물류 셔틀 놓쳤을 때 대안 4가지 — 출근 전에 쿠펀치부터 확인하세요 2번 올림"><span>올림</span></label></div>
               <h3 class="title">물류 셔틀 놓쳤을 때 대안 4가지 — 출근 전에 쿠펀치부터 확인하세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/02.png" download="쿠팡-02-물류셔틀놓쳤을때대안4가지출근전에쿠.png" data-save-img="coupang-02">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/02.png" download="쿠팡-02-물류셔틀놓쳤을때대안4가지출근전에쿠.png" data-save-img="coupang-02">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/02.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">55줄 · 891자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (인천·김포 센터 셔틀 운영 안내·근무 후기 기준)
@@ -390,7 +394,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#3</span><span class="badge">🚐 셔틀·출퇴근 노선</span><label class="check"><input type="checkbox" data-check="coupang-03" aria-label="인천14센터 셔틀 타는 법 6단계 — 8층 승차장, 버스 4열 표시 확인 3번 올림"><span>올림</span></label></div>
               <h3 class="title">인천14센터 셔틀 타는 법 6단계 — 8층 승차장, 버스 4열 표시 확인</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/03.png" download="쿠팡-03-인천14센터셔틀타는법6단계8층승차.png" data-save-img="coupang-03">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/03.png" download="쿠팡-03-인천14센터셔틀타는법6단계8층승차.png" data-save-img="coupang-03">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/03.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">64줄 · 974자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (인천14센터 셔틀 안내·센터 이용 후기 기준)
@@ -464,7 +468,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#4</span><span class="badge">📦 쿠팡·물류 후기</span><label class="check"><input type="checkbox" data-check="coupang-04" aria-label="물류알바 공정 4가지 비교 — 입고·출고·허브·ICQA 체력 난이도 4번 올림"><span>올림</span></label></div>
               <h3 class="title">물류알바 공정 4가지 비교 — 입고·출고·허브·ICQA 체력 난이도</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/04.png" download="쿠팡-04-물류알바공정4가지비교입고출고허브I.png" data-save-img="coupang-04">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/04.png" download="쿠팡-04-물류알바공정4가지비교입고출고허브I.png" data-save-img="coupang-04">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/04.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">71줄 · 1031자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (쿠팡 물류센터 공정 안내·근무 후기 기준)
@@ -545,7 +549,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#5</span><span class="badge">📦 쿠팡·물류 후기</span><label class="check"><input type="checkbox" data-check="coupang-05" aria-label="물류알바 첫날 하루 일과 5단계 — 8시 출근, 10시 30분부터 작업 투입 5번 올림"><span>올림</span></label></div>
               <h3 class="title">물류알바 첫날 하루 일과 5단계 — 8시 출근, 10시 30분부터 작업 투입</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/05.png" download="쿠팡-05-물류알바첫날하루일과5단계8시출근1.png" data-save-img="coupang-05">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/05.png" download="쿠팡-05-물류알바첫날하루일과5단계8시출근1.png" data-save-img="coupang-05">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/05.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">58줄 · 881자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (인천14센터 주간조 근무 후기·센터 안내 기준)
@@ -613,7 +617,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#6</span><span class="badge">📦 쿠팡·물류 후기</span><label class="check"><input type="checkbox" data-check="coupang-06" aria-label="물류알바 손·허리 지키는 득템 5가지 — 장갑·보호대·파스 챙기세요 6번 올림"><span>올림</span></label></div>
               <h3 class="title">물류알바 손·허리 지키는 득템 5가지 — 장갑·보호대·파스 챙기세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/06.png" download="쿠팡-06-물류알바손허리지키는득템5가지장갑보.png" data-save-img="coupang-06">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/06.png" download="쿠팡-06-물류알바손허리지키는득템5가지장갑보.png" data-save-img="coupang-06">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/06.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">60줄 · 842자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (물류센터 근무 후기 기준)
@@ -683,7 +687,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#7</span><span class="badge">💰 단기알바·급여 팁</span><label class="check"><input type="checkbox" data-check="coupang-07" aria-label="연말연시 물류 단기 프로모션·일급 계산 5단계 — 야간 4시간이면 103,200원 7번 올림"><span>올림</span></label></div>
               <h3 class="title">연말연시 물류 단기 프로모션·일급 계산 5단계 — 야간 4시간이면 103,200원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/07.png" download="쿠팡-07-연말연시물류단기프로모션일급계산5단.png" data-save-img="coupang-07">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/07.png" download="쿠팡-07-연말연시물류단기프로모션일급계산5단.png" data-save-img="coupang-07">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/07.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">65줄 · 1001자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (2026년 최저시급·쿠팡 단기직 공고 기준)
@@ -758,7 +762,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#8</span><span class="badge">💰 단기알바·급여 팁</span><label class="check"><input type="checkbox" data-check="coupang-08" aria-label="쿠팡 일급이 공고와 다르게 입금되는 이유 4가지 — 공제부터 확인하세요 8번 올림"><span>올림</span></label></div>
               <h3 class="title">쿠팡 일급이 공고와 다르게 입금되는 이유 4가지 — 공제부터 확인하세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/08.png" download="쿠팡-08-쿠팡일급이공고와다르게입금되는이유4.png" data-save-img="coupang-08">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/08.png" download="쿠팡-08-쿠팡일급이공고와다르게입금되는이유4.png" data-save-img="coupang-08">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/08.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">69줄 · 954자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (쿠팡 단기직 급여 안내·근무 후기 기준)
@@ -837,7 +841,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#9</span><span class="badge">💬 자유수다</span><label class="check"><input type="checkbox" data-check="coupang-09" aria-label="물류알바 휴게시간 60분 실전 팁 7가지 — 식당·간식·물 챙기세요 9번 올림"><span>올림</span></label></div>
               <h3 class="title">물류알바 휴게시간 60분 실전 팁 7가지 — 식당·간식·물 챙기세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/09.png" download="쿠팡-09-물류알바휴게시간60분실전팁7가지식.png" data-save-img="coupang-09">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/09.png" download="쿠팡-09-물류알바휴게시간60분실전팁7가지식.png" data-save-img="coupang-09">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/09.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">62줄 · 896자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (쿠팡 단기직 안내·인천14센터 후기 기준)
@@ -909,7 +913,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#10</span><span class="badge">💬 자유수다</span><label class="check"><input type="checkbox" data-check="coupang-10" aria-label="물류알바 초보 FAQ 7문7답 — 복장·지각·조퇴·신청 한도까지 10번 올림"><span>올림</span></label></div>
               <h3 class="title">물류알바 초보 FAQ 7문7답 — 복장·지각·조퇴·신청 한도까지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/10.png" download="쿠팡-10-물류알바초보FAQ7문7답복장지각조.png" data-save-img="coupang-10">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="coupang-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="coupang-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/coupang/10.png" download="쿠팡-10-물류알바초보FAQ7문7답복장지각조.png" data-save-img="coupang-10">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/coupang/10.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">69줄 · 973자</span></summary><pre class="bodytext">※ 확인일(2026년 12월 30일) 기준, 변동 가능 (쿠팡 단기직 안내·인천14센터 후기 기준)
@@ -1002,7 +1006,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#1</span><span class="badge">📢 공지사항</span><label class="check"><input type="checkbox" data-check="gyeongdan-01" aria-label="[공지] 부산 경단녀·주부 재취업·알바 정보방 — 리뉴얼 환영·이용 안내 1번 올림"><span>올림</span></label></div>
               <h3 class="title">[공지] 부산 경단녀·주부 재취업·알바 정보방 — 리뉴얼 환영·이용 안내</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/01.png" download="경단녀-01-공지부산경단녀주부재취업알바정보방리.png" data-save-img="gyeongdan-01">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/01.png" download="경단녀-01-공지부산경단녀주부재취업알바정보방리.png" data-save-img="gyeongdan-01">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/01.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 485자</span></summary><pre class="bodytext">[상시 안내 · 부산 경단녀·주부 전체 회원]
@@ -1025,7 +1029,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#2</span><span class="badge">👋 가입인사</span><label class="check"><input type="checkbox" data-check="gyeongdan-02" aria-label="[가입인사] 사는 구 / 희망 시간대 / 관심 분야 — 한 줄로 첫 인사해요 2번 올림"><span>올림</span></label></div>
               <h3 class="title">[가입인사] 사는 구 / 희망 시간대 / 관심 분야 — 한 줄로 첫 인사해요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/02.png" download="경단녀-02-가입인사사는구희망시간대관심분야한줄.png" data-save-img="gyeongdan-02">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/02.png" download="경단녀-02-가입인사사는구희망시간대관심분야한줄.png" data-save-img="gyeongdan-02">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/02.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 451자</span></summary><pre class="bodytext">[상시 안내 · 부산에 사는 경단녀·주부 누구나]
@@ -1048,7 +1052,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#3</span><span class="badge">👶 아이돌봄·육아병행</span><label class="check"><input type="checkbox" data-check="gyeongdan-03" aria-label="[아이돌봄] 시간제 1,918원부터 — 부산 시간제보육·365 어린이집 정리 3번 올림"><span>올림</span></label></div>
               <h3 class="title">[아이돌봄] 시간제 1,918원부터 — 부산 시간제보육·365 어린이집 정리</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/03.png" download="경단녀-03-아이돌봄시간제1918원부터부산시간.png" data-save-img="gyeongdan-03">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/03.png" download="경단녀-03-아이돌봄시간제1918원부터부산시간.png" data-save-img="gyeongdan-03">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/03.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 473자</span></summary><pre class="bodytext">[상시 안내 · 대상: 생후 3개월~12세 이하 아동]
@@ -1071,7 +1075,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#4</span><span class="badge">💻 재택·부업·소일거리</span><label class="check"><input type="checkbox" data-check="gyeongdan-04" aria-label="[체크] 재택·부업 시작 전 4가지 — 선입금 요구는 사기예요 4번 올림"><span>올림</span></label></div>
               <h3 class="title">[체크] 재택·부업 시작 전 4가지 — 선입금 요구는 사기예요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/04.png" download="경단녀-04-체크재택부업시작전4가지선입금요구는.png" data-save-img="gyeongdan-04">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/04.png" download="경단녀-04-체크재택부업시작전4가지선입금요구는.png" data-save-img="gyeongdan-04">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/04.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 485자</span></summary><pre class="bodytext">[상시 안내 · 재택·부업을 찾는 부산 주부·경단녀]
@@ -1094,7 +1098,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#5</span><span class="badge">📝 이력서·면접 꿀팁</span><label class="check"><input type="checkbox" data-check="gyeongdan-05" aria-label="[꿀팁] 경력 공백 3줄 공식 — 면접 정장 무료 대여 드림옷장까지 5번 올림"><span>올림</span></label></div>
               <h3 class="title">[꿀팁] 경력 공백 3줄 공식 — 면접 정장 무료 대여 드림옷장까지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/05.png" download="경단녀-05-꿀팁경력공백3줄공식면접정장무료대여.png" data-save-img="gyeongdan-05">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/05.png" download="경단녀-05-꿀팁경력공백3줄공식면접정장무료대여.png" data-save-img="gyeongdan-05">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/05.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 487자</span></summary><pre class="bodytext">[상시 안내 · 부산 재취업 준비생]
@@ -1117,7 +1121,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#6</span><span class="badge">📍 부산 일자리 정보</span><label class="check"><input type="checkbox" data-check="gyeongdan-06" aria-label="[3단어] 사는 구 / 희망 분야 / 가능한 시간 — 부산 일자리 기관 찾아 드려요 6번 올림"><span>올림</span></label></div>
               <h3 class="title">[3단어] 사는 구 / 희망 분야 / 가능한 시간 — 부산 일자리 기관 찾아 드려요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/06.png" download="경단녀-06-3단어사는구희망분야가능한시간부산일.png" data-save-img="gyeongdan-06">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/06.png" download="경단녀-06-3단어사는구희망분야가능한시간부산일.png" data-save-img="gyeongdan-06">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/06.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 485자</span></summary><pre class="bodytext">[상시 안내 · 부산 거주 재취업 준비생]
@@ -1140,7 +1144,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#7</span><span class="badge">💬 자유수다</span><label class="check"><input type="checkbox" data-check="gyeongdan-07" aria-label="[투표] 재취업 준비 중 가장 고민되는 것 — ① 시간대 ② 육아 ③ 경력공백 ④ 자격증 7번 올림"><span>올림</span></label></div>
               <h3 class="title">[투표] 재취업 준비 중 가장 고민되는 것 — ① 시간대 ② 육아 ③ 경력공백 ④ 자격증</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/07.png" download="경단녀-07-투표재취업준비중가장고민되는것①시간.png" data-save-img="gyeongdan-07">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/07.png" download="경단녀-07-투표재취업준비중가장고민되는것①시간.png" data-save-img="gyeongdan-07">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/07.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">15줄 · 455자</span></summary><pre class="bodytext">[상시 안내 · 부산 재취업을 준비하는 주부·경단녀]
@@ -1165,7 +1169,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#8</span><span class="badge">💼 단시간·시간제 알바</span><label class="check"><input type="checkbox" data-check="gyeongdan-08" aria-label="[제보] 2027 최저임금 10,700원 — 이번 달 단시간 알바 시급·주휴수당 얼마예요? 8번 올림"><span>올림</span></label></div>
               <h3 class="title">[제보] 2027 최저임금 10,700원 — 이번 달 단시간 알바 시급·주휴수당 얼마예요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/08.png" download="경단녀-08-제보2027최저임금10700원이번.png" data-save-img="gyeongdan-08">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/08.png" download="경단녀-08-제보2027최저임금10700원이번.png" data-save-img="gyeongdan-08">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/08.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 488자</span></summary><pre class="bodytext">[상시 안내 · 2027년 최저시급 10,700원]
@@ -1188,7 +1192,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#9</span><span class="badge">🏫 국비지원·자격증</span><label class="check"><input type="checkbox" data-check="gyeongdan-09" aria-label="[비교] 국비지원 말고도 무료 — 부산 직업교육·여성경력온센터 과정 체크리스트 9번 올림"><span>올림</span></label></div>
               <h3 class="title">[비교] 국비지원 말고도 무료 — 부산 직업교육·여성경력온센터 과정 체크리스트</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/09.png" download="경단녀-09-비교국비지원말고도무료부산직업교육여.png" data-save-img="gyeongdan-09">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/09.png" download="경단녀-09-비교국비지원말고도무료부산직업교육여.png" data-save-img="gyeongdan-09">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/09.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">10줄 · 487자</span></summary><pre class="bodytext">[2027 1월 · 15~74세 국민 · 부산 거주 여성]
@@ -1208,7 +1212,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#10</span><span class="badge">🏢 여성새일센터·지원</span><label class="check"><input type="checkbox" data-check="gyeongdan-10" aria-label="[정리] 여성경력온센터 이용 순서 4단계 — 새일여성인턴 460만원까지 10번 올림"><span>올림</span></label></div>
               <h3 class="title">[정리] 여성경력온센터 이용 순서 4단계 — 새일여성인턴 460만원까지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/10.png" download="경단녀-10-정리여성경력온센터이용순서4단계새일.png" data-save-img="gyeongdan-10">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gyeongdan-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gyeongdan-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gyeongdan/10.png" download="경단녀-10-정리여성경력온센터이용순서4단계새일.png" data-save-img="gyeongdan-10">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gyeongdan/10.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 486자</span></summary><pre class="bodytext">[상시 안내 · 대상: 부산 거주 취업 희망 여성]
@@ -1246,7 +1250,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#1</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,500원">💰 8~10천원대 · 최고 8,500원</span><label class="check"><input type="checkbox" data-check="gwanak-01" aria-label="[신림·대학동] 돈가스·부대찌개·초밥·백반 — 8천원대 든든 한 끼 4지선다 1번 올림"><span>올림</span></label></div>
               <h3 class="title">[신림·대학동] 돈가스·부대찌개·초밥·백반 — 8천원대 든든 한 끼 4지선다</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/01.png" download="관악-01-신림대학동돈가스부대찌개초밥백반8천.png" data-save-img="gwanak-01">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/01.png" download="관악-01-신림대학동돈가스부대찌개초밥백반8천.png" data-save-img="gwanak-01">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/01.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">21줄 · 451자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1277,7 +1281,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#2</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,500원">💰 8~10천원대 · 최고 8,500원</span><label class="check"><input type="checkbox" data-check="gwanak-02" aria-label="[신림 조원·미성] 뼈해장국 8,000원·김밥 2,000원 — 골목 숨은 가격 2번 올림"><span>올림</span></label></div>
               <h3 class="title">[신림 조원·미성] 뼈해장국 8,000원·김밥 2,000원 — 골목 숨은 가격</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/02.png" download="관악-02-신림조원미성뼈해장국8000원김밥2.png" data-save-img="gwanak-02">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/02.png" download="관악-02-신림조원미성뼈해장국8000원김밥2.png" data-save-img="gwanak-02">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/02.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">20줄 · 454자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1307,7 +1311,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#3</span><span class="badge">📢 공지사항</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-03" aria-label="관악거지맵 이용 안내 — 5~8천원 한 끼, 제보는 사진 한 장이면 끝 3번 올림"><span>올림</span></label></div>
               <h3 class="title">관악거지맵 이용 안내 — 5~8천원 한 끼, 제보는 사진 한 장이면 끝</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/03.png" download="관악-03-관악거지맵이용안내58천원한끼제보는.png" data-save-img="gwanak-03">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/03.png" download="관악-03-관악거지맵이용안내58천원한끼제보는.png" data-save-img="gwanak-03">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/03.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">27줄 · 441자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30
@@ -1344,7 +1348,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#4</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-04" aria-label="[신원시장·관악시장] 모듬초밥 10P 8,000원·정김밥 4,000원 — 시장 한 줄 4번 올림"><span>올림</span></label></div>
               <h3 class="title">[신원시장·관악시장] 모듬초밥 10P 8,000원·정김밥 4,000원 — 시장 한 줄</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/04.png" download="관악-04-신원시장관악시장모듬초밥10P800.png" data-save-img="gwanak-04">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/04.png" download="관악-04-신원시장관악시장모듬초밥10P800.png" data-save-img="gwanak-04">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/04.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">20줄 · 455자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1374,7 +1378,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#5</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-05" aria-label="[제보] 집 이름·메뉴·가격 3단어면 끝 — 관악 5~8천원 한 끼 보여 주세요 5번 올림"><span>올림</span></label></div>
               <h3 class="title">[제보] 집 이름·메뉴·가격 3단어면 끝 — 관악 5~8천원 한 끼 보여 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/05.png" download="관악-05-제보집이름메뉴가격3단어면끝관악58.png" data-save-img="gwanak-05">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/05.png" download="관악-05-제보집이름메뉴가격3단어면끝관악58.png" data-save-img="gwanak-05">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/05.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">28줄 · 447자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30
@@ -1412,7 +1416,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#6</span><span class="badge">👋 가입인사</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-06" aria-label="관악거지맵 첫 가입인사 — 동네와 5~8천 원 최애 메뉴 한 줄만 남겨 주세요 6번 올림"><span>올림</span></label></div>
               <h3 class="title">관악거지맵 첫 가입인사 — 동네와 5~8천 원 최애 메뉴 한 줄만 남겨 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/06.png" download="관악-06-관악거지맵첫가입인사동네와58천원최.png" data-save-img="gwanak-06">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/06.png" download="관악-06-관악거지맵첫가입인사동네와58천원최.png" data-save-img="gwanak-06">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/06.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 314자</span></summary><pre class="bodytext">안녕하세요, 관악거지맵 첫 인사예요.
@@ -1435,7 +1439,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#7</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-07" aria-label="낙성대·인헌 6~8,000원 칼국수·수제비 4곳 — 비 오는 날 어디 가세요? 7번 올림"><span>올림</span></label></div>
               <h3 class="title">낙성대·인헌 6~8,000원 칼국수·수제비 4곳 — 비 오는 날 어디 가세요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/07.png" download="관악-07-낙성대인헌68000원칼국수수제비4.png" data-save-img="gwanak-07">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/07.png" download="관악-07-낙성대인헌68000원칼국수수제비4.png" data-save-img="gwanak-07">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/07.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">15줄 · 400자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1460,7 +1464,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#8</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-08" aria-label="봉천·은천·청림 5,500~8,000원 짜장면·한식뷔페 4곳 — 짜장 5,500원 어디? 8번 올림"><span>올림</span></label></div>
               <h3 class="title">봉천·은천·청림 5,500~8,000원 짜장면·한식뷔페 4곳 — 짜장 5,500원 어디?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/08.png" download="관악-08-봉천은천청림55008000원짜장면.png" data-save-img="gwanak-08">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/08.png" download="관악-08-봉천은천청림55008000원짜장면.png" data-save-img="gwanak-08">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/08.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">14줄 · 354자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1484,7 +1488,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#9</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-09" aria-label="봉천·낙성대 2,500~8,000원 순대국·김밥·분식 5곳 — 꽈배기 3개 2,500원 9번 올림"><span>올림</span></label></div>
               <h3 class="title">봉천·낙성대 2,500~8,000원 순대국·김밥·분식 5곳 — 꽈배기 3개 2,500원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/09.png" download="관악-09-봉천낙성대25008000원순대국김.png" data-save-img="gwanak-09">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/09.png" download="관악-09-봉천낙성대25008000원순대국김.png" data-save-img="gwanak-09">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/09.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">15줄 · 403자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1509,7 +1513,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#10</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gwanak-10" aria-label="이번 주 서울대입구·봉천·낙성대 5~8천 원 득템 인증함 — 사진+가격 한 줄 10번 올림"><span>올림</span></label></div>
               <h3 class="title">이번 주 서울대입구·봉천·낙성대 5~8천 원 득템 인증함 — 사진+가격 한 줄</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/10.png" download="관악-10-이번주서울대입구봉천낙성대58천원득.png" data-save-img="gwanak-10">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/10.png" download="관악-10-이번주서울대입구봉천낙성대58천원득.png" data-save-img="gwanak-10">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/10.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">14줄 · 314자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1533,7 +1537,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#11</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,900원">💰 5~7천원대 · 최고 7,900원</span><label class="check"><input type="checkbox" data-check="gwanak-11" aria-label="낙성대역 4~7,900원 백반·찌개 4곳 — 김치찌개 4,000원 어디? 11번 올림"><span>올림</span></label></div>
               <h3 class="title">낙성대역 4~7,900원 백반·찌개 4곳 — 김치찌개 4,000원 어디?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/11.png" download="관악-11-낙성대역47900원백반찌개4곳김치.png" data-save-img="gwanak-11">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/11.png" download="관악-11-낙성대역47900원백반찌개4곳김치.png" data-save-img="gwanak-11">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/11.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">15줄 · 419자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1558,7 +1562,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#12</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,500원">💰 5~7천원대 · 최고 7,500원</span><label class="check"><input type="checkbox" data-check="gwanak-12" aria-label="서울대입구역 5~7,500원 국수·해장국 4곳 — 오늘 점심 어디 가세요? 12번 올림"><span>올림</span></label></div>
               <h3 class="title">서울대입구역 5~7,500원 국수·해장국 4곳 — 오늘 점심 어디 가세요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/12.png" download="관악-12-서울대입구역57500원국수해장국4.png" data-save-img="gwanak-12">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/12.png" download="관악-12-서울대입구역57500원국수해장국4.png" data-save-img="gwanak-12">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/12.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">14줄 · 462자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1582,7 +1586,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#13</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,500원">💰 5~7천원대 · 최고 7,500원</span><label class="check"><input type="checkbox" data-check="gwanak-13" aria-label="은천·남현 5,000~7,500원 냉면·국수·찌개 4곳 — 냉면 5,000원 어디? 13번 올림"><span>올림</span></label></div>
               <h3 class="title">은천·남현 5,000~7,500원 냉면·국수·찌개 4곳 — 냉면 5,000원 어디?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/13.png" download="관악-13-은천남현50007500원냉면국수찌.png" data-save-img="gwanak-13">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/13.png" download="관악-13-은천남현50007500원냉면국수찌.png" data-save-img="gwanak-13">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/13.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">13줄 · 368자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1605,7 +1609,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#14</span><span class="badge">💬 자유수다</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,500원">💰 5~7천원대 · 최고 7,500원</span><label class="check"><input type="checkbox" data-check="gwanak-14" aria-label="내 상황 3단어만 적으면 맞는 밥집 추천 — 동네 / 메뉴 / 예산 14번 올림"><span>올림</span></label></div>
               <h3 class="title">내 상황 3단어만 적으면 맞는 밥집 추천 — 동네 / 메뉴 / 예산</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/14.png" download="관악-14-내상황3단어만적으면맞는밥집추천동네.png" data-save-img="gwanak-14">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/14.png" download="관악-14-내상황3단어만적으면맞는밥집추천동네.png" data-save-img="gwanak-14">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/14.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">14줄 · 309자</span></summary><pre class="bodytext">아직 뭘 먹을지 못 정하셨나요?
@@ -1629,7 +1633,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#15</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gwanak-15" aria-label="[고시촌] 대학동 5~7천원 한 끼 7곳 — 공부하다 배고플 때 어디 가세요? 15번 올림"><span>올림</span></label></div>
               <h3 class="title">[고시촌] 대학동 5~7천원 한 끼 7곳 — 공부하다 배고플 때 어디 가세요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/15.png" download="관악-15-고시촌대학동57천원한끼7곳공부하다.png" data-save-img="gwanak-15">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/15.png" download="관악-15-고시촌대학동57천원한끼7곳공부하다.png" data-save-img="gwanak-15">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/15.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">17줄 · 458자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1656,7 +1660,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#16</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gwanak-16" aria-label="[신대방역] 우육면 7,000원·떡볶이 2,500원 — 걸어서 5분 반값 골목 16번 올림"><span>올림</span></label></div>
               <h3 class="title">[신대방역] 우육면 7,000원·떡볶이 2,500원 — 걸어서 5분 반값 골목</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/16.png" download="관악-16-신대방역우육면7000원떡볶이250.png" data-save-img="gwanak-16">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/16.png" download="관악-16-신대방역우육면7000원떡볶이250.png" data-save-img="gwanak-16">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/16.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">18줄 · 435자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1684,7 +1688,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#17</span><span class="badge">💬 자유수다</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gwanak-17" aria-label="[자유수다] 관악 자취생 점심 4지선다 — 오늘은 국물? 밥? 면? 17번 올림"><span>올림</span></label></div>
               <h3 class="title">[자유수다] 관악 자취생 점심 4지선다 — 오늘은 국물? 밥? 면?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/17.png" download="관악-17-자유수다관악자취생점심4지선다오늘은.png" data-save-img="gwanak-17">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/17.png" download="관악-17-자유수다관악자취생점심4지선다오늘은.png" data-save-img="gwanak-17">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/17.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">21줄 · 431자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1715,7 +1719,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#18</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gwanak-18" aria-label="관악로·봉천로 7,000원대 김치볶음밥·초밥 4곳 — 오늘 점심 뭐 먹지? 18번 올림"><span>올림</span></label></div>
               <h3 class="title">관악로·봉천로 7,000원대 김치볶음밥·초밥 4곳 — 오늘 점심 뭐 먹지?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/18.png" download="관악-18-관악로봉천로7000원대김치볶음밥초.png" data-save-img="gwanak-18">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/18.png" download="관악-18-관악로봉천로7000원대김치볶음밥초.png" data-save-img="gwanak-18">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/18.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">14줄 · 382자</span></summary><pre class="bodytext">※ 행안부 착한가격업소 공개자료(2026.09.30) · 확인일 2026.12.30 · 가격은 바뀔 수 있음
@@ -1739,7 +1743,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#19</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 5,000원">💰 5~7천원대 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="gwanak-19" aria-label="[신원시장] 칼국수 5,000원부터 탕수육 4,000원까지 — 시장 점심 4지선다 19번 올림"><span>올림</span></label></div>
               <h3 class="title">[신원시장] 칼국수 5,000원부터 탕수육 4,000원까지 — 시장 점심 4지선다</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/19.png" download="관악-19-신원시장칼국수5000원부터탕수육4.png" data-save-img="gwanak-19">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/19.png" download="관악-19-신원시장칼국수5000원부터탕수육4.png" data-save-img="gwanak-19">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/19.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">24줄 · 444자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1773,7 +1777,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#20</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 5,000원">💰 5~7천원대 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="gwanak-20" aria-label="[신림역] 잔치국수 5,000원·김밥 1,900원 — 점심 고민 땐 3단어 20번 올림"><span>올림</span></label></div>
               <h3 class="title">[신림역] 잔치국수 5,000원·김밥 1,900원 — 점심 고민 땐 3단어</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/20.png" download="관악-20-신림역잔치국수5000원김밥1900.png" data-save-img="gwanak-20">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gwanak-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gwanak-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gwanak/20.png" download="관악-20-신림역잔치국수5000원김밥1900.png" data-save-img="gwanak-20">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gwanak/20.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">20줄 · 456자</span></summary><pre class="bodytext">[상시 안내] ※ 확인일 2026.12.30 · 착한가격업소 자료 기준
@@ -1818,7 +1822,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#1</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 10,000원">💰 8~10천원대 · 최고 10,000원</span><label class="check"><input type="checkbox" data-check="songpa-01" aria-label="송파 해장국·설렁탕·부대찌개 6,000~10,000원 6곳 — 아침 겸 점심 1번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 해장국·설렁탕·부대찌개 6,000~10,000원 6곳 — 아침 겸 점심</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/01.png" download="송파-01-송파해장국설렁탕부대찌개600010.png" data-save-img="songpa-01">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/01.png" download="송파-01-송파해장국설렁탕부대찌개600010.png" data-save-img="songpa-01">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/01.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">69줄 · 922자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -1897,7 +1901,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#2</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 10,000원">💰 8~10천원대 · 최고 10,000원</span><label class="check"><input type="checkbox" data-check="songpa-02" aria-label="송파 파스타·쌀국수·어묵우동 6,500~10,000원 3곳 — 문정·거여 점심 2번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 파스타·쌀국수·어묵우동 6,500~10,000원 3곳 — 문정·거여 점심</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/02.png" download="송파-02-송파파스타쌀국수어묵우동650010.png" data-save-img="songpa-02">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/02.png" download="송파-02-송파파스타쌀국수어묵우동650010.png" data-save-img="songpa-02">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/02.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">39줄 · 638자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -1946,7 +1950,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#3</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,900원">💰 8~10천원대 · 최고 9,900원</span><label class="check"><input type="checkbox" data-check="songpa-03" aria-label="송파 돈까스·제육덮밥 8,500~9,900원 3곳 — 포장 돈까스는 6,500원 3번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 돈까스·제육덮밥 8,500~9,900원 3곳 — 포장 돈까스는 6,500원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/03.png" download="송파-03-송파돈까스제육덮밥85009900원.png" data-save-img="songpa-03">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/03.png" download="송파-03-송파돈까스제육덮밥85009900원.png" data-save-img="songpa-03">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/03.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">39줄 · 610자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -1995,7 +1999,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#4</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="songpa-04" aria-label="송파 잔치국수·손칼국수·막국수 6,000~9,000원 6곳 — 따뜻한 면 한 그릇 4번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 잔치국수·손칼국수·막국수 6,000~9,000원 6곳 — 따뜻한 면 한 그릇</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/04.png" download="송파-04-송파잔치국수손칼국수막국수60009.png" data-save-img="songpa-04">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/04.png" download="송파-04-송파잔치국수손칼국수막국수60009.png" data-save-img="songpa-04">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/04.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">69줄 · 957자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2074,7 +2078,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#5</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="songpa-05" aria-label="송파 김치찌개·된장찌개·청국장 6,000~9,000원 8곳 — 백반까지 5번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 김치찌개·된장찌개·청국장 6,000~9,000원 8곳 — 백반까지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/05.png" download="송파-05-송파김치찌개된장찌개청국장60009.png" data-save-img="songpa-05">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/05.png" download="송파-05-송파김치찌개된장찌개청국장60009.png" data-save-img="songpa-05">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/05.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">72줄 · 1025자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2156,7 +2160,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#6</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="songpa-06" aria-label="송파 고기 100g 4,500원 — 풍납 대박 대패삼겹·우삼겹 200g 9,000원 6번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 고기 100g 4,500원 — 풍납 대박 대패삼겹·우삼겹 200g 9,000원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/06.png" download="송파-06-송파고기100g4500원풍납대박대.png" data-save-img="songpa-06">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/06.png" download="송파-06-송파고기100g4500원풍납대박대.png" data-save-img="songpa-06">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/06.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">39줄 · 668자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2205,7 +2209,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#7</span><span class="badge">📢 공지사항</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-07" aria-label="송파거지맵 이용 안내 — 5개 게시판과 가격 표기 원칙 (꼭 읽어 주세요) 7번 올림"><span>올림</span></label></div>
               <h3 class="title">송파거지맵 이용 안내 — 5개 게시판과 가격 표기 원칙 (꼭 읽어 주세요)</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/07.png" download="송파-07-송파거지맵이용안내5개게시판과가격표.png" data-save-img="songpa-07">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/07.png" download="송파-07-송파거지맵이용안내5개게시판과가격표.png" data-save-img="songpa-07">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/07.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">46줄 · 804자</span></summary><pre class="bodytext">※ 카페 첫 공지 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2261,7 +2265,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#8</span><span class="badge">📢 공지사항</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-08" aria-label="송파거지맵 가격 제보·정정 3단계 — 메뉴·가격·확인일만 남겨 주세요 8번 올림"><span>올림</span></label></div>
               <h3 class="title">송파거지맵 가격 제보·정정 3단계 — 메뉴·가격·확인일만 남겨 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/08.png" download="송파-08-송파거지맵가격제보정정3단계메뉴가격.png" data-save-img="songpa-08">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/08.png" download="송파-08-송파거지맵가격제보정정3단계메뉴가격.png" data-save-img="songpa-08">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/08.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">41줄 · 644자</span></summary><pre class="bodytext">※ 가격 제보·정정 안내 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2312,7 +2316,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#9</span><span class="badge">👋 가입인사</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-09" aria-label="송파거지맵 가입인사 — 나이대·동네·가격대 딱 3단어만 댓글로 9번 올림"><span>올림</span></label></div>
               <h3 class="title">송파거지맵 가입인사 — 나이대·동네·가격대 딱 3단어만 댓글로</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/09.png" download="송파-09-송파거지맵가입인사나이대동네가격대딱.png" data-save-img="songpa-09">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/09.png" download="송파-09-송파거지맵가입인사나이대동네가격대딱.png" data-save-img="songpa-09">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/09.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">41줄 · 647자</span></summary><pre class="bodytext">※ 가입인사 고정 틀 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2363,7 +2367,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#10</span><span class="badge">👋 가입인사</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-10" aria-label="송파 7개 동 한눈에 — 잠실·석촌·방이·송파·문정·가락·장지 어디세요? 10번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 7개 동 한눈에 — 잠실·석촌·방이·송파·문정·가락·장지 어디세요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/10.png" download="송파-10-송파7개동한눈에잠실석촌방이송파문정.png" data-save-img="songpa-10">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/10.png" download="송파-10-송파7개동한눈에잠실석촌방이송파문정.png" data-save-img="songpa-10">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/10.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">60줄 · 820자</span></summary><pre class="bodytext">※ 동네 안내 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2433,7 +2437,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#11</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-11" aria-label="송파 동네별 5,000~8,000원 한 끼 7곳 — 잠실·석촌·방이·송파·가락·문정·삼전 11번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 동네별 5,000~8,000원 한 끼 7곳 — 잠실·석촌·방이·송파·가락·문정·삼전</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/11.png" download="송파-11-송파동네별50008000원한끼7곳.png" data-save-img="songpa-11">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/11.png" download="송파-11-송파동네별50008000원한끼7곳.png" data-save-img="songpa-11">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/11.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">67줄 · 914자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2510,7 +2514,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#12</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-12" aria-label="송파 착한가격업소 92곳 분석 — 5,000~8,000원 한 끼만 고른 기준 3가지 12번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 착한가격업소 92곳 분석 — 5,000~8,000원 한 끼만 고른 기준 3가지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/12.png" download="송파-12-송파착한가격업소92곳분석50008.png" data-save-img="songpa-12">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/12.png" download="송파-12-송파착한가격업소92곳분석50008.png" data-save-img="songpa-12">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/12.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">40줄 · 706자</span></summary><pre class="bodytext">※ 데이터 정리 노트 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2560,7 +2564,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#13</span><span class="badge">💬 자유수다</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="songpa-13" aria-label="오늘 점심 동네·예산·메뉴 딱 3단어만 — 맞춤 밥집 추천해 드려요 13번 올림"><span>올림</span></label></div>
               <h3 class="title">오늘 점심 동네·예산·메뉴 딱 3단어만 — 맞춤 밥집 추천해 드려요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/13.png" download="송파-13-오늘점심동네예산메뉴딱3단어만맞춤밥.png" data-save-img="songpa-13">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/13.png" download="송파-13-오늘점심동네예산메뉴딱3단어만맞춤밥.png" data-save-img="songpa-13">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/13.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">41줄 · 733자</span></summary><pre class="bodytext">※ 자유수다 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2611,7 +2615,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#14</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="songpa-14" aria-label="송파 짜장면 5,000~7,000원 5곳 — 짬뽕까지 8,500원 이하 14번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 짜장면 5,000~7,000원 5곳 — 짬뽕까지 8,500원 이하</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/14.png" download="송파-14-송파짜장면50007000원5곳짬뽕.png" data-save-img="songpa-14">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/14.png" download="송파-14-송파짜장면50007000원5곳짬뽕.png" data-save-img="songpa-14">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/14.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">59줄 · 855자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2680,7 +2684,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#15</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="songpa-15" aria-label="송파 7,000원 이하 한 상 인증 자랑 — 사진 한 장 남겨 주세요 15번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 7,000원 이하 한 상 인증 자랑 — 사진 한 장 남겨 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/15.png" download="송파-15-송파7000원이하한상인증자랑사진한.png" data-save-img="songpa-15">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/15.png" download="송파-15-송파7000원이하한상인증자랑사진한.png" data-save-img="songpa-15">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/15.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">31줄 · 587자</span></summary><pre class="bodytext">※ 회원 제보·인증 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2721,7 +2725,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#16</span><span class="badge">💬 자유수다</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="songpa-16" aria-label="송파 5,000~7,000원 한 끼 4지선다 — 번호만 달면 맞춤 답변! 16번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 5,000~7,000원 한 끼 4지선다 — 번호만 달면 맞춤 답변!</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/16.png" download="송파-16-송파50007000원한끼4지선다번.png" data-save-img="songpa-16">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/16.png" download="송파-16-송파50007000원한끼4지선다번.png" data-save-img="songpa-16">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/16.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">33줄 · 785자</span></summary><pre class="bodytext">※ 자유수다 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2764,7 +2768,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#17</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 5,000원">💰 5천원 이하 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="songpa-17" aria-label="송파 5,000원 이하 한 끼 6곳 — 김밥 3,500원·유부초밥 2,500원 17번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 5,000원 이하 한 끼 6곳 — 김밥 3,500원·유부초밥 2,500원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/17.png" download="송파-17-송파5000원이하한끼6곳김밥350.png" data-save-img="songpa-17">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/17.png" download="송파-17-송파5000원이하한끼6곳김밥350.png" data-save-img="songpa-17">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/17.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">70줄 · 1028자</span></summary><pre class="bodytext">※ 행정안전부 착한가격업소 현황(2026년 9월 30일 기준) · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2844,7 +2848,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#18</span><span class="badge">💬 자유수다</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 5,000원">💰 5천원 이하 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="songpa-18" aria-label="송파 커트 5,000원·셔츠 세탁 2,000원 — 밥값 아끼는 생활 꿀팁 10곳 18번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 커트 5,000원·셔츠 세탁 2,000원 — 밥값 아끼는 생활 꿀팁 10곳</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/18.png" download="송파-18-송파커트5000원셔츠세탁2000원.png" data-save-img="songpa-18">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/18.png" download="송파-18-송파커트5000원셔츠세탁2000원.png" data-save-img="songpa-18">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/18.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">41줄 · 823자</span></summary><pre class="bodytext">※ 자유수다 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2895,7 +2899,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#19</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 3,500원">💰 5천원 이하 · 최고 3,500원</span><label class="check"><input type="checkbox" data-check="songpa-19" aria-label="오늘 득템한 한 끼 한 줄 제보 — 송파 3,500원 김밥·2,500원 유부초밥 19번 올림"><span>올림</span></label></div>
               <h3 class="title">오늘 득템한 한 끼 한 줄 제보 — 송파 3,500원 김밥·2,500원 유부초밥</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/19.png" download="송파-19-오늘득템한한끼한줄제보송파3500원.png" data-save-img="songpa-19">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/19.png" download="송파-19-오늘득템한한끼한줄제보송파3500원.png" data-save-img="songpa-19">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/19.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">37줄 · 627자</span></summary><pre class="bodytext">※ 회원 제보·인증 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -2942,7 +2946,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#20</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-d" title="가격대 무료·반값 · 대표 최고가 무료·반값">🆓 무료·반값</span><label class="check"><input type="checkbox" data-check="songpa-20" aria-label="송파 무료·반값·꿀팁 제보함 — 주차·도서관·마감할인·체육관 4종 20번 올림"><span>올림</span></label></div>
               <h3 class="title">송파 무료·반값·꿀팁 제보함 — 주차·도서관·마감할인·체육관 4종</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/20.png" download="송파-20-송파무료반값꿀팁제보함주차도서관마감.png" data-save-img="songpa-20">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="songpa-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="songpa-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/songpa/20.png" download="송파-20-송파무료반값꿀팁제보함주차도서관마감.png" data-save-img="songpa-20">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/songpa/20.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">39줄 · 628자</span></summary><pre class="bodytext">※ 회원 제보·인증 · 확인일(2026년 12월 30일) 기준, 바뀔 수 있음
@@ -3006,7 +3010,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#1</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 10,000원">💰 8~10천원대 · 최고 10,000원</span><label class="check"><input type="checkbox" data-check="gangseo-01" aria-label="방화·공항 5,000~10,000원 한 끼 11곳 — 짜장면 5,000원부터 1번 올림"><span>올림</span></label></div>
               <h3 class="title">방화·공항 5,000~10,000원 한 끼 11곳 — 짜장면 5,000원부터</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/01.png" download="강서-01-방화공항500010000원한끼11.png" data-save-img="gangseo-01">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-01">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-01">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/01.png" download="강서-01-방화공항500010000원한끼11.png" data-save-img="gangseo-01">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/01.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">52줄 · 940자</span></summary><pre class="bodytext">동네 분들, 방화·공항 쪽은 5,000원짜리 짜장면부터
@@ -3068,7 +3072,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#2</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 10,000원">💰 8~10천원대 · 최고 10,000원</span><label class="check"><input type="checkbox" data-check="gangseo-02" aria-label="가양·내발산 한 끼 8곳 — 비빔밥 6,500원·타코 3,000원 2번 올림"><span>올림</span></label></div>
               <h3 class="title">가양·내발산 한 끼 8곳 — 비빔밥 6,500원·타코 3,000원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/02.png" download="강서-02-가양내발산한끼8곳비빔밥6500원타.png" data-save-img="gangseo-02">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-02">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-02">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/02.png" download="강서-02-가양내발산한끼8곳비빔밥6500원타.png" data-save-img="gangseo-02">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/02.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">47줄 · 764자</span></summary><pre class="bodytext">가양·내발산 쪽은 밥 한 그릇부터 타코·중식까지
@@ -3125,7 +3129,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#3</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 10,000원">💰 8~10천원대 · 최고 10,000원</span><label class="check"><input type="checkbox" data-check="gangseo-03" aria-label="강서 돈까스·양식 1만원 안쪽 8곳 — 브리또 4,900원부터 3번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 돈까스·양식 1만원 안쪽 8곳 — 브리또 4,900원부터</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/03.png" download="강서-03-강서돈까스양식1만원안쪽8곳브리또4.png" data-save-img="gangseo-03">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-03">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-03">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/03.png" download="강서-03-강서돈까스양식1만원안쪽8곳브리또4.png" data-save-img="gangseo-03">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/03.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">49줄 · 870자</span></summary><pre class="bodytext">가끔은 국물 말고 바삭한 돈까스, 랩, 파스타가 땡기죠.
@@ -3184,7 +3188,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#4</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,500원">💰 8~10천원대 · 최고 9,500원</span><label class="check"><input type="checkbox" data-check="gangseo-04" aria-label="강서 젊은 입맛 한 끼 7곳 — 육회비빔밥 7,900원·파스타 9,500원 4번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 젊은 입맛 한 끼 7곳 — 육회비빔밥 7,900원·파스타 9,500원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/04.png" download="강서-04-강서젊은입맛한끼7곳육회비빔밥790.png" data-save-img="gangseo-04">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-04">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-04">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/04.png" download="강서-04-강서젊은입맛한끼7곳육회비빔밥790.png" data-save-img="gangseo-04">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/04.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">44줄 · 751자</span></summary><pre class="bodytext">동네 분들, 가끔은 칼국수 말고 다른 한 끼가 땡길 때 있죠.
@@ -3238,7 +3242,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#5</span><span class="badge">👋 가입인사</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-05" aria-label="강서거지맵 첫 인사 — 사는 동네·한 끼 예산 3단어로 남겨 주세요 5번 올림"><span>올림</span></label></div>
               <h3 class="title">강서거지맵 첫 인사 — 사는 동네·한 끼 예산 3단어로 남겨 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/05.png" download="강서-05-강서거지맵첫인사사는동네한끼예산3단.png" data-save-img="gangseo-05">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-05">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-05">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/05.png" download="강서-05-강서거지맵첫인사사는동네한끼예산3단.png" data-save-img="gangseo-05">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/05.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">43줄 · 632자</span></summary><pre class="bodytext">안녕하세요! 강서거지맵 첫 인사 글이에요.
@@ -3291,7 +3295,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#6</span><span class="badge">👋 가입인사</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-06" aria-label="신규 회원 인사 — 동네·예산·취향 3단어만 남겨 주세요 6번 올림"><span>올림</span></label></div>
               <h3 class="title">신규 회원 인사 — 동네·예산·취향 3단어만 남겨 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/06.png" download="강서-06-신규회원인사동네예산취향3단어만남겨.png" data-save-img="gangseo-06">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-06">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-06">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/06.png" download="강서-06-신규회원인사동네예산취향3단어만남겨.png" data-save-img="gangseo-06">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/06.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">43줄 · 623자</span></summary><pre class="bodytext">처음 오신 분들 환영해요.
@@ -3344,7 +3348,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#7</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-07" aria-label="마곡 7천~9천원 직장인 점심 6곳 — 한식뷔페 9,000원 포함 7번 올림"><span>올림</span></label></div>
               <h3 class="title">마곡 7천~9천원 직장인 점심 6곳 — 한식뷔페 9,000원 포함</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/07.png" download="강서-07-마곡7천9천원직장인점심6곳한식뷔페.png" data-save-img="gangseo-07">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-07">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-07">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/07.png" download="강서-07-마곡7천9천원직장인점심6곳한식뷔페.png" data-save-img="gangseo-07">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/07.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">43줄 · 755자</span></summary><pre class="bodytext">마곡 직장인 점심, 1만원 안쪽으로 해결하는 곳만 모았어요.
@@ -3397,7 +3401,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#8</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-08" aria-label="등촌·염창 2,000~9,000원 김밥·찌개 6곳 — 김밥 2,000원집 포함 8번 올림"><span>올림</span></label></div>
               <h3 class="title">등촌·염창 2,000~9,000원 김밥·찌개 6곳 — 김밥 2,000원집 포함</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/08.png" download="강서-08-등촌염창20009000원김밥찌개6.png" data-save-img="gangseo-08">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-08">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-08">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/08.png" download="강서-08-등촌염창20009000원김밥찌개6.png" data-save-img="gangseo-08">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/08.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">43줄 · 750자</span></summary><pre class="bodytext">등촌·염창은 2,000원 김밥부터 9,000원 정식까지 폭이 넓어요.
@@ -3450,7 +3454,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#9</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-09" aria-label="강서 해장국·찌개·국밥 7곳 — 5,000원 한우국밥부터 9번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 해장국·찌개·국밥 7곳 — 5,000원 한우국밥부터</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/09.png" download="강서-09-강서해장국찌개국밥7곳5000원한우.png" data-save-img="gangseo-09">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-09">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-09">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/09.png" download="강서-09-강서해장국찌개국밥7곳5000원한우.png" data-save-img="gangseo-09">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/09.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">42줄 · 790자</span></summary><pre class="bodytext">아침에 속 풀 한 그릇, 저녁에 든든한 찌개 한 상.
@@ -3502,7 +3506,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#10</span><span class="badge">💬 자유수다</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 9,000원">💰 8~10천원대 · 최고 9,000원</span><label class="check"><input type="checkbox" data-check="gangseo-10" aria-label="강서 점심 조건 4지선다 투표 — 혼밥·직장인·국밥·가볍게 맞춤 추천 10번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 점심 조건 4지선다 투표 — 혼밥·직장인·국밥·가볍게 맞춤 추천</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/10.png" download="강서-10-강서점심조건4지선다투표혼밥직장인국.png" data-save-img="gangseo-10">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-10">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-10">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/10.png" download="강서-10-강서점심조건4지선다투표혼밥직장인국.png" data-save-img="gangseo-10">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/10.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">48줄 · 860자</span></summary><pre class="bodytext">사람마다 점심 조건이 다르죠.
@@ -3560,7 +3564,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#11</span><span class="badge">📢 공지사항</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gangseo-11" aria-label="강서거지맵 첫 공지 — 게시판 5개와 가격 제보 3가지 약속 11번 올림"><span>올림</span></label></div>
               <h3 class="title">강서거지맵 첫 공지 — 게시판 5개와 가격 제보 3가지 약속</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/11.png" download="강서-11-강서거지맵첫공지게시판5개와가격제보.png" data-save-img="gangseo-11">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-11">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-11">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/11.png" download="강서-11-강서거지맵첫공지게시판5개와가격제보.png" data-save-img="gangseo-11">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/11.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">41줄 · 604자</span></summary><pre class="bodytext">안녕하세요, 강서거지맵 관리자입니다.
@@ -3611,7 +3615,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#12</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gangseo-12" aria-label="화곡·까치산 5천~8천원 칼국수·김밥 9곳 — 국수 6,000원부터 12번 올림"><span>올림</span></label></div>
               <h3 class="title">화곡·까치산 5천~8천원 칼국수·김밥 9곳 — 국수 6,000원부터</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/12.png" download="강서-12-화곡까치산5천8천원칼국수김밥9곳국.png" data-save-img="gangseo-12">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-12">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-12">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/12.png" download="강서-12-화곡까치산5천8천원칼국수김밥9곳국.png" data-save-img="gangseo-12">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/12.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">51줄 · 855자</span></summary><pre class="bodytext">동네 분들, 화곡·까치산에서 국물 한 그릇 생각날 때
@@ -3672,7 +3676,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#13</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gangseo-13" aria-label="강서 국물 한 끼 4지선다 — 번호별 맞춤 밥집 4가지 정리 13번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 국물 한 끼 4지선다 — 번호별 맞춤 밥집 4가지 정리</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/13.png" download="강서-13-강서국물한끼4지선다번호별맞춤밥집4.png" data-save-img="gangseo-13">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-13">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-13">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/13.png" download="강서-13-강서국물한끼4지선다번호별맞춤밥집4.png" data-save-img="gangseo-13">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/13.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">46줄 · 721자</span></summary><pre class="bodytext">찬 바람 부는 날, 강서에서 국물 한 그릇 땡기실 때 있죠.
@@ -3728,7 +3732,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#14</span><span class="badge">💬 자유수다</span><span class="pricetag pt-a" title="가격대 8,000~10,000원대 · 대표 최고가 8,000원">💰 8~10천원대 · 최고 8,000원</span><label class="check"><input type="checkbox" data-check="gangseo-14" aria-label="강서 5천~8천원 한 끼 4지선다 투표 — 번호별 맞춤 답변 4가지 14번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 5천~8천원 한 끼 4지선다 투표 — 번호별 맞춤 답변 4가지</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/14.png" download="강서-14-강서5천8천원한끼4지선다투표번호별.png" data-save-img="gangseo-14">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-14">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-14">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/14.png" download="강서-14-강서5천8천원한끼4지선다투표번호별.png" data-save-img="gangseo-14">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/14.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">44줄 · 707자</span></summary><pre class="bodytext">동네 분들, 오늘 점심 5,000~8,000원으로 먹는다면
@@ -3782,7 +3786,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#15</span><span class="badge">📢 공지사항</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gangseo-15" aria-label="강서거지맵 가격 제보 양식 3단계 — 실수령 한 줄 제보 환영 15번 올림"><span>올림</span></label></div>
               <h3 class="title">강서거지맵 가격 제보 양식 3단계 — 실수령 한 줄 제보 환영</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/15.png" download="강서-15-강서거지맵가격제보양식3단계실수령한.png" data-save-img="gangseo-15">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-15">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-15">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/15.png" download="강서-15-강서거지맵가격제보양식3단계실수령한.png" data-save-img="gangseo-15">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/15.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">42줄 · 611자</span></summary><pre class="bodytext">이 카페는 가격을 직접 확인한 사람의 한 줄 제보로 굴러갑니다.
@@ -3834,7 +3838,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#16</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-b" title="가격대 5,000~7,000원대 · 대표 최고가 7,000원">💰 5~7천원대 · 최고 7,000원</span><label class="check"><input type="checkbox" data-check="gangseo-16" aria-label="강서 실수령 1줄 제보함 — 오늘 한 끼 얼마 내고 드셨나요? 16번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 실수령 1줄 제보함 — 오늘 한 끼 얼마 내고 드셨나요?</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/16.png" download="강서-16-강서실수령1줄제보함오늘한끼얼마내고.png" data-save-img="gangseo-16">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-16">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-16">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/16.png" download="강서-16-강서실수령1줄제보함오늘한끼얼마내고.png" data-save-img="gangseo-16">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/16.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">40줄 · 628자</span></summary><pre class="bodytext">오늘 점심, 실제로 얼마 내고 드셨나요?
@@ -3884,7 +3888,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#17</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 5,000원">💰 5천원 이하 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="gangseo-17" aria-label="강서 5,000원 이하 한 끼 10곳 — 2,000원 김밥부터 17번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 5,000원 이하 한 끼 10곳 — 2,000원 김밥부터</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/17.png" download="강서-17-강서5000원이하한끼10곳2000.png" data-save-img="gangseo-17">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-17">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-17">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/17.png" download="강서-17-강서5000원이하한끼10곳2000.png" data-save-img="gangseo-17">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/17.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">52줄 · 826자</span></summary><pre class="bodytext">오늘 한 끼 5,000원으로 끝내는 방법, 강서에 아직 있어요.
@@ -3946,7 +3950,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#18</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 5,000원">💰 5천원 이하 · 최고 5,000원</span><label class="check"><input type="checkbox" data-check="gangseo-18" aria-label="강서 득템 인증 3단계 — 2,000원 김밥·5,000원 국밥 확인해 주세요 18번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 득템 인증 3단계 — 2,000원 김밥·5,000원 국밥 확인해 주세요</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/18.png" download="강서-18-강서득템인증3단계2000원김밥50.png" data-save-img="gangseo-18">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-18">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-18">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/18.png" download="강서-18-강서득템인증3단계2000원김밥50.png" data-save-img="gangseo-18">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/18.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">42줄 · 704자</span></summary><pre class="bodytext">이 집 아직 5,000원이에요. 한 마디가 동네에 큰 도움이 돼요.
@@ -3998,7 +4002,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#19</span><span class="badge">🍜 가성비 밥집</span><span class="pricetag pt-c" title="가격대 5,000원 이하 · 대표 최고가 3,000원">💰 5천원 이하 · 최고 3,000원</span><label class="check"><input type="checkbox" data-check="gangseo-19" aria-label="강서 동네별 최저가 한 곳씩 — 등촌 2,000원·화곡 3,000원 19번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 동네별 최저가 한 곳씩 — 등촌 2,000원·화곡 3,000원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/19.png" download="강서-19-강서동네별최저가한곳씩등촌2000원.png" data-save-img="gangseo-19">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-19">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-19">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/19.png" download="강서-19-강서동네별최저가한곳씩등촌2000원.png" data-save-img="gangseo-19">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/19.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">49줄 · 780자</span></summary><pre class="bodytext">동네마다 제일 싼 한 끼가 궁금하지 않으세요?
@@ -4057,7 +4061,7 @@
             <div class="cmain">
               <div class="ctop"><span class="num">#20</span><span class="badge">📸 회원 제보·인증</span><span class="pricetag pt-d" title="가격대 무료·반값 · 대표 최고가 무료·반값">🆓 무료·반값</span><label class="check"><input type="checkbox" data-check="gangseo-20" aria-label="강서 무료·반값 꿀팁 제보함 — 커트 8,000원·목욕 8,000원 20번 올림"><span>올림</span></label></div>
               <h3 class="title">강서 무료·반값 꿀팁 제보함 — 커트 8,000원·목욕 8,000원</h3>
-              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/20.png" download="강서-20-강서무료반값꿀팁제보함커트8000원.png" data-save-img="gangseo-20">⬇️ 이미지 저장</a></div>
+              <div class="actions"><button type="button" class="btn" data-copy="title" data-id="gangseo-20">📋 제목 복사</button><button type="button" class="btn btn-primary" data-copy="body" data-id="gangseo-20">📋 본문 복사</button><a class="btn btn-img" href="seoul3-renew2-2026-12-30-img/gangseo/20.png" download="강서-20-강서무료반값꿀팁제보함커트8000원.png" data-save-img="gangseo-20">⬇️ 이미지 저장</a><button type="button" class="btn btn-copyimg" data-copy-img="seoul3-renew2-2026-12-30-img/gangseo/20.png">📋 이미지 복사</button></div>
             </div>
           </div>
           <details class="pv"><summary>👁 본문 미리보기<span class="pv-meta">50줄 · 754자</span></summary><pre class="bodytext">밥집 말고도 동네에 &quot;이 가격 실화?&quot; 하는 곳들이 있어요.
@@ -4313,6 +4317,78 @@
       .catch(function(){ try { trigger(url,false); ok(); } catch(e){ toast('저장이 막혔어요. 사진을 길게 눌러 이미지 저장을 해 주세요'); } });
   }
 
+  function copyImage(url, btn) {
+    function fail() { toast('우클릭 → 이미지 복사를 써 주세요'); }
+    function succeed() {
+      flash(btn, '복사됨! ✅');
+      toast('이미지 복사 완료! 당근 창에서 Ctrl+V');
+    }
+    if (!window.isSecureContext || !navigator.clipboard || !navigator.clipboard.write || !window.ClipboardItem) {
+      fail();
+      return;
+    }
+    function toPngBlob(blob) {
+      return new Promise(function (resolve, reject) {
+        function draw(src, w, h) {
+          try {
+            var canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            var ctx = canvas.getContext('2d');
+            ctx.drawImage(src, 0, 0, w, h);
+            if (canvas.toBlob) {
+              canvas.toBlob(function (out) {
+                if (out) resolve(out); else reject(new Error('toBlob failed'));
+              }, 'image/png');
+            } else {
+              var dataUrl = canvas.toDataURL('image/png');
+              var bin = atob(dataUrl.split(',')[1]);
+              var arr = new Uint8Array(bin.length);
+              for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+              resolve(new Blob([arr], { type: 'image/png' }));
+            }
+          } catch (e) { reject(e); }
+        }
+        function loadViaImage() {
+          var objUrl = URL.createObjectURL(blob);
+          var img = new Image();
+          img.onload = function () {
+            var w = img.naturalWidth || img.width, h = img.naturalHeight || img.height;
+            draw(img, w, h);
+            URL.revokeObjectURL(objUrl);
+          };
+          img.onerror = function () { URL.revokeObjectURL(objUrl); reject(new Error('image load failed')); };
+          img.src = objUrl;
+        }
+        if (window.createImageBitmap) {
+          createImageBitmap(blob).then(function (bmp) {
+            draw(bmp, bmp.width, bmp.height);
+            if (bmp.close) bmp.close();
+          }, loadViaImage);
+        } else {
+          loadViaImage();
+        }
+      });
+    }
+    var pngPromise = fetch(url).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.blob();
+    }).then(toPngBlob);
+    pngPromise.catch(function () {});
+    function writeWith(data) {
+      return navigator.clipboard.write([new ClipboardItem({ 'image/png': data })]);
+    }
+    try {
+      writeWith(pngPromise).then(succeed, function () {
+        pngPromise.then(function (blob) {
+          return writeWith(blob);
+        }).then(succeed, fail);
+      });
+    } catch (e) {
+      fail();
+    }
+  }
+
   document.addEventListener('change', function(e){
     var cb = e.target.closest ? e.target.closest('input[data-check]') : null;
     if (!cb) return;
@@ -4331,6 +4407,8 @@
     }
     var imgLink = e.target.closest('a[data-save-img]');
     if (imgLink) { e.preventDefault(); saveFile(imgLink, imgLink); return; }
+    var copyImgBtn = e.target.closest('button[data-copy-img]');
+    if (copyImgBtn) { e.preventDefault(); copyImage(copyImgBtn.getAttribute('data-copy-img'), copyImgBtn); return; }
     var idx = e.target.closest('a[data-jump]');
     if (idx) { var ja = idx.getAttribute('data-acct'); if (ja && ja !== state.acct) { state.acct = ja; applyAcct(); } return; }
     var btn = e.target.closest('button[data-copy]');
