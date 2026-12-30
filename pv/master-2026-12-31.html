@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16233a">
 <meta name="robots" content="noindex">
-<meta name="description" content="통합 복붙함 — 12/31 당근 카페 아직 안 올린 글만 42곳 161편 (1번 23 · 2번 58 · 3번 80) · 제목 복사 → 본문 복사 → 이미지 저장 → 📋 이미지 복사(Ctrl+V) → 올림 체크 · 거지맵은 가격대 내림차순.">
-<title>📦 통합 복붙함 · 남은 글 42곳 161편 (1번 23 · 2번 58 · 3번 80)</title>
+<meta name="description" content="[개설 완료 · 업로드용] 통합 복붙함 — 12/31 당근 카페 아직 안 올린 글만 42곳 161편 (1번 23 · 2번 58 · 3번 80) · 제목 복사 → 본문 복사 → 이미지 저장 → 📋 이미지 복사(Ctrl+V) → 올림 체크 · 거지맵은 가격대 내림차순.">
+<title>[개설 완료 · 업로드용] 📦 통합 복붙함 · 남은 글 42곳 161편 (1번 23 · 2번 58 · 3번 80)</title>
 <style>  :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
     --accent:#1e3a5f;--accent-soft:#eef2ff;--accent-line:#c7d2fe;--ok:#059669;--ok-soft:#ecfdf5;
     --a1:#3730a3;--a1s:#eef2ff;--a1l:#c7d2fe;--a2:#0f766e;--a2s:#ecfdf5;--a2l:#a7f3d0;--a3:#b45309;--a3s:#fff7ed;--a3l:#fed7aa;}
@@ -190,6 +190,11 @@
   .cafehead.a3 .acctbadge{background:var(--a3s);color:var(--a3)}
   .accthead .acctbadge{background:rgba(243,213,139,.18);color:#f3d58b}
   .cafesort{margin:4px 0 0;font-size:11px;font-weight:800;color:#1e3a5f;background:#eef2ff;border:1px solid #c7d2fe;border-radius:8px;padding:3px 7px;line-height:1.5;word-break:keep-all}
+  /* === 단계 배지: [개설 완료 · 업로드용] === */
+  .stagebar{max-width:600px;margin:0 auto;padding:0 12px 6px;display:flex;align-items:center;gap:6px;min-width:0}
+  .stagepill{display:inline-block;flex:0 0 auto;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 7px;line-height:1.55;white-space:nowrap}
+  .stagepill.done{background:#d1fae5;color:#065f46;border:1px solid #6ee7b7}
+  .stagenote{font-size:10.5px;font-weight:700;color:#cbd5e1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   @media (max-width:370px){ .chip{font-size:11.5px;padding:0 10px} }
 </style>
 </head>
@@ -201,15 +206,16 @@
       <span class="cbtitle">📦 통합 복붙함 · 남은 글 161편</span>
       <span class="topcount" id="topcount">0 / 161</span>
     </div>
+    <div class="stagebar" role="note" aria-label="페이지 상태"><span class="stagepill done">[개설 완료 · 업로드용]</span><span class="stagenote">이미 개설된 42곳에 남은 글 161편만 올려요</span></div>
   </header>
 
   <nav class="filters" id="filters" aria-label="계정 탭과 카페 빠른 이동">
     <div class="filters-in">
-      <div class="atabs" id="acctTabs" role="tablist" aria-label="계정 선택 (전체·1번·2번·3번)">
-      <button type="button" class="atab all on" role="tab" data-acct="all" aria-selected="true">전체<small>(161편)</small></button>
+      <div class="atabs" id="acctTabs" role="tablist" aria-label="계정 선택 (1번·2번·3번·전체)">
       <button type="button" class="atab a1" role="tab" data-acct="a1" aria-selected="false">1번<small>(23편)</small></button>
       <button type="button" class="atab a2" role="tab" data-acct="a2" aria-selected="false">2번<small>(58편)</small></button>
       <button type="button" class="atab a3" role="tab" data-acct="a3" aria-selected="false">3번<small>(80편)</small></button>
+      <button type="button" class="atab all on" role="tab" data-acct="all" aria-selected="true">전체<small>(161편)</small></button>
       </div>
       <div class="chipbar" id="chipbar" aria-label="카페 빠른 이동 칩 바">
         <button type="button" class="cb-toggle" id="cbToggle" aria-expanded="false" aria-controls="cbStrip"><span class="cbt-lab">📍 카페 빠른 이동</span><span class="cb-sub" id="cbSub">전체 42곳</span><span class="cb-arrow" id="cbArrow" aria-hidden="true">▾</span></button>
@@ -226,7 +232,7 @@
       <details class="howto-d" open>
         <summary>📖 사용법 (5초)</summary>
         <ol class="howto">
-          <li>위 <b>전체 · 1번 · 2번 · 3번</b> 탭으로 계정을 고르고, 바로 아래 <b>카페 칩</b>을 누르면 그 카페로 1탭 이동해요.</li>
+          <li>위 <b>1번 · 2번 · 3번 · 전체</b> 탭으로 계정을 고르고, 바로 아래 <b>카페 칩</b>을 누르면 그 카페로 1탭 이동해요.</li>
           <li><b>🥕 당근 카페 열기</b>로 카페에 들어가 카드의 <b>게시판 배지</b>와 같은 게시판을 골라요.</li>
           <li><b>📋 제목 복사</b> → 제목 칸에 붙여넣기, <b>📋 본문 복사</b> → 본문 칸에 붙여넣기 (줄바꿈·빈 줄 그대로, 빈 줄은 전각 공백으로 바뀜).</li>
           <li><b>⬇️ 이미지 저장</b> → 카페 글쓰기 <b>사진 첨부</b>로 올려요. (버튼이 안 되면 썸네일을 눌러 원본을 열어 저장)</li>
@@ -7939,6 +7945,7 @@ AI 캠퍼스 지원이 2만 명, K-디지털 크레딧이 10만 명으로 늘어
 
   function updateStick(){
     var tb = document.querySelector('.topbar'), fl = document.querySelector('.filters');
+    if (tb && fl) fl.style.top = tb.offsetHeight + 'px';
     var h = (tb ? tb.offsetHeight : 0) + (fl ? fl.offsetHeight : 0) + 10;
     try { document.documentElement.style.setProperty('--stick', h + 'px'); } catch(e){}
   }
