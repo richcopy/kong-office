@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16233a">
 <meta name="robots" content="noindex">
-<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2콩이 100명+ 12곳 + 3콩이 정식 2곳(서울·제주거지맵)·성장 후보 2곳 · 테마 9종 · 제목·규칙 복사 · 인증샷 예시 사진 11장(저장·복사) · 1주·주 3일/주 2일 배지 · localStorage 체크.">
+<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2콩이 100명+ 12곳 + 3콩이 정식 2곳(서울·제주거지맵)·성장 후보 2곳 · 테마 9종 · 제목·규칙 복사 · 인증샷 예시 사진 11장(저장·복사) · 1주·주 3일/주 2일/주 1일 배지 · localStorage 체크.">
 <title>🏆 당근 카페 챌린지 원클릭 복붙함 · 2027-01-01</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
@@ -86,6 +86,8 @@
   .btn:active{transform:translateY(1px);opacity:.9}
   .btn.ghost{background:var(--card);color:var(--accent)}
   .btn.done{background:var(--ok);border-color:var(--ok)}
+  .btn.donebtn{margin-top:0;background:var(--card);color:var(--accent);border-color:var(--accent)}
+  .btn.donebtn.done{background:var(--ok);border-color:var(--ok);color:#fff}
 
   .pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0 4px}
   .pfoot span{font-size:11px;color:var(--sub)}
@@ -142,14 +144,15 @@
 
   <div class="guide">
     💡 앱 → 챌린지 → 직접 만들기 + → 기간은 제일 짧은 걸로 선택!
-    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 테마 <b>[1주]</b> · 인증 빈도는 카페 카드 배지대로 <b>[주 3일 이하]</b>에서 주 3일 또는 주 2일! · 카드 아래 <b>예시 사진</b>은 저장/복사해서 사진 칸에!</small>
+    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 테마 <b>[1주]</b> · 인증 빈도는 카페 카드 배지대로 <b>[주 3일 이하]</b>에서 주 3일·주 2일·주 1일! · 카드 아래 <b>예시 사진</b>은 저장/복사해서 사진 칸에!</small>
   </div>
 
   <div class="chips">
     <span class="chip">시작일 1/1(금)</span>
     <span class="chip">진행 기간 [1주]</span>
-    <span class="chip">주 3일 🔥거지맵·지원금·짠테크·N잡</span>
+    <span class="chip">주 3일 💰지원금·짠테크·N잡</span>
     <span class="chip">주 2일 🏠LH·재취업·국비·스포츠·차</span>
+    <span class="chip">주 1일 🍚거지맵</span>
   </div>
 
   <details class="howto-d">
@@ -159,7 +162,7 @@
       <li>당근 앱에서 그 카페에 들어가 <b>챌린지</b> 탭 → <b>직접 만들기 +</b>.</li>
       <li>카드에서 <b>제목 복사</b> → 제목칸에 붙여넣기.</li>
       <li>시작일 <b>1/1(금)</b> · 진행 기간 <b>[1주]</b> 선택.</li>
-      <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 배지대로 <b>주 3일</b> 또는 <b>주 2일</b>!</li>
+      <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 배지대로 <b>주 3일</b>·<b>주 2일</b>·<b>주 1일</b>!</li>
       <li>카드에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기.</li>
       <li>카드 맨 아래 <b>인증샷 예시 사진</b> → <b>💾 저장</b> 또는 <b>📋 복사</b> → 앱 맨 아래 <b>📷 0/10 사진 칸</b>에 올리기!</li>
       <li>맨 아래 <b>챌린지 만들기</b> 버튼을 누르면 끝!</li>
@@ -199,22 +202,27 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gimpo-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-gimpo-geoji">
   <div class="cc-head">
     <label class="cchk"><input type="checkbox" data-chk="gimpo-geoji"><span class="txt"><span class="cname">김포거지맵</span><span class="cmeta">1번 · 468명</span></span></label>
   </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🔥 거지맵</span></div>
   <div class="block">
     <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-gimpo-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <div class="titlebox" id="title-gimpo-geoji">🍚 김포 1주 1번, 7천원 이하 한 끼 인증</div>
     <button type="button" class="btn" data-copy-el="title-gimpo-geoji" data-label="제목">📋 제목 복사</button>
   </div>
   <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-gimpo-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+    <pre class="rulesbox" id="rules-gimpo-geoji">1. 1주 동안 딱 1번, 7,000원 이하 한 끼 사진 1장을 올려요.
+
+2. 식당·편의점·집밥·김밥·국밥 등 메뉴·가격 1줄이면 충분해요.
+
+3. 추천 부담 없이 오늘 먹은 거 가볍게 인증하고 같이 나눠요!
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-gimpo-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
   </div>
@@ -229,6 +237,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gimpo-geoji" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <article class="cc" id="c-suwon-lh">
@@ -261,6 +272,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="suwon-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-incheon-lh">
   <div class="cc-head">
@@ -291,6 +305,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="incheon-lh" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <article class="cc" id="c-gimpo-jiwon">
@@ -323,6 +340,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gimpo-jiwon" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a1">이 탭 전체 해제</button></div>
 </section>
@@ -333,17 +353,19 @@
   <div class="cc-head">
     <label class="cchk"><input type="checkbox" data-chk="busan-geoji"><span class="txt"><span class="cname">부산거지맵</span><span class="cmeta">2번 · 1,311명</span></span></label>
   </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🔥 거지맵</span></div>
   <div class="block">
     <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-busan-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <div class="titlebox" id="title-busan-geoji">🍚 부산 1주 1번, 7천원 이하 한 끼 인증</div>
     <button type="button" class="btn" data-copy-el="title-busan-geoji" data-label="제목">📋 제목 복사</button>
   </div>
   <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-busan-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+    <pre class="rulesbox" id="rules-busan-geoji">1. 1주 동안 딱 1번, 7,000원 이하 한 끼 사진 1장을 올려요.
+
+2. 식당·편의점·집밥·김밥·국밥 등 메뉴·가격 1줄이면 충분해요.
+
+3. 추천 부담 없이 오늘 먹은 거 가볍게 인증하고 같이 나눠요!
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-busan-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
   </div>
@@ -358,6 +380,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="busan-geoji" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <article class="cc" id="c-busan-lh">
@@ -390,6 +415,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="busan-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-haeundae-lh">
   <div class="cc-head">
@@ -420,6 +448,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="haeundae-lh" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <article class="cc" id="c-busan-jiwon">
@@ -452,6 +483,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="busan-jiwon" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-gimhae-lh">
   <div class="cc-head">
@@ -482,6 +516,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gimhae-lh" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <article class="cc" id="c-saha-lh">
@@ -514,6 +551,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="saha-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-yangsan-lh">
   <div class="cc-head">
@@ -545,18 +585,21 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="yangsan-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a2">이 탭 전체 해제</button></div>
 </section>
 
 <section class="panel" data-panel="a3">
 <div class="phead a3"><div class="ptxt"><h2>🔥 3콩이 · 정식 카드 2곳 + 성장 후보 2곳</h2><p>3번 계정 · 2027-01-01 기준 · 서울·제주거지맵 정식 승격 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a3">0/4</span></div>
-<div class="sechead"><span>✅ 정식 카드 2곳 · 1주 · 주 3일</span></div>
+<div class="sechead"><span>✅ 정식 카드 2곳 · 1주 · 주 1일</span></div>
 <article class="cc" id="c-seoul-geoji">
   <div class="cc-head">
     <label class="cchk"><input type="checkbox" data-chk="seoul-geoji"><span class="txt"><span class="cname">서울거지맵</span><span class="cmeta">3번 · 40명 · 정식 카드</span></span></label>
   </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🔥 거지맵</span></div>
   <div class="block">
     <p class="blabel">카페 소개 문구</p>
     <div class="titlebox" id="intro-seoul-geoji">서울에서 한 끼 7천원 이하만 찾아요. 지하철 타고 간 숨은 구내식당·알뜰 맛집부터 무지출 나들이까지, 서울 살림꾼들의 가성비 지도!</div>
@@ -564,16 +607,17 @@
   </div>
   <div class="block">
     <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-seoul-geoji">🔥 서울 7천원 이하 한 끼, 주 3일 가성비 인증!</div>
+    <div class="titlebox" id="title-seoul-geoji">🍚 서울 1주 1번, 7천원 이하 한 끼 인증</div>
     <button type="button" class="btn" data-copy-el="title-seoul-geoji" data-label="제목">📋 제목 복사</button>
   </div>
   <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 주 3번, 서울에서 찾은 7천원 이하 알뜰 한 끼·생활비 절약 꿀팁을 인증해요.
-2. 사진 1장 + 동네(역) 이름 + 가격 한 줄이면 충분해요. 영수증 인증도 환영!
-3. 5천원 김밥부터 공공기관 개방 구내식당·무지출 나들이까지 다 OK. 댓글로 서로 응원해요.
-(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)
-#서울거지맵 #서울가성비 #한끼7000원 #무지출나들이</pre>
+    <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 딱 1번, 7,000원 이하 한 끼 사진 1장을 올려요.
+
+2. 식당·편의점·집밥·김밥·국밥 등 메뉴·가격 1줄이면 충분해요.
+
+3. 추천 부담 없이 오늘 먹은 거 가볍게 인증하고 같이 나눠요!
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-seoul-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
   </div>
 <div class="block shot">
@@ -588,12 +632,15 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="seoul-geoji" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-jeju-geoji">
   <div class="cc-head">
     <label class="cchk"><input type="checkbox" data-chk="jeju-geoji"><span class="txt"><span class="cname">제주거지맵</span><span class="cmeta">3번 · 27명 · 정식 카드</span></span></label>
   </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🔥 거지맵</span></div>
   <div class="block">
     <p class="blabel">카페 소개 문구</p>
     <div class="titlebox" id="intro-jeju-geoji">제주에서 한 끼 7천원 이하만 찾아요. 제주시·서귀포 숨은 식당부터 무료 오름·해변 나들이, 렌터카·엔진오일 시세까지 제주 살림꾼들의 알뜰 지도!</div>
@@ -601,16 +648,17 @@
   </div>
   <div class="block">
     <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-jeju-geoji">🍊 제주 7천원 이하 한 끼, 주 3일 가성비 인증!</div>
+    <div class="titlebox" id="title-jeju-geoji">🍚 제주 1주 1번, 7천원 이하 한 끼 인증</div>
     <button type="button" class="btn" data-copy-el="title-jeju-geoji" data-label="제목">📋 제목 복사</button>
   </div>
   <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 주 3번, 제주에서 찾은 7천원 이하 알뜰 한 끼·생활비 절약 꿀팁을 인증해요.
-2. 사진 1장 + 동네(제주시·서귀포) 이름 + 가격 한 줄이면 충분해요. 영수증 인증도 환영!
-3. 5천원 이하 한 끼부터 제주시 7천원 식당·무료 오름 나들이까지 다 OK. 댓글로 서로 응원해요.
-(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)
-#제주거지맵 #제주가성비 #한끼7000원 #제주한달살기</pre>
+    <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 딱 1번, 7,000원 이하 한 끼 사진 1장을 올려요.
+
+2. 식당·편의점·집밥·김밥·국밥 등 메뉴·가격 1줄이면 충분해요.
+
+3. 추천 부담 없이 오늘 먹은 거 가볍게 인증하고 같이 나눠요!
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-jeju-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
   </div>
 <div class="block shot">
@@ -624,6 +672,9 @@
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap-jeju.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="jeju-geoji" aria-pressed="false">✅ 완료 표시</button>
   </div>
 </article>
 <div class="sechead"><span>🌱 성장 후보 2곳</span></div>
@@ -657,6 +708,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="busan-namgu-lh" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <article class="cc" id="c-parkgolf-3">
   <div class="cc-head">
@@ -688,6 +742,9 @@
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="parkgolf-3" aria-pressed="false">✅ 완료 표시</button>
+  </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a3">이 탭 전체 해제</button></div>
 </section>
@@ -698,17 +755,19 @@
   <div class="cc-head" style="background:#16233a">
     <span class="txt"><span class="cname">1. 🔥 거지맵</span><span class="cmeta">부산·김포·서울·제주·인천·수원 등</span></span>
   </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div></div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div></div>
   <div class="block">
     <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-th1">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <div class="titlebox" id="title-th1">🍚 1주 1번, 7천원 이하 한 끼 인증</div>
     <button type="button" class="btn" data-copy-el="title-th1" data-label="제목">📋 제목 복사</button>
   </div>
   <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-th1">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+    <pre class="rulesbox" id="rules-th1">1. 1주 동안 딱 1번, 7,000원 이하 한 끼 사진 1장을 올려요.
+
+2. 식당·편의점·집밥·김밥·국밥 등 메뉴·가격 1줄이면 충분해요.
+
+3. 추천 부담 없이 오늘 먹은 거 가볍게 인증하고 같이 나눠요!
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th1" data-label="규칙·방법">📋 규칙·방법 복사</button>
   </div>
@@ -1125,9 +1184,30 @@
       progs[k].textContent = st.n + '/' + st.total;
       progs[k].className = 'chkprog' + (st.total && st.n === st.total ? ' all' : '');
     }
+    var dbtns = document.querySelectorAll('.donebtn[data-done-toggle]');
+    for (var m = 0; m < dbtns.length; m++) {
+      var dKey = dbtns[m].getAttribute('data-done-toggle');
+      var dInp = document.querySelector('input[data-chk="' + dKey + '"]');
+      var dOn = !!(dInp && dInp.checked);
+      dbtns[m].classList.toggle('done', dOn);
+      dbtns[m].textContent = dOn ? '완료됨 ✓' : '✅ 완료 표시';
+      dbtns[m].setAttribute('aria-pressed', dOn ? 'true' : 'false');
+    }
   }
   for (var j = 0; j < boxes.length; j++) {
     boxes[j].addEventListener('change', function(){ save(); update(); });
+  }
+  var doneBtns = document.querySelectorAll('.donebtn[data-done-toggle]');
+  for (var d = 0; d < doneBtns.length; d++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var key = btn.getAttribute('data-done-toggle');
+        var inp = document.querySelector('input[data-chk="' + key + '"]');
+        if (!inp) return;
+        inp.checked = !inp.checked;
+        save(); update();
+      });
+    })(doneBtns[d]);
   }
   var resets = document.querySelectorAll('.reset[data-reset]');
   for (var r = 0; r < resets.length; r++) {
