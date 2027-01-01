@@ -2676,12 +2676,14 @@
   }
 
   var toastTimer;
+  var copySeq = 0;
   function toast(msg){
     var t = document.getElementById('toast'); if (!t) return;
     t.textContent = msg; t.classList.add('on');
     clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove('on'); }, 2100);
   }
   function copyText(text){
+    copySeq++;
     if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
       return navigator.clipboard.writeText(text).catch(function(){ return legacyCopy(text); });
     }
@@ -2724,8 +2726,11 @@
   }
 
   function copyImage(url, btn) {
-    function fail() { toast('우클릭 → 이미지 복사를 써 주세요'); }
+    var mySeq = ++copySeq;
+    function current() { return mySeq === copySeq; }
+    function fail() { if (current()) toast('우클릭 → 이미지 복사를 써 주세요'); }
     function succeed() {
+      if (!current()) return;
       flash(btn, '복사됨! ✅');
       toast('이미지 복사 완료! 당근 창에서 Ctrl+V');
     }
@@ -2781,12 +2786,18 @@
       return res.blob();
     }).then(toPngBlob);
     pngPromise.catch(function () {});
+    // 다른 복사(제목·본문 등)가 그사이에 성공했으면 늦게 끝난 이미지 복사가 덮어쓰지 않게 막음
+    var guarded = pngPromise.then(function (blob) {
+      if (!current()) throw new Error('superseded');
+      return blob;
+    });
     function writeWith(data) {
       return navigator.clipboard.write([new ClipboardItem({ 'image/png': data })]);
     }
     try {
-      writeWith(pngPromise).then(succeed, function () {
-        pngPromise.then(function (blob) {
+      writeWith(guarded).then(succeed, function () {
+        guarded.then(function (blob) {
+          if (!current()) return;
           return writeWith(blob);
         }).then(succeed, fail);
       });
