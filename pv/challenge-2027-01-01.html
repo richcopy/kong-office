@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16233a">
 <meta name="robots" content="noindex">
-<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2·3콩이별 탭 · 100명 이상 12곳 + 3콩이 성장 후보 4곳 · 테마 9종 · 제목·규칙 복사 · 인증샷 예시 사진 9장(저장·복사) · 1주·주 3일/주 2일 배지 · localStorage 체크.">
+<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2콩이 100명+ 12곳 + 3콩이 정식 2곳(서울·제주거지맵)·성장 후보 2곳 · 테마 9종 · 제목·규칙 복사 · 인증샷 예시 사진 11장(저장·복사) · 1주·주 3일/주 2일 배지 · localStorage 체크.">
 <title>🏆 당근 카페 챌린지 원클릭 복붙함 · 2027-01-01</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
@@ -58,6 +58,8 @@
   .chkprog{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#16233a;background:#f3d58b;border-radius:999px;padding:3px 10px;white-space:nowrap}
   .chkprog.all{background:#34d399;color:#062d1c}
 
+  .sechead{display:flex;align-items:center;gap:8px;margin:14px 2px 0;font-size:12.5px;font-weight:800;color:#374151;letter-spacing:-.01em}
+  .sechead:after{content:'';flex:1 1 auto;height:1px;background:var(--border)}
   .cc{margin-top:10px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:102px}
   .cc.done{opacity:.72;background:#fbfbfc}
   .cc-head{padding:9px 12px;background:#16233a;color:#fdf8ee}
@@ -118,7 +120,7 @@
   <div class="topbar-in">
     <a class="back" href="../">← 콩이 비서실</a>
     <div class="cbtitle">🏆 챌린지 복붙함</div>
-    <span class="topcount">12곳+9테마</span>
+    <span class="topcount">14곳+9테마</span>
   </div>
 </header>
 
@@ -126,7 +128,7 @@
   <div class="tabs-in">
     <button type="button" class="tab a1 on" data-tab="a1">1콩이<small>100명+ 5곳</small></button>
     <button type="button" class="tab a2" data-tab="a2">2콩이<small>100명+ 7곳</small></button>
-    <button type="button" class="tab a3" data-tab="a3">3콩이<small>후보 4곳</small></button>
+    <button type="button" class="tab a3" data-tab="a3">3콩이<small>정식 2·후보 2</small></button>
     <button type="button" class="tab th" data-tab="th">테마<small>9종 복붙</small></button>
   </div>
 </nav>
@@ -548,7 +550,83 @@
 </section>
 
 <section class="panel" data-panel="a3">
-<div class="phead a3"><div class="ptxt"><h2>🌱 3콩이 · 성장 후보 4곳</h2><p>3번 계정 · 현재 100명+ 0곳 · 2027-01-01 기준 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a3">0/4</span></div>
+<div class="phead a3"><div class="ptxt"><h2>🔥 3콩이 · 정식 카드 2곳 + 성장 후보 2곳</h2><p>3번 계정 · 2027-01-01 기준 · 서울·제주거지맵 정식 승격 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a3">0/4</span></div>
+<div class="sechead"><span>✅ 정식 카드 2곳 · 1주 · 주 3일</span></div>
+<article class="cc" id="c-seoul-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="seoul-geoji"><span class="txt"><span class="cname">서울거지맵</span><span class="cmeta">3번 · 40명 · 정식 카드</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">카페 소개 문구</p>
+    <div class="titlebox" id="intro-seoul-geoji">서울에서 한 끼 7천원 이하만 찾아요. 지하철 타고 간 숨은 구내식당·알뜰 맛집부터 무지출 나들이까지, 서울 살림꾼들의 가성비 지도!</div>
+    <button type="button" class="btn" data-copy-el="intro-seoul-geoji" data-label="소개 문구">📋 소개 문구 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-seoul-geoji">🔥 서울 7천원 이하 한 끼, 주 3일 가성비 인증!</div>
+    <button type="button" class="btn" data-copy-el="title-seoul-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 주 3번, 서울에서 찾은 7천원 이하 알뜰 한 끼·생활비 절약 꿀팁을 인증해요.
+2. 사진 1장 + 동네(역) 이름 + 가격 한 줄이면 충분해요. 영수증 인증도 환영!
+3. 5천원 김밥부터 공공기관 개방 구내식당·무지출 나들이까지 다 OK. 댓글로 서로 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)
+#서울거지맵 #서울가성비 #한끼7000원 #무지출나들이</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-seoul-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap-seoul.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap-seoul.png" alt="서울거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>서울거지맵 인증샷 예시</b>예: 서울 백반 정식 7,000원 · 구내식당 OK!<br>사진 1장 + 동네(역) 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap-seoul.png" download="인증샷-예시-서울거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap-seoul.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+</article>
+<article class="cc" id="c-jeju-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="jeju-geoji"><span class="txt"><span class="cname">제주거지맵</span><span class="cmeta">3번 · 27명 · 정식 카드</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">카페 소개 문구</p>
+    <div class="titlebox" id="intro-jeju-geoji">제주에서 한 끼 7천원 이하만 찾아요. 제주시·서귀포 숨은 식당부터 무료 오름·해변 나들이, 렌터카·엔진오일 시세까지 제주 살림꾼들의 알뜰 지도!</div>
+    <button type="button" class="btn" data-copy-el="intro-jeju-geoji" data-label="소개 문구">📋 소개 문구 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-jeju-geoji">🍊 제주 7천원 이하 한 끼, 주 3일 가성비 인증!</div>
+    <button type="button" class="btn" data-copy-el="title-jeju-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 주 3번, 제주에서 찾은 7천원 이하 알뜰 한 끼·생활비 절약 꿀팁을 인증해요.
+2. 사진 1장 + 동네(제주시·서귀포) 이름 + 가격 한 줄이면 충분해요. 영수증 인증도 환영!
+3. 5천원 이하 한 끼부터 제주시 7천원 식당·무료 오름 나들이까지 다 OK. 댓글로 서로 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)
+#제주거지맵 #제주가성비 #한끼7000원 #제주한달살기</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-jeju-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap-jeju.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap-jeju.png" alt="제주거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>제주거지맵 인증샷 예시</b>예: 제주 고기국수 7,000원 · 제주시 식당 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap-jeju.png" download="인증샷-예시-제주거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap-jeju.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+</article>
+<div class="sechead"><span>🌱 성장 후보 2곳</span></div>
 <article class="cc" id="c-busan-namgu-lh">
   <div class="cc-head">
     <label class="cchk"><input type="checkbox" data-chk="busan-namgu-lh"><span class="txt"><span class="cname">부산 남구·동구·중구 LH·청약·임대 쏙쏙</span><span class="cmeta">3번 · 59명 · 성장 후보</span></span></label>
@@ -607,68 +685,6 @@
     <div class="shot-btns">
       <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
       <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
-    </div>
-    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
-  </div>
-</article>
-<article class="cc" id="c-seoul-geoji">
-  <div class="cc-head">
-    <label class="cchk"><input type="checkbox" data-chk="seoul-geoji"><span class="txt"><span class="cname">서울거지맵</span><span class="cmeta">3번 · 40명 · 성장 후보</span></span></label>
-  </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
-  <div class="block">
-    <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-seoul-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
-    <button type="button" class="btn" data-copy-el="title-seoul-geoji" data-label="제목">📋 제목 복사</button>
-  </div>
-  <div class="block">
-    <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
-(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-    <button type="button" class="btn ghost" data-copy-el="rules-seoul-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
-  </div>
-<div class="block shot">
-    <p class="blabel">📸 인증샷 예시 사진</p>
-    <div class="shot-row">
-      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
-      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
-    </div>
-    <div class="shot-btns">
-      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
-      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
-    </div>
-    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
-  </div>
-</article>
-<article class="cc" id="c-jeju-geoji">
-  <div class="cc-head">
-    <label class="cchk"><input type="checkbox" data-chk="jeju-geoji"><span class="txt"><span class="cname">제주거지맵</span><span class="cmeta">3번 · 27명 · 성장 후보</span></span></label>
-  </div>
-  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
-  <div class="block">
-    <p class="blabel">추천 제목</p>
-    <div class="titlebox" id="title-jeju-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
-    <button type="button" class="btn" data-copy-el="title-jeju-geoji" data-label="제목">📋 제목 복사</button>
-  </div>
-  <div class="block">
-    <p class="blabel">챌린지 인증 규칙 및 방법</p>
-    <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
-(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-    <button type="button" class="btn ghost" data-copy-el="rules-jeju-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
-  </div>
-<div class="block shot">
-    <p class="blabel">📸 인증샷 예시 사진</p>
-    <div class="shot-row">
-      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
-      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
-    </div>
-    <div class="shot-btns">
-      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
-      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
     </div>
     <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
