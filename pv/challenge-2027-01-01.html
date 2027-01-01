@@ -5,22 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16233a">
 <meta name="robots" content="noindex">
-<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 100명 이상 12곳 체크리스트 · 9개 테마 추천 제목·설정(1주·주 3일/주 2일)·인증 규칙 복사.">
+<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2·3콩이별 탭 · 100명 이상 12곳 + 3콩이 성장 후보 4곳 · 테마 9종 · 제목·규칙 복사 · 1주·주 3일/주 2일 배지 · localStorage 체크.">
 <title>🏆 당근 카페 챌린지 원클릭 복붙함 · 2027-01-01</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
     --accent:#1e3a5f;--accent-soft:#eef2ff;--accent-line:#c7d2fe;--ok:#059669;--ok-soft:#ecfdf5;
-    --gold:#d9a94a;--gold-soft:#fdf6e3;--gold-line:#f3d58b;--warn:#b45309;--warn-soft:#fff7ed;}
+    --gold:#d9a94a;--gold-soft:#fdf6e3;--gold-line:#f3d58b;--warn:#b45309;--warn-soft:#fff7ed;
+    --a1:#3730a3;--a1s:#eef2ff;--a1l:#c7d2fe;--a2:#0f766e;--a2s:#ecfdf5;--a2l:#a7f3d0;--a3:#b45309;--a3s:#fff7ed;--a3l:#fed7aa;}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
   a{color:inherit}
 
-  .topbar{position:sticky;top:0;z-index:45;background:#16233a;color:#fdf8ee;border-bottom:1px solid rgba(217,169,74,.34)}
+  .topbar{position:sticky;top:0;z-index:46;background:#16233a;color:#fdf8ee;border-bottom:1px solid rgba(217,169,74,.34)}
   .topbar-in{max-width:600px;margin:0 auto;padding:0 12px;display:flex;align-items:center;gap:8px;height:46px}
   .topbar-in a.back{color:#cbd5e1;text-decoration:none;font-size:12.5px;font-weight:700;white-space:nowrap}
   .cbtitle{flex:1 1 auto;min-width:0;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .topcount{flex:0 0 auto;font-size:12px;font-weight:800;color:#16233a;background:#f3d58b;border-radius:999px;padding:3px 9px}
+
+  .tabs{position:sticky;top:46px;z-index:45;background:rgba(245,246,248,.97);border-bottom:1px solid var(--border)}
+  .tabs-in{max-width:600px;margin:0 auto;padding:6px 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+  .tab{padding:6px 3px;border-radius:11px;border:1.5px solid var(--border);background:var(--card);color:var(--text);font:inherit;font-size:13px;font-weight:800;cursor:pointer;text-align:center;line-height:1.2}
+  .tab small{display:block;font-size:10.5px;font-weight:800;color:var(--sub);margin-top:1px}
+  .tab.a1{--ac:var(--a1);--acs:var(--a1s)} .tab.a2{--ac:var(--a2);--acs:var(--a2s)} .tab.a3{--ac:var(--a3);--acs:var(--a3s)} .tab.th{--ac:#16233a;--acs:#e8edf5}
+  .tab.on{border-color:var(--ac);background:var(--acs);color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+  .tab.on small{color:var(--ac)}
 
   .wrap{max-width:600px;margin:0 auto;padding:0 10px 90px}
   .hero{padding:12px 2px 0}
@@ -33,29 +42,6 @@
 
   .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
   .chip{display:inline-block;font-size:12px;font-weight:800;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;padding:4px 9px;white-space:nowrap}
-  .chip b{font-weight:800;color:#16233a}
-
-  /* 100명 이상 12곳 체크리스트 */
-  .chk-card{margin-top:10px;background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.05);overflow:hidden}
-  .chk-head{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--gold-soft);border-bottom:1px solid var(--gold-line)}
-  .chk-head h2{margin:0;flex:1 1 auto;font-size:15px;font-weight:800;color:#16233a;letter-spacing:-.01em;line-height:1.3;word-break:keep-all}
-  .chkprog{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:3px 10px;white-space:nowrap}
-  .chkprog.all{background:var(--ok)}
-  .chk-sub{margin:0;padding:8px 12px 2px;font-size:11.5px;color:var(--sub);line-height:1.5;word-break:keep-all}
-  .tier{margin:8px 12px 0;font-size:11.5px;font-weight:800;color:var(--accent);letter-spacing:-.01em}
-  .chk-list{padding:4px 8px 8px}
-  .chk-row{display:flex;align-items:center;gap:8px;padding:7px 6px;border-radius:10px}
-  .chk-row + .chk-row{border-top:1px dashed var(--border)}
-  .chk-row label{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:9px;cursor:pointer}
-  .chk-row input{flex:0 0 auto;width:21px;height:21px;margin:0;accent-color:#1e3a5f;cursor:pointer}
-  .chk-row .txt{flex:1 1 auto;min-width:0}
-  .chk-row .cname{display:block;font-size:13.5px;font-weight:800;color:var(--text);line-height:1.35;word-break:keep-all}
-  .chk-row .cmeta{display:block;font-size:11.5px;color:var(--sub);line-height:1.35}
-  .chk-row input:checked + .txt .cname{color:var(--sub);text-decoration:line-through;text-decoration-color:#9ca3af}
-  .chk-row .go{flex:0 0 auto;font-size:11px;font-weight:800;text-decoration:none;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:8px;padding:4px 7px;white-space:nowrap}
-  .chk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px 10px}
-  .chk-foot span{font-size:11px;color:var(--sub)}
-  .reset{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--sub);font:inherit;font-size:11.5px;font-weight:700;border-radius:8px;padding:5px 9px;cursor:pointer}
 
   details.howto-d{margin-top:8px;background:var(--card);border:1px solid var(--border);border-radius:12px}
   details.howto-d summary{cursor:pointer;padding:9px 12px;font-size:13px;font-weight:800;color:#374151}
@@ -63,36 +49,49 @@
   ol.howto li{margin:2px 0;word-break:keep-all}
   ol.howto b{color:var(--accent)}
 
-  details.idx{margin-top:8px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:0 10px}
-  details.idx summary{cursor:pointer;padding:8px 2px;font-size:12.5px;font-weight:800;color:#374151}
-  .idxgrid{display:flex;flex-wrap:wrap;gap:4px;padding:0 0 9px}
-  .idxgrid a{display:inline-block;font-size:11.5px;font-weight:700;text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:3px 7px;color:#374151;background:#f9fafb}
+  .panel{scroll-margin-top:102px}
+  .phead{margin-top:10px;padding:10px 12px;border-radius:14px;color:#fdf8ee;display:flex;align-items:center;gap:10px}
+  .phead.a1{background:var(--a1)} .phead.a2{background:var(--a2)} .phead.a3{background:var(--a3)} .phead.th{background:#16233a}
+  .phead .ptxt{flex:1 1 auto;min-width:0}
+  .phead h2{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.3;word-break:keep-all}
+  .phead p{margin:2px 0 0;font-size:11.5px;color:rgba(255,255,255,.85);line-height:1.4;word-break:keep-all}
+  .chkprog{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#16233a;background:#f3d58b;border-radius:999px;padding:3px 10px;white-space:nowrap}
+  .chkprog.all{background:#34d399;color:#062d1c}
 
-  .theme{margin-top:12px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:56px}
-  .chead{display:flex;align-items:center;gap:9px;padding:10px 12px;background:#16233a;color:#fdf8ee}
-  .num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#f3d58b;color:#16233a;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
-  .chead .body{flex:1 1 auto;min-width:0}
-  .chead h2{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.3;word-break:keep-all}
-  .chead .where{margin:2px 0 0;font-size:11.5px;color:#cbd5e1;line-height:1.35;word-break:keep-all}
-
-  .block{padding:10px 12px 0}
-  .block:last-child{padding-bottom:12px}
-  .blabel{margin:0 0 5px;font-size:11.5px;font-weight:800;color:var(--sub);letter-spacing:-.01em}
-  .titlebox{padding:9px 11px;border-radius:11px;background:var(--gold-soft);border:1px solid var(--gold-line);font-size:15px;font-weight:800;color:#16233a;line-height:1.4;word-break:keep-all;user-select:all;-webkit-user-select:all}
-  .setbig{display:inline-block;margin:0 0 6px;padding:6px 14px;border-radius:11px;font-size:18px;font-weight:900;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
+  .cc{margin-top:10px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:102px}
+  .cc.done{opacity:.72;background:#fbfbfc}
+  .cc-head{padding:9px 12px;background:#16233a;color:#fdf8ee}
+  .cchk{display:flex;align-items:center;gap:9px;cursor:pointer}
+  .cchk input{flex:0 0 auto;width:22px;height:22px;margin:0;accent-color:#f3d58b;cursor:pointer}
+  .cchk .txt{flex:1 1 auto;min-width:0}
+  .cname{display:block;font-size:14.5px;font-weight:800;line-height:1.32;word-break:keep-all}
+  .cmeta{display:block;margin-top:1px;font-size:11.5px;color:#cbd5e1;line-height:1.35}
+  .cc.done .cname{text-decoration:line-through;text-decoration-color:#94a3b8;color:#cbd5e1}
+  .cc-tags{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:9px 12px 0}
+  .setbig{display:inline-block;padding:5px 13px;border-radius:11px;font-size:17px;font-weight:900;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
   .setbig.d3{background:var(--ok-soft);color:var(--ok);border:1.5px solid #34d399}
   .setbig.d2{background:var(--accent-soft);color:#312e81;border:1.5px solid #818cf8}
+  .tbadge{display:inline-block;font-size:12px;font-weight:800;color:#374151;background:var(--muted);border:1px solid var(--border);border-radius:999px;padding:4px 9px;white-space:nowrap}
+
+  .block{padding:10px 12px 0}
+  .block.last{padding-bottom:12px}
+  .blabel{margin:0 0 5px;font-size:11.5px;font-weight:800;color:var(--sub);letter-spacing:-.01em}
+  .titlebox{padding:9px 11px;border-radius:11px;background:var(--gold-soft);border:1px solid var(--gold-line);font-size:15px;font-weight:800;color:#16233a;line-height:1.4;word-break:keep-all;user-select:all;-webkit-user-select:all}
   .settings{display:flex;flex-wrap:wrap;gap:5px}
   .pill{display:inline-block;font-size:12px;font-weight:800;color:#374151;background:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 9px;white-space:nowrap}
-  .pill.hot{color:var(--ok);background:var(--ok-soft);border-color:#a7f3d0}
   .rulesbox{margin:0;padding:10px 11px;border-radius:11px;background:#f9fafb;border:1px solid var(--border);font:inherit;font-size:13px;line-height:1.62;color:#1f2937;white-space:pre-wrap;word-break:keep-all;user-select:all;-webkit-user-select:all}
   .btn{margin-top:7px;width:100%;padding:11px 10px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;letter-spacing:-.01em}
   .btn:active{transform:translateY(1px);opacity:.9}
   .btn.ghost{background:var(--card);color:var(--accent)}
   .btn.done{background:var(--ok);border-color:var(--ok)}
 
+  .pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0 4px}
+  .pfoot span{font-size:11px;color:var(--sub)}
+  .reset{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--sub);font:inherit;font-size:11.5px;font-weight:700;border-radius:8px;padding:5px 9px;cursor:pointer}
+
   .foot{margin-top:18px;padding:12px 4px 0;text-align:center;font-size:11.5px;color:var(--sub);line-height:1.6;word-break:keep-all}
   .foot a{color:var(--accent);font-weight:800;text-decoration:none}
+  .hide{display:none!important}
 
   .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);z-index:99;padding:11px 20px;border-radius:999px;background:#111827;color:#fff;font-size:14px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;white-space:nowrap}
   .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -105,427 +104,544 @@
   <div class="topbar-in">
     <a class="back" href="../">← 콩이 비서실</a>
     <div class="cbtitle">🏆 챌린지 복붙함</div>
-    <span class="topcount">9테마</span>
+    <span class="topcount">12곳+9테마</span>
   </div>
 </header>
+
+<nav class="tabs" aria-label="콩이별 탭">
+  <div class="tabs-in">
+    <button type="button" class="tab a1 on" data-tab="a1">1콩이<small>100명+ 5곳</small></button>
+    <button type="button" class="tab a2" data-tab="a2">2콩이<small>100명+ 7곳</small></button>
+    <button type="button" class="tab a3" data-tab="a3">3콩이<small>후보 4곳</small></button>
+    <button type="button" class="tab th" data-tab="th">테마<small>9종 복붙</small></button>
+  </div>
+</nav>
 
 <main class="wrap">
   <section class="hero">
     <p class="kicker">2027-01-01(금) · 당근 카페 챌린지 탭</p>
     <h1>🏆 당근 카페 챌린지<br>원클릭 복붙함</h1>
-    <p class="meta">제목 복사 → 앱에 붙여넣기 → 규칙 복사 → 붙여넣기. 테마 9개, 위에서부터 차례대로 만들면 돼요.</p>
+    <p class="meta">콩이별 탭에서 카페를 고르고 → 제목 복사 → 규칙 복사 → 앱에 붙여넣기. 만든 카페는 체크!</p>
   </section>
 
   <div class="guide">
     💡 앱 → 챌린지 → 직접 만들기 + → 기간은 제일 짧은 걸로 선택!
-    <small>진행 기간은 전 테마 <b>[1주]</b> · 인증 빈도는 테마 배지대로 <b>[주 3일 이하]</b>에서 주 3일 또는 주 2일!</small>
+    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 테마 <b>[1주]</b> · 인증 빈도는 카페 카드 배지대로 <b>[주 3일 이하]</b>에서 주 3일 또는 주 2일!</small>
   </div>
 
   <div class="chips">
     <span class="chip">시작일 1/1(금)</span>
     <span class="chip">진행 기간 [1주]</span>
-    <span class="chip">주 3일 🔥거지맵·지원금·짠테크</span>
+    <span class="chip">주 3일 🔥거지맵·지원금·짠테크·N잡</span>
     <span class="chip">주 2일 🏠LH·재취업·국비·스포츠·차</span>
   </div>
 
-  <!-- 100명 이상 12곳 체크리스트 -->
-  <section class="chk-card" aria-label="100명 이상 챌린지 대상 12곳 체크리스트">
-    <div class="chk-head">
-      <h2>✅ 100명 이상 챌린지 대상 12곳</h2>
-      <span class="chkprog" id="chkprog">0/12</span>
-    </div>
-    <p class="chk-sub">1번 5곳 · 2번 7곳 · 2027-01-01 기준 · 챌린지를 만든 카페는 체크하세요. 폰에 자동 저장돼요.</p>
-
-    <div class="tier">🥇 1순위 · TOP 4</div>
-    <div class="chk-list">
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="busan-geoji"><span class="txt"><span class="cname">부산거지맵</span><span class="cmeta">2번 · 1,311명</span></span></label>
-        <a class="go" href="#th1">🔥 거지맵</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="busan-lh"><span class="txt"><span class="cname">부산시 LH·청약·임대·행복주택 쏙쏙</span><span class="cmeta">2번 · 731명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="gimpo-lh"><span class="txt"><span class="cname">김포시 LH·GH 청약·임대·행복주택 쏙쏙</span><span class="cmeta">1번 · 559명 · Lv.3 직전!</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="gimpo-geoji"><span class="txt"><span class="cname">김포거지맵</span><span class="cmeta">1번 · 468명</span></span></label>
-        <a class="go" href="#th1">🔥 거지맵</a>
-      </div>
-    </div>
-
-    <div class="tier">🥈 2순위 · 200명+ 4곳</div>
-    <div class="chk-list">
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="haeundae-lh"><span class="txt"><span class="cname">해운대·수영·기장 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 342명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="suwon-lh"><span class="txt"><span class="cname">수원·용인·화성 LH·청약·임대 쏙쏙</span><span class="cmeta">1번 · 255명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="busan-jiwon"><span class="txt"><span class="cname">부산 지원금·생활비·동백전·환급금 정보통</span><span class="cmeta">2번 · 255명</span></span></label>
-        <a class="go" href="#th4">💰 지원금</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="incheon-lh"><span class="txt"><span class="cname">인천·검단·부평 iH·LH 청약·임대</span><span class="cmeta">1번 · 223명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-    </div>
-
-    <div class="tier">🥉 3순위 · 100~199명 4곳</div>
-    <div class="chk-list">
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="gimhae-lh"><span class="txt"><span class="cname">김해·사상·북구 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 147명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="saha-lh"><span class="txt"><span class="cname">사하·서구·영도 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 141명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="gimpo-jiwon"><span class="txt"><span class="cname">김포 지원금·생활비·김포페이·환급금 정보통</span><span class="cmeta">1번 · 109명</span></span></label>
-        <a class="go" href="#th4">💰 지원금</a>
-      </div>
-      <div class="chk-row">
-        <label><input type="checkbox" data-chk="yangsan-lh"><span class="txt"><span class="cname">양산 물금·사송·덕계 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 102명</span></span></label>
-        <a class="go" href="#th2">🏠 LH</a>
-      </div>
-    </div>
-
-    <div class="chk-foot">
-      <span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span>
-      <button type="button" class="reset" id="chkreset">전체 해제</button>
-    </div>
-  </section>
-
-  <details class="howto-d" open>
+  <details class="howto-d">
     <summary>📱 만드는 순서 (30초)</summary>
     <ol class="howto">
-      <li>당근 앱에서 카페에 들어가 <b>챌린지</b> 탭을 열어요.</li>
-      <li><b>직접 만들기 +</b> 버튼을 눌러요.</li>
-      <li>아래에서 <b>제목 복사</b> → 제목칸에 붙여넣기.</li>
+      <li>위에서 <b>콩이 탭</b>을 고르고, 카페 카드를 찾아요.</li>
+      <li>당근 앱에서 그 카페에 들어가 <b>챌린지</b> 탭 → <b>직접 만들기 +</b>.</li>
+      <li>카드에서 <b>제목 복사</b> → 제목칸에 붙여넣기.</li>
       <li>시작일 <b>1/1(금)</b> · 진행 기간 <b>[1주]</b> 선택.</li>
-      <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 카드 배지대로 <b>주 3일</b> 또는 <b>주 2일</b>!</li>
-      <li>아래에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기.</li>
-      <li>개설 완료! 위 체크리스트에 체크하고, 가볍게 첫 인증 글 올려요.</li>
+      <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 배지대로 <b>주 3일</b> 또는 <b>주 2일</b>!</li>
+      <li>카드에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기 → 개설!</li>
+      <li>만든 카페 <b>체크박스</b>에 체크하면 폰에 자동 저장돼요.</li>
     </ol>
   </details>
 
-  <details class="idx">
-    <summary>📑 테마 바로가기 (돈 되고 성장 빠른 순)</summary>
-    <div class="idxgrid">
-      <a href="#th1">1 🔥 거지맵</a>
-      <a href="#th2">2 🏠 LH·청약·임대</a>
-      <a href="#th3">3 💼 경단녀·재취업</a>
-      <a href="#th4">4 💰 지원금·생활비</a>
-      <a href="#th5">5 🪙 거지절약·짠테크</a>
-      <a href="#th6">6 🎓 국비지원·자격증</a>
-      <a href="#th7">7 🏸 스포츠</a>
-      <a href="#th8">8 🚗 자동차·정비·세차</a>
-      <a href="#th9">9 💼 N잡·부업</a>
-    </div>
-  </details>
-
-  <!-- 1. 거지맵 -->
-  <article class="theme" id="th1">
-    <div class="chead">
-      <span class="num">1</span>
-      <div class="body">
-        <h2>🔥 거지맵</h2>
-        <p class="where">부산·김포·서울·제주·인천·수원 등</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-1">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
-      <button type="button" class="btn" data-copy-el="title-1" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d3">1주 · 주 3일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-1">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
-2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
-3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
-(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
-
-  <!-- 2. LH·청약·임대 -->
-  <article class="theme" id="th2">
-    <div class="chead">
-      <span class="num">2</span>
-      <div class="body">
-        <h2>🏠 LH·청약·임대</h2>
-        <p class="where">부산시·김포시·해운대·동래·남양주 등</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-2">🏠 2027 청약·임대 정보 하나씩 인증</div>
-      <button type="button" class="btn" data-copy-el="title-2" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d2">1주 · 주 2일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-2">1. 1주 동안 주 2번, 청약·임대·행복주택 소식이나 내 조건을 한 가지씩 남겨요.
+<section class="panel" data-panel="a1">
+<div class="phead a1"><div class="ptxt"><h2>✅ 1콩이 · 100명+ 5곳</h2><p>1번 계정 · 2027-01-01 기준 · 순위순 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a1">0/5</span></div>
+<article class="cc" id="c-gimpo-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gimpo-lh"><span class="txt"><span class="cname">김포시 LH·GH 청약·임대·행복주택 쏙쏙</span><span class="cmeta">1번 · 559명 · Lv.3 직전!</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-gimpo-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-gimpo-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gimpo-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-2" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
-
-  <!-- 3. 경단녀·재취업 -->
-  <article class="theme" id="th3">
-    <div class="chead">
-      <span class="num">3</span>
-      <div class="body">
-        <h2>💼 경단녀·재취업</h2>
-        <p class="where">부산 s99d1g · 김포</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-3">💼 경력단절 재취업 준비 조금씩 인증</div>
-      <button type="button" class="btn" data-copy-el="title-3" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d2">1주 · 주 2일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-3">1. 1주 동안 주 2번, 재취업 준비 한 가지씩 해보고 오늘의 기록을 남겨요.
-2. 채용 공고 1개, 배운 점 1줄, 내일 해 볼 일 1개면 충분해요.
-3. 아이 키우며 틈틈이 준비하셔도 괜찮아요. 작은 진도도 같이 응원해요.
+    <button type="button" class="btn ghost" data-copy-el="rules-gimpo-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-gimpo-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gimpo-geoji"><span class="txt"><span class="cname">김포거지맵</span><span class="cmeta">1번 · 468명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-gimpo-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-gimpo-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gimpo-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
+2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
+3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-3" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
-
-  <!-- 4. 지원금·생활비 -->
-  <article class="theme" id="th4">
-    <div class="chead">
-      <span class="num">4</span>
-      <div class="body">
-        <h2>💰 지원금·생활비</h2>
-        <p class="where">부산·경기·영등포·인천 등</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-4">💰 2027 지원금·환급금 하나씩 인증</div>
-      <button type="button" class="btn" data-copy-el="title-4" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d3">1주 · 주 3일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-4">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
+    <button type="button" class="btn ghost" data-copy-el="rules-gimpo-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-suwon-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="suwon-lh"><span class="txt"><span class="cname">수원·용인·화성 LH·청약·임대 쏙쏙</span><span class="cmeta">1번 · 255명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-suwon-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-suwon-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-suwon-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-suwon-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-incheon-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="incheon-lh"><span class="txt"><span class="cname">인천·검단·부평 iH·LH 청약·임대</span><span class="cmeta">1번 · 223명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-incheon-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-incheon-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-incheon-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-incheon-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-gimpo-jiwon">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gimpo-jiwon"><span class="txt"><span class="cname">김포 지원금·생활비·김포페이·환급금 정보통</span><span class="cmeta">1번 · 109명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">💰 지원금·생활비</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-gimpo-jiwon">💰 2027 지원금·환급금 하나씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-gimpo-jiwon" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gimpo-jiwon">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
 2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
 3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-4" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
+    <button type="button" class="btn ghost" data-copy-el="rules-gimpo-jiwon" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a1">이 탭 전체 해제</button></div>
+</section>
 
-  <!-- 5. 거지절약·짠테크 -->
-  <article class="theme" id="th5">
-    <div class="chead">
-      <span class="num">5</span>
-      <div class="body">
-        <h2>🪙 거지절약·짠테크</h2>
-        <p class="where">창원·울산</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-5">🪙 오늘의 무지출·짠테크 실천 인증해요</div>
-      <button type="button" class="btn" data-copy-el="title-5" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d3">1주 · 주 3일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-5">1. 1주 동안 주 3번, 오늘 아낀 돈이나 무지출 성공을 한 줄로 자랑해요.
-2. 아낀 금액·방법·꿀팁 중 하나만 적어도 충분해요. 영수증 사진도 좋아요.
-3. 과한 절약보다 가볍게 꾸준히! 서로의 절약 습관에 박수를 보내요.
+<section class="panel" data-panel="a2">
+<div class="phead a2"><div class="ptxt"><h2>✅ 2콩이 · 100명+ 7곳</h2><p>2번 계정 · 2027-01-01 기준 · 순위순 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a2">0/7</span></div>
+<article class="cc" id="c-busan-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="busan-geoji"><span class="txt"><span class="cname">부산거지맵</span><span class="cmeta">2번 · 1,311명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-busan-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-busan-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-busan-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
+2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
+3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-5" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
-
-  <!-- 6. 국비지원·자격증 -->
-  <article class="theme" id="th6">
-    <div class="chead">
-      <span class="num">6</span>
-      <div class="body">
-        <h2>🎓 국비지원·자격증</h2>
-        <p class="where">서울</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-6">🎓 국비지원·자격증 정보 하나씩 인증</div>
-      <button type="button" class="btn" data-copy-el="title-6" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d2">1주 · 주 2일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-6">1. 1주 동안 주 2번, 국비지원 과정이나 자격증 공부 한 가지를 남겨요.
-2. 오늘 배운 것 1줄, 준비 중인 자격증, 내일 배울 것 모두 좋아요. 적게 공부했어도 돼요.
-3. 처음 시작하는 분도 환영해요. 같이 하면 꾸준히 하게 돼요.
+    <button type="button" class="btn ghost" data-copy-el="rules-busan-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-busan-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="busan-lh"><span class="txt"><span class="cname">부산시 LH·청약·임대·행복주택 쏙쏙</span><span class="cmeta">2번 · 731명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-busan-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-busan-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-busan-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-6" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
+    <button type="button" class="btn ghost" data-copy-el="rules-busan-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-haeundae-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="haeundae-lh"><span class="txt"><span class="cname">해운대·수영·기장 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 342명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-haeundae-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-haeundae-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-haeundae-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-haeundae-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-busan-jiwon">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="busan-jiwon"><span class="txt"><span class="cname">부산 지원금·생활비·동백전·환급금 정보통</span><span class="cmeta">2번 · 255명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">💰 지원금·생활비</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-busan-jiwon">💰 2027 지원금·환급금 하나씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-busan-jiwon" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-busan-jiwon">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
+2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
+3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-busan-jiwon" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-gimhae-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gimhae-lh"><span class="txt"><span class="cname">김해·사상·북구 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 147명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-gimhae-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-gimhae-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gimhae-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-gimhae-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-saha-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="saha-lh"><span class="txt"><span class="cname">사하·서구·영도 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 141명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-saha-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-saha-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-saha-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-saha-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-yangsan-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="yangsan-lh"><span class="txt"><span class="cname">양산 물금·사송·덕계 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 102명</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-yangsan-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-yangsan-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-yangsan-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-yangsan-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a2">이 탭 전체 해제</button></div>
+</section>
 
-  <!-- 7. 스포츠 -->
-  <article class="theme" id="th7">
-    <div class="chead">
-      <span class="num">7</span>
-      <div class="body">
-        <h2>🏸 스포츠·배드민턴·파크골프·골프</h2>
-        <p class="where">부산 배드민턴 등</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-7">🏸 오늘도 운동 인증! 1주 건강 챌린지</div>
-      <button type="button" class="btn" data-copy-el="title-7" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d2">1주 · 주 2일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-7">1. 1주 동안 주 2번, 다녀온 코트·구장·운동 기록을 남겨요.
+<section class="panel" data-panel="a3">
+<div class="phead a3"><div class="ptxt"><h2>🌱 3콩이 · 성장 후보 4곳</h2><p>3번 계정 · 현재 100명+ 0곳 · 2027-01-01 기준 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a3">0/4</span></div>
+<article class="cc" id="c-busan-namgu-lh">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="busan-namgu-lh"><span class="txt"><span class="cname">부산 남구·동구·중구 LH·청약·임대 쏙쏙</span><span class="cmeta">3번 · 59명 · 성장 후보</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-busan-namgu-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-busan-namgu-lh" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-busan-namgu-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-busan-namgu-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-parkgolf-3">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="parkgolf-3"><span class="txt"><span class="cname">부산·울산·경남 파크골프 예약·구장·조인</span><span class="cmeta">3번 · 57명 · 성장 후보</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏸 스포츠</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-parkgolf-3">🏸 오늘도 운동 인증! 1주 건강 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-parkgolf-3" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-parkgolf-3">1. 1주 동안 주 2번, 다녀온 코트·구장·운동 기록을 남겨요.
 2. 오늘 한 종목·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
 3. 셔틀콕 한 게임부터 산책까지 다 인정! 무리 말고 즐겁게 해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-7" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
+    <button type="button" class="btn ghost" data-copy-el="rules-parkgolf-3" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-seoul-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="seoul-geoji"><span class="txt"><span class="cname">서울거지맵</span><span class="cmeta">3번 · 40명 · 성장 후보</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-seoul-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-seoul-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
+2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
+3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-seoul-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="cc" id="c-jeju-geoji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="jeju-geoji"><span class="txt"><span class="cname">제주거지맵</span><span class="cmeta">3번 · 27명 · 성장 후보</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div><span class="tbadge">🔥 거지맵</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-jeju-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-jeju-geoji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
+2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
+3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-jeju-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a3">이 탭 전체 해제</button></div>
+</section>
 
-  <!-- 8. 자동차·정비·세차 -->
-  <article class="theme" id="th8">
-    <div class="chead">
-      <span class="num">8</span>
-      <div class="body">
-        <h2>🚗 자동차·정비·세차</h2>
-        <p class="where">자동차 카페 · 신규 테마</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-8">🚗 내 차 관리·세차·정비 하나씩 인증</div>
-      <button type="button" class="btn" data-copy-el="title-8" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d2">1주 · 주 2일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-8">1. 1주 동안 주 2번, 내 차 관리 한 가지씩 하고 기록을 남겨요.
+<section class="panel hide" data-panel="th">
+<div class="phead th"><div class="ptxt"><h2>🧩 테마 9종 복붙 카드</h2><p>새 카페·다른 테마용 · 돈 되고 성장 빠른 순 · 시작일 1/1(금) · [1주]</p></div><span class="chkprog">9종</span></div>
+<article class="theme cc" id="th1">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">1. 🔥 거지맵</span><span class="cmeta">부산·김포·서울·제주·인천·수원 등</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th1">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-th1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th1">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
+2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
+3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th2">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">2. 🏠 LH·청약·임대</span><span class="cmeta">부산시·김포시·해운대·동래·남양주 등</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th2">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-th2" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th2">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th2" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th3">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">3. 💼 경단녀·재취업</span><span class="cmeta">부산 s99d1g · 김포</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th3">💼 경력단절 재취업 준비 조금씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-th3" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th3">1. 1주 동안 주 2번, 재취업 준비 한 가지씩 해보고 오늘의 기록을 남겨요.
+2. 채용 공고 1개, 배운 점 1줄, 내일 해 볼 일 1개면 충분해요.
+3. 아이 키우며 틈틈이 준비하셔도 괜찮아요. 작은 진도도 같이 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th3" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th4">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">4. 💰 지원금·생활비</span><span class="cmeta">부산·경기·영등포·인천 등</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th4">💰 2027 지원금·환급금 하나씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-th4" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th4">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
+2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
+3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th4" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th5">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">5. 🪙 거지절약·짠테크</span><span class="cmeta">창원·울산</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th5">🪙 오늘의 무지출·짠테크 실천 인증해요</div>
+    <button type="button" class="btn" data-copy-el="title-th5" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th5">1. 1주 동안 주 3번, 오늘 아낀 돈이나 무지출 성공을 한 줄로 자랑해요.
+2. 아낀 금액·방법·꿀팁 중 하나만 적어도 충분해요. 영수증 사진도 좋아요.
+3. 과한 절약보다 가볍게 꾸준히! 서로의 절약 습관에 박수를 보내요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th5" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th6">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">6. 🎓 국비지원·자격증</span><span class="cmeta">서울</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th6">🎓 국비지원·자격증 정보 하나씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-th6" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th6">1. 1주 동안 주 2번, 국비지원 과정이나 자격증 공부 한 가지를 남겨요.
+2. 오늘 배운 것 1줄, 준비 중인 자격증, 내일 배울 것 모두 좋아요. 적게 공부했어도 돼요.
+3. 처음 시작하는 분도 환영해요. 같이 하면 꾸준히 하게 돼요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th6" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th7">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">7. 🏸 스포츠·배드민턴·파크골프·골프</span><span class="cmeta">부산 배드민턴 등</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th7">🏸 오늘도 운동 인증! 1주 건강 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-th7" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th7">1. 1주 동안 주 2번, 다녀온 코트·구장·운동 기록을 남겨요.
+2. 오늘 한 종목·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
+3. 셔틀콕 한 게임부터 산책까지 다 인정! 무리 말고 즐겁게 해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-th7" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th8">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">8. 🚗 자동차·정비·세차</span><span class="cmeta">자동차 카페 · 신규 테마</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th8">🚗 내 차 관리·세차·정비 하나씩 인증</div>
+    <button type="button" class="btn" data-copy-el="title-th8" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th8">1. 1주 동안 주 2번, 내 차 관리 한 가지씩 하고 기록을 남겨요.
 2. 세차·정비·주차·보험 중 오늘 한 일 한 줄이면 충분해요. 사진 1장도 좋아요.
 3. 초보 운전자도 환영해요. 아낀 방법이나 상담받은 내용도 편하게 나눠요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-8" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
-
-  <!-- 9. N잡·부업 -->
-  <article class="theme" id="th9">
-    <div class="chead">
-      <span class="num">9</span>
-      <div class="body">
-        <h2>💼 N잡·부업 / AI 비서</h2>
-        <p class="where">1호점 등</p>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 제목</p>
-      <div class="titlebox" id="title-9">💼 하루 30분 부업 도전 기록 챌린지</div>
-      <button type="button" class="btn" data-copy-el="title-9" data-label="제목">📋 제목 복사</button>
-    </div>
-    <div class="block">
-      <p class="blabel">추천 설정</p>
-      <div class="setbig d3">1주 · 주 3일</div>
-      <div class="settings">
-        <span class="pill">시작일 1/1(금)</span>
-        <span class="pill">진행 기간 [1주]</span>
-        <span class="pill">인증 빈도 [주 3일 이하]</span>
-      </div>
-    </div>
-    <div class="block">
-      <p class="blabel">챌린지 인증 규칙 및 방법</p>
-      <pre class="rulesbox" id="rules-9">1. 1주 동안 주 3번, 30분씩 부업에 투자한 일이나 오늘의 수익을 남겨요.
+    <button type="button" class="btn ghost" data-copy-el="rules-th8" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+<article class="theme cc" id="th9">
+  <div class="cc-head" style="background:#16233a">
+    <span class="txt"><span class="cname">9. 💼 N잡·부업 / AI 비서</span><span class="cmeta">1호점 등</span></span>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 3일</div></div>
+  <div class="block">
+    <p class="blabel">추천 제목</p>
+    <div class="titlebox" id="title-th9">💼 하루 30분 부업 도전 기록 챌린지</div>
+    <button type="button" class="btn" data-copy-el="title-th9" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block last">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-th9">1. 1주 동안 주 3번, 30분씩 부업에 투자한 일이나 오늘의 수익을 남겨요.
 2. 오늘 한 일 한 줄 + 수익이나 배운 점 한 줄이면 충분해요. 0원인 날도 기록이에요.
 3. 작은 시작도 같이 응원해요. 서로의 부업 아이디어를 댓글로 나눠요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
-      <button type="button" class="btn ghost" data-copy-el="rules-9" data-label="규칙·방법">📋 규칙·방법 복사</button>
-    </div>
-  </article>
+    <button type="button" class="btn ghost" data-copy-el="rules-th9" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+</article>
+</section>
 
   <p class="foot">2027-01-01(금) 기준 · <a href="../">← 콩이 비서실</a></p>
 </main>
@@ -534,7 +650,6 @@
 
 <script>
 (function(){
-  /* --- 복사 버튼 + 토스트 --- */
   var toast = document.getElementById('toast');
   var timer = null;
   function showToast(msg, fail){
@@ -560,9 +675,7 @@
   }
   function copyText(text, done){
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){
-        done(legacyCopy(text));
-      });
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(legacyCopy(text)); });
     } else {
       done(legacyCopy(text));
     }
@@ -574,16 +687,13 @@
         var el = document.getElementById(btn.getAttribute('data-copy-el'));
         if (!el) return;
         var text = el.textContent.replace(/^\s+|\s+$/g, '');
-        var orig = '📋 ' + btn.getAttribute('data-label') + ' 복사';
+        var orig = '\ud83d\udccb ' + btn.getAttribute('data-label') + ' 복사';
         copyText(text, function(ok){
           if (ok) {
             showToast('복사됨!', false);
             btn.classList.add('done');
-            btn.textContent = '✅ 복사됨!';
-            setTimeout(function(){
-              btn.classList.remove('done');
-              btn.textContent = orig;
-            }, 1200);
+            btn.textContent = '\u2705 복사됨!';
+            setTimeout(function(){ btn.classList.remove('done'); btn.textContent = orig; }, 1200);
           } else {
             showToast('길게 눌러 복사해 주세요', true);
           }
@@ -592,11 +702,36 @@
     })(btns[i]);
   }
 
-  /* --- 100명 이상 12곳 체크리스트 (localStorage 저장) --- */
+  /* --- \ucf54\uc774\ubcc4 \ud0ed --- */
+  var TABKEY = 'kong-challenge-2027-01-01-tab';
+  var tabs = document.querySelectorAll('.tab[data-tab]');
+  var panels = document.querySelectorAll('.panel[data-panel]');
+  function selectTab(id, scroll){
+    var found = false;
+    for (var i = 0; i < panels.length; i++) {
+      var on = panels[i].getAttribute('data-panel') === id;
+      if (on) found = true;
+      panels[i].classList.toggle('hide', !on);
+    }
+    if (!found) return;
+    for (var j = 0; j < tabs.length; j++) {
+      tabs[j].classList.toggle('on', tabs[j].getAttribute('data-tab') === id);
+    }
+    try { window.localStorage.setItem(TABKEY, id); } catch (e) {}
+    if (scroll) {
+      var p = document.querySelector('.panel[data-panel="' + id + '"]');
+      if (p && p.scrollIntoView) p.scrollIntoView({block:'start'});
+    }
+  }
+  for (var t = 0; t < tabs.length; t++) {
+    (function(tab){
+      tab.addEventListener('click', function(){ selectTab(tab.getAttribute('data-tab'), true); });
+    })(tabs[t]);
+  }
+
+  /* --- \uccb4\ud06c\ubc15\uc2a4 (localStorage) --- */
   var KEY = 'kong-challenge-2027-01-01-checklist';
   var boxes = document.querySelectorAll('input[data-chk]');
-  var prog = document.getElementById('chkprog');
-  var reset = document.getElementById('chkreset');
   function load(){
     var state = {};
     try { state = JSON.parse(window.localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
@@ -612,23 +747,47 @@
     try { window.localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
   }
   function update(){
-    var n = 0;
-    for (var i = 0; i < boxes.length; i++) { if (boxes[i].checked) n++; }
-    prog.textContent = n + '/' + boxes.length;
-    prog.className = 'chkprog' + (n === boxes.length ? ' all' : '');
+    var stats = {};
+    for (var i = 0; i < boxes.length; i++) {
+      var b = boxes[i];
+      var card = b.closest ? b.closest('.cc') : null;
+      if (card) card.classList.toggle('done', b.checked);
+      var panel = b.closest ? b.closest('.panel') : null;
+      if (!panel) continue;
+      var pid = panel.getAttribute('data-panel');
+      if (!stats[pid]) stats[pid] = {n:0, total:0};
+      stats[pid].total++;
+      if (b.checked) stats[pid].n++;
+    }
+    var progs = document.querySelectorAll('[data-prog]');
+    for (var k = 0; k < progs.length; k++) {
+      var id = progs[k].getAttribute('data-prog');
+      var st = stats[id] || {n:0, total:0};
+      progs[k].textContent = st.n + '/' + st.total;
+      progs[k].className = 'chkprog' + (st.total && st.n === st.total ? ' all' : '');
+    }
   }
   for (var j = 0; j < boxes.length; j++) {
     boxes[j].addEventListener('change', function(){ save(); update(); });
   }
-  if (reset) {
-    reset.addEventListener('click', function(){
-      for (var k = 0; k < boxes.length; k++) boxes[k].checked = false;
-      try { window.localStorage.removeItem(KEY); } catch (e) {}
-      update();
-    });
+  var resets = document.querySelectorAll('.reset[data-reset]');
+  for (var r = 0; r < resets.length; r++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var pid = btn.getAttribute('data-reset');
+        var panel = document.querySelector('.panel[data-panel="' + pid + '"]');
+        if (!panel) return;
+        var inner = panel.querySelectorAll('input[data-chk]');
+        for (var x = 0; x < inner.length; x++) inner[x].checked = false;
+        save(); update();
+      });
+    })(resets[r]);
   }
   load();
   update();
+  var savedTab = null;
+  try { savedTab = window.localStorage.getItem(TABKEY); } catch (e) {}
+  selectTab(savedTab || 'a1', false);
 })();
 </script>
 </body>
