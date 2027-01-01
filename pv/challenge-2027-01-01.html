@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16233a">
 <meta name="robots" content="noindex">
-<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2·3콩이별 탭 · 100명 이상 12곳 + 3콩이 성장 후보 4곳 · 테마 9종 · 제목·규칙 복사 · 1주·주 3일/주 2일 배지 · localStorage 체크.">
+<meta name="description" content="[2027-01-01(금)] 당근 카페 챌린지 탭 직접 만들기 + 원클릭 복붙함 — 1·2·3콩이별 탭 · 100명 이상 12곳 + 3콩이 성장 후보 4곳 · 테마 9종 · 제목·규칙 복사 · 인증샷 예시 사진 9장(저장·복사) · 1주·주 3일/주 2일 배지 · localStorage 체크.">
 <title>🏆 당근 카페 챌린지 원클릭 복붙함 · 2027-01-01</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
@@ -80,7 +80,7 @@
   .settings{display:flex;flex-wrap:wrap;gap:5px}
   .pill{display:inline-block;font-size:12px;font-weight:800;color:#374151;background:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 9px;white-space:nowrap}
   .rulesbox{margin:0;padding:10px 11px;border-radius:11px;background:#f9fafb;border:1px solid var(--border);font:inherit;font-size:13px;line-height:1.62;color:#1f2937;white-space:pre-wrap;word-break:keep-all;user-select:all;-webkit-user-select:all}
-  .btn{margin-top:7px;width:100%;padding:11px 10px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;letter-spacing:-.01em}
+  .btn{display:block;margin-top:7px;width:100%;padding:11px 10px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;letter-spacing:-.01em;text-align:center;text-decoration:none}
   .btn:active{transform:translateY(1px);opacity:.9}
   .btn.ghost{background:var(--card);color:var(--accent)}
   .btn.done{background:var(--ok);border-color:var(--ok)}
@@ -88,6 +88,20 @@
   .pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0 4px}
   .pfoot span{font-size:11px;color:var(--sub)}
   .reset{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--sub);font:inherit;font-size:11.5px;font-weight:700;border-radius:8px;padding:5px 9px;cursor:pointer}
+
+  .shot{padding-top:6px}
+  .shot .blabel{margin-bottom:6px}
+  .shot-row{display:flex;align-items:center;gap:11px}
+  .shot-thumb{flex:0 0 auto;width:132px;height:132px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);box-shadow:0 3px 8px rgba(22,35,58,.14);display:block;background:#f3f4f6}
+  .shot-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+  .shot-txt{flex:1 1 auto;min-width:0;margin:0;font-size:12.5px;line-height:1.55;color:#374151;word-break:keep-all}
+  .shot-txt b{display:block;font-size:13.5px;font-weight:800;color:#16233a;margin-bottom:2px}
+  .shot-btns{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+  .shot-btns .btn{margin-top:0;padding:10px 6px;font-size:13.5px;white-space:nowrap}
+  .shot-btns .btn.save{background:var(--gold);border-color:#c8932f;color:#16233a}
+  .shot-btns .btn.save.done{background:var(--ok);border-color:var(--ok);color:#fff}
+  .shot-hint{margin:7px 0 0;font-size:11.5px;line-height:1.5;color:var(--sub);word-break:keep-all}
+  .shot-hint b{color:#b45309}
 
   .foot{margin-top:18px;padding:12px 4px 0;text-align:center;font-size:11.5px;color:var(--sub);line-height:1.6;word-break:keep-all}
   .foot a{color:var(--accent);font-weight:800;text-decoration:none}
@@ -121,12 +135,12 @@
   <section class="hero">
     <p class="kicker">2027-01-01(금) · 당근 카페 챌린지 탭</p>
     <h1>🏆 당근 카페 챌린지<br>원클릭 복붙함</h1>
-    <p class="meta">콩이별 탭에서 카페를 고르고 → 제목 복사 → 규칙 복사 → 앱에 붙여넣기. 만든 카페는 체크!</p>
+    <p class="meta">콩이별 탭에서 카페를 고르고 → 제목 복사 → 규칙 복사 → 예시 사진 저장 → 앱에 붙여넣기. 만든 카페는 체크!</p>
   </section>
 
   <div class="guide">
     💡 앱 → 챌린지 → 직접 만들기 + → 기간은 제일 짧은 걸로 선택!
-    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 테마 <b>[1주]</b> · 인증 빈도는 카페 카드 배지대로 <b>[주 3일 이하]</b>에서 주 3일 또는 주 2일!</small>
+    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 테마 <b>[1주]</b> · 인증 빈도는 카페 카드 배지대로 <b>[주 3일 이하]</b>에서 주 3일 또는 주 2일! · 카드 아래 <b>예시 사진</b>은 저장/복사해서 사진 칸에!</small>
   </div>
 
   <div class="chips">
@@ -144,7 +158,9 @@
       <li>카드에서 <b>제목 복사</b> → 제목칸에 붙여넣기.</li>
       <li>시작일 <b>1/1(금)</b> · 진행 기간 <b>[1주]</b> 선택.</li>
       <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 배지대로 <b>주 3일</b> 또는 <b>주 2일</b>!</li>
-      <li>카드에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기 → 개설!</li>
+      <li>카드에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기.</li>
+      <li>카드 맨 아래 <b>인증샷 예시 사진</b> → <b>💾 저장</b> 또는 <b>📋 복사</b> → 앱 맨 아래 <b>📷 0/10 사진 칸</b>에 올리기!</li>
+      <li>맨 아래 <b>챌린지 만들기</b> 버튼을 누르면 끝!</li>
       <li>만든 카페 <b>체크박스</b>에 체크하면 폰에 자동 저장돼요.</li>
     </ol>
   </details>
@@ -161,13 +177,25 @@
     <div class="titlebox" id="title-gimpo-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-gimpo-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-gimpo-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-gimpo-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-gimpo-geoji">
@@ -180,13 +208,25 @@
     <div class="titlebox" id="title-gimpo-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-gimpo-geoji" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-gimpo-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
 2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
 3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-gimpo-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-suwon-lh">
@@ -199,13 +239,25 @@
     <div class="titlebox" id="title-suwon-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-suwon-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-suwon-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-suwon-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-incheon-lh">
@@ -218,13 +270,25 @@
     <div class="titlebox" id="title-incheon-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-incheon-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-incheon-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-incheon-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-gimpo-jiwon">
@@ -237,13 +301,25 @@
     <div class="titlebox" id="title-gimpo-jiwon">💰 2027 지원금·환급금 하나씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-gimpo-jiwon" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-gimpo-jiwon">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
 2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
 3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-gimpo-jiwon" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/support.png" target="_blank" rel="noopener"><img src="challenge-assets/support.png" alt="지원금·생활비 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>지원금·생활비 인증샷 예시</b>예: 신청 기간·대상 확인 완료!<br>오늘 확인한 지원금·생활비 꿀팁 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/support.png" download="인증샷-예시-지원금생활비.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/support.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a1">이 탭 전체 해제</button></div>
@@ -261,13 +337,25 @@
     <div class="titlebox" id="title-busan-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-busan-geoji" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-busan-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
 2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
 3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-busan-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-busan-lh">
@@ -280,13 +368,25 @@
     <div class="titlebox" id="title-busan-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-busan-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-busan-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-busan-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-haeundae-lh">
@@ -299,13 +399,25 @@
     <div class="titlebox" id="title-haeundae-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-haeundae-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-haeundae-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-haeundae-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-busan-jiwon">
@@ -318,13 +430,25 @@
     <div class="titlebox" id="title-busan-jiwon">💰 2027 지원금·환급금 하나씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-busan-jiwon" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-busan-jiwon">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
 2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
 3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-busan-jiwon" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/support.png" target="_blank" rel="noopener"><img src="challenge-assets/support.png" alt="지원금·생활비 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>지원금·생활비 인증샷 예시</b>예: 신청 기간·대상 확인 완료!<br>오늘 확인한 지원금·생활비 꿀팁 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/support.png" download="인증샷-예시-지원금생활비.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/support.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-gimhae-lh">
@@ -337,13 +461,25 @@
     <div class="titlebox" id="title-gimhae-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-gimhae-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-gimhae-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-gimhae-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-saha-lh">
@@ -356,13 +492,25 @@
     <div class="titlebox" id="title-saha-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-saha-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-saha-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-saha-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-yangsan-lh">
@@ -375,13 +523,25 @@
     <div class="titlebox" id="title-yangsan-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-yangsan-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-yangsan-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-yangsan-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a2">이 탭 전체 해제</button></div>
@@ -399,13 +559,25 @@
     <div class="titlebox" id="title-busan-namgu-lh">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-busan-namgu-lh" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-busan-namgu-lh">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-busan-namgu-lh" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-parkgolf-3">
@@ -418,13 +590,25 @@
     <div class="titlebox" id="title-parkgolf-3">🏸 오늘도 운동 인증! 1주 건강 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-parkgolf-3" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-parkgolf-3">1. 1주 동안 주 2번, 다녀온 코트·구장·운동 기록을 남겨요.
 2. 오늘 한 종목·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
 3. 셔틀콕 한 게임부터 산책까지 다 인정! 무리 말고 즐겁게 해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-parkgolf-3" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 배드민턴 45분 완료!<br>오늘 운동·구장·장비 기록 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-seoul-geoji">
@@ -437,13 +621,25 @@
     <div class="titlebox" id="title-seoul-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-seoul-geoji" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-seoul-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
 2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
 3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-seoul-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="cc" id="c-jeju-geoji">
@@ -456,13 +652,25 @@
     <div class="titlebox" id="title-jeju-geoji">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-jeju-geoji" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-jeju-geoji">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
 2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
 3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-jeju-geoji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a3">이 탭 전체 해제</button></div>
@@ -480,13 +688,25 @@
     <div class="titlebox" id="title-th1">🔥 오늘의 가성비 맛집 1곳 인증 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-th1" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th1">1. 1주 동안 주 3번, 오늘 발견한 가성비 맛집을 사진과 가격으로 남겨요.
 2. 사진 1장 + 동네 이름 + 얼마였는지 한 줄이면 충분해요. 꾸미지 않아도 돼요.
 3. 직접 가 본 동네 숨은 한 끼를 편하게 나눠 주세요. 댓글로 서로 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/geojimap.png" target="_blank" rel="noopener"><img src="challenge-assets/geojimap.png" alt="거지맵 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지맵 인증샷 예시</b>예: 동네 국밥 7,000원 · 반찬 리필 OK!<br>사진 1장 + 동네 이름 + 가격 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/geojimap.png" download="인증샷-예시-거지맵.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/geojimap.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th2">
@@ -499,13 +719,25 @@
     <div class="titlebox" id="title-th2">🏠 1주 2번, 내 집 마련 10초 출석 체크</div>
     <button type="button" class="btn" data-copy-el="title-th2" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th2">1. 1주 동안 주 2번, 10초만 내 집 마련 준비 한 가지를 남겨요.
 2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
 3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th2" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th3">
@@ -518,13 +750,25 @@
     <div class="titlebox" id="title-th3">💼 경력단절 재취업 준비 조금씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-th3" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th3">1. 1주 동안 주 2번, 재취업 준비 한 가지씩 해보고 오늘의 기록을 남겨요.
 2. 채용 공고 1개, 배운 점 1줄, 내일 해 볼 일 1개면 충분해요.
 3. 아이 키우며 틈틈이 준비하셔도 괜찮아요. 작은 진도도 같이 응원해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th3" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/momjob.png" target="_blank" rel="noopener"><img src="challenge-assets/momjob.png" alt="경단녀·재취업 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>경단녀·재취업 인증샷 예시</b>예: 채용 공고 1개 확인 완료!<br>오늘 확인한 일자리·자격증 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/momjob.png" download="인증샷-예시-경단녀재취업.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/momjob.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th4">
@@ -537,13 +781,25 @@
     <div class="titlebox" id="title-th4">💰 2027 지원금·환급금 하나씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-th4" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th4">1. 1주 동안 주 3번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
 2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
 3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th4" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/support.png" target="_blank" rel="noopener"><img src="challenge-assets/support.png" alt="지원금·생활비 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>지원금·생활비 인증샷 예시</b>예: 신청 기간·대상 확인 완료!<br>오늘 확인한 지원금·생활비 꿀팁 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/support.png" download="인증샷-예시-지원금생활비.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/support.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th5">
@@ -556,13 +812,25 @@
     <div class="titlebox" id="title-th5">🪙 오늘의 무지출·짠테크 실천 인증해요</div>
     <button type="button" class="btn" data-copy-el="title-th5" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th5">1. 1주 동안 주 3번, 오늘 아낀 돈이나 무지출 성공을 한 줄로 자랑해요.
 2. 아낀 금액·방법·꿀팁 중 하나만 적어도 충분해요. 영수증 사진도 좋아요.
 3. 과한 절약보다 가볍게 꾸준히! 서로의 절약 습관에 박수를 보내요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th5" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/zzantech.png" target="_blank" rel="noopener"><img src="challenge-assets/zzantech.png" alt="거지절약·짠테크 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>거지절약·짠테크 인증샷 예시</b>예: 오늘 아낀 돈 3,500원 · 무지출 성공!<br>오늘 아낀 금액이나 가계부 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/zzantech.png" download="인증샷-예시-거지절약짠테크.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/zzantech.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th6">
@@ -575,13 +843,25 @@
     <div class="titlebox" id="title-th6">🎓 국비지원·자격증 정보 하나씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-th6" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th6">1. 1주 동안 주 2번, 국비지원 과정이나 자격증 공부 한 가지를 남겨요.
 2. 오늘 배운 것 1줄, 준비 중인 자격증, 내일 배울 것 모두 좋아요. 적게 공부했어도 돼요.
 3. 처음 시작하는 분도 환영해요. 같이 하면 꾸준히 하게 돼요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th6" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/gukbi.png" target="_blank" rel="noopener"><img src="challenge-assets/gukbi.png" alt="국비지원·자격증 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>국비지원·자격증 인증샷 예시</b>예: 국비 과정 1개 찾아봄 · 오늘 배운 것 1줄<br>공부 10분 체크 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/gukbi.png" download="인증샷-예시-국비지원자격증.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/gukbi.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th7">
@@ -594,13 +874,25 @@
     <div class="titlebox" id="title-th7">🏸 오늘도 운동 인증! 1주 건강 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-th7" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th7">1. 1주 동안 주 2번, 다녀온 코트·구장·운동 기록을 남겨요.
 2. 오늘 한 종목·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
 3. 셔틀콕 한 게임부터 산책까지 다 인정! 무리 말고 즐겁게 해요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th7" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 배드민턴 45분 완료!<br>오늘 운동·구장·장비 기록 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th8">
@@ -613,13 +905,25 @@
     <div class="titlebox" id="title-th8">🚗 내 차 관리·세차·정비 하나씩 인증</div>
     <button type="button" class="btn" data-copy-el="title-th8" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th8">1. 1주 동안 주 2번, 내 차 관리 한 가지씩 하고 기록을 남겨요.
 2. 세차·정비·주차·보험 중 오늘 한 일 한 줄이면 충분해요. 사진 1장도 좋아요.
 3. 초보 운전자도 환영해요. 아낀 방법이나 상담받은 내용도 편하게 나눠요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th8" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/car.png" target="_blank" rel="noopener"><img src="challenge-assets/car.png" alt="자동차·정비·세차 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>자동차·정비·세차 인증샷 예시</b>예: 세차 완료 · 타이어 공기압 OK · 주유 30L<br>오늘 한 차 관리 점검 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/car.png" download="인증샷-예시-자동차정비세차.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/car.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 <article class="theme cc" id="th9">
@@ -632,13 +936,25 @@
     <div class="titlebox" id="title-th9">💼 하루 30분 부업 도전 기록 챌린지</div>
     <button type="button" class="btn" data-copy-el="title-th9" data-label="제목">📋 제목 복사</button>
   </div>
-  <div class="block last">
+  <div class="block">
     <p class="blabel">챌린지 인증 규칙 및 방법</p>
     <pre class="rulesbox" id="rules-th9">1. 1주 동안 주 3번, 30분씩 부업에 투자한 일이나 오늘의 수익을 남겨요.
 2. 오늘 한 일 한 줄 + 수익이나 배운 점 한 줄이면 충분해요. 0원인 날도 기록이에요.
 3. 작은 시작도 같이 응원해요. 서로의 부업 아이디어를 댓글로 나눠요.
 (광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
     <button type="button" class="btn ghost" data-copy-el="rules-th9" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/njob.png" target="_blank" rel="noopener"><img src="challenge-assets/njob.png" alt="N잡·부업/AI 비서 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>N잡·부업/AI 비서 인증샷 예시</b>예: 오늘 배운 노하우·아이디어 1줄 기록<br>30분 투자한 일이나 수익 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/njob.png" download="인증샷-예시-N잡부업.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/njob.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
   </div>
 </article>
 </section>
@@ -700,6 +1016,33 @@
         });
       });
     })(btns[i]);
+  }
+
+  /* --- 인증샷 예시 사진 복사 (ClipboardItem PNG) --- */
+  var imgBtns = document.querySelectorAll('button.copyimg[data-img]');
+  function canCopyImg(){
+    return !!(navigator.clipboard && navigator.clipboard.write && window.ClipboardItem);
+  }
+  for (var q = 0; q < imgBtns.length; q++) {
+    (function(btn){
+      var orig = btn.textContent;
+      btn.addEventListener('click', function(){
+        var src = btn.getAttribute('data-img');
+        function fallback(){ showToast('길게 눌러 저장 또는 저장 버튼 이용', true); }
+        if (!canCopyImg()) { fallback(); return; }
+        fetch(src).then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.blob(); })
+          .then(function(b){
+            var blob = (b.type === 'image/png') ? b : new Blob([b], {type:'image/png'});
+            return navigator.clipboard.write([new ClipboardItem({'image/png': blob})]);
+          })
+          .then(function(){
+            showToast('사진 복사됨! 앱 사진 칸에 붙여넣기', false);
+            btn.classList.add('done'); btn.textContent = '\u2705 사진 복사됨!';
+            setTimeout(function(){ btn.classList.remove('done'); btn.textContent = orig; }, 1300);
+          })
+          .catch(function(){ fallback(); });
+      });
+    })(imgBtns[q]);
   }
 
   /* --- \ucf54\uc774\ubcc4 \ud0ed --- */
