@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16233a">
+<meta name="robots" content="noindex">
+<meta name="description" content="[2027-01-01(금) 17:40 기준] 당근 카페 챌린지 30~99명 전용 신규 복붙함 — 이미 100명+ 16곳 등록 완료분 제외 · 1콩이 6곳 · 2콩이 6곳 · 3콩이 3곳 = 15곳 · 1주 · 주 2일/주 1일 · 제목 22자 이내 · 예시 사진 재사용 · 빈 줄 1줄 · localStorage 체크.">
+<title>🏆 당근 카페 챌린지 30~99명 복붙함 · 2027-01-01</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--muted:#f0f2f5;--text:#111827;--sub:#6b7280;--border:#e5e7eb;
+    --accent:#1e3a5f;--accent-soft:#eef2ff;--accent-line:#c7d2fe;--ok:#059669;--ok-soft:#ecfdf5;
+    --gold:#d9a94a;--gold-soft:#fdf6e3;--gold-line:#f3d58b;--warn:#b45309;--warn-soft:#fff7ed;
+    --a1:#3730a3;--a1s:#eef2ff;--a1l:#c7d2fe;--a2:#0f766e;--a2s:#ecfdf5;--a2l:#a7f3d0;--a3:#b45309;--a3s:#fff7ed;--a3l:#fed7aa;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+
+  .topbar{position:sticky;top:0;z-index:46;background:#16233a;color:#fdf8ee;border-bottom:1px solid rgba(217,169,74,.34)}
+  .topbar-in{max-width:600px;margin:0 auto;padding:0 12px;display:flex;align-items:center;gap:8px;height:46px}
+  .topbar-in a.back{color:#cbd5e1;text-decoration:none;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .cbtitle{flex:1 1 auto;min-width:0;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .topcount{flex:0 0 auto;font-size:12px;font-weight:800;color:#16233a;background:#f3d58b;border-radius:999px;padding:3px 9px}
+
+  .tabs{position:sticky;top:46px;z-index:45;background:rgba(245,246,248,.97);border-bottom:1px solid var(--border)}
+  .tabs-in{max-width:600px;margin:0 auto;padding:6px 10px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+  .tab{padding:6px 3px;border-radius:11px;border:1.5px solid var(--border);background:var(--card);color:var(--text);font:inherit;font-size:13px;font-weight:800;cursor:pointer;text-align:center;line-height:1.2}
+  .tab small{display:block;font-size:10.5px;font-weight:800;color:var(--sub);margin-top:1px}
+  .tab.a1{--ac:var(--a1);--acs:var(--a1s)} .tab.a2{--ac:var(--a2);--acs:var(--a2s)} .tab.a3{--ac:var(--a3);--acs:var(--a3s)} .tab.th{--ac:#16233a;--acs:#e8edf5}
+  .tab.on{border-color:var(--ac);background:var(--acs);color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+  .tab.on small{color:var(--ac)}
+
+  .wrap{max-width:600px;margin:0 auto;padding:0 10px 90px}
+  .hero{padding:12px 2px 0}
+  .kicker{margin:0;font-size:12px;font-weight:800;color:var(--accent);letter-spacing:-.01em}
+  .hero h1{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.3;word-break:keep-all}
+  .meta{margin:5px 0 0;font-size:12px;color:var(--sub);word-break:keep-all}
+
+  .guide{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--accent);color:#fdf8ee;font-size:13.5px;font-weight:800;line-height:1.55;word-break:keep-all;box-shadow:0 2px 6px rgba(22,35,58,.18)}
+  .guide small{display:block;margin-top:4px;font-size:11.5px;font-weight:600;color:#cbd5e1}
+
+  .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
+  .chip{display:inline-block;font-size:12px;font-weight:800;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;padding:4px 9px;white-space:nowrap}
+
+  details.howto-d{margin-top:8px;background:var(--card);border:1px solid var(--border);border-radius:12px}
+  details.howto-d summary{cursor:pointer;padding:9px 12px;font-size:13px;font-weight:800;color:#374151}
+  ol.howto{margin:0;padding:0 12px 10px 28px;font-size:12.5px;color:#374151;line-height:1.7}
+  ol.howto li{margin:2px 0;word-break:keep-all}
+  ol.howto b{color:var(--accent)}
+
+  .panel{scroll-margin-top:102px}
+  .phead{margin-top:10px;padding:10px 12px;border-radius:14px;color:#fdf8ee;display:flex;align-items:center;gap:10px}
+  .phead.a1{background:var(--a1)} .phead.a2{background:var(--a2)} .phead.a3{background:var(--a3)} .phead.th{background:#16233a}
+  .phead .ptxt{flex:1 1 auto;min-width:0}
+  .phead h2{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.3;word-break:keep-all}
+  .phead p{margin:2px 0 0;font-size:11.5px;color:rgba(255,255,255,.85);line-height:1.4;word-break:keep-all}
+  .chkprog{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#16233a;background:#f3d58b;border-radius:999px;padding:3px 10px;white-space:nowrap}
+  .chkprog.all{background:#34d399;color:#062d1c}
+
+  .sechead{display:flex;align-items:center;gap:8px;margin:14px 2px 0;font-size:12.5px;font-weight:800;color:#374151;letter-spacing:-.01em}
+  .sechead:after{content:'';flex:1 1 auto;height:1px;background:var(--border)}
+  .cc{margin-top:10px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:102px}
+  .cc.done{opacity:.72;background:#fbfbfc}
+  .cc-head{padding:9px 12px;background:#16233a;color:#fdf8ee}
+  .cchk{display:flex;align-items:center;gap:9px;cursor:pointer}
+  .cchk input{flex:0 0 auto;width:22px;height:22px;margin:0;accent-color:#f3d58b;cursor:pointer}
+  .cchk .txt{flex:1 1 auto;min-width:0}
+  .cname{display:block;font-size:14.5px;font-weight:800;line-height:1.32;word-break:keep-all}
+  .cmeta{display:block;margin-top:1px;font-size:11.5px;color:#cbd5e1;line-height:1.35}
+  .cc.done .cname{text-decoration:line-through;text-decoration-color:#94a3b8;color:#cbd5e1}
+  .cc-tags{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:9px 12px 0}
+  .setbig{display:inline-block;padding:5px 13px;border-radius:11px;font-size:17px;font-weight:900;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
+  .setbig.d3{background:var(--ok-soft);color:var(--ok);border:1.5px solid #34d399}
+  .setbig.d2{background:var(--accent-soft);color:#312e81;border:1.5px solid #818cf8}
+  .tbadge{display:inline-block;font-size:12px;font-weight:800;color:#374151;background:var(--muted);border:1px solid var(--border);border-radius:999px;padding:4px 9px;white-space:nowrap}
+
+  .block{padding:10px 12px 0}
+  .block.last{padding-bottom:12px}
+  .blabel{margin:0 0 5px;font-size:11.5px;font-weight:800;color:var(--sub);letter-spacing:-.01em}
+  .titlebox{padding:9px 11px;border-radius:11px;background:var(--gold-soft);border:1px solid var(--gold-line);font-size:15px;font-weight:800;color:#16233a;line-height:1.4;word-break:keep-all;user-select:all;-webkit-user-select:all}
+  .settings{display:flex;flex-wrap:wrap;gap:5px}
+  .pill{display:inline-block;font-size:12px;font-weight:800;color:#374151;background:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .rulesbox{margin:0;padding:10px 11px;border-radius:11px;background:#f9fafb;border:1px solid var(--border);font:inherit;font-size:13px;line-height:1.62;color:#1f2937;white-space:pre-wrap;word-break:keep-all;user-select:all;-webkit-user-select:all}
+  .btn{display:block;margin-top:7px;width:100%;padding:11px 10px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;letter-spacing:-.01em;text-align:center;text-decoration:none}
+  .btn:active{transform:translateY(1px);opacity:.9}
+  .btn.ghost{background:var(--card);color:var(--accent)}
+  .btn.done{background:var(--ok);border-color:var(--ok)}
+  .btn.donebtn{margin-top:0;background:var(--card);color:var(--accent);border-color:var(--accent)}
+  .btn.donebtn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+
+  .pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0 4px}
+  .pfoot span{font-size:11px;color:var(--sub)}
+  .reset{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--sub);font:inherit;font-size:11.5px;font-weight:700;border-radius:8px;padding:5px 9px;cursor:pointer}
+
+  .shot{padding-top:6px}
+  .shot .blabel{margin-bottom:6px}
+  .shot-row{display:flex;align-items:center;gap:11px}
+  .shot-thumb{flex:0 0 auto;width:132px;height:132px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);box-shadow:0 3px 8px rgba(22,35,58,.14);display:block;background:#f3f4f6}
+  .shot-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+  .shot-txt{flex:1 1 auto;min-width:0;margin:0;font-size:12.5px;line-height:1.55;color:#374151;word-break:keep-all}
+  .shot-txt b{display:block;font-size:13.5px;font-weight:800;color:#16233a;margin-bottom:2px}
+  .shot-btns{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+  .shot-btns .btn{margin-top:0;padding:10px 6px;font-size:13.5px;white-space:nowrap}
+  .shot-btns .btn.save{background:var(--gold);border-color:#c8932f;color:#16233a}
+  .shot-btns .btn.save.done{background:var(--ok);border-color:var(--ok);color:#fff}
+  .shot-hint{margin:7px 0 0;font-size:11.5px;line-height:1.5;color:var(--sub);word-break:keep-all}
+  .shot-hint b{color:#b45309}
+
+  .foot{margin-top:18px;padding:12px 4px 0;text-align:center;font-size:11.5px;color:var(--sub);line-height:1.6;word-break:keep-all}
+  .foot a{color:var(--accent);font-weight:800;text-decoration:none}
+  .hide{display:none!important}
+
+  .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);z-index:99;padding:11px 20px;border-radius:999px;background:#111827;color:#fff;font-size:14px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;white-space:nowrap}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast.fail{background:#b45309}
+
+  .note{margin-top:8px;padding:9px 12px;border-radius:12px;background:var(--warn-soft);border:1px solid #fcd9a8;font-size:12px;line-height:1.6;color:#7c2d12;word-break:keep-all}
+  .note b{color:#9a3412}
+  .note ul{margin:4px 0 0;padding-left:16px}
+  .note li{margin:1px 0}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="back" href="../">← 콩이 비서실</a>
+    <div class="cbtitle">🏆 챌린지 복붙함 · 30~99명</div>
+    <span class="topcount">15곳</span>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="콩이별 탭">
+  <div class="tabs-in">
+    <button type="button" class="tab a1 on" data-tab="a1">1콩이<small>30~99명 6곳</small></button>
+    <button type="button" class="tab a2" data-tab="a2">2콩이<small>30~99명 6곳</small></button>
+    <button type="button" class="tab a3" data-tab="a3">3콩이<small>30~99명 3곳</small></button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">2027-01-01(금) 17:40 실측 · 30~99명 전용 신규 페이지</p>
+    <h1>🏆 당근 카페 챌린지<br>30~99명 원클릭 복붙함</h1>
+    <p class="meta">이미 챌린지 등록을 마친 <b>100명+ 16곳은 전부 제외</b>(중복 0곳)! 30~99명 15곳만 콩이별 탭으로 모았어요. 제목 복사 → 규칙 복사 → 예시 사진 저장 → 앱에 붙여넣기. 만든 카페는 체크!</p>
+  </section>
+
+  <div class="guide">
+    💡 앱 → 챌린지 → 직접 만들기 + → 기간은 제일 짧은 걸로 선택!
+    <small>시작일 <b>1/1(금)</b> · 진행 기간 전 카드 <b>[1주]</b> · 인증 빈도는 카드 배지대로 <b>[주 3일 이하]</b>에서 <b>주 2일</b>·<b>주 1일</b>! · 제목은 전부 <b>22자 이내</b>라 앱에서 안 잘려요!</small>
+  </div>
+
+  <div class="chips">
+    <span class="chip">시작일 1/1(금)</span>
+    <span class="chip">진행 기간 [1주]</span>
+    <span class="chip">주 2일 🏠 LH·청약·임대</span>
+    <span class="chip">주 1일 💰지원금 · 🎾🏸🏃스포츠 · 💼경단녀</span>
+    <span class="chip">제목 22자 이내</span>
+  </div>
+
+  <details class="howto-d">
+    <summary>📱 만드는 순서 (30초)</summary>
+    <ol class="howto">
+      <li>위에서 <b>콩이 탭</b>을 고르고, 카페 카드를 찾아요.</li>
+      <li>당근 앱에서 그 카페에 들어가 <b>챌린지</b> 탭 → <b>직접 만들기 +</b>.</li>
+      <li>카드에서 <b>제목 복사</b> → 제목칸에 붙여넣기.</li>
+      <li>시작일 <b>1/1(금)</b> · 진행 기간 <b>[1주]</b> 선택.</li>
+      <li>인증 빈도 <b>[주 3일 이하]</b> 선택 → 배지대로 <b>주 2일</b>·<b>주 1일</b>!</li>
+      <li>카드에서 <b>규칙·방법 복사</b> → 내용칸에 붙여넣기.</li>
+      <li>카드 맨 아래 <b>인증샷 예시 사진</b> → <b>💾 저장</b> 또는 <b>📋 복사</b> → 앱 맨 아래 <b>📷 0/10 사진 칸</b>에 올리기!</li>
+      <li>맨 아래 <b>챌린지 만들기</b> 버튼을 누르면 끝!</li>
+      <li>만든 카페 <b>체크박스</b>에 체크하면 폰에 자동 저장돼요.</li>
+    </ol>
+  </details>
+
+  <div class="note">
+    <b>📌 참고 · 경계값 25~29명 (아직 30명 미만이라 카드에서 제외한 곳)</b>
+    <ul><li>1번 · 서울 파크골프 구장·예약·동반자 정보통 — <b>28명</b></li><li>1번 · 안양·군포·의왕·과천 LH·청약·임대 쏙쏙 — <b>25명</b></li></ul>
+    <div style="margin-top:4px">※ 실측 17:40 기준 · 12:00 스냅샷에선 29명이던 <b>서울 테니스장</b>은 30명에 진입해 1콩이 카드에 넣었어요. 이미 등록 완료된 <b>100명+ 16곳</b>(1번 5 · 2번 7 · 3번 4)은 이 페이지에 없어요.</div>
+  </div>
+
+<section class="panel" data-panel="a1">
+<div class="phead a1"><div class="ptxt"><h2>✅ 1콩이 · 30~99명 6곳</h2><p>1번 계정 · 2027-01-01 17:40 실측 · 멤버 많은 순 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a1">0/6</span></div>
+<article class="cc" id="c-yeongdeungpogur">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="yeongdeungpogur"><span class="txt"><span class="cname">서울 서남권 LH·SH 청약·임대 알림방</span><span class="cmeta">1번 · 67명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-yeongdeungpogur">🏠 서울 서남권 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-yeongdeungpogur" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-yeongdeungpogur">1. 1주 동안 주 2번, 10초만 서울 서남권 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-yeongdeungpogur" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="yeongdeungpogur" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-gangnamseocho-1">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gangnamseocho-1"><span class="txt"><span class="cname">강남4구 LH·SH 청약·임대 알림방</span><span class="cmeta">1번 · 52명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(20자)</span></p>
+    <div class="titlebox" id="title-gangnamseocho-1">🏠 강남4구 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-gangnamseocho-1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gangnamseocho-1">1. 1주 동안 주 2번, 10초만 강남4구 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-gangnamseocho-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gangnamseocho-1" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-gangseobanghwa">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gangseobanghwa"><span class="txt"><span class="cname">강서양천마포은평 지원금·생활비·서울페이</span><span class="cmeta">1번 · 48명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">💰 지원금·생활비</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(21자)</span></p>
+    <div class="titlebox" id="title-gangseobanghwa">💰 강서양천마포 1주 1번 지원금 체크</div>
+    <button type="button" class="btn" data-copy-el="title-gangseobanghwa" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gangseobanghwa">1. 1주 동안 주 1번, 받을 수 있는 지원금이나 환급금을 하나씩 찾아서 남겨요.
+
+2. 신청 기간·대상·금액 중 아는 것 한 줄이면 충분해요. 신청 완료 인증도 환영해요.
+
+3. 이번 주에 놓치면 아까운 돈, 같이 찾아요. 궁금한 건 댓글로 물어봐요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-gangseobanghwa" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/support.png" target="_blank" rel="noopener"><img src="challenge-assets/support.png" alt="지원금·생활비 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>지원금·생활비 인증샷 예시</b>예: 신청 기간·대상 확인 완료!<br>오늘 확인한 지원금·생활비 꿀팁 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/support.png" download="인증샷-예시-지원금생활비.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/support.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gangseobanghwa" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-seongnambunda-2">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="seongnambunda-2"><span class="txt"><span class="cname">성남·분당·광주 LH·청약·임대 쏙쏙</span><span class="cmeta">1번 · 47명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-seongnambunda-2">🏠 성남·분당·광주 1주 2번 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-seongnambunda-2" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-seongnambunda-2">1. 1주 동안 주 2번, 10초만 성남·분당·광주 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-seongnambunda-2" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="seongnambunda-2" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-gyeonggi-jiwo-1">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gyeonggi-jiwo-1"><span class="txt"><span class="cname">부천·시흥·안산 LH·청약·임대 쏙쏙</span><span class="cmeta">1번 · 45명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-gyeonggi-jiwo-1">🏠 부천·시흥·안산 1주 2번 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-gyeonggi-jiwo-1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gyeonggi-jiwo-1">1. 1주 동안 주 2번, 10초만 부천·시흥·안산 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-gyeonggi-jiwo-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gyeonggi-jiwo-1" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-yeongdeungpo-ji">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="yeongdeungpo-ji"><span class="txt"><span class="cname">서울 테니스장 예약·레슨·조인 정보통</span><span class="cmeta">1번 · 30명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🎾 테니스</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(21자)</span></p>
+    <div class="titlebox" id="title-yeongdeungpo-ji">🎾 1주 1번, 서울 테니스 코트 인증</div>
+    <button type="button" class="btn" data-copy-el="title-yeongdeungpo-ji" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-yeongdeungpo-ji">1. 1주 동안 딱 1번, 서울 테니스 코트·레슨 기록을 남겨요.
+
+2. 오늘 친 코트·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
+
+3. 예약 팁·조인·레슨 후기도 환영해요. 라켓만 들고 나가도 시작이에요!
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-yeongdeungpo-ji" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 오늘 테니스 1시간 완료!<br>오늘 친 코트·시간·함께한 사람 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="yeongdeungpo-ji" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a1">이 탭 전체 해제</button></div>
+</section>
+
+<section class="panel hide" data-panel="a2">
+<div class="phead a2"><div class="ptxt"><h2>✅ 2콩이 · 30~99명 6곳</h2><p>2번 계정 · 2027-01-01 17:40 실측 · 멤버 많은 순 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a2">0/6</span></div>
+<article class="cc" id="c-gangseomyeong-1">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="gangseomyeong-1"><span class="txt"><span class="cname">강서·명지·에코델타 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 68명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(21자)</span></p>
+    <div class="titlebox" id="title-gangseomyeong-1">🏠 강서·명지 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-gangseomyeong-1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-gangseomyeong-1">1. 1주 동안 주 2번, 10초만 강서·명지·에코델타 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-gangseomyeong-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="gangseomyeong-1" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-donglaeyeonjege">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="donglaeyeonjege"><span class="txt"><span class="cname">동래·연제·금정 LH·청약·임대 쏙쏙</span><span class="cmeta">2번 · 56명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-donglaeyeonjege">🏠 동래·연제·금정 1주 2번 출석 체크</div>
+    <button type="button" class="btn" data-copy-el="title-donglaeyeonjege" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-donglaeyeonjege">1. 1주 동안 주 2번, 10초만 동래·연제·금정 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-donglaeyeonjege" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="donglaeyeonjege" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-busan-baedeumin">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="busan-baedeumin"><span class="txt"><span class="cname">부산 배드민턴 코트·레슨·조인 정보통</span><span class="cmeta">2번 · 55명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🏸 배드민턴</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(20자)</span></p>
+    <div class="titlebox" id="title-busan-baedeumin">🏸 1주 1번, 부산 배드민턴 가볍게</div>
+    <button type="button" class="btn" data-copy-el="title-busan-baedeumin" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-busan-baedeumin">1. 1주 동안 딱 1번, 부산 배드민턴 코트·레슨 기록을 남겨요.
+
+2. 오늘 친 코트·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
+
+3. 셔틀콕 한 게임부터 가볍게 인정! 무리 말고 즐겁게 쳐요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-busan-baedeumin" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 배드민턴 45분 완료!<br>오늘 친 코트·시간·함께한 사람 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="busan-baedeumin" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-s99d1g">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="s99d1g"><span class="txt"><span class="cname">부산 경단녀·주부 재취업·알바 정보방</span><span class="cmeta">2번 · 39명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">💼 경단녀·재취업</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-s99d1g">💼 1주 1번, 재취업 준비 가볍게 인증</div>
+    <button type="button" class="btn" data-copy-el="title-s99d1g" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-s99d1g">1. 1주 동안 딱 1번, 재취업 준비 한 가지를 해보고 오늘의 기록을 남겨요.
+
+2. 채용 공고 1개, 배운 점 1줄, 내일 해 볼 일 1개면 충분해요.
+
+3. 아이 키우며 틈틈이 준비하셔도 괜찮아요. 작은 진도도 같이 응원해요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-s99d1g" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/momjob.png" target="_blank" rel="noopener"><img src="challenge-assets/momjob.png" alt="경단녀·재취업 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>경단녀·재취업 인증샷 예시</b>예: 채용 공고 1개 확인 완료!<br>오늘 확인한 일자리·자격증 메모 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/momjob.png" download="인증샷-예시-경단녀재취업.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/momjob.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="s99d1g" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-oneul-mwo-boj-1">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="oneul-mwo-boj-1"><span class="txt"><span class="cname">부산 테니스장 예약·레슨·조인 정보통</span><span class="cmeta">2번 · 37명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🎾 테니스</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(21자)</span></p>
+    <div class="titlebox" id="title-oneul-mwo-boj-1">🎾 1주 1번, 부산 테니스 코트 인증</div>
+    <button type="button" class="btn" data-copy-el="title-oneul-mwo-boj-1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-oneul-mwo-boj-1">1. 1주 동안 딱 1번, 부산 테니스 코트·레슨 기록을 남겨요.
+
+2. 오늘 친 코트·시간·함께한 사람 한 줄이면 충분해요. 사진 1장이면 더 좋아요.
+
+3. 예약 팁·조인·레슨 후기도 환영해요. 라켓만 들고 나가도 시작이에요!
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-oneul-mwo-boj-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 오늘 테니스 1시간 완료!<br>오늘 친 코트·시간·함께한 사람 한 줄.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="oneul-mwo-boj-1" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-pikeulmyujeu-ai">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="pikeulmyujeu-ai"><span class="txt"><span class="cname">부산 마라톤·러닝 대회접수·코스·장비</span><span class="cmeta">2번 · 37명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d3">1주 · 주 1일</div><span class="tbadge">🏃 마라톤·러닝</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(20자)</span></p>
+    <div class="titlebox" id="title-pikeulmyujeu-ai">🏃 1주 1번, 부산 러닝 기록 인증</div>
+    <button type="button" class="btn" data-copy-el="title-pikeulmyujeu-ai" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-pikeulmyujeu-ai">1. 1주 동안 딱 1번, 오늘 달린 거리·시간 기록을 남겨요.
+
+2. 3km든 10km든 한 줄이면 충분해요. 러닝 앱 캡처·사진 1장이면 더 좋아요.
+
+3. 대회 접수·코스 후기·신발 추천도 환영해요. 내 페이스대로 즐겁게 달려요!
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-pikeulmyujeu-ai" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/sports.png" target="_blank" rel="noopener"><img src="challenge-assets/sports.png" alt="스포츠 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>스포츠 인증샷 예시</b>예: 오늘 5km 러닝 완료!<br>오늘 달린 거리·시간 한 줄이면 충분해요.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/sports.png" download="인증샷-예시-스포츠.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/sports.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="pikeulmyujeu-ai" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a2">이 탭 전체 해제</button></div>
+</section>
+
+<section class="panel hide" data-panel="a3">
+<div class="phead a3"><div class="ptxt"><h2>✅ 3콩이 · 30~99명 3곳</h2><p>3번 계정 · 2027-01-01 17:40 실측 · 멤버 많은 순 · 만든 카페는 체크 → 폰에 자동 저장</p></div><span class="chkprog" data-prog="a3">0/3</span></div>
+<article class="cc" id="c-nowondobongga-1">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="nowondobongga-1"><span class="txt"><span class="cname">노도강·성북 LH·SH 청약·임대 알림방</span><span class="cmeta">3번 · 69명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-nowondobongga-1">🏠 노도강·성북 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-nowondobongga-1" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-nowondobongga-1">1. 1주 동안 주 2번, 10초만 노도강·성북 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-nowondobongga-1" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="nowondobongga-1" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-jongnojung-guyo">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="jongnojung-guyo"><span class="txt"><span class="cname">마용성·한강벨트·종로 LH·SH 알림방</span><span class="cmeta">3번 · 46명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-jongnojung-guyo">🏠 마용성·종로 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-jongnojung-guyo" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-jongnojung-guyo">1. 1주 동안 주 2번, 10초만 마용성·한강벨트·종로 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-jongnojung-guyo" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="jongnojung-guyo" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<article class="cc" id="c-dongdaemunjungn">
+  <div class="cc-head">
+    <label class="cchk"><input type="checkbox" data-chk="dongdaemunjungn"><span class="txt"><span class="cname">왕십리·건대·청량리 LH·SH 알림방</span><span class="cmeta">3번 · 34명 · 17:40 기준</span></span></label>
+  </div>
+  <div class="cc-tags"><div class="setbig d2">1주 · 주 2일</div><span class="tbadge">🏠 LH·청약·임대</span></div>
+  <div class="block">
+    <p class="blabel">추천 제목 <span style="font-weight:700;color:#9ca3af">(22자)</span></p>
+    <div class="titlebox" id="title-dongdaemunjungn">🏠 왕십리·건대 1주 2번, 10초 출석</div>
+    <button type="button" class="btn" data-copy-el="title-dongdaemunjungn" data-label="제목">📋 제목 복사</button>
+  </div>
+  <div class="block">
+    <p class="blabel">챌린지 인증 규칙 및 방법</p>
+    <pre class="rulesbox" id="rules-dongdaemunjungn">1. 1주 동안 주 2번, 10초만 왕십리·건대·청량리 내 집 마련 준비 한 가지를 남겨요.
+
+2. 알아본 공고 1개, 내가 해당되는 조건 1줄, 궁금한 점 1개면 충분해요.
+
+3. 처음 보는 분도 오늘 본 공고부터 가볍게 적어 주세요. 정보는 나눌수록 더 정확해져요.
+(광고·외부 링크·타인 사진 도용은 삭제될 수 있어요.)</pre>
+    <button type="button" class="btn ghost" data-copy-el="rules-dongdaemunjungn" data-label="규칙·방법">📋 규칙·방법 복사</button>
+  </div>
+<div class="block shot">
+    <p class="blabel">📸 인증샷 예시 사진</p>
+    <div class="shot-row">
+      <a class="shot-thumb" href="challenge-assets/lh.png" target="_blank" rel="noopener"><img src="challenge-assets/lh.png" alt="LH·청약·임대 인증샷 예시 사진" loading="lazy" width="1080" height="1080"></a>
+      <p class="shot-txt"><b>LH·청약·임대 인증샷 예시</b>예: 관심 지역 공고 일정 확인 완료!<br>1주 2번, 10초면 충분해요. 공고 1개 · 조건 1줄 · 질문 1개.</p>
+    </div>
+    <div class="shot-btns">
+      <a class="btn save" href="challenge-assets/lh.png" download="인증샷-예시-LH청약임대.png">💾 예시 사진 저장</a>
+      <button type="button" class="btn ghost copyimg" data-img="challenge-assets/lh.png">📋 사진 복사</button>
+    </div>
+    <p class="shot-hint">앱 챌린지 만들기 맨 아래 <b>📷 0/10 사진 칸</b>에 이 예시 사진을 올리면 끝! 사진을 누르면 크게 보여요(길게 눌러 저장).</p>
+  </div>
+  <div class="block last">
+    <button type="button" class="btn donebtn" data-done-toggle="dongdaemunjungn" aria-pressed="false">✅ 완료 표시</button>
+  </div>
+</article>
+<div class="pfoot"><span>체크하면 이 폰에만 저장돼요 (다른 기기와 따로)</span><button type="button" class="reset" data-reset="a3">이 탭 전체 해제</button></div>
+</section>
+
+  <p class="foot">2027-01-01(금) 17:40 기준 · <a href="challenge-2027-01-01.html">100명+ 복붙함 →</a> · <a href="../">← 콩이 비서실</a></p>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite">복사됨!</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg, fail){
+    toast.textContent = msg;
+    toast.className = 'toast show' + (fail ? ' fail' : '');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.className = 'toast'; }, 1400);
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '-1000px';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, done){
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  }
+  var btns = document.querySelectorAll('.btn[data-copy-el]');
+  for (var i = 0; i < btns.length; i++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var el = document.getElementById(btn.getAttribute('data-copy-el'));
+        if (!el) return;
+        var text = el.textContent.replace(/^\s+|\s+$/g, '');
+        var orig = '\ud83d\udccb ' + btn.getAttribute('data-label') + ' 복사';
+        copyText(text, function(ok){
+          if (ok) {
+            showToast('복사됨!', false);
+            btn.classList.add('done');
+            btn.textContent = '\u2705 복사됨!';
+            setTimeout(function(){ btn.classList.remove('done'); btn.textContent = orig; }, 1200);
+          } else {
+            showToast('길게 눌러 복사해 주세요', true);
+          }
+        });
+      });
+    })(btns[i]);
+  }
+
+  /* --- 인증샷 예시 사진 복사 (ClipboardItem PNG) --- */
+  var imgBtns = document.querySelectorAll('button.copyimg[data-img]');
+  function canCopyImg(){
+    return !!(navigator.clipboard && navigator.clipboard.write && window.ClipboardItem);
+  }
+  for (var q = 0; q < imgBtns.length; q++) {
+    (function(btn){
+      var orig = btn.textContent;
+      btn.addEventListener('click', function(){
+        var src = btn.getAttribute('data-img');
+        function fallback(){ showToast('길게 눌러 저장 또는 저장 버튼 이용', true); }
+        if (!canCopyImg()) { fallback(); return; }
+        fetch(src).then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.blob(); })
+          .then(function(b){
+            var blob = (b.type === 'image/png') ? b : new Blob([b], {type:'image/png'});
+            return navigator.clipboard.write([new ClipboardItem({'image/png': blob})]);
+          })
+          .then(function(){
+            showToast('사진 복사됨! 앱 사진 칸에 붙여넣기', false);
+            btn.classList.add('done'); btn.textContent = '\u2705 사진 복사됨!';
+            setTimeout(function(){ btn.classList.remove('done'); btn.textContent = orig; }, 1300);
+          })
+          .catch(function(){ fallback(); });
+      });
+    })(imgBtns[q]);
+  }
+
+  /* --- \ucf54\uc774\ubcc4 \ud0ed --- */
+  var TABKEY = 'kong-challenge-30to99-2027-01-01-tab';
+  var tabs = document.querySelectorAll('.tab[data-tab]');
+  var panels = document.querySelectorAll('.panel[data-panel]');
+  function selectTab(id, scroll){
+    var found = false;
+    for (var i = 0; i < panels.length; i++) {
+      var on = panels[i].getAttribute('data-panel') === id;
+      if (on) found = true;
+      panels[i].classList.toggle('hide', !on);
+    }
+    if (!found) return;
+    for (var j = 0; j < tabs.length; j++) {
+      tabs[j].classList.toggle('on', tabs[j].getAttribute('data-tab') === id);
+    }
+    try { window.localStorage.setItem(TABKEY, id); } catch (e) {}
+    if (scroll) {
+      var p = document.querySelector('.panel[data-panel="' + id + '"]');
+      if (p && p.scrollIntoView) p.scrollIntoView({block:'start'});
+    }
+  }
+  for (var t = 0; t < tabs.length; t++) {
+    (function(tab){
+      tab.addEventListener('click', function(){ selectTab(tab.getAttribute('data-tab'), true); });
+    })(tabs[t]);
+  }
+
+  /* --- \uccb4\ud06c\ubc15\uc2a4 (localStorage) --- */
+  var KEY = 'kong-challenge-30to99-2027-01-01-checklist';
+  var boxes = document.querySelectorAll('input[data-chk]');
+  function load(){
+    var state = {};
+    try { state = JSON.parse(window.localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+    for (var i = 0; i < boxes.length; i++) {
+      boxes[i].checked = !!state[boxes[i].getAttribute('data-chk')];
+    }
+  }
+  function save(){
+    var state = {};
+    for (var i = 0; i < boxes.length; i++) {
+      if (boxes[i].checked) state[boxes[i].getAttribute('data-chk')] = true;
+    }
+    try { window.localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  function update(){
+    var stats = {};
+    for (var i = 0; i < boxes.length; i++) {
+      var b = boxes[i];
+      var card = b.closest ? b.closest('.cc') : null;
+      if (card) card.classList.toggle('done', b.checked);
+      var panel = b.closest ? b.closest('.panel') : null;
+      if (!panel) continue;
+      var pid = panel.getAttribute('data-panel');
+      if (!stats[pid]) stats[pid] = {n:0, total:0};
+      stats[pid].total++;
+      if (b.checked) stats[pid].n++;
+    }
+    var progs = document.querySelectorAll('[data-prog]');
+    for (var k = 0; k < progs.length; k++) {
+      var id = progs[k].getAttribute('data-prog');
+      var st = stats[id] || {n:0, total:0};
+      progs[k].textContent = st.n + '/' + st.total;
+      progs[k].className = 'chkprog' + (st.total && st.n === st.total ? ' all' : '');
+    }
+    var dbtns = document.querySelectorAll('.donebtn[data-done-toggle]');
+    for (var m = 0; m < dbtns.length; m++) {
+      var dKey = dbtns[m].getAttribute('data-done-toggle');
+      var dInp = document.querySelector('input[data-chk="' + dKey + '"]');
+      var dOn = !!(dInp && dInp.checked);
+      dbtns[m].classList.toggle('done', dOn);
+      dbtns[m].textContent = dOn ? '완료됨 ✓' : '✅ 완료 표시';
+      dbtns[m].setAttribute('aria-pressed', dOn ? 'true' : 'false');
+    }
+  }
+  for (var j = 0; j < boxes.length; j++) {
+    boxes[j].addEventListener('change', function(){ save(); update(); });
+  }
+  var doneBtns = document.querySelectorAll('.donebtn[data-done-toggle]');
+  for (var d = 0; d < doneBtns.length; d++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var key = btn.getAttribute('data-done-toggle');
+        var inp = document.querySelector('input[data-chk="' + key + '"]');
+        if (!inp) return;
+        inp.checked = !inp.checked;
+        save(); update();
+      });
+    })(doneBtns[d]);
+  }
+  var resets = document.querySelectorAll('.reset[data-reset]');
+  for (var r = 0; r < resets.length; r++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var pid = btn.getAttribute('data-reset');
+        var panel = document.querySelector('.panel[data-panel="' + pid + '"]');
+        if (!panel) return;
+        var inner = panel.querySelectorAll('input[data-chk]');
+        for (var x = 0; x < inner.length; x++) inner[x].checked = false;
+        save(); update();
+      });
+    })(resets[r]);
+  }
+  load();
+  update();
+  var savedTab = null;
+  try { savedTab = window.localStorage.getItem(TABKEY); } catch (e) {}
+  selectTab(savedTab || 'a1', false);
+})();
+</script>
+</body>
+</html>
